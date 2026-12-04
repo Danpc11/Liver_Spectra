@@ -7,7 +7,7 @@ STEPS := 01_prepare_expression 02_spectra 03_specparam 04_differential_expressio
 
 .PHONY: all external analysis figures audit readme clean help
 help:
-	@echo "make external  — download the public external resources (see data/external/README.md)"
+	@echo "make external  — download the public external resources (inventory: README, Data manifest, section B)"
 	@echo "make all       — full pipeline, raw inputs to tables and figures (~35 min)"
 	@echo "make analysis  — steps 01-08, 11-15b and 18 (tables only)"
 	@echo "make figures   — steps 09, 10 and 16 (needs results/intermediate from a previous run)"

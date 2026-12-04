@@ -12,6 +12,7 @@ the primary model, signed).
     (3) the same slopes for NAS itself;
     (4) change of slope at F2, tested directly: per cohort, score ~ stage + max(stage - 2, 0) over all stages (cohorts with
         patients below and above F2), so the F2 patients enter once; the hinge coefficient is late minus early slope; pooled.
+The change of slope is tested for 15 scores; the table gives q over them, and a nominal P with q above 0.05 is exploratory.
 The estimates are cross-sectional differences between patients at different stages, not changes within patients. Not every
 cohort has every stage: each row states how many cohorts support it, the late segment says how many of its cohorts reach F4,
 and the differences from F0 are also given for the cohorts that have all five stages (same cohorts along the curve).
@@ -71,6 +72,12 @@ for (sc, q), g in ST3.groupby(['score', 'quantity'], sort=False):
     if len(g) < 2: continue
     B, S, P = dl_scalar(g.estimate.values, g.se.values); pooled.append({'score': sc, 'quantity': q, 'pooled estimate': round(B, 3), '95% interval': '%.2f to %.2f' % (B - 1.96 * S, B + 1.96 * S), 'lo': B - 1.96 * S, 'hi': B + 1.96 * S, 'P': float('%.3g' % P), 'cohorts': len(g), 'of them with F4': int(g['cohort has F4'].sum()), 'cohorts with the pooled sign': int((np.sign(g.estimate) == np.sign(B)).sum()), 'patients': int(g.n.sum())})
 PO = pd.DataFrame(pooled); unit = lambda s: 'NAS points' if s == 'NAS (points)' else 'SD of the score'; PO.insert(1, 'unit', PO.score.map(unit))
+def bh_(p):
+    p = np.asarray(p, float); o = np.argsort(p); r = p[o] * len(p) / (np.arange(len(p)) + 1); r = np.minimum.accumulate(r[::-1])[::-1]; q = np.empty(len(p)); q[o] = np.minimum(r, 1); return q
+
+
+PO['q (Benjamini-Hochberg over the scores of the same quantity)'] = np.nan
+for q_, ix in PO.groupby('quantity').groups.items(): PO.loc[ix, 'q (Benjamini-Hochberg over the scores of the same quantity)'] = np.round(bh_(PO.loc[ix, 'P'].values), 4)
 PO[PO.quantity.str.contains('change of slope')].drop(columns=['lo', 'hi']).to_csv(f'{OUT}/Table_ST4_change_of_slope_at_F2.csv', index=False); print(PO[PO.quantity.str.contains('change of slope')].drop(columns=['lo', 'hi', 'unit', 'patients']).to_string(index=False), flush=True)
 ST1 = PO[PO.quantity.str.contains('minus F')].drop(columns=['lo', 'hi']); ST1.to_csv(f'{OUT}/Table_ST1_difference_from_F0_by_stage.csv', index=False); ST2 = PO[PO.quantity.str.contains('slope')].drop(columns=['lo', 'hi']); ST2.to_csv(f'{OUT}/Table_ST2_slopes_early_and_late.csv', index=False)
 pd.set_option('display.width', 250, 'display.max_rows', 200); 

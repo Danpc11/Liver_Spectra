@@ -91,7 +91,7 @@ scripts/
     09, 10                       Genome Research figure set
     16, 17                       JHEP main figures (Figs. 1–6, Table 1) and supplementary figures
 data/raw/                        bulk counts, GEO metadata, gene-order grid (shipped)
-data/external/                   downloaded resources (see data/external/README.md)
+data/external/                   downloaded resources (inventory: Data manifest, section B, below)
 data/curated/drug_landscape.csv  curated pharmacology of candidate genes, with reviewed evidence categories
 results/tables/                  supplementary tables (CSV)
 results/figures/                 jhep/ (main and supplementary) and genome_research/ figure sets
@@ -107,7 +107,7 @@ git clone https://github.com/Danpc11/Liver_Spectra.git && cd Liver_Spectra
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-make external     # DoRothEA, Hallmark GMT, liver TADs; then add the files listed in data/external/README.md
+make external     # DoRothEA, Hallmark GMT, liver TADs; then add the files listed in the Data manifest, section B, below
 make all          # full pipeline, raw counts to every table and figure (~60 min, one core, < 3 GB RAM)
 ```
 

@@ -421,8 +421,9 @@ control, and needs an independent measurement of proportions in the same samples
 In the methylome (step 55) the NAS half of the control is not available.
 
 **Open, not correctable from the extension**
-- `results/tables/Table_S5k_neighbourhoods_within_one_TAD.csv` of the main pipeline dates from 2026-10-02 and predates the two
-  corrections of `scripts/05`. Run `make analysis && make audit` in the repository root and commit the new table.
+- (Closed in ext-v0.19.0.) `results/tables/Table_S5k_neighbourhoods_within_one_TAD.csv` and supplementary figure S4 of the main
+  pipeline were regenerated with the corrected `scripts/05`: 53.9 % of neighbourhoods of three genes or more within one TAD
+  against 53.8 % by chance, P 0.52 (68.2 % against 70.4 % in the table of 2026-10-02). No enrichment, as before.
 - `CHANGELOG.md` of the repository root had no entry for the extension; one is added in this version.
 - Step 50 has 10 permutations of each null (smallest attainable P 0.09); `NPERM=100 bash run_extension.sh` on the cluster closes it
   (the launcher now runs both nulls; a run started before ext-v0.15.0 covers the within-stage null only).
@@ -574,8 +575,9 @@ without a significance filter; eight cohorts, patients with NAFLD. Slopes per st
 | NAS | +0.89 (0.60 to 1.18) | +0.22 (-0.19 to 0.63) |
 
 Reading (as revised in ext-v0.18.0, where the change of slope is tested directly). Composition changes from the first stage and
-progressively. The change of slope at F2 is supported for cholangiocyte markers (steeper), macrophage markers (rise, then fall),
-the activity score and NAS (rise, then fall or plateau). For stellate markers and the epithelial-mesenchymal programme the late
+progressively. The change of slope at F2 is supported, after correction over the 15 scores, for the activity score (rises, then falls),
+NAS (rises less from F2: late slope +0.22 points per stage, interval -0.19 to 0.63) and cholangiocyte markers (steeper).
+For macrophage markers (rise, then fall) it is exploratory: nominal P 0.015, q 0.055. For stellate markers and the epithelial-mesenchymal programme the late
 slope is larger but equal slopes are not excluded; the inflammatory programmes rise along the whole range without a detectable
 change of slope. At equal NAS the early slopes of composition and inflammation remain (`Table_ST2`), and the
 activity score no longer rises with stage (+0.02), as expected of a score defined by NAS. The activity score is built from
@@ -600,8 +602,10 @@ genes selected in these cohorts, so its trajectory is descriptive.
    | hepatocyte markers | -0.05 (-0.28 to 0.17) | 0.65 |
    | TNFA signalling via NFKB | 0.00 (-0.23 to 0.23) | 0.98 |
 
-   What changes at F2 is, first, metabolic activity and NAS (they stop rising and fall), then the ductular component (steeper)
-   and macrophage markers (reversal). The stromal acceleration is a trend in the expected direction, not an established change.
+   With q over the 15 scores (column added in ext-v0.19.0): activity score 0.0001, cholangiocyte 0.017, NAS 0.025, macrophage
+   0.055, stellate 0.21. What changes at F2 is, first, metabolic activity (the score rises and then falls) and NAS (it rises less:
+   the late slope is +0.22 with an interval that includes zero), then the ductular component (steeper). The reversal of
+   macrophage markers is exploratory. The stromal acceleration is a trend in the expected direction, not an established change.
    Hepatocyte loss and inflammatory programmes are progressive along the whole range.
 2. **Step 57, cohorts behind each point.** The figure prints the number of cohorts under each pooled point (7 for F1 to F3, 4 for
    F4) and adds the curve of the four cohorts with all five stages (GSE135251, GSE162694, GSE174478, GSE193080); the patterns are
@@ -609,6 +613,17 @@ genes selected in these cohorts, so its trajectory is descriptive.
    cross-sectional differences between patients.
 3. **Step 50.** The cross-fitted strata null is approximate in two further ways: after a permutation the strata would no longer be
    the same if rebuilt from the permuted labels, and 157 of 812 patients sit in groups too small for thirds and are permuted
-   within stage only. It stays a sensitivity analysis. The three nulls together bound the count from above at 44 in 30 draws.
+   within stage only. It stays a sensitivity analysis. With 10 draws per null the largest count was 44; that is not a bound
+   (see ext-v0.19.0).
 4. **Step 52.** Where the baseline gap admits zero the ratio has no bounded confidence set; the table now says "unbounded"
    instead of printing percentiles (composition, all three groups, with the gap of the group itself).
+
+## ext-v0.19.0: supplement and citation closed (2026-12-04; review of main at e082513)
+
+- Table S5k and supplementary figure S4 of the main pipeline replaced by the regenerated versions (see above).
+- `CITATION.cff` carries the authors; the root README and the Makefile point to the inventory of external inputs that the README
+  itself contains (the file `data/external/README.md` never existed in the tree).
+- Step 57: `Table_ST4` has q over the 15 scores; two sentences corrected (NAS rises less from F2, it is not shown to fall;
+  the reversal of macrophage markers is exploratory).
+- Step 50, wording: the largest count of 10 draws per null (44) is not a bound. The figures to quote are those of 100 draws per
+  null (median, 95th percentile, maximum, empirical P, mean null count over 440), to be filled from the run on the cluster.

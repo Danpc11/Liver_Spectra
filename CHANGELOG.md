@@ -1,6 +1,6 @@
 # Changelog
 
-## Extension (`extension/`, tags ext-v0.1.0 to ext-v0.18.0) — 2026-12-04
+## Extension (`extension/`, tags ext-v0.1.0 to ext-v0.19.0) — 2026-12-04
 Analyses with public data added after v1.0.0. They do not change the tables of the main pipeline except where stated.
 * ext-v0.1.0 to 0.5.0: robust meta-analysis of eight cohorts, composition and activity axes, paired cohorts, measurement model,
   audit, sample size, reduced panels, positional spectra against composition and gene length (steps 19-40).
@@ -24,9 +24,10 @@ Analyses with public data added after v1.0.0. They do not change the tables of t
   one variance model in step 51; intervals of both ratios in step 52) and step 57, stage-resolved trajectories.
 * ext-v0.18.0: seventh external review. Step 57 tests the change of slope at F2 with a hinge model and shows the cohorts behind
   each point; unbounded ratios flagged in step 52.
+* ext-v0.19.0: Table S5k and supplementary figure S4 regenerated (53.9 % against 53.8 % by chance, P 0.52: no enrichment);
+  CITATION.cff with authors; inventory path in README and Makefile; q values and two sentences in step 57.
 * Main pipeline: `scripts/05_composition_distance_tads.py` and `scripts/audit_numbers.py` corrected twice for Table S5k
-  (neighbourhoods within one TAD). **Table S5k has to be regenerated** (`make analysis && make audit`); the expected result is no
-  enrichment (observed / chance = 1).
+  (neighbourhoods within one TAD); the table and figure S4 in the repository are now those of the corrected code.
 
 
 ## v1.0.0 additions (pre-release)

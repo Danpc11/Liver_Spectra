@@ -1,30 +1,30 @@
-score,unit,quantity,pooled estimate,95% interval,P,cohorts,of them with F4,cohorts with the pooled sign,patients
-Hepatocyte,SD of the score,change of slope at F2 (late minus early),-0.052,-0.28 to 0.17,0.648,7,4,4,719
-Hepatocyte,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.179,-0.41 to 0.05,0.128,7,4,6,719
-Stellate cell,SD of the score,change of slope at F2 (late minus early),0.253,-0.02 to 0.53,0.0694,7,4,6,719
-Stellate cell,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.359,0.13 to 0.59,0.00227,7,4,7,719
-Cholangiocyte,SD of the score,change of slope at F2 (late minus early),0.318,0.11 to 0.52,0.0023,7,4,5,719
-Cholangiocyte,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.394,0.18 to 0.61,0.000263,7,4,6,719
-Macrophage,SD of the score,change of slope at F2 (late minus early),-0.329,-0.59 to -0.06,0.0146,7,4,5,719
-Macrophage,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.298,-0.57 to -0.02,0.0343,7,4,5,719
-Lymphocyte,SD of the score,change of slope at F2 (late minus early),-0.105,-0.34 to 0.13,0.376,7,4,4,719
-Lymphocyte,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.004,-0.24 to 0.24,0.976,7,4,4,719
-Endothelium,SD of the score,change of slope at F2 (late minus early),-0.103,-0.34 to 0.14,0.401,7,4,5,719
-Endothelium,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.129,-0.38 to 0.12,0.314,7,4,5,719
-Immediate-early genes,SD of the score,change of slope at F2 (late minus early),0.09,-0.22 to 0.40,0.567,7,4,3,719
-Immediate-early genes,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.078,-0.16 to 0.32,0.526,7,4,3,719
-Inflammatory response,SD of the score,change of slope at F2 (late minus early),-0.097,-0.33 to 0.14,0.42,7,4,3,719
-Inflammatory response,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.021,-0.26 to 0.22,0.868,7,4,4,719
-TNFA signalling via NFKB,SD of the score,change of slope at F2 (late minus early),0.003,-0.23 to 0.23,0.977,7,4,3,719
-TNFA signalling via NFKB,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.104,-0.13 to 0.34,0.38,7,4,4,719
-Interferon gamma response,SD of the score,change of slope at F2 (late minus early),-0.171,-0.41 to 0.07,0.159,7,4,5,719
-Interferon gamma response,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.128,-0.37 to 0.12,0.31,7,4,5,719
-Epithelial-mesenchymal transition,SD of the score,change of slope at F2 (late minus early),0.238,-0.10 to 0.57,0.164,7,4,5,719
-Epithelial-mesenchymal transition,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.322,0.03 to 0.62,0.0331,7,4,5,719
-Fatty acid metabolism,SD of the score,change of slope at F2 (late minus early),-0.156,-0.39 to 0.07,0.184,7,4,6,719
-Fatty acid metabolism,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.16,-0.40 to 0.08,0.19,7,4,6,719
-Cholesterol homeostasis,SD of the score,change of slope at F2 (late minus early),-0.016,-0.31 to 0.28,0.913,7,4,3,719
-Cholesterol homeostasis,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.044,-0.20 to 0.29,0.726,7,4,6,719
-Activity score,SD of the score,change of slope at F2 (late minus early),-0.72,-1.04 to -0.40,7.88e-06,7,4,7,719
-Activity score,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.491,-0.70 to -0.28,6.65e-06,7,4,7,719
-NAS (points),NAS points,change of slope at F2 (late minus early),-0.869,-1.47 to -0.26,0.00491,7,4,5,719
+score,unit,quantity,pooled estimate,95% interval,P,cohorts,of them with F4,cohorts with the pooled sign,patients,q (Benjamini-Hochberg over the scores of the same quantity)
+Hepatocyte,SD of the score,change of slope at F2 (late minus early),-0.052,-0.28 to 0.17,0.648,7,4,4,719,0.7477
+Hepatocyte,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.179,-0.41 to 0.05,0.128,7,4,6,719,0.2987
+Stellate cell,SD of the score,change of slope at F2 (late minus early),0.253,-0.02 to 0.53,0.0694,7,4,6,719,0.2082
+Stellate cell,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.359,0.13 to 0.59,0.00227,7,4,7,719,0.0106
+Cholangiocyte,SD of the score,change of slope at F2 (late minus early),0.318,0.11 to 0.52,0.0023,7,4,5,719,0.0173
+Cholangiocyte,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.394,0.18 to 0.61,0.000263,7,4,6,719,0.0018
+Macrophage,SD of the score,change of slope at F2 (late minus early),-0.329,-0.59 to -0.06,0.0146,7,4,5,719,0.0548
+Macrophage,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.298,-0.57 to -0.02,0.0343,7,4,5,719,0.096
+Lymphocyte,SD of the score,change of slope at F2 (late minus early),-0.105,-0.34 to 0.13,0.376,7,4,4,719,0.5727
+Lymphocyte,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.004,-0.24 to 0.24,0.976,7,4,4,719,0.976
+Endothelium,SD of the score,change of slope at F2 (late minus early),-0.103,-0.34 to 0.14,0.401,7,4,5,719,0.5727
+Endothelium,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.129,-0.38 to 0.12,0.314,7,4,5,719,0.4884
+Immediate-early genes,SD of the score,change of slope at F2 (late minus early),0.09,-0.22 to 0.40,0.567,7,4,3,719,0.7087
+Immediate-early genes,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.078,-0.16 to 0.32,0.526,7,4,3,719,0.6695
+Inflammatory response,SD of the score,change of slope at F2 (late minus early),-0.097,-0.33 to 0.14,0.42,7,4,3,719,0.5727
+Inflammatory response,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.021,-0.26 to 0.22,0.868,7,4,4,719,0.9348
+TNFA signalling via NFKB,SD of the score,change of slope at F2 (late minus early),0.003,-0.23 to 0.23,0.977,7,4,3,719,0.977
+TNFA signalling via NFKB,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.104,-0.13 to 0.34,0.38,7,4,4,719,0.532
+Interferon gamma response,SD of the score,change of slope at F2 (late minus early),-0.171,-0.41 to 0.07,0.159,7,4,5,719,0.345
+Interferon gamma response,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.128,-0.37 to 0.12,0.31,7,4,5,719,0.4884
+Epithelial-mesenchymal transition,SD of the score,change of slope at F2 (late minus early),0.238,-0.10 to 0.57,0.164,7,4,5,719,0.345
+Epithelial-mesenchymal transition,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.322,0.03 to 0.62,0.0331,7,4,5,719,0.096
+Fatty acid metabolism,SD of the score,change of slope at F2 (late minus early),-0.156,-0.39 to 0.07,0.184,7,4,6,719,0.345
+Fatty acid metabolism,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.16,-0.40 to 0.08,0.19,7,4,6,719,0.38
+Cholesterol homeostasis,SD of the score,change of slope at F2 (late minus early),-0.016,-0.31 to 0.28,0.913,7,4,3,719,0.977
+Cholesterol homeostasis,SD of the score,"change of slope at F2 (late minus early), at equal NAS",0.044,-0.20 to 0.29,0.726,7,4,6,719,0.847
+Activity score,SD of the score,change of slope at F2 (late minus early),-0.72,-1.04 to -0.40,7.88e-06,7,4,7,719,0.0001
+Activity score,SD of the score,"change of slope at F2 (late minus early), at equal NAS",-0.491,-0.70 to -0.28,6.65e-06,7,4,7,719,0.0001
+NAS (points),NAS points,change of slope at F2 (late minus early),-0.869,-1.47 to -0.26,0.00491,7,4,5,719,0.0246
