@@ -63,7 +63,7 @@ def structure(prof):
 prof = pd.DataFrame(index=g)
 prof['fibrosis effect, unadjusted (composition)'] = D1.U_fib_z.reindex(g).fillna(0).values; prof['fibrosis effect, composition-adjusted'] = D1.A_fib_z.reindex(g).fillna(0).values
 prof['NAS effect, composition-adjusted (activity)'] = D1.A_nas_z.reindex(g).fillna(0).values; prof['NAS effect, unadjusted'] = D1.U_nas_z.reindex(g).fillna(0).values
-for i, nm in {1: 'M1 secreted-protein', 2: 'M2 lipid-metabolic', 3: 'M3 inflammatory-matrix', 4: 'M4 long-gene'}.items(): prof[nm + ' (membership)'] = np.isin(g, MOD[i]).astype(float)
+for i, nm in {1: 'M1 (mostly down, smaller)', 2: 'M2 (mostly up, larger)', 3: 'M3 (mostly up, smaller)', 4: 'M4 (mostly down, larger; long genes)'}.items(): prof[nm + ' (membership)'] = np.isin(g, MOD[i]).astype(float)
 Zb, AC = structure(prof); Zb.to_csv(f'{OUT}/Table_SP3_axis_profiles_band_power_z_vs_permutation.csv'); AC.to_csv(f'{OUT}/Table_SP4_axis_profiles_positional_autocorrelation.csv', index=False)
 pd.set_option('display.width', 280, 'display.max_colwidth', 60); print(Zb.to_string()); print(AC.to_string(index=False), flush=True)
 

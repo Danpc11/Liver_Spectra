@@ -1,0 +1,49 @@
+layer,cohort,n,scores in the model,stage effect left (median ratio),NAS effect left (median ratio)
+RNA,GSE130970,78,six composition scores,0.291,0.899
+RNA,GSE130970,78,six scores from random features,0.77,0.848
+RNA,GSE130970,78,random: min,0.485,0.656
+RNA,GSE130970,78,random: max,1.103,1.023
+RNA,GSE130970,78,PC1 of the other features,0.816,0.955
+RNA,GSE130970,78,PC1-6 of the other features,0.464,0.482
+RNA,GSE135251,216,six composition scores,0.515,0.714
+RNA,GSE135251,216,six scores from random features,0.766,0.864
+RNA,GSE135251,216,random: min,0.399,0.673
+RNA,GSE135251,216,random: max,0.926,0.99
+RNA,GSE135251,216,PC1 of the other features,0.846,0.991
+RNA,GSE135251,216,PC1-6 of the other features,0.137,0.242
+RNA,GSE162694,117,six composition scores,0.251,0.882
+RNA,GSE162694,117,six scores from random features,0.692,0.933
+RNA,GSE162694,117,random: min,0.555,0.552
+RNA,GSE162694,117,random: max,1.081,1.05
+RNA,GSE162694,117,PC1 of the other features,0.804,1.002
+RNA,GSE162694,117,PC1-6 of the other features,0.223,0.796
+RNA,GSE174478,94,six composition scores,0.269,0.738
+RNA,GSE174478,94,six scores from random features,0.746,0.847
+RNA,GSE174478,94,random: min,0.245,0.544
+RNA,GSE174478,94,random: max,1.04,1.018
+RNA,GSE174478,94,PC1 of the other features,0.948,0.949
+RNA,GSE174478,94,PC1-6 of the other features,0.215,0.233
+RNA,GSE281797,94,six composition scores,0.274,0.795
+RNA,GSE281797,94,six scores from random features,0.595,0.795
+RNA,GSE281797,94,random: min,0.199,0.622
+RNA,GSE281797,94,random: max,0.952,1.047
+RNA,GSE281797,94,PC1 of the other features,0.261,0.678
+RNA,GSE281797,94,PC1-6 of the other features,0.152,0.448
+RNA,GSE193066,106,six composition scores,0.386,0.795
+RNA,GSE193066,106,six scores from random features,0.862,0.862
+RNA,GSE193066,106,random: min,0.648,0.749
+RNA,GSE193066,106,random: max,1.047,0.996
+RNA,GSE193066,106,PC1 of the other features,0.893,0.863
+RNA,GSE193066,106,PC1-6 of the other features,0.185,0.708
+RNA,GSE192959,48,six composition scores,0.229,0.845
+RNA,GSE192959,48,six scores from random features,0.585,0.872
+RNA,GSE192959,48,random: min,0.361,0.445
+RNA,GSE192959,48,random: max,0.948,1.055
+RNA,GSE192959,48,PC1 of the other features,0.858,0.985
+RNA,GSE192959,48,PC1-6 of the other features,0.19,0.698
+RNA,GSE193080,59,six composition scores,0.147,0.603
+RNA,GSE193080,59,six scores from random features,0.742,0.805
+RNA,GSE193080,59,random: min,0.431,0.525
+RNA,GSE193080,59,random: max,0.858,1.032
+RNA,GSE193080,59,PC1 of the other features,1.005,0.893
+RNA,GSE193080,59,PC1-6 of the other features,0.248,0.451

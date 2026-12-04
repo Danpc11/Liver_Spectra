@@ -128,7 +128,7 @@ def design_covariates(acc):
     return L, Z, md, cov
 
 
-SCORE_NAMES = {'A1': 'activity, all robust genes', 'Ac': 'activity without M4', 'H': 'M2 - M1 contrast (H)', 'I': 'inflammatory-matrix (M3)', 'G': 'long-gene module (M4)', 'C': 'composition'}
+SCORE_NAMES = {'A1': 'activity, all robust genes', 'Ac': 'activity without M4', 'H': 'M2 - M1 contrast (H)', 'I': 'module M3 (I)', 'G': 'module M4, long genes (G)', 'C': 'composition'}
 
 
 def axis_scores(L, S, MOD):

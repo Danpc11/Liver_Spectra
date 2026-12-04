@@ -1,0 +1,9 @@
+layer,scores in the model,stage effect left,NAS effect left
+"RNA, 8 cohorts (median; range over cohorts)",six composition scores,0.27 (0.15 to 0.52),0.80 (0.60 to 0.90)
+"RNA, 8 cohorts (median; range over cohorts)",six scores from random features,0.74 (0.58 to 0.86),0.85 (0.80 to 0.93)
+"RNA, 8 cohorts (median; range over cohorts)",PC1 of the other features,0.85 (0.26 to 1.00),0.95 (0.68 to 1.00)
+"RNA, 8 cohorts (median; range over cohorts)",PC1-6 of the other features,0.20 (0.14 to 0.46),0.47 (0.23 to 0.80)
+"H3K27ac, GSE267119 (range over 20 draws)",six composition scores,0.23,0.91
+"H3K27ac, GSE267119 (range over 20 draws)",six scores from random features,0.70 (0.18 to 0.85),0.90 (0.76 to 1.00)
+"H3K27ac, GSE267119 (range over 20 draws)",PC1 of the other features,0.25,0.99
+"H3K27ac, GSE267119 (range over 20 draws)",PC1-6 of the other features,0.15,0.36

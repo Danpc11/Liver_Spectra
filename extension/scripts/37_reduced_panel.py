@@ -1,4 +1,4 @@
-"""37 — Reduced gene panels for the composition score, the inflammatory-matrix score and the hepatocyte programme.
+"""37 — Reduced gene panels for the composition score, the module M3 score and the M2 - M1 contrast.
 
 Aim: panels small enough for a targeted assay on trial biopsies (FFPE). Genes are ranked by the meta-analysis z of step 21
 (composition: unadjusted fibrosis model; I: composition-adjusted NAS model within module M3; H: within M2 and M1) among genes
@@ -6,7 +6,7 @@ expressed in every cohort and above the median expression of each. A panel of si
 (composition, H) or the top k up genes (I).
 (1) Leave-one-cohort-out: ranking, expression filter and activity modules use seven cohorts and the panel is scored in the eighth;
     agreement with the full score and with histology, for k = 6, 10, 20, 30, 50. The number of genes actually in a panel is reported:
-    the inflammatory-matrix panel has fewer candidates than its nominal size. This validates the selection procedure, not one gene list.
+    the M3 panel has fewer candidates than its nominal size. This validates the selection procedure, not one gene list.
 (2) Final panels of size K (default 20) ranked in all eight cohorts.
 (3) Paired cohorts (panels ranked without GSE193066 for that cohort): persistence, prediction of stage at the second biopsy,
     change against change in NAS, in fresh and FFPE material.
@@ -58,7 +58,7 @@ def panel(full, z, name, k):
     return (list(c.index[::-1][:k]), None) if name == 'I' else (list(c[c > 0].index[::-1][:k // 2]), list(c[c < 0].index[:k // 2]))
 
 
-HIST = {'C': 'stage', 'I': 'nas', 'H': 'nas'}; LAB = {'C': 'composition', 'I': 'inflammatory-matrix (M3)', 'H': 'hepatocyte programme (M2 - M1)'}
+HIST = {'C': 'stage', 'I': 'nas', 'H': 'nas'}; LAB = {'C': 'composition', 'I': 'module M3 (I)', 'H': 'M2 - M1 contrast (H)'}
 # ---------- (1) leave-one-cohort-out: ranking, expression filter and modules use the seven training cohorts only ----------
 rows, fold_panels = [], {n: [] for n in 'CIH'}      # no fall-back to the modules of all cohorts: a fold without four modules gives no I or H panel
 for test in COHORTS:

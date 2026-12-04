@@ -4,7 +4,7 @@
     Table_E0 of block 5) among the composition genes and among the activity genes, against all tested genes (Fisher).
 (2) Drug by drug: axis of each target, direction of its expression in disease and whether the drug acts against that direction
     (inhibitor of a gene that rises, agonist of a gene that falls).
-(3) Candidate targets on the activity axis: robust in the primary model, with the independent lines of support collected so far
+(3) Candidate targets on the activity axis: robust in the primary model, with the lines of support collected so far
         stable     keeps the robust label in all eight leave-one-cohort-out rounds (step 40)
         reversal   moves against the disease direction after bariatric surgery or diet, paired, FDR < 0.05 (step 41)
         genetics   verdict 'supported' or 'suggestive' in the gene-by-gene review (step 42), with the direction for ALT, MASLD or

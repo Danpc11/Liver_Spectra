@@ -2,6 +2,6 @@ score,steatosis,lobular inflammation,ballooning,fibrosis stage
 "activity, all robust genes",0.39 (P 5.7e-06),0.14 (P 0.32),0.43 (P 0.0058),-0.27 (P 0.00036)
 activity without M4,0.34 (P 0.00039),0.14 (P 0.32),0.42 (P 0.036),-0.19 (P 0.14)
 M2 - M1 contrast (H),0.13 (P 0.26),-0.00 (P 0.99),0.18 (P 0.26),-0.25 (P 0.0057)
-inflammatory-matrix (M3),0.36 (P 9.3e-06),0.23 (P 0.085),0.32 (P 0.21),-0.04 (P 0.53)
-long-gene module (M4),-0.38 (P 3.9e-05),-0.11 (P 0.46),-0.35 (P 0.0054),0.32 (P 7.6e-05)
+module M3 (I),0.36 (P 9.3e-06),0.23 (P 0.085),0.32 (P 0.21),-0.04 (P 0.53)
+module M4, long genes (G),-0.38 (P 3.9e-05),-0.11 (P 0.46),-0.35 (P 0.0054),0.32 (P 7.6e-05)
 composition,-0.09 (P 0.32),0.15 (P 0.61),0.14 (P 0.27),0.37 (P 3.8e-06)

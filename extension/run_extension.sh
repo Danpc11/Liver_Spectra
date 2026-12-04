@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Steps 21b and 31-43 of the extension, from the per-cohort coefficients of step 21. Usage: bash extension/run_extension.sh <inputs_dir> <outdir>
+# Steps 21b and 31-56 of the extension, from the per-cohort coefficients of step 21 and then on the primary model of step 44. Usage: bash extension/run_extension.sh <inputs_dir> <outdir>
 # <inputs_dir> is the folder filled by fetch_inputs.sh. Needs results/intermediate of the main pipeline (step 01).
 set -euo pipefail
 IN=${1:?inputs dir}; OUT=${2:?output dir}; HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); S=$HERE/scripts
@@ -36,7 +36,7 @@ python $S/48_review_checks_primary_model.py $B $P $OUT/b48 30
 # remaining steps on the primary model, and the permutation null with its own fits (slow: one full refit per permutation)
 Q=$OUT/primary
 python $S/33_scores_cross_section.py $B $Q/b32/activity_v2_sets.pkl $Q/b31/activity_modules.pkl $HERE/results/block7/Table_G2_fractions_per_sample.csv $Q/b33 $HERE/results/block9/Table_C2_H3K27ac_per_gene.csv $HERE/results/block12/Table_Q1_liver_proteome_Boel_per_protein.csv $HERE/results/block12/Table_Q4_liver_proteome_Niu_per_protein.csv
-python $S/36_endpoint_sample_size.py $Q/b34/Table_W6_untreated_pairs_per_patient.csv $Q/b36
+python $S/36_endpoint_sample_size.py $Q/b34/Table_W6_untreated_pairs_per_patient.csv $Q/b36 0.18 0.68 0.58 0.91
 python $S/37_reduced_panel.py $B $P $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $Q/b37
 python $S/41_within_patient_changes_per_gene.py $B $P $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $IN/tx/GSE83452_series_matrix.txt.gz $Q/b41
 python $S/43_shared_patients_check.py $B $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $Q/b43 $Q/b34/Table_W6_untreated_pairs_per_patient.csv
@@ -49,9 +49,11 @@ python $S/52_reversibility_model.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.cs
 [ -n "${HALLMARK:-}" ] && python $S/53_pathways_regulons_networks.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $HALLMARK $COLLECTRI $OUT/b53
 python $S/54_integrated_targets.py $Q/b46/Table_T6_activity_candidates_ranked.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/b49/Table_PL1_DeNardo_plasma_per_protein.csv $OUT/b54
 
-# ext-v0.12.0: methylome with advanced fibrosis (needs METH=GSE180474_MatrixProcessed.csv.gz, MANIFEST=EPIC.hg38.manifest.tsv.gz, PEAKS=GSE296875_peaks_celltype.bed.gz)
+# methylome with advanced fibrosis (step 55; METH = GSE180474_MatrixProcessed.csv.gz, MANIFEST = EPIC.hg38.manifest.tsv.gz of zhou-lab/InfiniumAnnotationV1)
 if [ -n "${METH:-}" ]; then
-  python scripts/55_composition_in_methylome.py "$METH" metadata/GSE180474_samples.csv "$MANIFEST" "$PEAKS" results/primary/b21/Table_D1_two_axes_meta_per_gene.csv intermediate/meth_cache results/rerun/b55
-  python scripts/55b_methylome_random_score_control.py metadata/GSE180474_samples.csv "$MANIFEST" "$PEAKS" intermediate/meth_cache results/rerun/b55
-  python scripts/55c_methylome_figure.py metadata/GSE180474_samples.csv "$MANIFEST" "$PEAKS" intermediate/meth_cache results/rerun/b55
+  python $S/55_composition_in_methylome.py "$METH" $HERE/metadata/GSE180474_samples.csv "$MANIFEST" $CHROM/GSE296875_peaks_celltype.bed.gz $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/meth_cache $OUT/b55
+  python $S/55b_methylome_random_score_control.py $HERE/metadata/GSE180474_samples.csv "$MANIFEST" $CHROM/GSE296875_peaks_celltype.bed.gz $OUT/meth_cache $OUT/b55
+  python $S/55c_methylome_figure.py $HERE/metadata/GSE180474_samples.csv "$MANIFEST" $CHROM/GSE296875_peaks_celltype.bed.gz $OUT/meth_cache $OUT/b55
 fi
+# specificity of the composition scores (step 56); the chromatin part runs when CHROM is set
+python $S/56_composition_score_specificity.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b56 ${CHROM:+$CHROM/GSE267119_liver_biopsies_h3k27ac_cutrun_cnts.txt.gz $CHROM/h3k27ac_meta.pkl $CHROM/GSE296875_peaks_celltype.bed.gz}

@@ -7,12 +7,13 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–54 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19–56 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
 | `results/blockN/` | Tables and figures as produced during the analysis, by block |
-| `results/rerun/` | Outputs of steps 21b and 31–45 re-run from the scripts in this folder on 2026-12-04 |
+| `results/rerun/` | Outputs of steps 21b and 31–43 with the per-cohort fits of step 21 (kept as the record), and of steps 44–56 |
+| `results/primary/` | Steps 21b, 31–41, 43 and 46 on the primary model of step 44: **the source of the numbers to quote** |
 
 ## How to run
 
@@ -49,6 +50,11 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 22 | Spectral results of the main pipeline with control for the long-gene axis and composition | **39** | scripted, re-run |
 | 23 | Sensitivity of the robust label (leave-one-cohort-out, Hartung-Knapp) | **40** | scripted, re-run |
 | 24 | Patients shared between cohorts; identity of the labelled pairs | **43** | scripted, re-run |
+| 25 | Primary model; second cohort with repeated histology (ATLAS) | **44, 45** | scripted, run |
+| 26 | Targets and drugs; the two axes in liver and plasma proteomes; plasma replication | **46, 47, 49** | scripted, run |
+| 27 | Checks of the second review; permutation null of the primary model | **48, 50** | scripted, run (50: 10 permutations) |
+| 28 | H3K27ac, reversibility, pathways, regulons and networks, integrated targets | **51, 52, 53, 54** | scripted, run |
+| 29 | DNA methylation with advanced fibrosis; specificity of the composition scores | **55, 55b, 55c, 56** | scripted, run |
 
 Re-run check: steps 31–35 reproduce the tables of the analysis (modules identical; `Table_Y1`, `Table_Y5` identical;
 measurement model 0.96 [0.51, 1.34] against 0.96 [0.51, 1.37], the difference is the bootstrap seed).
@@ -76,7 +82,7 @@ Use `results/rerun/b21/Table_D2_two_axes_summary.csv` from now on.
 - **Step 34**: undefined bootstrap resamples are excluded from the denominator and their share is reported (`Table_W4`).
 - **Step 19**: the docstring lists the files the script writes (R0, R1).
 - **Main pipeline, `scripts/05`**: neighbourhoods "within one TAD" counted the label -1 (outside every domain) as a domain. The
-  function is fixed; step 05 has to be re-run and the audit value (now a placeholder, 0.34) set from the new table.
+  That fix was itself wrong and is superseded by point 1 of the second external review below.
 
 ## Steps 41 to 43 (ext-v0.6.0)
 
@@ -94,8 +100,8 @@ the panels use all 39 pairs and are unchanged. The as-run block 6 already used t
   lowers M3 (93 % down) and restores M1 (86 % up).
 - Tesamorelin against placebo: no gene with FDR < 0.05 and no reversal of the activity genes (rho +0.12).
 - Untreated pairs: the change per point of NAS follows the modules (M3 80 %, M1 87 % of genes in the expected direction); no
-  single gene reaches FDR < 0.05. The axes were re-estimated without that cohort; the modules were not (they come from step 31
-  with all cohorts), so this is not an out-of-sample test of the modules.
+  single gene reaches FDR < 0.05. (These percentages are those of the step-21 model; since ext-v0.10.0 the modules for this test are
+  built without GSE193066 and the figures to quote are in the section on the primary model.)
 
 **Step 42, genetic direction reviewed gene by gene** (`results/rerun/b42/Table_F7`). 34 gene-trait rows, 27 genes.
 - Not interpretable (coding or splice variant of the same gene in the credible set): HSD17B13 (rs72613567, posterior 0.90),
@@ -263,7 +269,7 @@ Numbers that the manuscript should quote from `results/primary`:
   modules built without that cohort: change per point of NAS follows M1 (81 %), M3 (67 %) and M4 (67 %), not M2 (53 %).
 - Sample size (b36) still takes the staging error of GSE193066 as one of its two calibrations. After step 45 that calibration
   is one cohort's value, not a general one; the table is a conditional projection.
-- `Table_Z2` of step 35 keeps the modules of all cohorts for H and I; the held-out figures to quote are those of step 48.
+- `Table_Z2` of step 35 kept the modules of all cohorts for H and I until ext-v0.13.0; see the repository review below.
 
 ## Chromatin, reversibility, mechanism and integrated targets (ext-v0.11.0)
 
@@ -312,8 +318,9 @@ in patients without a second biopsy, so it shares no sample with the change.
   falls after surgery. N4 (185 genes; PLIN1, FNDC5, CES3, ENO3, INHBE, CEBPA) rises with NAS and falls with stage. N7 (117 genes;
   glucocorticoid and fasting programme: TAT, PPARGC1A, PER1, KLF15, KLF9, TSC22D3; NR3C1 regulon) falls with NAS.
 
-**Step 54, integrated targets** (`rerun/b54/Table_T8`, `Fig_integrated_targets.png`). Eight independent layers for the 440 activity
-genes. Five layers: ACOT12, APOF, TP53I3. Four: GCAT, AMDHD1, P4HA1, PPIF, CES1, PKLR, ENO3, NT5E, MYH10, ME1, CD151, CDNF,
+**Step 54, integrated targets** (`rerun/b54/Table_T8`, `Fig_integrated_targets.png`). Eight lines of evidence for the 440 activity
+genes (they are not all independent: liver and plasma proteomes of ATLAS come from the same patients, and stability to leaving a
+cohort out uses the RNA data that selected the genes). Five layers: ACOT12, APOF, TP53I3. Four: GCAT, AMDHD1, P4HA1, PPIF, CES1, PKLR, ENO3, NT5E, MYH10, ME1, CD151, CDNF,
 SERPINC1, ACAT1, PEPD. Of the activity genes measured in each layer, 32 % have support in liver protein, 22 % in promoter
 H3K27ac and 11 % in plasma. A count of layers ranks hypotheses; it is not evidence of benefit from intervention.
 
@@ -321,7 +328,8 @@ H3K27ac and 11 % in plasma. A count of layers ranks hypotheses; it is not eviden
 
 1. "Composition" means cell-type programmes: markers and deconvolution in bulk tissue cannot separate cell number from cell state.
 2. Modules and the hepatocyte contrast H = M2 − M1 were defined after looking at the data; results that rest on them are exploratory.
-   They hold when genes are selected in seven cohorts and tested in the eighth (`Table_Z2`).
+   With genes and modules selected in seven cohorts and tested in the eighth they keep a third to a half of the size seen with
+   modules of all cohorts (`primary/b35/Table_Z2`, `rerun/b48/Table_RV1`), and the partition into modules changes with the gene filter.
 3. The primary model (step 44) is the source of the headline numbers, and `results/primary` holds every step re-run on it
    (ext-v0.10.0). `results/rerun/b21` to `b43` and `results/blockN` are the earlier model and are kept as the record. Step 46 mixes the primary model with tables of steps 41 and 42
    and of blocks 5 and 7, which predate it.
@@ -334,8 +342,8 @@ H3K27ac and 11 % in plasma. A count of layers ranks hypotheses; it is not eviden
    coding or splice variant of the gene is in the credible set; the published directions in its `KNOWN` table still need their
    references checked before they are cited.
 7. Step 36 assumes that a drug that lowers true fibrosis moves the composition score in proportion; no trial of an effective
-   drug has tested this. The saving in sample size goes from none to about 20-fold depending on the error of staging and on the
-   reliability of the composition score (`Table_T1`, `Table_T3`).
+   drug has tested this. The saving in sample size goes from none to about 18-fold depending on the error of staging and on the
+   reliability of the composition score; with the staging agreement of ATLAS it is 3-fold (`primary/b36/Table_T1`, `Table_T3`).
 8. Step 37: the 20-gene composition panel holds in held-out cohorts and in FFPE pairs; the reduced inflammatory-matrix and
    hepatocyte panels lose performance in FFPE pairs and are not ready (`Table_P3`).
 9. Step 38: the long-range positional structure of the composition-adjusted fibrosis effect disappears when the long-gene index
@@ -367,3 +375,47 @@ separate a change in cell proportions from a change inside the cells along that 
 Search for advanced stages (2026-12-04): GEO has no bulk chromatin cohort of patient liver with stage 4 (GSE267119 ends at F2-3;
 GSE281367 and GSE298719 are single-nucleus with few donors). Liver proteomes with cirrhosis: Niu 2022 (PXD027722, already in step 47).
 Other methylation series with advanced fibrosis for a later replication: GSE31803 and GSE49542 (450K), GSE48325.
+
+## Repository review (ext-v0.13.0, 2026-12-04)
+
+State of the public repository at the review: commit dfc721d, tag ext-v0.11.0; scripts and tables identical to the package.
+
+**Corrected**
+- **Step 35, `Table_Z2`.** H and I were scored with the modules of all eight cohorts, so the table was not a held-out test of the
+  modules although the README said so. Modules are now built without the held-out cohort (`ext_common.modules_from`). On the
+  primary model: A ~ NAS 0.248 (8/8) and C ~ stage 0.430 (8/8) are unchanged; H ~ NAS 0.116 (6/6 folds with four modules),
+  I ~ NAS 0.128 (5/6). Step 48 gives 0.127 (6/6) and 0.152 (6/6) for the same test: the two steps filter genes differently and in
+  one fold (GSE192959) the Ward partition changes (module sizes 112/119/98/127 against 69/178/113/96). The module scores are
+  therefore quoted as a range, 0.12 to 0.15 SD per NAS point, and the modules stay exploratory.
+- **Step 36.** The stability of the latent variable was fixed at 0.96 (model of step 21) also in the run on the primary model,
+  whose estimate is 0.91; it is now an argument. A third calibration of staging error uses the repeated biopsies of ATLAS
+  (Spearman 0.58): for a true effect of 0.5 SD, n per arm is 92 for the 1-stage endpoint against 31 for the composition score
+  (3-fold); with the calibration to GSE193066 it is 545 against 31 and with the placebo rate of trials 60 against 31.
+- **Score labels.** Tables of `results/primary` and steps 37, 38 and 43 printed the names of the step-21 modules
+  ("inflammatory-matrix", "secreted-protein"). They now print the rule names (M1 to M4). Labels only; no number changes.
+- **Step 54** wording: the eight layers are lines of evidence, not independent tests.
+- `run_extension.sh`: the block of step 55 used paths relative to the working directory; it now uses the same variables as the rest.
+
+**New control: step 56, specificity of the composition scores** (`rerun/b56`). The central result (the stage effect disappears with
+the composition scores and the NAS effect stays) had no control for the trivial explanation that any six covariates built from
+the data absorb the main axis of variation.
+
+| scores in the adjusted model | RNA, stage effect left | RNA, NAS effect left | H3K27ac, stage | H3K27ac, NAS |
+|---|---|---|---|---|
+| six composition scores | 0.27 (0.15 to 0.52 over cohorts) | 0.80 (0.60 to 0.90) | 0.23 | 0.91 |
+| six scores from random features | 0.74 (0.58 to 0.86) | 0.85 (0.80 to 0.93) | 0.70 (0.18 to 0.85 over draws) | 0.90 |
+| first six principal components | 0.20 (0.14 to 0.46) | 0.47 (0.23 to 0.80) | 0.15 | 0.36 |
+
+The composition scores remove the stage effect about as much as six principal components do and, unlike them, leave the NAS effect
+in place; random scores remove little of either. The adjustment is specific to stage in RNA and in chromatin. In the methylome
+(step 55) this second half of the control is not available because the cohort has no NAS.
+
+**Open, not correctable from the extension**
+- `results/tables/Table_S5k_neighbourhoods_within_one_TAD.csv` of the main pipeline dates from 2026-10-02 and predates the two
+  corrections of `scripts/05`. Run `make analysis && make audit` in the repository root and commit the new table.
+- `CHANGELOG.md` of the repository root had no entry for the extension; one is added in this version.
+- Step 50 has 10 permutations (smallest attainable P 0.09); `NPERM=100 bash run_extension.sh` on the cluster closes it.
+- Steps 47, 49, 51, 53 and 55 need files that `fetch_inputs.sh` does not download (supplementary tables of Boel 2025, Niu 2022 and
+  De Nardo 2025; GSE267119; GSE296875; GSE180474; MSigDB Hallmark; CollecTRI). They run only when the variables ATLAS, CHROM,
+  HALLMARK, COLLECTRI and METH are set; the README of each step lists the files.
+- Block 5 and parts of blocks 12 and 13 are still as-run code (limit 11).

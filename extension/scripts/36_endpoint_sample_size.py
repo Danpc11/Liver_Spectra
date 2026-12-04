@@ -1,24 +1,25 @@
 """36 — Sample size of a trial by fibrosis endpoint, under the two-indicator measurement model of step 34.
 
-Model. Latent fibrosis burden F ~ N(0, 1), stable between biopsies (0.96); treatment lowers F by delta SD. Each biopsy gives two
+Model. Latent fibrosis burden F ~ N(0, 1), stable between biopsies (argument; 0.96 with step 21, 0.91 with the primary model); treatment lowers F by delta SD. Each biopsy gives two
 readings: the composition score (continuous, reliability = persistence / stability) and the histological stage (ordinal: a noisy
 continuous reading cut at the quantiles of the stage distribution of the paired cohort). Patients are enrolled on a reading of F2-F3.
-The error of staging is calibrated in two ways:
+The error of staging is calibrated in three ways:
     A  to the untreated pairs of GSE193066 (ordinal test-retest between biopsies)
     B  to placebo-controlled trials (share of placebo patients who improve >= 1 stage; default 0.18)
+    C  to the repeated biopsies of ATLAS without surgery (step 45; Spearman 0.58), which includes true change over 2.6 years
 Endpoints: >= 1-stage improvement (two proportions), change in stage and change in composition score (ANCOVA on the baseline reading).
 n per arm for 80% power, two-sided alpha 0.05, from one large simulated trial per scenario.
 The numbers are projections conditional on the model: Table_T3 varies the reliability of the score, the share of the treatment effect
 that the score registers, and uses the reliability of the 20-gene panel of step 37.
 
-Usage: python 36_endpoint_sample_size.py <Table_W6_untreated_pairs_per_patient.csv> <outdir> [placebo_rate=0.18] [panel_persistence=0.68]
+Usage: python 36_endpoint_sample_size.py <Table_W6_untreated_pairs_per_patient.csv> <outdir> [placebo_rate=0.18] [panel_persistence=0.68] [atlas_retest=0.58] [stability=0.96; 0.91 with the primary model]
 Output: Table_T1_sample_size_by_endpoint.csv, Table_T2_model_check_untreated_pairs.csv, Table_T3_sensitivity_score_reliability_and_responsiveness.csv
 """
 import os, sys, numpy as np, pandas as pd
 from scipy import stats, optimize
 
 F = pd.read_csv(sys.argv[1], index_col=0); OUT = sys.argv[2]; PLACEBO = float(sys.argv[3]) if len(sys.argv) > 3 else 0.18; os.makedirs(OUT, exist_ok=True)
-STAB = 0.96; pp = pd.concat([F.S0, F.S1]).value_counts(normalize=True).sort_index(); LEV = pp.index.values.astype(int); THR = stats.norm.ppf(np.cumsum(pp.values)[:-1])
+STAB = float(sys.argv[6]) if len(sys.argv) > 6 else 0.96; ATLAS_R = float(sys.argv[5]) if len(sys.argv) > 5 else 0.58; pp = pd.concat([F.S0, F.S1]).value_counts(normalize=True).sort_index(); LEV = pp.index.values.astype(int); THR = stats.norm.ppf(np.cumsum(pp.values)[:-1])
 OBS_R = stats.spearmanr(F.S0, F.S1)[0]; REL_C = stats.spearmanr(F.C0, F.C1)[0] / STAB; za, zb = stats.norm.ppf(0.975), stats.norm.ppf(0.8)
 
 
@@ -50,7 +51,8 @@ def n_per_arm(d):
 
 
 CAL = {'A: test-retest of staging as in the untreated pairs (%.2f)' % OBS_R: optimize.brentq(lambda x: retest(x) - OBS_R, 0.02, 0.98, xtol=1e-3),
-       'B: placebo improvement as in trials (%.0f%%)' % (100 * PLACEBO): optimize.brentq(lambda x: placebo(x) - PLACEBO, 0.05, 0.995, xtol=1e-3)}
+       'B: placebo improvement as in trials (%.0f%%)' % (100 * PLACEBO): optimize.brentq(lambda x: placebo(x) - PLACEBO, 0.05, 0.995, xtol=1e-3),
+       'C: test-retest of staging as in ATLAS without surgery (%.2f)' % ATLAS_R: optimize.brentq(lambda x: retest(x) - ATLAS_R, 0.02, 0.995, xtol=1e-3)}
 rows, chk = [], []
 for lab, rs in CAL.items():
     d = sim(rs, REL_C, 0, enrol=tuple(LEV))

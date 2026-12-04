@@ -1,25 +1,25 @@
 cohort,panel,samples scored,"rho, fixed reference vs standardised with all samples","rho with stage, fixed reference","rho with nas, fixed reference"
 GSE130970,composition,39,0.998,0.53,
-GSE130970,inflammatory-matrix (M3),39,0.999,,0.58
-GSE130970,hepatocyte programme (M2 - M1),39,0.998,,0.3
+GSE130970,module M3 (I),39,0.999,,0.58
+GSE130970,M2 - M1 contrast (H),39,0.998,,0.3
 GSE135251,composition,108,0.999,0.63,
-GSE135251,inflammatory-matrix (M3),108,1.0,,0.27
-GSE135251,hepatocyte programme (M2 - M1),108,0.999,,0.41
+GSE135251,module M3 (I),108,1.0,,0.27
+GSE135251,M2 - M1 contrast (H),108,0.999,,0.41
 GSE162694,composition,59,0.999,0.58,
-GSE162694,inflammatory-matrix (M3),59,0.998,,0.19
-GSE162694,hepatocyte programme (M2 - M1),59,0.999,,0.11
+GSE162694,module M3 (I),59,0.998,,0.19
+GSE162694,M2 - M1 contrast (H),59,0.999,,0.11
 GSE174478,composition,47,1.0,0.61,
-GSE174478,inflammatory-matrix (M3),47,0.998,,0.61
-GSE174478,hepatocyte programme (M2 - M1),47,1.0,,0.65
+GSE174478,module M3 (I),47,0.998,,0.61
+GSE174478,M2 - M1 contrast (H),47,1.0,,0.65
 GSE281797,composition,47,0.997,0.23,
-GSE281797,inflammatory-matrix (M3),47,0.997,,0.28
-GSE281797,hepatocyte programme (M2 - M1),47,0.993,,0.32
+GSE281797,module M3 (I),47,0.997,,0.28
+GSE281797,M2 - M1 contrast (H),47,0.993,,0.32
 GSE193066,composition,53,0.998,0.48,
-GSE193066,inflammatory-matrix (M3),53,0.998,,0.53
-GSE193066,hepatocyte programme (M2 - M1),53,0.998,,0.56
+GSE193066,module M3 (I),53,0.998,,0.53
+GSE193066,M2 - M1 contrast (H),53,0.998,,0.56
 GSE192959,composition,24,0.997,0.78,
-GSE192959,inflammatory-matrix (M3),24,0.993,,0.17
-GSE192959,hepatocyte programme (M2 - M1),24,0.973,,0.26
+GSE192959,module M3 (I),24,0.993,,0.17
+GSE192959,M2 - M1 contrast (H),24,0.973,,0.26
 GSE193080,composition,30,0.999,0.4,
-GSE193080,inflammatory-matrix (M3),30,0.997,,-0.0
-GSE193080,hepatocyte programme (M2 - M1),30,0.992,,0.6
+GSE193080,module M3 (I),30,0.997,,-0.0
+GSE193080,M2 - M1 contrast (H),30,0.992,,0.6

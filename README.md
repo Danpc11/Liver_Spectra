@@ -262,3 +262,11 @@ not otherwise analysed but contribute gene slots, so all five files are required
 - `pyannotables` ships Ensembl 100 GRCh37; TADs are hg19; both are GRCh37-consistent.
 - The Hallmark GMT is v7.0 from a public mirror; for submission, re-run step 07 with the official MSigDB release.
 - Gene-list strings in a few tables (e.g. S10g, S16) may differ in order between runs; values do not.
+
+## Extension with public data
+
+`extension/` holds the analyses added after v1.0.0 (steps 19 to 56): a meta-analysis of eight cohorts that separates a
+composition component from a metabolic-activity component of the MASLD liver transcriptome, its replication in proteomes,
+H3K27ac and DNA methylation, paired biopsies, reversibility after intervention and target prioritisation. It has its own
+`README.md`, environment and run script, and does not modify the main pipeline. Numbers to quote are in
+`extension/results/primary`.

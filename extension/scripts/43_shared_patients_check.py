@@ -101,7 +101,7 @@ if W6:
     w = pd.read_csv(W6, index_col=0); K5i = K5.set_index('patient'); zero = K5i.index[K5i['r between the two labelled biopsies'] < 0.1]; rows = []
     for nm, ii in [('all labelled pairs', w.index), ('without the pairs with r < 0.1 (%s)' % ', '.join(zero), w.index.difference(zero)), ('identity supported', K5i.index[K5i['identity supported']])]:
         d = w.loc[w.index.intersection(ii)]; sp = lambda a, b: '%.2f (P %.2g)' % st_.spearmanr(d[a], d[b]); pr = lambda a, b: st_.pearsonr(d[a], d[b])[0]; s2 = pr('C0', 'S1') * pr('S0', 'C1') / (pr('C0', 'S0') * pr('C1', 'S1')); s_ = np.sqrt(s2) if s2 > 0 else np.nan
-        rows.append({'pairs': nm, 'n': len(d), 'composition score, first vs second biopsy': sp('C0', 'C1'), 'hepatocyte contrast H': sp('H0', 'H1'), 'inflammatory-matrix I': sp('I0', 'I1'), 'fibrosis stage': sp('S0', 'S1'), 'NAS': sp('N0', 'N1'),
+        rows.append({'pairs': nm, 'n': len(d), 'composition score, first vs second biopsy': sp('C0', 'C1'), 'M2 - M1 contrast H': sp('H0', 'H1'), 'module M3 score I': sp('I0', 'I1'), 'fibrosis stage': sp('S0', 'S1'), 'NAS': sp('N0', 'N1'),
                      'composition at first biopsy vs stage at second': sp('C0', 'S1'), 'stability (composition, stage)': round(s_, 2), 'reliability of the composition score': round(pr('C0', 'C1') / s_, 2), 'reliability of stage': round(pr('S0', 'S1') / s_, 2)})
     K6 = pd.DataFrame(rows); K6.to_csv(f'{OUT}/Table_K6_measurement_model_sensitivity_to_pair_identity.csv', index=False); print(K6.T.to_string())
 print('DONE')

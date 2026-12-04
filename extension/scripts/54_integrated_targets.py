@@ -1,6 +1,6 @@
 """54 — Candidate targets on the activity axis with every layer of evidence in one table.
 
-Starting set: the robust activity genes of the primary model (RNA, 8 cohorts). Each further layer is independent data:
+Starting set: the robust activity genes of the primary model (RNA, 8 cohorts). Each further layer is other data (not all independent of each other: the two ATLAS proteomes share patients):
     RNA stable         keeps the robust label in all eight leave-one-cohort-out rounds (step 40)
     protein            liver protein changes in the RNA direction with P < 0.05, composition-adjusted, in ATLAS (NAS) or Niu (NASH vs control) (step 47)
     chromatin          promoter H3K27ac changes with NAS in the RNA direction, cell-type-adjusted, |t| > 1.96 (step 51)
