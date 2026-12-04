@@ -11,7 +11,7 @@ multiome (GSE296875: hepatocytes, mesenchymal, LSEC, Kupffer, NK-T, cholangiocyt
 NAS here is steatosis + ballooning + lobular inflammation as deposited. Stage: 71 F0, 15 F1, 9 F2, 4 F3.
 
 Usage: python 51_two_axes_in_chromatin.py <GSE267119 counts.txt.gz> <h3k27ac_meta.pkl> <GSE296875_peaks_celltype.bed.gz> <primary Table_D1> <outdir>
-Output: Table_K1c_counts.csv, Table_K2c_attenuation.csv, Table_K3c_promoter_per_gene.csv, Table_K4c_agreement_with_RNA.csv, Table_K5c_cell_type_scores.csv
+Output: Table_K1c_counts.csv, Table_K2c_attenuation.csv, Table_K3c_promoter_per_gene.csv, Table_K4c_agreement_with_RNA.csv, Table_K5c_cell_type_scores.csv, Table_K6c_attenuation_by_fibrosis_range.csv
 """
 import os, sys, gzip, warnings
 import numpy as np, pandas as pd
@@ -74,6 +74,18 @@ for k, lab in [('fib', 'fibrosis stage'), ('nas', 'NAS')]:
     att.append({'peaks with P < 0.01 without adjustment': lab, 'n': len(g), 'median ratio adjusted / unadjusted effect': round(ratio.median(), 3), 'bootstrap 95% interval over peaks': '%.3f to %.3f' % tuple(np.percentile(bt, [2.5, 97.5])), 'bootstrap 95% interval over patients': '%.3f to %.3f' % tuple(np.percentile(pb, [2.5, 97.5])), 'median attenuation (%)': round(100 * (1 - ratio.median())),
                 'peaks with more than half of the effect left (%)': round(100 * (ratio > 0.5).mean(), 1), 'still P < 0.01 after adjustment': int((a.P[g] < 0.01).sum())})
 K1 = pd.DataFrame(rows); K1.to_csv(f'{OUT}/Table_K1c_counts.csv', index=False); K2 = pd.DataFrame(att); K2.to_csv(f'{OUT}/Table_K2c_attenuation.csv', index=False); pd.set_option('display.width', 250, 'display.max_colwidth', 70); print(K1.to_string(index=False)); print(K2.T.to_string(), flush=True)
+
+# ---------- attenuation by range of fibrosis ----------
+# The cohort is 71 F0, 15 F1, 9 F2, 4 F3. The models are refitted in the patients up to F2 and up to F1. Two peak sets: those
+# selected in the subset itself (P < 0.01 without adjustment; in a subset with little signal many of them are chance findings,
+# and a chance finding is not attenuated by any covariate) and those selected in the whole cohort (fixed set).
+rr = []; full = {k: fU[k].loc[tested].index[fU[k].loc[tested].P < 0.01] for k in ('fib', 'nas')}
+for lab_, keep_ in [('all stages', fib.values <= 9), ('up to F2', fib.values <= 2), ('F0 and F1', fib.values <= 1)]:
+    Ls = L.loc[tested, np.array(cols)[keep_]]; u_ = moderated(Ls, base[keep_], ['fib', 'nas']); a_ = moderated(Ls, dA[keep_], ['fib', 'nas'])
+    for k, lab in [('fib', 'fibrosis stage'), ('nas', 'NAS')]:
+        g_ = u_[k].index[u_[k].P < 0.01]; rr.append({'patients': lab_, 'n': int(keep_.sum()), 'contrast': lab, 'peaks with P < 0.01 in this subset': len(g_), 'expected by chance': round(0.01 * len(tested)), 'effect left, peaks selected in the subset': round(float((a_[k].beta[g_] / u_[k].beta[g_]).median()), 2),
+                   'effect left, peaks selected in the whole cohort': round(float((a_[k].beta[full[k]] / u_[k].beta[full[k]]).median()), 2), 'FDR < 0.05 without adjustment': int((bh(u_[k].P.values) < 0.05).sum())})
+K6 = pd.DataFrame(rr); K6.to_csv(f'{OUT}/Table_K6c_attenuation_by_fibrosis_range.csv', index=False); print(K6.to_string(index=False), flush=True)
 
 # ---------- promoters against the RNA axes ----------
 g = pa.tables()['homo_sapiens-GRCh38-ensembl100']; g = pd.DataFrame({'gene_id': g.index, 'chr': 'chr' + g.Chromosome.astype(str).values, 'start': g.Start.values, 'end': g.End.values, 'strand': g.Strand.astype(str).values}).drop_duplicates('gene_id'); g['tss'] = np.where(g.strand.isin(['1', '+', '1.0']), g.start, g.end); g = g[g.gene_id.isin(G.index)]

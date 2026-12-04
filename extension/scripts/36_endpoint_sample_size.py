@@ -7,6 +7,8 @@ The error of staging is calibrated in three ways:
     A  to the untreated pairs of GSE193066 (ordinal test-retest between biopsies)
     B  to placebo-controlled trials (share of placebo patients who improve >= 1 stage; default 0.18)
     C  to the repeated biopsies of ATLAS without surgery (step 45; Spearman 0.58), which includes true change over 2.6 years
+Without treatment the latent burden still changes between biopsies in each patient (correlation = stability; with 0.91 the change
+has SD 0.42 latent SD), so "no treatment" in Table_T2 is not "no change".
 Endpoints: >= 1-stage improvement (two proportions), change in stage and change in composition score (ANCOVA on the baseline reading).
 n per arm for 80% power, two-sided alpha 0.05, from one large simulated trial per scenario.
 The numbers are projections conditional on the model: Table_T3 varies the reliability of the score, the share of the treatment effect
@@ -61,13 +63,13 @@ else: print('calibration C skipped: a test-retest of %.2f is above what the mode
 rows, chk = [], []
 for lab, rs in CAL.items():
     d = sim(rs, REL_C, 0, enrol=tuple(LEV))
-    chk.append({'calibration': lab, 'latent-scale reliability of staging': round(rs, 2), 'ordinal test-retest': round(stats.spearmanr(d['s0'], d['s1'])[0], 2), 'all patients, no true change: improved (%)': round(100 * (d['s1'] < d['s0']).mean()),
+    chk.append({'calibration': lab, 'latent-scale reliability of staging': round(rs, 2), 'ordinal test-retest': round(stats.spearmanr(d['s0'], d['s1'])[0], 2), 'all patients, no treatment: improved (%)': round(100 * (d['s1'] < d['s0']).mean()),
                 'worsened (%)': round(100 * (d['s1'] > d['s0']).mean()), 'improved from F1 / F2 / F3 (%)': ' / '.join(str(round(100 * (d['s1'][d['s0'] == s] < s).mean())) for s in (1, 2, 3)), 'enrolled F2-F3, placebo improved (%)': round(100 * placebo(rs))})
     for delta in [0.25, 0.5, 0.75]:
         p0, p1, nb, ns, nc = n_per_arm(sim(rs, REL_C, delta))
         rows.append({'calibration of staging error': lab, 'true effect (latent SD)': delta, 'placebo improved >=1 stage (%)': round(100 * p0, 1), 'treated improved >=1 stage (%)': round(100 * p1, 1), 'n per arm: >=1-stage improvement': int(np.ceil(nb)),
                      'n per arm: change in stage, ANCOVA': int(np.ceil(ns)), 'n per arm: composition score, ANCOVA': int(np.ceil(nc)), 'fold saving vs >=1-stage': round(nb / nc, 1)})
-chk.append({'calibration': 'observed in the %d untreated pairs' % len(F), 'ordinal test-retest': round(OBS_R, 2), 'all patients, no true change: improved (%)': round(100 * (F.S1 < F.S0).mean()), 'worsened (%)': round(100 * (F.S1 > F.S0).mean()),
+chk.append({'calibration': 'observed in the %d untreated pairs' % len(F), 'ordinal test-retest': round(OBS_R, 2), 'all patients, no treatment: improved (%)': round(100 * (F.S1 < F.S0).mean()), 'worsened (%)': round(100 * (F.S1 > F.S0).mean()),
             'improved from F1 / F2 / F3 (%)': ' / '.join('%d of %d' % ((F.S1[F.S0 == s] < s).sum(), (F.S0 == s).sum()) for s in (1, 2, 3))})
 T1 = pd.DataFrame(rows); T1.to_csv(f'{OUT}/Table_T1_sample_size_by_endpoint.csv', index=False); T2 = pd.DataFrame(chk); T2.to_csv(f'{OUT}/Table_T2_model_check_untreated_pairs.csv', index=False)
 rsB = list(CAL.values())[1]; rows = []; PANEL = float(sys.argv[4]) if len(sys.argv) > 4 else 0.62   # persistence of the 20-gene composition panel in the untreated pairs (step 37)

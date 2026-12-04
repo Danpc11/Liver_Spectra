@@ -1,0 +1,12 @@
+labels,robust genes,genes with FDR < 0.05
+observed (step 44),440,1274
+permutation 1,7,30
+permutation 2,16,88
+permutation 3,0,3
+permutation 4,0,0
+permutation 5,1,2
+permutation 6,0,0
+permutation 7,2,7
+permutation 8,0,1
+permutation 9,0,0
+permutation 10,0,0

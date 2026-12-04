@@ -1,0 +1,4 @@
+patients,cohorts,patients_total,stage_median,stage_min,stage_max,nas_median,nas_min,nas_max
+all stages,8,812,0.27,0.15,0.52,0.8,0.6,0.9
+up to F2,7,580,0.55,0.27,0.92,0.72,0.57,0.74
+up to F1,6,377,0.58,0.32,1.02,0.74,0.49,0.92

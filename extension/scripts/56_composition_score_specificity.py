@@ -14,7 +14,8 @@ by itself show that the scores measure cell proportions: in H3K27ac the first pr
 attribution to composition rests on the marker definition and needs an independent measurement of cell proportions.
 
 Usage: python 56_composition_score_specificity.py <repo_root> <geo_dir> <geo_series.pkl> <primary Table_D1> <outdir> [GSE267119 counts] [h3k27ac_meta.pkl] [GSE296875 bed]
-Output: Table_SC1_specificity_RNA_per_cohort.csv, Table_SC2_specificity_summary.csv
+Also: the attenuation in RNA with the patients restricted to stages up to F2 and to F0-F1 (gene set fixed), per cohort.
+Output: Table_SC1_specificity_RNA_per_cohort.csv, Table_SC2_specificity_summary.csv, Table_SC3_RNA_attenuation_by_fibrosis_range_per_cohort.csv, Table_SC4_RNA_attenuation_by_fibrosis_range.csv
 """
 import os, sys, gzip, warnings
 os.environ['LS_ROOT'], os.environ['LS_GEO'], os.environ['LS_SERIES'] = sys.argv[1:4]
@@ -42,7 +43,7 @@ def run(Y, Zother, base, real, sizes, fib, nas, sel_f, sel_n):
     out['six scores from random features'] = tuple(np.median(rr, 0)); out['random: min'] = tuple(rr.min(0)); out['random: max'] = tuple(rr.max(0)); P = pcs(Zother); out['PC1 of the other features'] = rat(P[:, :1]); out['PC1-6 of the other features'] = rat(P); return out
 
 
-rows = []
+rows, rng_rows = [], []
 for acc in COHORTS:
     L, Z, md, cov = design_covariates(acc); names = NAMES.reindex(L.index); mk = np.zeros(len(L), bool); sizes = []
     for ct, p in MARKERS.items(): k = names.str.match(p).fillna(False).values; mk |= k; sizes.append(int(k.sum()))
@@ -50,8 +51,14 @@ for acc in COHORTS:
     sel_f = (G.U_fib_robust.reindex(T).fillna(False).astype(bool)).values; sel_n = (G.U_nas_robust.reindex(T).fillna(False).astype(bool)).values
     o = run(L.loc[T].values.T, Z.loc[T].values.T, base, md[list(MARKERS)].values, sizes, md.fib.values.astype(float), md.nas.values.astype(float), sel_f, sel_n)
     for k, v in o.items(): rows.append({'layer': 'RNA', 'cohort': acc, 'n': len(md), 'scores in the model': k, 'stage effect left (median ratio)': round(v[0], 3), 'NAS effect left (median ratio)': round(v[1], 3)})
+    fibv, nasv, Yall, Sreal = md.fib.values.astype(float), md.nas.values.astype(float), L.loc[T].values.T, md[list(MARKERS)].values
+    for lab_, kp in [('all stages', fibv <= 9), ('up to F2', fibv <= 3), ('up to F1', fibv <= 2)]:   # range of fibrosis (fib = stage + 1, 0 = control without NAFLD); gene set fixed (robust in the primary model), no random draw
+        if kp.sum() < 30 or len(np.unique(fibv[kp])) < 2: continue
+        uf, un = effects(Yall[kp], base[kp], None, fibv[kp], nasv[kp]); af, an = effects(Yall[kp], base[kp], Sreal[kp], fibv[kp], nasv[kp])
+        rng_rows.append({'cohort': acc, 'patients': lab_, 'n': int(kp.sum()), 'stage effect left (median ratio)': round(float(np.median(af[sel_f] / uf[sel_f])), 3), 'NAS effect left (median ratio)': round(float(np.median(an[sel_n] / un[sel_n])), 3)})
     print(acc, {k: tuple(np.round(v, 2)) for k, v in o.items()}, flush=True)
 SC1 = pd.DataFrame(rows); SC1.to_csv(f'{OUT}/Table_SC1_specificity_RNA_per_cohort.csv', index=False)
+SC3 = pd.DataFrame(rng_rows); SC3.to_csv(f'{OUT}/Table_SC3_RNA_attenuation_by_fibrosis_range_per_cohort.csv', index=False); SC3s = SC3.groupby('patients', sort=False).agg(cohorts=('cohort', 'count'), patients_total=('n', 'sum'), stage_median=('stage effect left (median ratio)', 'median'), stage_min=('stage effect left (median ratio)', 'min'), stage_max=('stage effect left (median ratio)', 'max'), nas_median=('NAS effect left (median ratio)', 'median'), nas_min=('NAS effect left (median ratio)', 'min'), nas_max=('NAS effect left (median ratio)', 'max')).round(2); SC3s.to_csv(f'{OUT}/Table_SC4_RNA_attenuation_by_fibrosis_range.csv'); print(SC3s.to_string(), flush=True)
 S2 = SC1[~SC1['scores in the model'].str.startswith('random:')].groupby('scores in the model', sort=False)[['stage effect left (median ratio)', 'NAS effect left (median ratio)']].agg(['median', 'min', 'max']); summ = []
 for k, r in S2.iterrows(): summ.append({'layer': 'RNA, 8 cohorts (median; range over cohorts)', 'scores in the model': k, 'stage effect left': '%.2f (%.2f to %.2f)' % tuple(r['stage effect left (median ratio)']), 'NAS effect left': '%.2f (%.2f to %.2f)' % tuple(r['NAS effect left (median ratio)'])})
 

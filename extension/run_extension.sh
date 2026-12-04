@@ -2,6 +2,8 @@
 # Steps 21b and 31-56 of the extension, from the per-cohort coefficients of step 21 and then on the primary model of step 44. Usage: bash extension/run_extension.sh <inputs_dir> <outdir>
 # <inputs_dir> is the folder filled by fetch_inputs.sh. Needs results/intermediate of the main pipeline (step 01).
 set -euo pipefail
+# optional inputs: a step that needs several of them runs only when all are set (ATLAS, CHROM, HALLMARK, COLLECTRI, METH, MANIFEST)
+: "${ATLAS:=}" "${CHROM:=}" "${HALLMARK:=}" "${COLLECTRI:=}" "${METH:=}" "${MANIFEST:=}"
 IN=${1:?inputs dir}; OUT=${2:?output dir}; HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); S=$HERE/scripts
 B="$ROOT $IN/geo $HERE/metadata/geo_series.pkl"; PER=$HERE/intermediate/two_axes_per_cohort.pkl
 python $S/21b_two_axes_meta.py $B $PER $OUT/b21
@@ -44,14 +46,16 @@ python $S/38_positional_spectra_vs_axes.py $B $Q/b21/Table_D1_two_axes_meta_per_
 python $S/39_spectral_parameters_length_control.py $ROOT $Q/b33/Table_Y4_scores_per_sample_8_cohorts.csv $Q/b39
 python $S/50_permutation_null_pydeseq2.py $B $P $OUT/b50 ${NPERM:-30} ${NCPU:-16} stage
 python $S/50_permutation_null_pydeseq2.py $B $P $OUT/b50 ${NPERM:-30} ${NCPU:-16} residual
+python $S/50_permutation_null_pydeseq2.py $B $P $OUT/b50 ${NPERM:-30} ${NCPU:-16} strata
+python $S/50_permutation_null_pydeseq2.py $B $P $OUT/b50 1 1 diagnose
 # chromatin, reversibility, mechanism, integrated targets ($CHROM holds GSE267119 counts, its metadata pickle and the GSE296875 peak annotation; $HALLMARK the MSigDB gmt)
 [ -n "${CHROM:-}" ] && python $S/51_two_axes_in_chromatin.py $CHROM/GSE267119_liver_biopsies_h3k27ac_cutrun_cnts.txt.gz $CHROM/h3k27ac_meta.pkl $CHROM/GSE296875_peaks_celltype.bed.gz $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b51
 python $S/52_reversibility_model.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE83452_series_matrix.txt.gz $OUT/b52 500
-[ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && python $S/53_pathways_regulons_networks.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $HALLMARK $COLLECTRI $OUT/b53
+[ -n "${HALLMARK:-}" ] && [ -n "${COLLECTRI:-}" ] && [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && python $S/53_pathways_regulons_networks.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $HALLMARK $COLLECTRI $OUT/b53
 [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && python $S/54_integrated_targets.py $Q/b46/Table_T6_activity_candidates_ranked.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/b49/Table_PL1_DeNardo_plasma_per_protein.csv $OUT/b54
 
 # methylome with advanced fibrosis (step 55; METH = GSE180474_MatrixProcessed.csv.gz, MANIFEST = EPIC.hg38.manifest.tsv.gz of zhou-lab/InfiniumAnnotationV1, with EPIC.hg38.mask.tsv.gz in the same folder)
-if [ -n "${METH:-}" ]; then
+if [ -n "${METH:-}" ] && [ -n "${MANIFEST:-}" ] && [ -n "${CHROM:-}" ]; then
   python $S/55_composition_in_methylome.py "$METH" $HERE/metadata/GSE180474_samples.csv "$MANIFEST" $CHROM/GSE296875_peaks_celltype.bed.gz $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/meth_cache $OUT/b55
   python $S/55b_methylome_random_score_control.py $HERE/metadata/GSE180474_samples.csv "$MANIFEST" $CHROM/GSE296875_peaks_celltype.bed.gz $OUT/meth_cache $OUT/b55
   python $S/55c_methylome_figure.py $HERE/metadata/GSE180474_samples.csv "$MANIFEST" $CHROM/GSE296875_peaks_celltype.bed.gz $OUT/meth_cache $OUT/b55

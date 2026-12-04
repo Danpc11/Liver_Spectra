@@ -52,7 +52,7 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 24 | Patients shared between cohorts; identity of the labelled pairs | **43** | scripted, re-run |
 | 25 | Primary model; second cohort with repeated histology (ATLAS) | **44, 45** | scripted, run |
 | 26 | Targets and drugs; the two axes in liver and plasma proteomes; plasma replication | **46, 47, 49** | scripted, run |
-| 27 | Checks of the second review; permutation null of the primary model | **48, 50** | scripted, run (50: 10 permutations of each null) |
+| 27 | Checks of the second review; permutation null of the primary model | **48, 50** | scripted, run (50: 10 permutations of each of three nulls) |
 | 28 | H3K27ac, reversibility, pathways, regulons and networks, integrated targets | **51, 52, 53, 54** | scripted, run |
 | 29 | DNA methylation with advanced fibrosis; specificity of the composition scores | **55, 55b, 55c, 56** | scripted, run |
 
@@ -302,7 +302,8 @@ in patients without a second biopsy, so it shares no sample with the change.
 
 - The activity programme is reversible within a year and the size of the reversal follows the outcome: several NAS points after
   surgery, under one point after diet with resolution, none measurable when NASH persists.
-- Composition moves by a third of a stage after surgery and not at all with diet.
+- Composition moves by a third of a stage after surgery and not at all with diet. Expressed as a fraction of the baseline gap this
+  is 0.82 or 2.18 depending on the reference used for the gap (`Table_RM1`): the fraction is not a quantity to quote.
 - The ratio change / gap (reversal fraction) is in `Table_RM1`; the gap in this obese cohort is small and its interval wide, so
   the ratios are unstable (after surgery 3.15, interval 1.74 to 14.34: beyond the level of obese patients without NASH and
   outside the range of an exponential relaxation). No half-time is reported: in no group do R and its interval lie within 0 to 1.
@@ -483,3 +484,42 @@ Six points, all reproduced and corrected.
 6. **Step 52, timing.** The table labelled R > 1 as "under one interval". A rate and a half-time are now given only when R and
    its whole interval lie within 0 to 1, which happens in no group. The 119 reversed genes and the changes in histological units
    stand; the time of reversal is not determined by these data.
+
+## Fifth external review (ext-v0.16.0, 2026-12-04; review of main at 8be67e8)
+
+1. **Step 50, no exact null.** The residual null puts NAS off its scale (0.3 to 21 % of the simulated values outside 0 to 8,
+   by cohort) and treats residuals as exchangeable across stages. A third null (`strata`) permutes observed NAS values within
+   cohort, stage and third of the NAS predicted from the other covariates (leave-one-out prediction). `Table_RV7` states what
+   each null keeps of the relation between NAS and the covariates within stage (observed: 11.5 to 21.9 % by cohort):
+
+   | null | keeps values on the scale | NAS within stage explained by covariates (range over cohorts) | robust genes in 10 draws (observed 440) |
+   |---|---|---|---|
+   | stage | yes | 3.4 to 20.5 % (below the observed in 7 of 8) | median 0, maximum 8 |
+   | strata | yes | 8.7 to 19.1 % (below the observed in 7 of 8) | median 0, maximum 16 |
+   | residual | no | 14.0 to 35.4 % (above the observed in 8 of 8) | 0 in every draw |
+
+   The observed dependence lies between the nulls that stay on the scale and the one that does not. All three give counts far
+   below the observed 440. None is an exact null of the adjusted model, and the result is quoted with the three.
+   A first version of the strata null predicted NAS within each stage without leaving the patient out; the patient's own NAS
+   entered the strata and the draws kept true signal (31 to 48 robust genes). It was replaced before release; the reason is in
+   the code.
+2. **Attenuation by range of fibrosis (steps 51 and 56).** The removal of the stage effect by the composition scores is driven by
+   advanced fibrosis.
+
+   | patients | RNA, stage effect left (cohorts) | RNA, NAS effect left | H3K27ac, stage, peaks of the whole cohort | H3K27ac, stage, peaks re-selected | H3K27ac, NAS |
+   |---|---|---|---|---|---|
+   | all stages | 0.27 (0.15 to 0.52; 8) | 0.80 | 0.23 | 0.23 | 0.91 |
+   | up to F2 | 0.55 (0.27 to 0.92; 7) | 0.72 | 0.29 | 0.35 | 0.87 to 0.90 |
+   | up to F1 | 0.58 (0.32 to 1.02; 6) | 0.74 | 0.37 | 0.74 | 0.86 to 0.87 |
+
+   In H3K27ac up to F1 only 1,033 peaks pass P < 0.01 against 696 expected by chance and none passes FDR 0.05, so the
+   re-selected set is mostly chance findings; the fixed set gives 0.37. In RNA, with the gene set fixed, more than half of the
+   stage effect remains when the patients are restricted to F0-F2, and the contrast with NAS narrows (0.55 against 0.72).
+   **Consequence for the claim: composition accounts for most of the transcriptomic and chromatin signature of advanced fibrosis
+   (F3-F4); in early fibrosis about half of the stage effect is not removed by the scores.**
+3. **Launcher.** Optional variables are initialised empty; step 53 also requires COLLECTRI; step 55 also requires MANIFEST and CHROM.
+4. **Step 52, denominator.** `Table_RM1` now gives the reversal fraction with two references (independent patients; the group's
+   own baseline against patients without NASH). For composition after surgery they give 0.82 and 2.18. The fraction is not quoted;
+   the change between biopsies in histological units and the 119 reversed genes are.
+5. **Step 36, label.** "No true change" is now "no treatment": the latent burden drifts between biopsies also without treatment
+   (SD 0.42 latent SD with stability 0.91).

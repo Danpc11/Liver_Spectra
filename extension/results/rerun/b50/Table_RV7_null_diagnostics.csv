@@ -1,0 +1,9 @@
+cohort,n,observed: NAS within stage explained by the covariates (%),"stage null: same share, median of 200 draws (%)","residual null: same share, median of 200 draws (%)",residual null: simulated values outside 0 to 8 (%),"strata null: same share, median of 200 draws (%)"
+GSE130970,78,21.5,11.2,35.4,1.7,13.8
+GSE135251,216,15.4,3.4,17.1,4.2,8.8
+GSE162694,117,11.5,9.2,14.0,12.6,8.9
+GSE174478,94,12.6,10.8,21.6,0.3,11.1
+GSE281797,94,14.0,8.9,22.6,12.6,8.7
+GSE193066,106,13.9,8.1,20.6,0.9,9.2
+GSE192959,48,16.3,20.5,29.0,1.1,19.1
+GSE193080,59,21.9,15.8,33.5,21.2,15.0

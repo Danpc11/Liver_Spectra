@@ -14,6 +14,8 @@ genes, per fibrosis stage for composition genes; 812 patients, none from this co
     reversal fraction  R = - change / gap.   R = 0: the programme stays; R = 1: it returns to the level of patients without NASH;
     R > 1: beyond that level (the comparison group is obese patients without NASH, not healthy liver).
     If the programme relaxes exponentially towards the no-NASH level, R after the interval t gives the rate k = -ln(1 - R) / t and
+    R depends on the reference: the table gives it with the gap of the independent patients and with the gap between the group's
+    own baseline and the patients without NASH. The two differ by a factor of two or more; R is not a quantity to quote.
     the half-time ln 2 / k, with t = 1 year (the nominal interval of the study); reported only when R and its whole 95 % interval
     lie between 0 and 1. Otherwise the data show the direction of the change and not its timing.
     Microarray log ratios are compressed against RNA-seq, so gap and change in histological units are lower bounds; R is a ratio
@@ -75,7 +77,9 @@ def proj(v, s):
     ix = SETS[s]; b = BETA[s][ix]; ok = np.isfinite(b); return (v[ix][ok] * b[ok]).sum() / (b[ok] ** 2).sum()
 
 
-d0, se0 = d_fit(ind.index); C0 = {k: c_fit(v) for k, v in GROUPS.items()}; boots = {(k, s): [] for k in GROUPS for s in SETS}; bgap = {s: [] for s in SETS}
+d0, se0 = d_fit(ind.index); C0 = {k: c_fit(v) for k, v in GROUPS.items()}
+# second denominator: the gap between the baseline biopsies of the group itself and the independent patients without NASH
+NO = list(ind.index[ind['liver status'] == 'no NASH']); DOWN = {k: d_fit(list(v.g0.values) + NO)[0] for k, v in GROUPS.items()}; boots = {(k, s): [] for k in GROUPS for s in SETS}; bgap = {s: [] for s in SETS}
 for b_ in range(NB):
     ii = np.concatenate([rng.choice(ind.index[ind['liver status'] == s_], (ind['liver status'] == s_).sum()) for s_ in ['NASH', 'no NASH']]); db, seb = d_fit(list(ii))
     for s in SETS: bgap[s].append(proj(db, s))
@@ -88,7 +92,7 @@ for s in SETS:
     for k in GROUPS:
         ch = proj(C0[k][0], s); bt = np.array(boots[(k, s)]); R = -ch / gap; lo_, hi_ = np.nanpercentile(bt[:, 1], [2.5, 97.5]); kk = -np.log(1 - R) if (0 < R < 1 and lo_ > 0 and hi_ < 1) else np.nan   # a rate only when the whole interval of R is inside the range of the exponential model
         rows.append({'gene set': s, 'genes on the array': len(SETS[s]), 'unit': UNIT[s], 'gap NASH minus no NASH at baseline (units)': round(gap, 2), 'gap, 95% interval': ci(gb), 'gap above zero in bootstrap (%)': round(100 * (gb > 0).mean()), 'group': k, 'pairs': len(GROUPS[k]),
-                     'change between biopsies (units)': round(ch, 2), 'change, 95% interval': ci(bt[:, 0]), 'change below zero in bootstrap (%)': round(100 * (bt[:, 0] < 0).mean()), 'reversal fraction R = -change / gap': round(R, 2), 'R, 95% interval': ci(bt[:, 1]),
+                     'change between biopsies (units)': round(ch, 2), 'change, 95% interval': ci(bt[:, 0]), 'change below zero in bootstrap (%)': round(100 * (bt[:, 0] < 0).mean()), 'reversal fraction R = -change / gap': round(R, 2), 'gap of the group itself at baseline vs no NASH (units)': round(proj(DOWN[k], s), 2), 'R with the gap of the group itself': round(-ch / proj(DOWN[k], s), 2), 'R, 95% interval': ci(bt[:, 1]),
                      'rate k per year (if R and its interval are within 0 to 1)': round(kk, 2) if np.isfinite(kk) else '', 'half-time in years': round(np.log(2) / kk, 2) if np.isfinite(kk) else 'not determined (R or its interval outside 0 to 1)'})
 RM1 = pd.DataFrame(rows); RM1.to_csv(f'{OUT}/Table_RM1_reversal_fraction.csv', index=False); pd.set_option('display.width', 260, 'display.max_colwidth', 60, 'display.max_rows', 100)
 print(RM1[['gene set', 'unit', 'gap NASH minus no NASH at baseline (units)', 'gap, 95% interval', 'group', 'pairs', 'change between biopsies (units)', 'change, 95% interval', 'reversal fraction R = -change / gap', 'R, 95% interval', 'half-time in years']].to_string(index=False), flush=True)

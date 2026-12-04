@@ -11,10 +11,18 @@ Two nulls (argument 8):
                of exchange within stage.
     residual   NAS is regressed, within the cohort, on every other term of the adjusted model; the residuals are permuted and
                added back to the fitted values. NAS keeps its dependence on stage and on the covariates and loses only what is
-               left of its relation with expression. This is the null for the inference of the adjusted model.
+               left of its relation with expression. The simulated NAS is not on the clinical scale (values outside 0 to 8,
+               not integer) and the residuals are treated as exchangeable across stages, which they are not.
+    strata     observed NAS values are permuted among patients of the same cohort, the same stage and the same third of the NAS
+               predicted from the other covariates (leave-one-out prediction from one fit per cohort; thirds taken within
+               stage; one stratum when the stage has fewer than nine patients).
+               Values stay on the scale and within their stage; the relation with the covariates is kept in part.
+No permutation null is exact for the adjusted model. Table_RV7 (argument 8 = diagnose; no refit) states for each null what it
+keeps: the share of the variation of NAS within stage explained by the other covariates, and the share of simulated values
+outside the scale.
 
-Usage: python 50_permutation_null_pydeseq2.py <repo_root> <geo_dir> <geo_series.pkl> <primary_per_cohort.pkl> <outdir> [n_permutations=30] [n_cpus] [null=stage|residual]
-Output: perm/perm_NNN.pkl and Table_RV5_permutation_null_pydeseq2.csv (stage); perm_residual/ and Table_RV6_permutation_null_covariate_preserving.csv (residual)
+Usage: python 50_permutation_null_pydeseq2.py <repo_root> <geo_dir> <geo_series.pkl> <primary_per_cohort.pkl> <outdir> [n_permutations=30] [n_cpus] [null=stage|residual|strata|diagnose]
+Output: perm/perm_NNN.pkl and Table_RV5_permutation_null_pydeseq2.csv (stage); perm_residual/ and Table_RV6_permutation_null_covariate_preserving.csv (residual); perm_strata_loo/ and Table_RV8_permutation_null_strata.csv (strata); Table_RV7_null_diagnostics.csv (diagnose)
 """
 import os, sys, pickle
 os.environ['LS_ROOT'], os.environ['LS_GEO'], os.environ['LS_SERIES'] = sys.argv[1:4]
@@ -24,7 +32,7 @@ from scipy import special
 import pyannotables as pa
 from ext_common import COHORTS, NAMES, MARKERS, IEG, load, to_ids, zmat, dl_meta
 
-PER = pickle.load(open(sys.argv[4], 'rb')); OUT = sys.argv[5]; NPERM = int(sys.argv[6]) if len(sys.argv) > 6 else 30; NCPU = int(sys.argv[7]) if len(sys.argv) > 7 else min(16, os.cpu_count() or 1); NULL = sys.argv[8] if len(sys.argv) > 8 else 'stage'; assert NULL in ('stage', 'residual'); PD = 'perm' if NULL == 'stage' else 'perm_residual'; TAB = 'Table_RV5_permutation_null_pydeseq2.csv' if NULL == 'stage' else 'Table_RV6_permutation_null_covariate_preserving.csv'; os.makedirs(f'{OUT}/{PD}', exist_ok=True)
+PER = pickle.load(open(sys.argv[4], 'rb')); OUT = sys.argv[5]; NPERM = int(sys.argv[6]) if len(sys.argv) > 6 else 30; NCPU = int(sys.argv[7]) if len(sys.argv) > 7 else min(16, os.cpu_count() or 1); NULL = sys.argv[8] if len(sys.argv) > 8 else 'stage'; assert NULL in ('stage', 'residual', 'strata', 'diagnose'); PD = {'stage': 'perm', 'residual': 'perm_residual', 'strata': 'perm_strata_loo', 'diagnose': 'perm_diag'}[NULL]; TAB = {'stage': 'Table_RV5_permutation_null_pydeseq2.csv', 'residual': 'Table_RV6_permutation_null_covariate_preserving.csv', 'strata': 'Table_RV8_permutation_null_strata.csv', 'diagnose': 'unused.csv'}[NULL]; os.makedirs(f'{OUT}/{PD}', exist_ok=True)
 T = pa.tables()['homo_sapiens-GRCh38-ensembl100']; T = T[~T.index.duplicated()]; GLEN = (T['End'] - T['Start']).astype(float)
 names_all = NAMES.astype(str); NOT_TESTED = set(names_all.index[np.any([names_all.str.match(p).values for p in MARKERS.values()], axis=0) | names_all.isin(IEG).values])
 
@@ -68,6 +76,47 @@ def fit(acc, nas):
     return R[~R.index.isin(NOT_TESTED)]
 
 
+def cov_design(md, terms, with_stage):
+    D = pd.get_dummies(md[[t for t in terms if t not in ('nas', 'fib')]], drop_first=True).astype(float); D.insert(0, 'const', 1.0)
+    if with_stage: D = pd.concat([D, pd.get_dummies(md.fib.astype(int).astype(str), prefix='st', drop_first=True).astype(float)], axis=1)
+    return D.values
+
+
+def draw(md, terms, null, rng):
+    nas = md.nas.values.astype(float).copy(); fib = md.fib.values
+    if null == 'stage':
+        for s_ in np.unique(fib): k = np.where(fib == s_)[0]; nas[k] = nas[rng.permutation(k)]
+    elif null == 'residual':
+        Dc = pd.get_dummies(md[[t for t in terms if t != 'nas']], drop_first=True).astype(float); Dc.insert(0, 'const', 1.0); fitted = Dc.values @ np.linalg.lstsq(Dc.values, nas, rcond=None)[0]; res = nas - fitted; nas = fitted + res[rng.permutation(len(res))]
+    else:
+        # NAS predicted from the other covariates, one fit per cohort, leave-one-out (through the hat matrix): the prediction for a
+        # patient does not use that patient's NAS. A fit within each stage, or without leaving the patient out, puts the patient's
+        # own NAS into the strata and leaves true signal in the permuted labels (a first version did: 31 to 48 robust genes per draw).
+        Dc = cov_design(md, terms, True); orig = nas.copy(); H = Dc @ np.linalg.pinv(Dc.T @ Dc) @ Dc.T; h = np.clip(np.diag(H), 0, 0.99); pred = (H @ orig - h * orig) / (1 - h)
+        for s_ in np.unique(fib):
+            k = np.where(fib == s_)[0]
+            if len(k) < 9: nas[k] = orig[rng.permutation(k)]; continue
+            third = np.argsort(np.argsort(pred[k])) * 3 // len(k)
+            for t_ in range(3): kk = k[third == t_]; nas[kk] = orig[rng.permutation(kk)]
+    return nas
+
+
+def r2_within_stage(md, terms, nas):
+    """Share of the variation of NAS within stage that the other covariates of the adjusted model explain."""
+    S0 = pd.get_dummies(md.fib.astype(int).astype(str), drop_first=True).astype(float); S0.insert(0, 'const', 1.0); X0 = S0.values; X1 = cov_design(md, terms, True)
+    r0 = nas - X0 @ np.linalg.lstsq(X0, nas, rcond=None)[0]; r1 = nas - X1 @ np.linalg.lstsq(X1, nas, rcond=None)[0]; return 1 - (r1 ** 2).sum() / (r0 ** 2).sum()
+
+
+if NULL == 'diagnose':
+    rng = np.random.default_rng(20261204); rows = []
+    for acc in COHORTS:
+        md, terms = DATA[acc][2], DATA[acc][3]; o = r2_within_stage(md, terms, md.nas.values.astype(float)); r_ = {'cohort': acc, 'n': len(md), 'observed: NAS within stage explained by the covariates (%)': round(100 * o, 1)}
+        for nl in ['stage', 'residual', 'strata']:
+            d = [draw(md, terms, nl, rng) for _ in range(200)]; r_[f'{nl} null: same share, median of 200 draws (%)'] = round(100 * float(np.median([r2_within_stage(md, terms, x) for x in d])), 1)
+            if nl == 'residual': r_['residual null: simulated values outside 0 to 8 (%)'] = round(100 * float(np.mean([((x < 0) | (x > 8)).mean() for x in d])), 1)
+        rows.append(r_)
+    RV7 = pd.DataFrame(rows); RV7.to_csv(f'{OUT}/Table_RV7_null_diagnostics.csv', index=False); pd.set_option('display.width', 250); print(RV7.T.to_string()); print('DONE'); sys.exit(0)
+
 obs = dl_meta(PER, 'A_nas', COHORTS); rows = [{'labels': 'observed (step 44)', 'robust genes': int(obs.robust.sum()), 'genes with FDR < 0.05': int((obs.q < 0.05).sum())}]
 for i in range(1, NPERM + 1):
     f = f'{OUT}/{PD}/perm_{i:03d}.pkl'
@@ -75,10 +124,7 @@ for i in range(1, NPERM + 1):
         rng = np.random.default_rng(20261204 + i); P_ = {}
         for acc in COHORTS:
             md = DATA[acc][2]; nas = md.nas.values.copy()
-            if NULL == 'stage':
-                for s_ in np.unique(md.fib.values): k = np.where(md.fib.values == s_)[0]; nas[k] = nas[rng.permutation(k)]
-            else:
-                Dc = pd.get_dummies(md[[t for t in DATA[acc][3] if t != 'nas']], drop_first=True).astype(float); Dc.insert(0, 'const', 1.0); fitted = Dc.values @ np.linalg.lstsq(Dc.values, nas.astype(float), rcond=None)[0]; res = nas - fitted; nas = fitted + res[rng.permutation(len(res))]
+            nas = draw(md, DATA[acc][3], NULL, rng)
             P_[acc] = fit(acc, nas)
         r = dl_meta(P_, 'P_nas', COHORTS); pickle.dump((int(r.robust.sum()), int((r.q < 0.05).sum())), open(f + '.tmp', 'wb')); os.replace(f + '.tmp', f)
     a, b = pickle.load(open(f, 'rb')); rows.append({'labels': 'permutation %d' % i, 'robust genes': a, 'genes with FDR < 0.05': b}); print(rows[-1], flush=True)
