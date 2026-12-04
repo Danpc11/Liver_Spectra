@@ -5,8 +5,16 @@ of step 44 (pyDESeq2 in the five cohorts with counts, moderated linear model in 
 patients of the same cohort and the same fibrosis stage, which keeps the relation of NAS with stage. The observed count is that
 of step 44. One file per permutation is written, so the run can be stopped and resumed, and more permutations can be added.
 
-Usage: python 50_permutation_null_pydeseq2.py <repo_root> <geo_dir> <geo_series.pkl> <primary_per_cohort.pkl> <outdir> [n_permutations=30] [n_cpus]
-Output: perm/perm_NNN.pkl, Table_RV5_permutation_null_pydeseq2.csv
+Two nulls (argument 8):
+    stage      NAS is permuted among patients of the same cohort and stage. It keeps the relation of NAS with stage and breaks its
+               relation with the other covariates of the model (sex, composition scores, IEG, long-gene index). It is a control
+               of exchange within stage.
+    residual   NAS is regressed, within the cohort, on every other term of the adjusted model; the residuals are permuted and
+               added back to the fitted values. NAS keeps its dependence on stage and on the covariates and loses only what is
+               left of its relation with expression. This is the null for the inference of the adjusted model.
+
+Usage: python 50_permutation_null_pydeseq2.py <repo_root> <geo_dir> <geo_series.pkl> <primary_per_cohort.pkl> <outdir> [n_permutations=30] [n_cpus] [null=stage|residual]
+Output: perm/perm_NNN.pkl and Table_RV5_permutation_null_pydeseq2.csv (stage); perm_residual/ and Table_RV6_permutation_null_covariate_preserving.csv (residual)
 """
 import os, sys, pickle
 os.environ['LS_ROOT'], os.environ['LS_GEO'], os.environ['LS_SERIES'] = sys.argv[1:4]
@@ -16,7 +24,7 @@ from scipy import special
 import pyannotables as pa
 from ext_common import COHORTS, NAMES, MARKERS, IEG, load, to_ids, zmat, dl_meta
 
-PER = pickle.load(open(sys.argv[4], 'rb')); OUT = sys.argv[5]; NPERM = int(sys.argv[6]) if len(sys.argv) > 6 else 30; NCPU = int(sys.argv[7]) if len(sys.argv) > 7 else min(16, os.cpu_count() or 1); os.makedirs(f'{OUT}/perm', exist_ok=True)
+PER = pickle.load(open(sys.argv[4], 'rb')); OUT = sys.argv[5]; NPERM = int(sys.argv[6]) if len(sys.argv) > 6 else 30; NCPU = int(sys.argv[7]) if len(sys.argv) > 7 else min(16, os.cpu_count() or 1); NULL = sys.argv[8] if len(sys.argv) > 8 else 'stage'; assert NULL in ('stage', 'residual'); PD = 'perm' if NULL == 'stage' else 'perm_residual'; TAB = 'Table_RV5_permutation_null_pydeseq2.csv' if NULL == 'stage' else 'Table_RV6_permutation_null_covariate_preserving.csv'; os.makedirs(f'{OUT}/{PD}', exist_ok=True)
 T = pa.tables()['homo_sapiens-GRCh38-ensembl100']; T = T[~T.index.duplicated()]; GLEN = (T['End'] - T['Start']).astype(float)
 names_all = NAMES.astype(str); NOT_TESTED = set(names_all.index[np.any([names_all.str.match(p).values for p in MARKERS.values()], axis=0) | names_all.isin(IEG).values])
 
@@ -62,14 +70,17 @@ def fit(acc, nas):
 
 obs = dl_meta(PER, 'A_nas', COHORTS); rows = [{'labels': 'observed (step 44)', 'robust genes': int(obs.robust.sum()), 'genes with FDR < 0.05': int((obs.q < 0.05).sum())}]
 for i in range(1, NPERM + 1):
-    f = f'{OUT}/perm/perm_{i:03d}.pkl'
+    f = f'{OUT}/{PD}/perm_{i:03d}.pkl'
     if not os.path.exists(f):
         rng = np.random.default_rng(20261204 + i); P_ = {}
         for acc in COHORTS:
             md = DATA[acc][2]; nas = md.nas.values.copy()
-            for s_ in np.unique(md.fib.values): k = np.where(md.fib.values == s_)[0]; nas[k] = nas[rng.permutation(k)]
+            if NULL == 'stage':
+                for s_ in np.unique(md.fib.values): k = np.where(md.fib.values == s_)[0]; nas[k] = nas[rng.permutation(k)]
+            else:
+                Dc = pd.get_dummies(md[[t for t in DATA[acc][3] if t != 'nas']], drop_first=True).astype(float); Dc.insert(0, 'const', 1.0); fitted = Dc.values @ np.linalg.lstsq(Dc.values, nas.astype(float), rcond=None)[0]; res = nas - fitted; nas = fitted + res[rng.permutation(len(res))]
             P_[acc] = fit(acc, nas)
         r = dl_meta(P_, 'P_nas', COHORTS); pickle.dump((int(r.robust.sum()), int((r.q < 0.05).sum())), open(f + '.tmp', 'wb')); os.replace(f + '.tmp', f)
     a, b = pickle.load(open(f, 'rb')); rows.append({'labels': 'permutation %d' % i, 'robust genes': a, 'genes with FDR < 0.05': b}); print(rows[-1], flush=True)
-    pd.DataFrame(rows).to_csv(f'{OUT}/Table_RV5_permutation_null_pydeseq2.csv', index=False)
-R5 = pd.DataFrame(rows); p = R5['robust genes'][1:]; print('observed robust %d | %d permutations within stage: median %g, maximum %d' % (R5.iloc[0, 1], len(p), p.median(), p.max())); print('DONE')
+    pd.DataFrame(rows).to_csv(f'{OUT}/{TAB}', index=False)
+R5 = pd.DataFrame(rows); p = R5['robust genes'][1:]; print('observed robust %d | %d permutations (%s null): median %g, maximum %d' % (R5.iloc[0, 1], len(p), NULL, p.median(), p.max())); print('DONE')

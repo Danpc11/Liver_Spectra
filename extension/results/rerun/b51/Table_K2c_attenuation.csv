@@ -1,3 +1,3 @@
-peaks with P < 0.01 without adjustment,n,median ratio adjusted / unadjusted effect,bootstrap 95% interval over peaks,median attenuation (%),peaks with more than half of the effect left (%),still P < 0.01 after adjustment
-fibrosis stage,16473,0.229,0.224 to 0.234,77,15.7,299
-NAS,5837,0.911,0.905 to 0.917,9,96.3,3889
+peaks with P < 0.01 without adjustment,n,median ratio adjusted / unadjusted effect,bootstrap 95% interval over peaks,bootstrap 95% interval over patients,median attenuation (%),peaks with more than half of the effect left (%),still P < 0.01 after adjustment
+fibrosis stage,16473,0.229,0.224 to 0.234,0.125 to 0.458,77,15.7,299
+NAS,5837,0.911,0.905 to 0.917,0.805 to 0.991,9,96.3,3889

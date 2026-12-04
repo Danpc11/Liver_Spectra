@@ -64,7 +64,10 @@ def fit(Dm):
 bU, tU, pU = fit(dU); bA, tA, pA = fit(dA); T = ct == ''; qU, qA = bh(pU[T]), bh(pA[T])
 ME1 = pd.DataFrame([{'model': nm, 'CpGs tested': int(T.sum()), 'FDR < 0.05': int((q < 0.05).sum()), 'gain of methylation': int(((q < 0.05) & (t[T] > 0)).sum()), 'loss of methylation': int(((q < 0.05) & (t[T] < 0)).sum()), 'P < 0.001': int((p[T] < 1e-3).sum())} for nm, q, t, p in [('not adjusted', qU, tU, pU), ('cell-type-adjusted', qA, tA, pA)]]); ME1.to_csv(f'{OUT}/Table_ME1_counts.csv', index=False)
 g = T & (pU < 1e-3); ratio = bA[g] / bU[g]; bt = [np.median(rng.choice(ratio, len(ratio))) for _ in range(1000)]
-ME2 = pd.DataFrame([{'CpGs with P < 0.001 without adjustment': int(g.sum()), 'median ratio adjusted / unadjusted effect': round(float(np.median(ratio)), 3), 'bootstrap 95% interval over CpGs': '%.3f to %.3f' % tuple(np.percentile(bt, [2.5, 97.5])), 'median attenuation (%)': round(100 * (1 - np.median(ratio))),
+gs = rng.choice(np.where(g)[0], min(20000, int(g.sum())), replace=False); Yg = Mv[gs].T.astype(float); XU, XA = dU.values.astype(float), dA.values.astype(float); pb = []
+for _ in range(300):   # individuals resampled, a fixed random set of 20,000 of those CpGs
+    i_ = rng.integers(0, len(Yg), len(Yg)); bu = (np.linalg.pinv(XU[i_]) @ Yg[i_])[-1]; ba = (np.linalg.pinv(XA[i_]) @ Yg[i_])[-1]; pb.append(np.median(ba / bu))
+ME2 = pd.DataFrame([{'CpGs with P < 0.001 without adjustment': int(g.sum()), 'median ratio adjusted / unadjusted effect': round(float(np.median(ratio)), 3), 'bootstrap 95% interval over CpGs': '%.3f to %.3f' % tuple(np.percentile(bt, [2.5, 97.5])), 'bootstrap 95% interval over individuals (20,000 CpGs)': '%.3f to %.3f' % tuple(np.percentile(pb, [2.5, 97.5])), 'median attenuation (%)': round(100 * (1 - np.median(ratio))),
                      'CpGs with more than half of the effect left (%)': round(100 * (ratio > 0.5).mean(), 1), 'still P < 0.001 after adjustment': int((pA[g] < 1e-3).sum())}]); ME2.to_csv(f'{OUT}/Table_ME2_attenuation.csv', index=False); pd.set_option('display.width', 250, 'display.max_colwidth', 70); print(ME1.to_string(index=False)); print(ME2.T.to_string(), flush=True)
 
 # ---------- promoters against the RNA composition axis ----------

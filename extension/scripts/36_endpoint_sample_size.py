@@ -12,7 +12,7 @@ n per arm for 80% power, two-sided alpha 0.05, from one large simulated trial pe
 The numbers are projections conditional on the model: Table_T3 varies the reliability of the score, the share of the treatment effect
 that the score registers, and uses the reliability of the 20-gene panel of step 37.
 
-Usage: python 36_endpoint_sample_size.py <Table_W6_untreated_pairs_per_patient.csv> <outdir> [placebo_rate=0.18] [panel_persistence=0.62, from Table_P3 of step 37 on the same model] [atlas_retest=0.58] [stability=0.96; 0.91 with the primary model]
+Usage: python 36_endpoint_sample_size.py <Table_W6_untreated_pairs_per_patient.csv> <outdir> [placebo_rate=0.18] [panel_persistence: Table_P3 of step 37 ON THE SAME MODEL; 0.62 with the primary model, 0.70 with the fits of step 21] [atlas_retest=0.58] [stability=0.96; 0.91 with the primary model]
 Calibration C rests on 30 patients of whom 3 started at F2-F3; Table_T4 repeats it at the limits of the 95 % interval of that
 correlation (optional arguments 7 and 8; 0.28 and 0.79). A limit that the model cannot reach is reported as such.
 Output: Table_T1_sample_size_by_endpoint.csv, Table_T2_model_check_untreated_pairs.csv, Table_T3_sensitivity_score_reliability_and_responsiveness.csv, Table_T4_sensitivity_ATLAS_calibration.csv
@@ -54,7 +54,10 @@ def n_per_arm(d):
 
 CAL = {'A: test-retest of staging as in the untreated pairs (%.2f)' % OBS_R: optimize.brentq(lambda x: retest(x) - OBS_R, 0.02, 0.98, xtol=1e-3),
        'B: placebo improvement as in trials (%.0f%%)' % (100 * PLACEBO): optimize.brentq(lambda x: placebo(x) - PLACEBO, 0.05, 0.995, xtol=1e-3),
-       'C: test-retest of staging as in ATLAS without surgery (%.2f)' % ATLAS_R: optimize.brentq(lambda x: retest(x) - ATLAS_R, 0.02, 0.995, xtol=1e-3)}
+       }
+TOP = retest(0.995)   # ordinal test-retest that the model gives with error-free staging: a calibration target above it cannot be met
+if ATLAS_R < TOP: CAL['C: test-retest of staging as in ATLAS without surgery (%.2f)' % ATLAS_R] = optimize.brentq(lambda x: retest(x) - ATLAS_R, 0.02, 0.995, xtol=1e-3)
+else: print('calibration C skipped: a test-retest of %.2f is above what the model gives with error-free staging (%.2f)' % (ATLAS_R, TOP))
 rows, chk = [], []
 for lab, rs in CAL.items():
     d = sim(rs, REL_C, 0, enrol=tuple(LEV))
@@ -74,7 +77,7 @@ for lab, rc, resp in [('full score, reliability at the lower bound', 0.55, 1.0),
     p0, p1, nb, ns, nc = n_per_arm(sim(rsB, rc, 0.5, resp=resp))
     rows.append({'scenario (calibration B, true effect 0.5 SD)': lab, 'reliability of the composition score': rc, 'share of the effect registered by the score': resp, 'n per arm: >=1-stage improvement': int(np.ceil(nb)), 'n per arm: composition score': int(np.ceil(nc)), 'fold saving': round(nb / nc, 1)})
 T3 = pd.DataFrame(rows); T3.to_csv(f'{OUT}/Table_T3_sensitivity_score_reliability_and_responsiveness.csv', index=False)
-LO, HI = (float(sys.argv[7]) if len(sys.argv) > 7 else 0.28), (float(sys.argv[8]) if len(sys.argv) > 8 else 0.79); rows = []; top = retest(0.995)
+LO, HI = (float(sys.argv[7]) if len(sys.argv) > 7 else 0.28), (float(sys.argv[8]) if len(sys.argv) > 8 else 0.79); rows = []; top = TOP
 for lab, r_ in [('lower limit', LO), ('point estimate', ATLAS_R), ('upper limit', HI)]:
     if r_ >= top: rows.append({'test-retest of staging in ATLAS': f'{r_} ({lab})', 'latent-scale reliability of staging': 'not attainable: with error-free staging the model gives %.2f' % top}); continue
     rs = optimize.brentq(lambda x: retest(x) - r_, 0.02, 0.995, xtol=1e-3); p0, p1, nb, ns, nc = n_per_arm(sim(rs, REL_C, 0.5))

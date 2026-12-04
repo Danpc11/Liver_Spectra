@@ -1,2 +1,2 @@
-CpGs with P < 0.001 without adjustment,median ratio adjusted / unadjusted effect,bootstrap 95% interval over CpGs,median attenuation (%),CpGs with more than half of the effect left (%),still P < 0.001 after adjustment
-301943,0.039,0.038 to 0.040,96,7.8,5362
+CpGs with P < 0.001 without adjustment,median ratio adjusted / unadjusted effect,bootstrap 95% interval over CpGs,"bootstrap 95% interval over individuals (20,000 CpGs)",median attenuation (%),CpGs with more than half of the effect left (%),still P < 0.001 after adjustment
+301943,0.039,0.038 to 0.040,-0.006 to 0.091,96,7.8,5362

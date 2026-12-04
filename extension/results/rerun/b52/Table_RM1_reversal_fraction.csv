@@ -1,31 +1,31 @@
-gene set,genes on the array,unit,gap NASH minus no NASH at baseline (units),"gap, 95% interval",gap above zero in bootstrap (%),group,pairs,change between biopsies (units),"change, 95% interval",change below zero in bootstrap (%),reversal fraction R = -change / gap,"R, 95% interval",rate k per year (if 0 < R < 1),half-time in years
-"activity, up with NAS",179,NAS points,1.2,0.26 to 1.93,100,"bariatric surgery, NASH resolved",14,-4.36,-5.31 to -3.45,100,3.62,2.13 to 14.07,,under one interval
-"activity, up with NAS",179,NAS points,1.2,0.26 to 1.93,100,"diet, NASH resolved",6,-0.79,-1.53 to 0.17,95,0.66,-0.25 to 2.64,1.07,0.65
-"activity, up with NAS",179,NAS points,1.2,0.26 to 1.93,100,"diet, NASH persists",16,-0.73,-1.85 to 0.43,86,0.61,-0.59 to 3.01,0.93,0.74
-"activity, down with NAS",172,NAS points,1.11,-0.04 to 2.06,97,"bariatric surgery, NASH resolved",14,-2.51,-4.11 to -1.35,100,2.27,-8.04 to 12.91,,under one interval
-"activity, down with NAS",172,NAS points,1.11,-0.04 to 2.06,97,"diet, NASH resolved",6,-0.38,-1.04 to 0.04,95,0.34,-0.26 to 2.97,0.41,1.68
-"activity, down with NAS",172,NAS points,1.11,-0.04 to 2.06,97,"diet, NASH persists",16,0.39,-0.85 to 1.80,31,-0.35,-3.75 to 1.49,,
-"composition, up with stage",472,fibrosis stages,0.31,0.03 to 0.64,98,"bariatric surgery, NASH resolved",14,-0.53,-0.83 to -0.22,100,1.71,0.34 to 8.28,,under one interval
-"composition, up with stage",472,fibrosis stages,0.31,0.03 to 0.64,98,"diet, NASH resolved",6,-0.04,-0.29 to 0.50,46,0.12,-3.10 to 2.41,0.13,5.37
-"composition, up with stage",472,fibrosis stages,0.31,0.03 to 0.64,98,"diet, NASH persists",16,0.0,-0.22 to 0.23,47,-0.01,-1.29 to 1.65,,
-"composition, down with stage",660,fibrosis stages,0.45,-0.12 to 0.97,93,"bariatric surgery, NASH resolved",14,0.13,-0.21 to 0.39,30,-0.29,-2.44 to 1.83,,
-"composition, down with stage",660,fibrosis stages,0.45,-0.12 to 0.97,93,"diet, NASH resolved",6,-0.1,-0.73 to 0.74,61,0.23,-3.19 to 5.50,0.26,2.7
-"composition, down with stage",660,fibrosis stages,0.45,-0.12 to 0.97,93,"diet, NASH persists",16,0.37,-0.31 to 1.01,14,-0.82,-8.23 to 3.80,,
-"M1 (mostly down, smaller)",44,NAS points,1.41,-0.13 to 2.87,96,"bariatric surgery, NASH resolved",14,-1.27,-3.69 to 0.62,92,0.9,-5.14 to 9.93,2.31,0.3
-"M1 (mostly down, smaller)",44,NAS points,1.41,-0.13 to 2.87,96,"diet, NASH resolved",6,-0.23,-1.48 to 0.37,79,0.16,-1.74 to 3.03,0.18,3.88
-"M1 (mostly down, smaller)",44,NAS points,1.41,-0.13 to 2.87,96,"diet, NASH persists",16,-0.09,-1.47 to 1.32,53,0.06,-3.39 to 2.97,0.07,10.63
-"M2 (mostly up, larger)",107,NAS points,1.36,0.19 to 2.34,99,"bariatric surgery, NASH resolved",14,-3.95,-5.12 to -2.86,100,2.9,1.42 to 13.11,,under one interval
-"M2 (mostly up, larger)",107,NAS points,1.36,0.19 to 2.34,99,"diet, NASH resolved",6,-0.39,-1.33 to 0.84,72,0.28,-1.29 to 2.08,0.33,2.08
-"M2 (mostly up, larger)",107,NAS points,1.36,0.19 to 2.34,99,"diet, NASH persists",16,-0.7,-2.08 to 0.75,81,0.51,-0.88 to 4.63,0.71,0.97
-"M3 (mostly up, smaller)",52,NAS points,1.37,0.35 to 2.40,100,"bariatric surgery, NASH resolved",14,-6.53,-7.81 to -5.19,100,4.78,2.62 to 17.34,,under one interval
-"M3 (mostly up, smaller)",52,NAS points,1.37,0.35 to 2.40,100,"diet, NASH resolved",6,-1.48,-2.70 to -0.29,98,1.09,0.15 to 4.11,,under one interval
-"M3 (mostly up, smaller)",52,NAS points,1.37,0.35 to 2.40,100,"diet, NASH persists",16,-1.06,-2.64 to 0.62,90,0.78,-0.49 to 4.31,1.5,0.46
-"M4 (mostly down, larger)",81,NAS points,0.54,-0.62 to 1.41,82,"bariatric surgery, NASH resolved",14,-2.21,-3.87 to -0.91,100,4.13,-28.22 to 52.84,,under one interval
-"M4 (mostly down, larger)",81,NAS points,0.54,-0.62 to 1.41,82,"diet, NASH resolved",6,-0.46,-1.72 to 0.22,90,0.86,-6.67 to 12.93,1.97,0.35
-"M4 (mostly down, larger)",81,NAS points,0.54,-0.62 to 1.41,82,"diet, NASH persists",16,0.06,-1.11 to 1.44,47,-0.11,-7.47 to 11.31,,
-"activity, all genes",351,NAS points,1.17,0.28 to 1.94,100,"bariatric surgery, NASH resolved",14,-3.68,-4.73 to -2.90,100,3.15,1.74 to 14.34,,under one interval
-"activity, all genes",351,NAS points,1.17,0.28 to 1.94,100,"diet, NASH resolved",6,-0.64,-1.23 to -0.15,98,0.55,0.11 to 2.21,0.79,0.88
-"activity, all genes",351,NAS points,1.17,0.28 to 1.94,100,"diet, NASH persists",16,-0.32,-1.36 to 0.78,73,0.27,-0.91 to 1.73,0.32,2.18
-"composition, all genes",1132,fibrosis stages,0.36,0.02 to 0.74,99,"bariatric surgery, NASH resolved",14,-0.29,-0.54 to -0.10,100,0.82,0.16 to 8.40,1.72,0.4
-"composition, all genes",1132,fibrosis stages,0.36,0.02 to 0.74,99,"diet, NASH resolved",6,-0.06,-0.36 to 0.59,55,0.17,-3.05 to 3.02,0.18,3.77
-"composition, all genes",1132,fibrosis stages,0.36,0.02 to 0.74,99,"diet, NASH persists",16,0.13,-0.16 to 0.41,18,-0.37,-2.70 to 1.32,,
+gene set,genes on the array,unit,gap NASH minus no NASH at baseline (units),"gap, 95% interval",gap above zero in bootstrap (%),group,pairs,change between biopsies (units),"change, 95% interval",change below zero in bootstrap (%),reversal fraction R = -change / gap,"R, 95% interval",rate k per year (if R and its interval are within 0 to 1),half-time in years
+"activity, up with NAS",179,NAS points,1.2,0.26 to 1.93,100,"bariatric surgery, NASH resolved",14,-4.36,-5.31 to -3.45,100,3.62,2.13 to 14.07,,not determined (R or its interval outside 0 to 1)
+"activity, up with NAS",179,NAS points,1.2,0.26 to 1.93,100,"diet, NASH resolved",6,-0.79,-1.53 to 0.17,95,0.66,-0.25 to 2.64,,not determined (R or its interval outside 0 to 1)
+"activity, up with NAS",179,NAS points,1.2,0.26 to 1.93,100,"diet, NASH persists",16,-0.73,-1.85 to 0.43,86,0.61,-0.59 to 3.01,,not determined (R or its interval outside 0 to 1)
+"activity, down with NAS",172,NAS points,1.11,-0.04 to 2.06,97,"bariatric surgery, NASH resolved",14,-2.51,-4.11 to -1.35,100,2.27,-8.04 to 12.91,,not determined (R or its interval outside 0 to 1)
+"activity, down with NAS",172,NAS points,1.11,-0.04 to 2.06,97,"diet, NASH resolved",6,-0.38,-1.04 to 0.04,95,0.34,-0.26 to 2.97,,not determined (R or its interval outside 0 to 1)
+"activity, down with NAS",172,NAS points,1.11,-0.04 to 2.06,97,"diet, NASH persists",16,0.39,-0.85 to 1.80,31,-0.35,-3.75 to 1.49,,not determined (R or its interval outside 0 to 1)
+"composition, up with stage",472,fibrosis stages,0.31,0.03 to 0.64,98,"bariatric surgery, NASH resolved",14,-0.53,-0.83 to -0.22,100,1.71,0.34 to 8.28,,not determined (R or its interval outside 0 to 1)
+"composition, up with stage",472,fibrosis stages,0.31,0.03 to 0.64,98,"diet, NASH resolved",6,-0.04,-0.29 to 0.50,46,0.12,-3.10 to 2.41,,not determined (R or its interval outside 0 to 1)
+"composition, up with stage",472,fibrosis stages,0.31,0.03 to 0.64,98,"diet, NASH persists",16,0.0,-0.22 to 0.23,47,-0.01,-1.29 to 1.65,,not determined (R or its interval outside 0 to 1)
+"composition, down with stage",660,fibrosis stages,0.45,-0.12 to 0.97,93,"bariatric surgery, NASH resolved",14,0.13,-0.21 to 0.39,30,-0.29,-2.44 to 1.83,,not determined (R or its interval outside 0 to 1)
+"composition, down with stage",660,fibrosis stages,0.45,-0.12 to 0.97,93,"diet, NASH resolved",6,-0.1,-0.73 to 0.74,61,0.23,-3.19 to 5.50,,not determined (R or its interval outside 0 to 1)
+"composition, down with stage",660,fibrosis stages,0.45,-0.12 to 0.97,93,"diet, NASH persists",16,0.37,-0.31 to 1.01,14,-0.82,-8.23 to 3.80,,not determined (R or its interval outside 0 to 1)
+"M1 (mostly down, smaller)",44,NAS points,1.41,-0.13 to 2.87,96,"bariatric surgery, NASH resolved",14,-1.27,-3.69 to 0.62,92,0.9,-5.14 to 9.93,,not determined (R or its interval outside 0 to 1)
+"M1 (mostly down, smaller)",44,NAS points,1.41,-0.13 to 2.87,96,"diet, NASH resolved",6,-0.23,-1.48 to 0.37,79,0.16,-1.74 to 3.03,,not determined (R or its interval outside 0 to 1)
+"M1 (mostly down, smaller)",44,NAS points,1.41,-0.13 to 2.87,96,"diet, NASH persists",16,-0.09,-1.47 to 1.32,53,0.06,-3.39 to 2.97,,not determined (R or its interval outside 0 to 1)
+"M2 (mostly up, larger)",107,NAS points,1.36,0.19 to 2.34,99,"bariatric surgery, NASH resolved",14,-3.95,-5.12 to -2.86,100,2.9,1.42 to 13.11,,not determined (R or its interval outside 0 to 1)
+"M2 (mostly up, larger)",107,NAS points,1.36,0.19 to 2.34,99,"diet, NASH resolved",6,-0.39,-1.33 to 0.84,72,0.28,-1.29 to 2.08,,not determined (R or its interval outside 0 to 1)
+"M2 (mostly up, larger)",107,NAS points,1.36,0.19 to 2.34,99,"diet, NASH persists",16,-0.7,-2.08 to 0.75,81,0.51,-0.88 to 4.63,,not determined (R or its interval outside 0 to 1)
+"M3 (mostly up, smaller)",52,NAS points,1.37,0.35 to 2.40,100,"bariatric surgery, NASH resolved",14,-6.53,-7.81 to -5.19,100,4.78,2.62 to 17.34,,not determined (R or its interval outside 0 to 1)
+"M3 (mostly up, smaller)",52,NAS points,1.37,0.35 to 2.40,100,"diet, NASH resolved",6,-1.48,-2.70 to -0.29,98,1.09,0.15 to 4.11,,not determined (R or its interval outside 0 to 1)
+"M3 (mostly up, smaller)",52,NAS points,1.37,0.35 to 2.40,100,"diet, NASH persists",16,-1.06,-2.64 to 0.62,90,0.78,-0.49 to 4.31,,not determined (R or its interval outside 0 to 1)
+"M4 (mostly down, larger)",81,NAS points,0.54,-0.62 to 1.41,82,"bariatric surgery, NASH resolved",14,-2.21,-3.87 to -0.91,100,4.13,-28.22 to 52.84,,not determined (R or its interval outside 0 to 1)
+"M4 (mostly down, larger)",81,NAS points,0.54,-0.62 to 1.41,82,"diet, NASH resolved",6,-0.46,-1.72 to 0.22,90,0.86,-6.67 to 12.93,,not determined (R or its interval outside 0 to 1)
+"M4 (mostly down, larger)",81,NAS points,0.54,-0.62 to 1.41,82,"diet, NASH persists",16,0.06,-1.11 to 1.44,47,-0.11,-7.47 to 11.31,,not determined (R or its interval outside 0 to 1)
+"activity, all genes",351,NAS points,1.17,0.28 to 1.94,100,"bariatric surgery, NASH resolved",14,-3.68,-4.73 to -2.90,100,3.15,1.74 to 14.34,,not determined (R or its interval outside 0 to 1)
+"activity, all genes",351,NAS points,1.17,0.28 to 1.94,100,"diet, NASH resolved",6,-0.64,-1.23 to -0.15,98,0.55,0.11 to 2.21,,not determined (R or its interval outside 0 to 1)
+"activity, all genes",351,NAS points,1.17,0.28 to 1.94,100,"diet, NASH persists",16,-0.32,-1.36 to 0.78,73,0.27,-0.91 to 1.73,,not determined (R or its interval outside 0 to 1)
+"composition, all genes",1132,fibrosis stages,0.36,0.02 to 0.74,99,"bariatric surgery, NASH resolved",14,-0.29,-0.54 to -0.10,100,0.82,0.16 to 8.40,,not determined (R or its interval outside 0 to 1)
+"composition, all genes",1132,fibrosis stages,0.36,0.02 to 0.74,99,"diet, NASH resolved",6,-0.06,-0.36 to 0.59,55,0.17,-3.05 to 3.02,,not determined (R or its interval outside 0 to 1)
+"composition, all genes",1132,fibrosis stages,0.36,0.02 to 0.74,99,"diet, NASH persists",16,0.13,-0.16 to 0.41,18,-0.37,-2.70 to 1.32,,not determined (R or its interval outside 0 to 1)

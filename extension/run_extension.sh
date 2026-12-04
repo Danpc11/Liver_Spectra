@@ -11,7 +11,7 @@ python $S/33_scores_cross_section.py $B $OUT/b32/activity_v2_sets.pkl $OUT/b31/a
        $HERE/results/block9/Table_C2_H3K27ac_per_gene.csv $HERE/results/block12/Table_Q1_liver_proteome_Boel_per_protein.csv $HERE/results/block12/Table_Q4_liver_proteome_Niu_per_protein.csv
 python $S/34_paired_cohorts_and_measurement_model.py $B $OUT/b32/activity_v2_sets.pkl $OUT/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $IN/tx/GSE83452_series_matrix.txt.gz $OUT/b34
 python $S/35_audit.py $B $PER $OUT/b31/activity_modules.pkl $OUT/b35 30 $IN/tx $IN/ref $HERE/metadata
-python $S/36_endpoint_sample_size.py $OUT/b34/Table_W6_untreated_pairs_per_patient.csv $OUT/b36
+python $S/36_endpoint_sample_size.py $OUT/b34/Table_W6_untreated_pairs_per_patient.csv $OUT/b36 0.18 0.70 0.58 0.96 0.28 0.79
 python $S/37_reduced_panel.py $B $PER $OUT/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $OUT/b37
 python $S/38_positional_spectra_vs_axes.py $B $OUT/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b31/activity_modules.pkl $OUT/b33/Table_Y4_scores_per_sample_8_cohorts.csv $HERE/results/block8/Table_S1_surgery_score_per_sample.csv $OUT/b38 200
 python $S/39_spectral_parameters_length_control.py $ROOT $OUT/b33/Table_Y4_scores_per_sample_8_cohorts.csv $OUT/b39
@@ -42,12 +42,13 @@ python $S/41_within_patient_changes_per_gene.py $B $P $Q/b31/activity_modules.pk
 python $S/43_shared_patients_check.py $B $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $Q/b43 $Q/b34/Table_W6_untreated_pairs_per_patient.csv
 python $S/38_positional_spectra_vs_axes.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $Q/b31/activity_modules.pkl $Q/b33/Table_Y4_scores_per_sample_8_cohorts.csv $HERE/results/block8/Table_S1_surgery_score_per_sample.csv $Q/b38 200
 python $S/39_spectral_parameters_length_control.py $ROOT $Q/b33/Table_Y4_scores_per_sample_8_cohorts.csv $Q/b39
-python $S/50_permutation_null_pydeseq2.py $B $P $OUT/b50 ${NPERM:-30}
+python $S/50_permutation_null_pydeseq2.py $B $P $OUT/b50 ${NPERM:-30} ${NCPU:-16} stage
+python $S/50_permutation_null_pydeseq2.py $B $P $OUT/b50 ${NPERM:-30} ${NCPU:-16} residual
 # chromatin, reversibility, mechanism, integrated targets ($CHROM holds GSE267119 counts, its metadata pickle and the GSE296875 peak annotation; $HALLMARK the MSigDB gmt)
 [ -n "${CHROM:-}" ] && python $S/51_two_axes_in_chromatin.py $CHROM/GSE267119_liver_biopsies_h3k27ac_cutrun_cnts.txt.gz $CHROM/h3k27ac_meta.pkl $CHROM/GSE296875_peaks_celltype.bed.gz $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b51
 python $S/52_reversibility_model.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE83452_series_matrix.txt.gz $OUT/b52 500
-[ -n "${HALLMARK:-}" ] && python $S/53_pathways_regulons_networks.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $HALLMARK $COLLECTRI $OUT/b53
-python $S/54_integrated_targets.py $Q/b46/Table_T6_activity_candidates_ranked.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/b49/Table_PL1_DeNardo_plasma_per_protein.csv $OUT/b54
+[ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && python $S/53_pathways_regulons_networks.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $HALLMARK $COLLECTRI $OUT/b53
+[ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && python $S/54_integrated_targets.py $Q/b46/Table_T6_activity_candidates_ranked.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/b49/Table_PL1_DeNardo_plasma_per_protein.csv $OUT/b54
 
 # methylome with advanced fibrosis (step 55; METH = GSE180474_MatrixProcessed.csv.gz, MANIFEST = EPIC.hg38.manifest.tsv.gz of zhou-lab/InfiniumAnnotationV1, with EPIC.hg38.mask.tsv.gz in the same folder)
 if [ -n "${METH:-}" ]; then

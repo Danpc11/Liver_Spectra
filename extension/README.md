@@ -52,7 +52,7 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 24 | Patients shared between cohorts; identity of the labelled pairs | **43** | scripted, re-run |
 | 25 | Primary model; second cohort with repeated histology (ATLAS) | **44, 45** | scripted, run |
 | 26 | Targets and drugs; the two axes in liver and plasma proteomes; plasma replication | **46, 47, 49** | scripted, run |
-| 27 | Checks of the second review; permutation null of the primary model | **48, 50** | scripted, run (50: 10 permutations) |
+| 27 | Checks of the second review; permutation null of the primary model | **48, 50** | scripted, run (50: 10 permutations of each null) |
 | 28 | H3K27ac, reversibility, pathways, regulons and networks, integrated targets | **51, 52, 53, 54** | scripted, run |
 | 29 | DNA methylation with advanced fibrosis; specificity of the composition scores | **55, 55b, 55c, 56** | scripted, run |
 
@@ -281,8 +281,8 @@ of a liver multiome; `rerun/b51`).
 
 | | not adjusted | cell-type-adjusted | adjusted / unadjusted effect |
 |---|---|---|---|
-| peaks with FDR < 0.05, fibrosis stage | 17,894 | 0 | 0.23 (0.22 to 0.23) |
-| peaks with FDR < 0.05, NAS | 2,944 | 2,434 | 0.91 (0.91 to 0.92) |
+| peaks with FDR < 0.05, fibrosis stage | 17,894 | 0 | 0.23 (0.13 to 0.46 over patients) |
+| peaks with FDR < 0.05, NAS | 2,944 | 2,434 | 0.91 (0.81 to 0.99 over patients) |
 
 Promoter acetylation follows the RNA axes: 82 % of 970 composition genes and 77 % of 304 activity genes in the same direction.
 The same contrast now holds in three layers: the cell-type scores absorb 73 % of the fibrosis effect in RNA, 77 % in H3K27ac and
@@ -303,9 +303,10 @@ in patients without a second biopsy, so it shares no sample with the change.
 - The activity programme is reversible within a year and the size of the reversal follows the outcome: several NAS points after
   surgery, under one point after diet with resolution, none measurable when NASH persists.
 - Composition moves by a third of a stage after surgery and not at all with diet.
-- The ratio change / gap (reversal fraction, with the exponential half-time derived from it) is in `Table_RM1`; the gap in this
-  obese cohort is small and its interval wide, so the ratios are unstable (surgery goes beyond the level of obese patients
-  without NASH). The changes in units are the robust quantity. Microarray compression makes them lower bounds.
+- The ratio change / gap (reversal fraction) is in `Table_RM1`; the gap in this obese cohort is small and its interval wide, so
+  the ratios are unstable (after surgery 3.15, interval 1.74 to 14.34: beyond the level of obese patients without NASH and
+  outside the range of an exponential relaxation). No half-time is reported: in no group do R and its interval lie within 0 to 1.
+  The data show a fall between biopsies, not how long it takes. The changes in units are the robust quantity. Microarray compression makes them lower bounds.
 
 **Step 53, mechanism across layers** (`rerun/b53`).
 - GSEA (Hallmark): the activity axis is lipid and sterol metabolism (fatty acid metabolism, peroxisome, adipogenesis, cholesterol
@@ -421,7 +422,8 @@ In the methylome (step 55) the NAS half of the control is not available.
 - `results/tables/Table_S5k_neighbourhoods_within_one_TAD.csv` of the main pipeline dates from 2026-10-02 and predates the two
   corrections of `scripts/05`. Run `make analysis && make audit` in the repository root and commit the new table.
 - `CHANGELOG.md` of the repository root had no entry for the extension; one is added in this version.
-- Step 50 has 10 permutations (smallest attainable P 0.09); `NPERM=100 bash run_extension.sh` on the cluster closes it.
+- Step 50 has 10 permutations of each null (smallest attainable P 0.09); `NPERM=100 bash run_extension.sh` on the cluster closes it
+  (the launcher now runs both nulls; a run started before ext-v0.15.0 covers the within-stage null only).
 - Steps 47, 49, 51, 53 and 55 need files that `fetch_inputs.sh` does not download (supplementary tables of Boel 2025, Niu 2022 and
   De Nardo 2025; GSE267119; GSE296875; GSE180474; MSigDB Hallmark; CollecTRI). They run only when the variables ATLAS, CHROM,
   HALLMARK, COLLECTRI and METH are set; the README of each step lists the files.
@@ -451,7 +453,33 @@ Six points, all reproduced and corrected.
    test although the fit has batch-change terms: activity genes reversed after surgery go from 124 to 119 of 351; the projections
    in histological units do not use those P values and are unchanged. Step 53 regressed a module score made of residuals on stage
    and NAS without the covariates; the covariates are now in that model and counted in the degrees of freedom. N3, N4, N7 and N5
-   keep sign and significance with NAS (0.23, 0.21, -0.11, -0.08); N4 against stage is now 6/8 cohorts (8/8 before) and N14 no
-   longer falls with stage. Pathway and regulon tables and the integrated targets (step 54) are identical.
+   keep sign and significance with NAS (0.23, 0.21, -0.11, -0.08); N4 against stage is now 6/8 cohorts (8/8 before). N14 falls with
+   stage more than before (-0.27, P 0.00026, 7/8 cohorts; -0.17 before; ext-v0.14.0 stated the opposite, by a misread of the table). Pathway and regulon tables and the integrated targets (step 54) are identical.
 6. **Launcher.** Step 46 wrote to `b46` and step 54 read `primary/b46`, so a clean run stopped before steps 55 and 56. Step 46 now
    writes to `primary/b46`.
+
+## Fourth external review (ext-v0.15.0, 2026-12-04; review of main at 99f8056)
+
+1. **Launcher.** Steps 53 and 54 read tables of steps 47, 49 and 51, which run only with ATLAS and CHROM. They are now skipped
+   without those inputs, and steps 55 and 56 are reached.
+2. **N14.** Corrected above: the module falls with stage (-0.27, 7/8 cohorts).
+3. **Step 36.** The persistence of the 20-gene panel is that of the model in use: 0.70 with the fits of step 21 (`rerun/b36`: 41
+   per arm) and 0.62 with the primary model (`primary/b36`: 54 per arm). The launcher passes each explicitly. A calibration target
+   above what the model can give is now skipped with a message also for the point estimate.
+4. **Intervals of the attenuation.** Resampling features gives the precision of a median over many correlated features, not the
+   uncertainty of the cohort. Steps 51 and 55 now also resample patients with the feature set fixed:
+
+   | layer | effect left | interval over features | interval over patients |
+   |---|---|---|---|
+   | H3K27ac, stage | 0.23 | 0.22 to 0.23 | 0.13 to 0.46 |
+   | H3K27ac, NAS | 0.91 | 0.91 to 0.92 | 0.81 to 0.99 |
+   | methylome, advanced fibrosis | 0.039 | 0.038 to 0.040 | -0.006 to 0.091 |
+
+   The intervals over patients are the ones to quote. For RNA the corresponding figure is the range over cohorts (0.15 to 0.53).
+5. **Step 50, null.** Permuting NAS within stage keeps its relation with stage and breaks the one with the other covariates.
+   A second null (`residual`) permutes the residuals of NAS given every other term of the adjusted model and adds them back to
+   the fitted values. With it, 10 permutations give 0 robust genes and 0 genes with FDR < 0.05 in every draw, against 440 and
+   1,274 observed (`rerun/b50/Table_RV6`). The within-stage null (median 0, maximum 8) stays as a control of exchange.
+6. **Step 52, timing.** The table labelled R > 1 as "under one interval". A rate and a half-time are now given only when R and
+   its whole interval lie within 0 to 1, which happens in no group. The 119 reversed genes and the changes in histological units
+   stand; the time of reversal is not determined by these data.
