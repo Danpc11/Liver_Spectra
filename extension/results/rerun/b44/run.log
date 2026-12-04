@@ -1,0 +1,15 @@
+GSE130970 n 78 | genes fitted 13816 tested 13395 | pyDESeq2 | rho(LGI, NAS) -0.23, rho(LGI, stage) -0.05
+GSE135251 n 216 | genes fitted 13816 tested 13395 | pyDESeq2 | rho(LGI, NAS) 0.06, rho(LGI, stage) 0.01
+GSE162694 n 117 | genes fitted 13779 tested 13360 | pyDESeq2 | rho(LGI, NAS) -0.10, rho(LGI, stage) -0.14
+GSE174478 n 94 | genes fitted 13309 tested 12906 | pyDESeq2 | rho(LGI, NAS) 0.13, rho(LGI, stage) 0.11
+GSE281797 n 94 | genes fitted 13099 tested 12700 | pyDESeq2 | rho(LGI, NAS) 0.02, rho(LGI, stage) 0.23
+GSE193066 n 106 | genes fitted 13207 tested 12803 | moderated linear model | rho(LGI, NAS) 0.14, rho(LGI, stage) 0.06
+GSE192959 n 48 | genes fitted 13159 tested 12756 | moderated linear model | rho(LGI, NAS) 0.17, rho(LGI, stage) 0.51
+GSE193080 n 59 | genes fitted 13174 tested 12770 | moderated linear model | rho(LGI, NAS) 0.02, rho(LGI, stage) 0.16
+                                        axis  genes tested  FDR < 0.05  robust  robust up  robust down
+fibrosis stage, not adjusted for composition         13213        2801    1567        836          731
+           NAS, not adjusted for composition         13213        1695     579        232          347
+        fibrosis stage, composition-adjusted         13213         149      61         28           33
+   NAS, composition-adjusted (activity axis)         13213        1274     440        218          222
+genes not tested (markers and IEG): 421
+DONE

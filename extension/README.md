@@ -7,12 +7,12 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–43 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19–45 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
 | `results/blockN/` | Tables and figures as produced during the analysis, by block |
-| `results/rerun/` | Outputs of steps 21b and 31–43 re-run from the scripts in this folder on 2026-12-04 |
+| `results/rerun/` | Outputs of steps 21b and 31–45 re-run from the scripts in this folder on 2026-12-04 |
 
 ## How to run
 
@@ -115,15 +115,64 @@ above 0.8 in two trial cohorts); identity score = correlation across those genes
   them another sample matches one of the biopsies. Without them the measurement model does not change (composition persistence
   0.84, composition at first biopsy against stage at second 0.49, stage reliability 0.18; `Table_K6`).
 
+## Primary model and second paired cohort (ext-v0.7.0)
+
+**Step 44, primary model** (`results/rerun/b44`, `intermediate/primary_per_cohort.pkl`). pyDESeq2 in the five cohorts with counts
+and a moderated linear model in the three without, with the long-gene index as covariate and the 421 marker and IEG genes fitted
+but not tested. Run here on 2026-12-04; it replaces `two_axes_per_cohort.pkl` as the source of the headline numbers.
+Steps 21b, 31, 32, 34, 35 and 40 were re-run on it (`results/primary/bNN`).
+
+| | step 21 | primary model | keeps the label in all leave-one-cohort-out rounds | modified Hartung-Knapp |
+|---|---|---|---|---|
+| fibrosis stage, not adjusted (composition) | 2,076 | 1,567 | 843 | 391 |
+| fibrosis stage, composition-adjusted | 39 | 61 | 7 | 0 |
+| NAS, not adjusted | 460 | 579 | 181 | 0 |
+| NAS, composition-adjusted (activity) | 399 | 440 | 134 | 0 |
+
+- The composition result holds under every criterion: 96 % of the stage-associated genes lose the association after adjustment
+  for cell-type programmes, and 391 composition genes pass the strictest meta-analysis.
+- The activity axis is a set-level result. No single activity gene passes modified Hartung-Knapp; the sets replicate when genes
+  are selected in seven cohorts and tested in the eighth (A ~ NAS 0.25, I ~ NAS 0.28, H ~ NAS 0.17, C ~ stage 0.43, all 8/8;
+  permutations give 0 to 1 robust genes against 387).
+- Modules re-derived on the primary model: the inflammatory-matrix module (47 of 69 genes shared with the earlier M3) and the
+  long-gene module (77 of 123) are stable. The split between M1 and M2 is not (28 genes of the earlier M1 move), so the hepatocyte
+  contrast H = M2 - M1 depends on the model and stays exploratory.
+- Paired cohorts with the new sets: composition persistence 0.76, 0.65, 0.55, 0.43 and 0.51; measurement model in GSE193066:
+  stability 0.91 [0.51, 1.23], reliability of the composition score 0.84 [0.59, 1.25], of stage 0.20 [-0.09, 0.51].
+
+**Step 45, second cohort with repeated histology: ATLAS** (Boel et al. 2025, Commun Med; `results/rerun/b45`). GEO has no second
+untreated cohort with paired genome-wide liver RNA and histology (GSE182060 has 78 pairs but a 202-gene panel and no stage;
+GSE68421 has 16 pairs without histology). ATLAS has stage and NAS at up to three biopsies per patient, a liver proteome at the
+first biopsy and plasma proteomes at the first and follow-up visits.
+
+| | GSE193066, untreated (n 58) | ATLAS, follow-up (n 41) | ATLAS, no surgery (n 30) | ATLAS, to surgery (n 27) |
+|---|---|---|---|---|
+| same stage | 48 % | 59 % | 57 % | 70 % |
+| weighted kappa | 0.18 (-0.09 to 0.43) | 0.61 (0.31 to 0.78) | 0.62 (0.27 to 0.80) | 0.61 (0.29 to 0.82) |
+| error of one staging (stages) | 0.65 | 0.44 | 0.42 | 0.51 |
+| improved by one stage or more, among F1 or more | 26 % (15/58) | 20 % (5/25) | 11 % (2/19) | 11 % (2/19) |
+
+- **The low reliability of stage in GSE193066 (0.19) does not generalise.** In ATLAS repeated staging agrees much better, and
+  the plasma measurement model gives a reliability of stage of 0.74 to 1.01 depending on the penalty of the plasma score (`Table_V3`).
+- **The advantage of the molecular score over the first stage does not replicate.** In GSE193066 the composition score of the
+  first biopsy predicts the later stage better than the first stage (0.49 against 0.19; difference 0.30, -0.02 to 0.60). In ATLAS
+  the composition score of the liver proteome predicts it worse than the first stage (0.56 against 0.80 to the biopsy at surgery,
+  difference -0.25, -0.54 to -0.01; 0.24 against 0.59 to follow-up, difference -0.36, -0.74 to -0.05).
+- What both cohorts share: one staging carries an error of 0.4 to 0.65 stages, and 11 to 26 % of patients with fibrosis improve
+  by one stage or more without an effective treatment.
+- The two cohorts differ in tissue (FFPE against fresh), molecular layer (RNA against protein), range of stage (F1 to F3 against
+  mostly F0 to F2) and reading of the biopsies; the comparison cannot separate these.
+
 ## Known limits (see also `results/rerun/b35`)
 
 1. "Composition" means cell-type programmes: markers and deconvolution in bulk tissue cannot separate cell number from cell state.
 2. Modules and the hepatocyte contrast H = M2 − M1 were defined after looking at the data; results that rest on them are exploratory.
    They hold when genes are selected in seven cohorts and tested in the eighth (`Table_Z2`).
-3. The length-adjusted axis (step 32) and all scores use OLS on log2 expression. The primary pyDESeq2 model with the gene-length
-   covariate, and without marker genes among the tested genes, has not been run.
+3. The primary model (step 44) is the source of the headline numbers. Steps 33 and 36 to 43 still use the gene sets of step 21
+   and have to be re-run on `results/primary` before the manuscript quotes them.
 4. Five cohorts enter the meta-analysis with pyDESeq2 and three with OLS (no raw counts).
-5. The measurement model has one cohort of 58 untreated pairs; the activity side is not identified (intervals from −0.8 to 0.9,
+5. The measurement model with liver RNA has one cohort of 58 untreated pairs, and its two clinical conclusions do not replicate
+   in ATLAS (step 45); the activity side is not identified (intervals from −0.8 to 0.9,
    reliabilities above 1 in `Table_W4` are artefacts of that).
 6. Step 43 finds no patient shared between cohorts, but its power is low for FFPE cohorts (19 of 58 labelled pairs of GSE193066
    pass the threshold that all 58 pairs of the two fresh-frozen trial cohorts pass). Step 42 sets the direction aside whenever a

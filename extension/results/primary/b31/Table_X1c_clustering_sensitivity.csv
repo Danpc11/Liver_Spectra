@@ -1,0 +1,21 @@
+linkage,clusters,cluster size,M1 secreted-protein (down),M2 lipid-metabolic (up),M3 inflammatory-matrix (up),M4 long-gene (down)
+ward,4,146,0,146,0,0
+ward,4,123,0,0,0,123
+ward,4,47,47,0,0,0
+ward,4,69,0,0,69,0
+ward,6,37,0,37,0,0
+ward,6,109,0,109,0,0
+ward,6,49,0,0,0,49
+ward,6,74,0,0,0,74
+ward,6,47,47,0,0,0
+ward,6,69,0,0,69,0
+average,4,164,16,146,2,0
+average,4,34,30,0,1,3
+average,4,46,0,0,46,0
+average,4,141,1,0,20,120
+average,6,111,0,109,2,0
+average,6,53,16,37,0,0
+average,6,3,0,0,0,3
+average,6,31,30,0,1,0
+average,6,46,0,0,46,0
+average,6,141,1,0,20,120

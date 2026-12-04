@@ -1,0 +1,11 @@
+"claim, genes selected in the other seven cohorts",pooled beta,P,cohorts with the pooled sign
+H ~ NAS,0.172,1.42e-14,8/8
+H ~ stage,-0.191,2.13e-05,8/8
+I ~ NAS,0.275,4.29e-08,8/8
+I ~ stage,0.059,0.316,5/8
+A ~ NAS,0.248,2.02e-09,8/8
+A ~ stage,-0.117,0.0988,6/8
+C ~ NAS,0.056,0.0582,5/8
+C ~ stage,0.43,2.2e-29,8/8
+H ~ F3-4 at equal NAS,-0.549,4.59e-09,8/8
+"H ~ F3-4 at equal NAS, adjusted for C",-0.157,0.189,6/8

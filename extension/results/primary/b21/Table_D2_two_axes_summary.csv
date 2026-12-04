@@ -1,0 +1,5 @@
+model,axis,genes tested,FDR < 0.05,robust,robust up,robust down
+unadjusted,fibrosis stage,13213,2801,1567,836,731
+unadjusted,NAS,13213,1695,579,232,347
+composition-adjusted,fibrosis stage,13213,149,61,28,33
+composition-adjusted,NAS,13213,1274,440,218,222

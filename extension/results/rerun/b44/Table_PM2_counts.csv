@@ -1,0 +1,5 @@
+axis,genes tested,FDR < 0.05,robust,robust up,robust down
+"fibrosis stage, not adjusted for composition",13213,2801,1567,836,731
+"NAS, not adjusted for composition",13213,1695,579,232,347
+"fibrosis stage, composition-adjusted",13213,149,61,28,33
+"NAS, composition-adjusted (activity axis)",13213,1274,440,218,222

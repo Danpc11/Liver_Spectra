@@ -19,3 +19,13 @@ python $S/40_robust_label_sensitivity.py $B $PER $OUT/b40
 python $S/41_within_patient_changes_per_gene.py $B $PER $OUT/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $IN/tx/GSE83452_series_matrix.txt.gz $OUT/b41
 python $S/42_genetic_direction_review.py $HERE/results/block6/Table_F4_genetic_direction_evidence.csv $HERE/results/block6/Table_F5_coloc_GWAS_QTL.csv $HERE/metadata/open_targets_credible_set_coding_variants_2026-12-04.csv $OUT/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b42
 python $S/43_shared_patients_check.py $B $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $OUT/b43 $OUT/b34/Table_W6_untreated_pairs_per_patient.csv
+# Primary model (several minutes per cohort with 2 cores) and the steps that depend on it; second paired cohort (needs the supplementary data of Boel et al. 2025 in $ATLAS)
+python $S/44_primary_model.py $B $OUT/b44
+P=$OUT/b44/primary_per_cohort.pkl; mkdir -p $OUT/primary
+python $S/21b_two_axes_meta.py $B $P $OUT/primary/b21
+python $S/31_activity_modules.py $B $P $OUT/primary/b31 ${COLLECTRI:-}
+python $S/32_activity_axis_length_adjusted.py $B $P $OUT/primary/b31/activity_modules.pkl $OUT/primary/b32
+python $S/40_robust_label_sensitivity.py $B $P $OUT/primary/b40
+python $S/34_paired_cohorts_and_measurement_model.py $B $OUT/primary/b32/activity_v2_sets.pkl $OUT/primary/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $IN/tx/GSE83452_series_matrix.txt.gz $OUT/primary/b34
+python $S/35_audit.py $B $P $OUT/primary/b31/activity_modules.pkl $OUT/primary/b35 30 $IN/tx $IN/ref $HERE/metadata
+[ -n "${ATLAS:-}" ] && python $S/45_second_paired_cohort_ATLAS.py $ATLAS $HERE/results/block12/Table_Q2_liver_proteome_Boel_scores_per_patient.csv $OUT/primary/b34/Table_W6_untreated_pairs_per_patient.csv $OUT/b45

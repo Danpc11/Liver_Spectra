@@ -1,0 +1,7 @@
+latent state,transcriptomic indicator,histological indicator,stability between biopsies,reliability of the score,reliability of histology,bootstrap resamples where the model is undefined (%),share of defined resamples with stability < 0.5
+activity,"activity, all robust genes",NAS,"0.25 [-0.69, 1.04]","1.32 [0.12, 5.61]","0.90 [-0.15, 3.60]",1.3,0.773
+activity,activity without M4,NAS,"0.40 [-0.69, 0.95]","1.11 [0.42, 5.25]","0.55 [-0.09, 2.43]",1.6,0.654
+activity,hepatocyte programme (M2 - M1),NAS,"nan [-3.66, 3.19]","nan [-0.02, 2.98]","nan [0.00, 3.19]",68.8,0.658
+activity,inflammatory-matrix (M3),NAS,"0.48 [-0.78, 0.92]","0.93 [0.41, 3.00]","0.46 [-0.02, 1.56]",0.5,0.549
+activity,long-gene module (M4),NAS,"nan [-4.14, 9.36]","nan [-0.02, 2.11]","nan [-0.01, 2.65]",64.5,0.546
+fibrosis burden,composition,stage,"0.91 [0.51, 1.23]","0.84 [0.59, 1.25]","0.20 [-0.09, 0.51]",0.4,0.024

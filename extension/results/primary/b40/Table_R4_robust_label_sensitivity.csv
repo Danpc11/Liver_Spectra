@@ -1,0 +1,5 @@
+axis,robust label,keep the label in all 8 leave-one-cohort-out rounds,in at least 6 rounds,same sign in all 8 rounds,"Hartung-Knapp, FDR < 0.05 + filters","modified Hartung-Knapp, FDR < 0.05 + filters",robust genes with modified-HK P < 0.05,with P < 0.01,smallest modified-HK P,smallest attainable FDR (modified HK),median I2 of the robust genes
+activity (composition-adjusted NAS),440,134,157,421,1,0,439,271,5e-05,0.22,0.29
+"fibrosis, composition-adjusted",61,7,13,60,0,0,61,55,0.00035,0.96,0.0
+"fibrosis, unadjusted (composition)",1567,843,892,1544,629,391,1528,956,5.9e-06,0.021,0.43
+"NAS, unadjusted",579,181,216,563,15,0,576,363,6e-05,0.17,0.3
