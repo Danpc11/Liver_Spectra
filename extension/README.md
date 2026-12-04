@@ -573,9 +573,42 @@ without a significance filter; eight cohorts, patients with NAFLD. Slopes per st
 | activity score | +0.29 (0.16 to 0.43) | -0.42 (-0.57 to -0.27) |
 | NAS | +0.89 (0.60 to 1.18) | +0.22 (-0.19 to 0.63) |
 
-Reading. Composition changes from the first stage and progressively (hepatocyte markers fall, cholangiocyte, lymphocyte and
-stellate markers rise), and the stromal and ductular change doubles its pace from F2 on, with the epithelial-mesenchymal
-programme. The inflammatory programmes and NAS rise early and flatten after F2-F3; macrophage markers and the activity score
-turn down in the late segment. At equal NAS the early slopes of composition and inflammation remain (`Table_ST2`), and the
+Reading (as revised in ext-v0.18.0, where the change of slope is tested directly). Composition changes from the first stage and
+progressively. The change of slope at F2 is supported for cholangiocyte markers (steeper), macrophage markers (rise, then fall),
+the activity score and NAS (rise, then fall or plateau). For stellate markers and the epithelial-mesenchymal programme the late
+slope is larger but equal slopes are not excluded; the inflammatory programmes rise along the whole range without a detectable
+change of slope. At equal NAS the early slopes of composition and inflammation remain (`Table_ST2`), and the
 activity score no longer rises with stage (+0.02), as expected of a score defined by NAS. The activity score is built from
 genes selected in these cohorts, so its trajectory is descriptive.
+
+## Seventh external review (ext-v0.18.0, 2026-12-04; review of main at d0d0a50)
+
+1. **Step 57, change of slope tested directly.** A hinge model per cohort (score ~ stage + max(stage - 2, 0); F2 patients enter
+   once), pooled over the seven cohorts with patients on both sides (`Table_ST4`):
+
+   | score | late minus early slope | P |
+   |---|---|---|
+   | activity score | -0.72 (-1.04 to -0.40) | 0.000008 |
+   | NAS (points) | -0.87 (-1.47 to -0.26) | 0.005 |
+   | cholangiocyte markers | +0.32 (0.11 to 0.52) | 0.002 |
+   | macrophage markers | -0.33 (-0.59 to -0.06) | 0.015 |
+   | stellate cell markers | +0.25 (-0.02 to 0.53) | 0.07 |
+   | epithelial-mesenchymal transition | +0.24 (-0.10 to 0.57) | 0.16 |
+   | interferon gamma response | -0.17 (-0.41 to 0.07) | 0.16 |
+   | fatty acid metabolism | -0.16 (-0.39 to 0.07) | 0.18 |
+   | inflammatory response | -0.10 (-0.33 to 0.14) | 0.42 |
+   | hepatocyte markers | -0.05 (-0.28 to 0.17) | 0.65 |
+   | TNFA signalling via NFKB | 0.00 (-0.23 to 0.23) | 0.98 |
+
+   What changes at F2 is, first, metabolic activity and NAS (they stop rising and fall), then the ductular component (steeper)
+   and macrophage markers (reversal). The stromal acceleration is a trend in the expected direction, not an established change.
+   Hepatocyte loss and inflammatory programmes are progressive along the whole range.
+2. **Step 57, cohorts behind each point.** The figure prints the number of cohorts under each pooled point (7 for F1 to F3, 4 for
+   F4) and adds the curve of the four cohorts with all five stages (GSE135251, GSE162694, GSE174478, GSE193080); the patterns are
+   the same. The late segment is labelled "F2 on": `Table_ST2` says how many of its cohorts reach F4. All estimates are
+   cross-sectional differences between patients.
+3. **Step 50.** The cross-fitted strata null is approximate in two further ways: after a permutation the strata would no longer be
+   the same if rebuilt from the permuted labels, and 157 of 812 patients sit in groups too small for thirds and are permuted
+   within stage only. It stays a sensitivity analysis. The three nulls together bound the count from above at 44 in 30 draws.
+4. **Step 52.** Where the baseline gap admits zero the ratio has no bounded confidence set; the table now says "unbounded"
+   instead of printing percentiles (composition, all three groups, with the gap of the group itself).

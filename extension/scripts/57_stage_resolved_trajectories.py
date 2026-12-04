@@ -9,12 +9,17 @@ the primary model, signed).
     (1) per stage: mean difference from F0 in each cohort (stages with 3 patients or more), pooled with a random-effects model;
     (2) slope per stage in the early segment (F0 to F2) and in the late segment (F2 to F4), per cohort (segments with 20 patients
         or more and the three stages present... two or more), pooled; with and without NAS in the model;
-    (3) the same slopes for NAS itself.
+    (3) the same slopes for NAS itself;
+    (4) change of slope at F2, tested directly: per cohort, score ~ stage + max(stage - 2, 0) over all stages (cohorts with
+        patients below and above F2), so the F2 patients enter once; the hinge coefficient is late minus early slope; pooled.
+The estimates are cross-sectional differences between patients at different stages, not changes within patients. Not every
+cohort has every stage: each row states how many cohorts support it, the late segment says how many of its cohorts reach F4,
+and the differences from F0 are also given for the cohorts that have all five stages (same cohorts along the curve).
 The activity score is built from genes selected for their relation with NAS in these cohorts; its trajectory by stage is
 descriptive.
 
 Usage: python 57_stage_resolved_trajectories.py <repo_root> <geo_dir> <geo_series.pkl> <primary Table_D1> <hallmark.gmt> <outdir>
-Output: Table_ST1_difference_from_F0_by_stage.csv, Table_ST2_slopes_early_and_late.csv, Table_ST3_per_cohort.csv, Fig_stage_trajectories.png
+Output: Table_ST1_difference_from_F0_by_stage.csv, Table_ST2_slopes_early_and_late.csv, Table_ST3_per_cohort.csv, Table_ST4_change_of_slope_at_F2.csv, Fig_stage_trajectories.png
 """
 import os, sys, warnings
 os.environ['LS_ROOT'], os.environ['LS_GEO'], os.environ['LS_SERIES'] = sys.argv[1:4]
@@ -45,10 +50,13 @@ def ols(y, X):
     b = np.linalg.pinv(X.T @ X) @ X.T @ y; r = y - X @ b; df = len(y) - np.linalg.matrix_rank(X); return b, np.sqrt(np.diag(np.linalg.pinv(X.T @ X)) * (r ** 2).sum() / df)
 
 
-rows = []
+rows = []; FULL = [acc for acc, d in D.items() if all(d.stage.value_counts().get(s, 0) >= 3 for s in range(5))]; HASF4 = {acc: bool(d.stage.value_counts().get(4, 0) >= 3) for acc, d in D.items()}; print('cohorts with the five stages:', FULL, flush=True)
 for acc, d in D.items():
     n_s = d.stage.value_counts(); ok = [s for s in range(5) if n_s.get(s, 0) >= 3]
     for sc in SC:
+        if (d.stage < 2).sum() >= 5 and (d.stage > 2).sum() >= 5:
+            for adj in ([False, True] if sc != 'NAS (points)' else [False]):
+                X = np.column_stack([np.ones(len(d)), d.stage.values, np.maximum(d.stage.values - 2, 0)] + ([d.nas.values] if adj else [])); b, se = ols(d[sc].values, X); rows.append({'cohort': acc, 'score': sc, 'quantity': 'change of slope at F2 (late minus early)' + (', at equal NAS' if adj else ''), 'estimate': b[2], 'se': se[2], 'n': len(d)})
         if 0 in ok:
             for s in ok[1:]:
                 a, b = d[sc][d.stage == s], d[sc][d.stage == 0]; rows.append({'cohort': acc, 'score': sc, 'quantity': f'F{s} minus F0', 'estimate': a.mean() - b.mean(), 'se': np.sqrt(a.var(ddof=1) / len(a) + b.var(ddof=1) / len(b)), 'n': len(a) + len(b)})
@@ -57,33 +65,40 @@ for acc, d in D.items():
             if k.sum() < 20 or d.stage[k].nunique() < 2: continue
             for adj in ([False, True] if sc != 'NAS (points)' else [False]):
                 X = np.column_stack([np.ones(k.sum()), d.stage[k].values] + ([d.nas[k].values] if adj else [])); b, se = ols(d[sc][k].values, X); rows.append({'cohort': acc, 'score': sc, 'quantity': f'slope per stage, {seg}' + (', at equal NAS' if adj else ''), 'estimate': b[1], 'se': se[1], 'n': int(k.sum())})
-ST3 = pd.DataFrame(rows); ST3.round(4).to_csv(f'{OUT}/Table_ST3_per_cohort.csv', index=False); pooled = []
+ST3 = pd.DataFrame(rows); ST3['cohort has F4'] = ST3.cohort.map(HASF4); ST3.round(4).to_csv(f'{OUT}/Table_ST3_per_cohort.csv', index=False); pooled = []
+ST3 = pd.concat([ST3, ST3[ST3.cohort.isin(FULL) & ST3.quantity.str.contains('minus F0')].assign(quantity=lambda x: x.quantity + ', cohorts with the five stages')], ignore_index=True)
 for (sc, q), g in ST3.groupby(['score', 'quantity'], sort=False):
     if len(g) < 2: continue
-    B, S, P = dl_scalar(g.estimate.values, g.se.values); pooled.append({'score': sc, 'quantity': q, 'pooled estimate': round(B, 3), '95% interval': '%.2f to %.2f' % (B - 1.96 * S, B + 1.96 * S), 'lo': B - 1.96 * S, 'hi': B + 1.96 * S, 'P': float('%.3g' % P), 'cohorts': len(g), 'cohorts with the pooled sign': int((np.sign(g.estimate) == np.sign(B)).sum()), 'patients': int(g.n.sum())})
+    B, S, P = dl_scalar(g.estimate.values, g.se.values); pooled.append({'score': sc, 'quantity': q, 'pooled estimate': round(B, 3), '95% interval': '%.2f to %.2f' % (B - 1.96 * S, B + 1.96 * S), 'lo': B - 1.96 * S, 'hi': B + 1.96 * S, 'P': float('%.3g' % P), 'cohorts': len(g), 'of them with F4': int(g['cohort has F4'].sum()), 'cohorts with the pooled sign': int((np.sign(g.estimate) == np.sign(B)).sum()), 'patients': int(g.n.sum())})
 PO = pd.DataFrame(pooled); unit = lambda s: 'NAS points' if s == 'NAS (points)' else 'SD of the score'; PO.insert(1, 'unit', PO.score.map(unit))
-ST1 = PO[PO.quantity.str.contains('minus')].drop(columns=['lo', 'hi']); ST1.to_csv(f'{OUT}/Table_ST1_difference_from_F0_by_stage.csv', index=False); ST2 = PO[PO.quantity.str.contains('slope')].drop(columns=['lo', 'hi']); ST2.to_csv(f'{OUT}/Table_ST2_slopes_early_and_late.csv', index=False)
-pd.set_option('display.width', 250, 'display.max_rows', 200); print(ST2[~ST2.quantity.str.contains('equal')].to_string(index=False)); print(ST2[ST2.quantity.str.contains('equal')].to_string(index=False), flush=True)
+PO[PO.quantity.str.contains('change of slope')].drop(columns=['lo', 'hi']).to_csv(f'{OUT}/Table_ST4_change_of_slope_at_F2.csv', index=False); print(PO[PO.quantity.str.contains('change of slope')].drop(columns=['lo', 'hi', 'unit', 'patients']).to_string(index=False), flush=True)
+ST1 = PO[PO.quantity.str.contains('minus F')].drop(columns=['lo', 'hi']); ST1.to_csv(f'{OUT}/Table_ST1_difference_from_F0_by_stage.csv', index=False); ST2 = PO[PO.quantity.str.contains('slope')].drop(columns=['lo', 'hi']); ST2.to_csv(f'{OUT}/Table_ST2_slopes_early_and_late.csv', index=False)
+pd.set_option('display.width', 250, 'display.max_rows', 200); 
 
 # ---------- figure ----------
 # Methods:
 # 1. Eight cohorts, patients with NAFLD (controls without NAFLD excluded); scores are means of gene-wise z values, standardised within cohort.
-# 2. Thin grey lines: mean difference from F0 in each cohort, for stages with 3 patients or more.
-# 3. Black line and bars: random-effects pooled difference from F0 with its 95 % interval.
-# 4. Text: pooled slope per stage in the early (F0 to F2) and late (F2 to F4) segments, with P of the pooled slope.
+# 2. Differences are cross-sectional (between patients at different stages). Thin grey lines: mean difference from F0 in each cohort, for stages with 3 patients or more.
+# 3. Black line and bars: random-effects pooled difference from F0 with its 95 % interval; the number under each point is the number of cohorts behind it.
+# 4. Red dashed line: the same pooled difference in the cohorts that have all five stages.
+# 5. Text: pooled slope per stage in the early (F0 to F2) and late (F2 onwards) segments, and the change of slope at F2 from a hinge model, each with its P.
 plt.rcParams.update({'font.size': 8, 'axes.titlesize': 8, 'axes.labelsize': 8, 'xtick.labelsize': 7, 'ytick.labelsize': 7, 'axes.spines.top': False, 'axes.spines.right': False, 'savefig.dpi': 400, 'savefig.bbox': 'tight', 'font.family': 'DejaVu Sans'})
 order = ['Hepatocyte', 'Stellate cell', 'Cholangiocyte', 'Macrophage', 'Lymphocyte', 'Endothelium', 'Inflammatory response', 'TNFA signalling via NFKB', 'Interferon gamma response', 'Epithelial-mesenchymal transition', 'Activity score', 'NAS (points)']; assert all(o in SC for o in order)
-fig, axs = plt.subplots(4, 3, figsize=(7.2, 9.0)); fig.subplots_adjust(hspace=0.75, wspace=0.5)
+fig, axs = plt.subplots(4, 3, figsize=(7.2, 9.6)); fig.subplots_adjust(hspace=0.95, wspace=0.5)
 for j, (ax, sc) in enumerate(zip(axs.ravel(), order)):
     for acc in COHORTS:
-        g = ST3[(ST3.cohort == acc) & (ST3.score == sc) & ST3.quantity.str.contains('minus')]
+        g = ST3[(ST3.cohort == acc) & (ST3.score == sc) & ST3.quantity.str.contains('minus F') & ~ST3.quantity.str.contains('five')]
         if len(g): ax.plot([0] + [int(q[1]) for q in g.quantity], [0] + list(g.estimate), color='#b8b8b8', lw=0.7, marker='o', ms=1.8, zorder=1)
-    p = PO[(PO.score == sc) & PO.quantity.str.contains('minus')]; xs = [int(q[1]) for q in p.quantity]; ax.errorbar([0] + xs, [0] + list(p['pooled estimate']), yerr=[[0] + list(p['pooled estimate'] - p.lo), [0] + list(p.hi - p['pooled estimate'])], color='k', lw=1.4, marker='o', ms=3.5, capsize=2, zorder=3)
+    p = PO[(PO.score == sc) & PO.quantity.str.contains('minus F') & ~PO.quantity.str.contains('five')]; pf = PO[(PO.score == sc) & PO.quantity.str.contains('five stages')]; ax.plot([0] + [int(q[1]) for q in pf.quantity], [0] + list(pf['pooled estimate']), color='#c0392b', lw=1.1, ls='--', marker='s', ms=2.5, zorder=2); xs = [int(q[1]) for q in p.quantity]; ax.errorbar([0] + xs, [0] + list(p['pooled estimate']), yerr=[[0] + list(p['pooled estimate'] - p.lo), [0] + list(p.hi - p['pooled estimate'])], color='k', lw=1.4, marker='o', ms=3.5, capsize=2, zorder=3)
+    y0, y1 = ax.get_ylim(); ax.set_ylim(y0 - 0.14 * (y1 - y0), y1)
+    for x_, n_ in zip(xs, p.cohorts): ax.text(x_, y0 - 0.11 * (y1 - y0), str(n_), ha='center', va='bottom', fontsize=6, color='#555555')
     ax.axhline(0, color='k', lw=0.4); ax.set_xticks(range(5)); ax.set_xticklabels([f'F{s}' for s in range(5)]); ax.set_ylabel('Difference from F0\n(%s)' % ('points' if sc == 'NAS (points)' else 'SD')); txt = []
-    for seg, lab in [('early, F0 to F2', 'F0-F2'), ('late, F2 to F4', 'F2-F4')]:
+    for seg, lab in [('early, F0 to F2', 'F0-F2'), ('late, F2 to F4', 'F2 on')]:
         r = PO[(PO.score == sc) & (PO.quantity == f'slope per stage, {seg}')]
         if len(r): txt.append('%s: %+.2f per stage, P = %.2g' % (lab, r['pooled estimate'].iloc[0], r.P.iloc[0]))
+    r = PO[(PO.score == sc) & (PO.quantity == 'change of slope at F2 (late minus early)')]
+    if len(r): txt.append('change at F2: %+.2f, P = %.2g' % (r['pooled estimate'].iloc[0], r.P.iloc[0]))
     ax.set_title(('NAS' if sc == 'NAS (points)' else sc + (' markers' if sc in CT else '')) + '\n' + '\n'.join(txt), loc='left', fontsize=7)
-    if j == 0: ax.text(-0.42, 1.42, 'A', transform=ax.transAxes, fontsize=10, fontweight='bold')
-    if j == 6: ax.text(-0.42, 1.42, 'B', transform=ax.transAxes, fontsize=10, fontweight='bold')
+    if j == 0: ax.text(-0.42, 1.6, 'A', transform=ax.transAxes, fontsize=10, fontweight='bold')
+    if j == 6: ax.text(-0.42, 1.6, 'B', transform=ax.transAxes, fontsize=10, fontweight='bold')
 fig.savefig(f'{OUT}/Fig_stage_trajectories.png'); plt.close(fig); print('DONE')
