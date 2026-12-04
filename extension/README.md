@@ -630,7 +630,7 @@ genes selected in these cohorts, so its trajectory is descriptive.
 
 ## ext-v0.20.0: main figures and nomenclature (step 58)
 
-`58_main_figures.py` draws the six main figures of the manuscript from the tables of the extension, in the style of the figures
+`58_main_figures.py` draws the seven main figures of the manuscript from the tables of the extension, in the style of the figures
 of the main pipeline (`rerun/b58`, PNG and PDF). Nothing is recomputed except the counts of biopsies per dataset and stage.
 
 | figure | message | panels |
@@ -640,9 +640,22 @@ of the main pipeline (`rerun/b58`, PNG and PDF). Nothing is recomputed except th
 | 3 | the same contrast in other layers | counts by layer; effect left with intervals; liver proteome per protein; agreement with RNA; methylation scores per individual |
 | 4 | what the activity component is | Hallmark sets and regulons across layers; co-expression modules |
 | 5 | what reverts | scores per patient before and after; change in histological units; per gene after surgery |
-| 6 | targets by phase | drug targets on the two components; per target; the drugs, target by target (26 targets that are robust genes of a component, with drug, phase and action); activity candidates and their evidence; serum proteins with semaglutide |
+| 6 | drugs on the two components | drug targets on the two components; per target; the drugs, target by target (26 targets that are robust genes of a component, with drug, phase and action) |
+| 7 | candidates of the activity component | activity candidates and their lines of evidence; serum proteins that change with semaglutide |
 
 Nomenclature. The cohorts were recruited and scored under the definitions of NAFLD and NASH (NASH CRN system: NAFLD Activity
 Score, NAS, 0 to 8, sum of steatosis, lobular inflammation and ballooning; fibrosis stage F0 to F4). The manuscript uses MASLD and
 MASH (Rinella et al. 2023), given the near-complete overlap of the two definitions; the cardiometabolic criteria of MASLD and the
 alcohol thresholds of MetALD cannot be checked patient by patient in the public metadata. NAS keeps its name.
+
+## ext-v0.21.0: layout of the main figures
+
+Every main figure is 183 mm wide and at most 247 mm tall (Fig. 2, the tallest), saved at that exact size (no tight bounding box).
+Panels are placed in inches from the top-left corner, so left edges and tops of a row coincide; the letters of the left column share
+one x, the letters of a row one y. `finish()` in `58_main_figures.py` prints an audit per figure: text that leaves the page, text
+that overlaps other text, text that enters another panel. All seven figures report none; pairs of diagonal labels are checked by eye.
+
+Changes: the old Fig. 6 (320 mm tall) is now Fig. 6 (drugs) and Fig. 7 (activity candidates, semaglutide); `Fig6_targets.*` is
+obsolete and can be removed (`git rm extension/results/rerun/b58/Fig6_targets.*`). Fig. 1B: layer labels no longer enter panel A.
+Fig. 3A and 3E: shorter labels, n and P inside the bars. Fig. 4A and 4B: vertical column labels, colour bars on their own axes.
+Fig. 5C: legend inside the panel. Fig. 6B: gene labels moved off the axis and off the points.
