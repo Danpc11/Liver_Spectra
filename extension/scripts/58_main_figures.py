@@ -10,8 +10,8 @@ Fig. 3  The same contrast in other layers. A features associated before and afte
 Fig. 4  What the activity component is.   A Hallmark sets across layers; B regulons across layers; C co-expression modules.
 Fig. 5  What reverts.                     A, B activity and composition scores per patient before and after; C change in histological
                                           units; D per gene, change after surgery against the activity effect.
-Fig. 6  Targets by phase.                 A drug targets on the two components; B drug targets per gene; C activity candidates and their
-                                          lines of evidence; D serum proteins that change with semaglutide.
+Fig. 6  Targets by phase.                 A drug targets on the two components; B drug targets per gene; C the drugs, target by target;
+                                          D activity candidates and their lines of evidence; E serum proteins that change with semaglutide.
 Every panel is drawn from a table of the extension; nothing is recomputed here except the counts of panel 1B.
 
 Usage: python 58_main_figures.py <repo_root> <geo_dir> <geo_series.pkl> <extension dir> <outdir> [figures, e.g. 1,2,3]
@@ -226,9 +226,10 @@ if 6 in WHICH:
     # Methods:
     # 1. Panel A: share of the targets of drugs in clinical development for MASLD/MASH (Open Targets) that are robust genes of each component, against the share among all tested genes; odds ratio and Fisher P.
     # 2. Panel B: each target of a drug in phase 2 or later, by its composition effect (stage, not adjusted) and its activity effect (NAS, composition-adjusted), meta-analysis z of eight cohorts; labelled: the eight targets with the largest absolute z on either component; line: least-squares fit.
-    # 3. Panel C: the 18 activity genes with four or five lines of evidence; filled: evidence present; colour: direction of the gene in disease.
-    # 4. Panel D: liver effects (z) of the genes whose serum protein rises or falls with semaglutide: number with positive and negative z on each component, with the sign-test P.
-    fig = plt.figure(figsize=(7.2, 8.6)); gs = fig.add_gridspec(2, 24, height_ratios=[1.0, 1.15], hspace=0.55, wspace=20)
+    # 3. Panel C: every target of a drug in phase 2 or later that is a robust gene of the activity component (above the dotted line) or of the composition component (below); label: target, first drug listed by Open Targets and highest phase for MASLD/MASH; right: action of the drug and whether it opposes or follows the change of the gene in disease. GLP1R is not tested (low expression in liver).
+    # 4. Panel D: the 18 activity genes with four or five lines of evidence; filled: evidence present; colour: direction of the gene in disease.
+    # 5. Panel E: liver effects (z) of the genes whose serum protein rises or falls with semaglutide: number with positive and negative z on each component, with the sign-test P.
+    fig = plt.figure(figsize=(7.2, 12.6)); gs = fig.add_gridspec(3, 24, height_ratios=[1.0, 1.55, 1.15], hspace=0.42, wspace=20)
     ax = fig.add_subplot(gs[0, 0:9]); t = T4.copy(); t['ax_'] = np.where(t.axis.str.startswith('composition'), 'Composition', 'Activity'); t['set_'] = np.where(t['reference set'].str.contains('phase 2'), 'Phase 2 or later', 'Phase 3 or approved'); xs = np.arange(4); labs = []
     for i, (_, r) in enumerate(t.iterrows()):
         c = VERM if r.ax_ == 'Composition' else BLUE; ax.bar(i - 0.2, r['share of targets (%)'], width=0.38, color=c); ax.bar(i + 0.2, r['share of all tested genes (%)'], width=0.38, color='#cfcfcf'); ax.text(i, max(r['share of targets (%)'], r['share of all tested genes (%)']) + 0.8, 'OR %.2f\n%s' % (r['odds ratio'], pfmt(r['Fisher P'])), ha='center', fontsize=6.3); labs.append(r.ax_ + '\n' + r.set_.replace(' or ', ' or\n'))
@@ -237,16 +238,24 @@ if 6 in WHICH:
     top = d.assign(m=np.maximum(np.abs(x), np.abs(y))).nlargest(8, 'm'); OFF = {'DPP4': (6, 2), 'GHR': (6, 3), 'ESR1': (6, 7), 'THRB': (7, -3), 'ADRA2B': (5, -10), 'PDE3A': (-6, 6), 'PDE1A': (-4, -11), 'ATP1B2': (6, -3)}
     for _, r in top.iterrows(): o = OFF.get(r.target, (6, 4)); ax.annotate(r.target, (r['composition z'], r['activity z']), xytext=o, textcoords='offset points', fontsize=6, style='italic', ha='left' if o[0] > 0 else 'right', va='center')
     ax.scatter(top['composition z'], top['activity z'], s=14, color='k', lw=0); ax.axhline(0, color='k', lw=0.4); ax.axvline(0, color='k', lw=0.4); ax.set_xlabel('Composition effect of the target (z)'); ax.set_ylabel('Activity effect of the target (z)'); ax.set_title('%d targets; rho = %.2f, %s' % (len(d), rho, pfmt(p)), loc='left', fontsize=7); letter(ax, 'B', dx=-0.24, dy=1.08)
-    ax = fig.add_subplot(gs[1, 0:14]); top = T8.sort_values(['layers of support', 'A_nas_z'], ascending=[False, False]).head(18).reset_index(drop=True); lay = [('stable', 'RNA, stable to\nleaving a cohort out'), ('protein', 'Liver protein'), ('chromatin', 'Promoter\nH3K27ac'), ('plasma', 'Plasma protein'), ('reversal', 'Reversed by\nsurgery or diet'), ('genetic support', 'Human genetics'), ('druggable', 'Druggable'), ('serum', 'Serum, with\nsemaglutide')]
+    # panel C: the drugs, one row per target that is a robust gene of either component
+    ax = fig.add_subplot(gs[1, 6:15]); dr = T5[~T5['axis in the liver'].isin(['on neither axis', 'not tested (low expression, or a marker gene)'])].copy(); dr['comp'] = dr['axis in the liver'].str.contains('composition'); dr = dr.sort_values(['comp', 'composition z', 'activity z'], ascending=[True, True, True]).reset_index(drop=True)
+    PH = {'APPROVAL': 'approved', 'PHASE_3': 'phase 3', 'PHASE_2': 'phase 2'}; lab = lambda r: '%s  ·  %s%s (%s)' % (r.target, r['drugs (highest stage first)'].split(';')[0].strip().capitalize(), ' and others' if ';' in r['drugs (highest stage first)'] else '', PH.get(r['highest stage'], r['highest stage']))
+    for i, r in dr.iterrows():
+        ax.plot([r['composition z'], r['activity z']], [i, i], color='#c8c8c8', lw=1.0, zorder=1); ax.scatter(r['composition z'], i, s=22, color=VERM, zorder=3, lw=0); ax.scatter(r['activity z'], i, s=22, color=BLUE, zorder=3, lw=0)
+        rel = r['drug action relative to expression in disease']; ax.text(1.03, i, '%s; %s' % (str(r.action).split(';')[0], rel if isinstance(rel, str) else 'not classified'), transform=ax.get_yaxis_transform(), va='center', fontsize=6, color='k' if isinstance(rel, str) and rel.startswith('against') else '#666666')
+    ax.axvline(0, color='k', lw=0.6); ax.axhline(dr.comp.values.argmax() - 0.5, color=GREY, lw=0.6, ls=':'); ax.set_yticks(range(len(dr))); ax.set_yticklabels([lab(r) for _, r in dr.iterrows()], fontsize=6.2); ax.set_ylim(-0.7, len(dr) - 0.3); ax.set_xlabel('Effect of the target gene in the liver (z, 8 cohorts)')
+    ax.scatter([], [], s=22, color=VERM, label='Composition (stage)'); ax.scatter([], [], s=22, color=BLUE, label='Activity (NAS, adjusted)'); ax.legend(ncol=2, loc='lower left', bbox_to_anchor=(-0.3, 1.0), handletextpad=0.2, columnspacing=1.0); letter(ax, 'C', dx=-1.05, dy=1.02)
+    ax = fig.add_subplot(gs[2, 0:14]); top = T8.sort_values(['layers of support', 'A_nas_z'], ascending=[False, False]).head(18).reset_index(drop=True); lay = [('stable', 'RNA, stable to\nleaving a cohort out'), ('protein', 'Liver protein'), ('chromatin', 'Promoter\nH3K27ac'), ('plasma', 'Plasma protein'), ('reversal', 'Reversed by\nsurgery or diet'), ('genetic support', 'Human genetics'), ('druggable', 'Druggable'), ('serum', 'Serum, with\nsemaglutide')]
     for i, r in top.iterrows():
         c = VERM if r['direction in disease'] == 'up' else BLUE
         for j, (k_, _) in enumerate(lay): ax.scatter(j, len(top) - 1 - i, s=34, facecolor=c if bool(r[k_]) else 'white', edgecolor=c if bool(r[k_]) else '#c8c8c8', lw=0.7)
         ax.text(len(lay) - 0.35, len(top) - 1 - i, str(int(r['layers of support'])), va='center', fontsize=6.5)
     ax.set_yticks(range(len(top))); ax.set_yticklabels(top.gene_name[::-1], style='italic', fontsize=6.5); ax.set_xticks(range(len(lay))); ax.set_xticklabels([l for _, l in lay], rotation=45, ha='right', fontsize=6.3); ax.set_xlim(-0.6, len(lay) + 0.2); ax.set_ylim(-0.7, len(top) - 0.3); ax.tick_params(length=0)
     for sp in ax.spines.values(): sp.set_visible(False)
-    ax.scatter([], [], s=30, color=VERM, label='Up with activity'); ax.scatter([], [], s=30, color=BLUE, label='Down with activity'); ax.legend(ncol=2, loc='lower left', bbox_to_anchor=(-0.05, 1.0), handletextpad=0.2); letter(ax, 'C', dx=-0.3, dy=1.03)
-    ax = fig.add_subplot(gs[1, 17:24]); labs = []
+    ax.scatter([], [], s=30, color=VERM, label='Up with activity'); ax.scatter([], [], s=30, color=BLUE, label='Down with activity'); ax.legend(ncol=2, loc='lower left', bbox_to_anchor=(-0.05, 1.0), handletextpad=0.2); letter(ax, 'D', dx=-0.3, dy=1.03)
+    ax = fig.add_subplot(gs[2, 17:24]); labs = []
     for i, (_, r) in enumerate(T7.iterrows()):
         n = int(r['proteins tested in liver']); pos = int(r['z > 0']); c = VERM if r.axis == 'composition' else BLUE; ax.bar(i, pos, width=0.7, color=c); ax.bar(i, -(n - pos), width=0.7, color=c, alpha=0.45); ax.text(i, pos + 1.5, pfmt(r['sign test P']), ha='center', fontsize=6, rotation=90, va='bottom'); labs.append('%s in serum\n%s' % (r['serum change with semaglutide'].capitalize(), r.axis))
-    ax.axhline(0, color='k', lw=0.6); ax.set_xticks(range(len(T7))); ax.set_xticklabels(labs, rotation=45, ha='right', fontsize=6.3); ax.set_ylabel('Genes with liver z > 0 (up) and z < 0 (down)'); ax.set_ylim(-48, 62); ax.set_yticks([-40, -20, 0, 20, 40]); ax.set_yticklabels(['40', '20', '0', '20', '40']); letter(ax, 'D', dx=-0.5, dy=1.03); save(fig, 'Fig6_targets')
+    ax.axhline(0, color='k', lw=0.6); ax.set_xticks(range(len(T7))); ax.set_xticklabels(labs, rotation=45, ha='right', fontsize=6.3); ax.set_ylabel('Genes with liver z > 0 (up) and z < 0 (down)'); ax.set_ylim(-48, 62); ax.set_yticks([-40, -20, 0, 20, 40]); ax.set_yticklabels(['40', '20', '0', '20', '40']); letter(ax, 'E', dx=-0.5, dy=1.03); save(fig, 'Fig6_targets')
 print('DONE')

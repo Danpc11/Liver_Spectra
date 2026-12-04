@@ -640,7 +640,7 @@ of the main pipeline (`rerun/b58`, PNG and PDF). Nothing is recomputed except th
 | 3 | the same contrast in other layers | counts by layer; effect left with intervals; liver proteome per protein; agreement with RNA; methylation scores per individual |
 | 4 | what the activity component is | Hallmark sets and regulons across layers; co-expression modules |
 | 5 | what reverts | scores per patient before and after; change in histological units; per gene after surgery |
-| 6 | targets by phase | drug targets on the two components; per target; activity candidates and their evidence; serum proteins with semaglutide |
+| 6 | targets by phase | drug targets on the two components; per target; the drugs, target by target (26 targets that are robust genes of a component, with drug, phase and action); activity candidates and their evidence; serum proteins with semaglutide |
 
 Nomenclature. The cohorts were recruited and scored under the definitions of NAFLD and NASH (NASH CRN system: NAFLD Activity
 Score, NAS, 0 to 8, sum of steatosis, lobular inflammation and ballooning; fibrosis stage F0 to F4). The manuscript uses MASLD and
