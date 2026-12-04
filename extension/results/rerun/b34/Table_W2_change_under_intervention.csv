@@ -1,6 +1,6 @@
 contrast,"activity, all robust genes",activity without M4,hepatocyte programme (M2 - M1),inflammatory-matrix (M3),long-gene module (M4),composition
 "GSE175448 cenicriviroc trial: median change in SD of baseline, Wilcoxon P, share of patients going down (n 19)",-0.22 (P 0.42; 58%),-0.12 (P 0.21; 63%),-0.28 (P 0.77; 53%),-0.08 (P 0.95; 58%),0.47 (P 0.59; 32%),-0.36 (P 0.98; 58%)
 "cenicriviroc trial: median change, fibrosis improved vs not, Mann-Whitney P (n 7 vs 12)",-0.22 vs -0.10 (P 0.9),-0.38 vs -0.10 (P 0.84),-0.29 vs 0.00 (P 0.84),-0.08 vs -0.18 (P 0.38),0.31 vs 0.51 (P 0.71),-0.36 vs 0.09 (P 0.9)
-"tesamorelin vs placebo: difference of median change, Mann-Whitney P (n 29 vs 10)",0.34 (P 0.47),0.64 (P 0.19),0.62 (P 0.23),0.41 (P 0.064),0.66 (P 0.53),0.32 (P 0.55)
+"tesamorelin vs placebo: difference of median change, Mann-Whitney P (n 18 vs 21)",0.32 (P 0.25),-0.23 (P 0.97),0.01 (P 0.64),-0.28 (P 0.42),-0.71 (P 0.041),-0.46 (P 0.17)
 "GSE83452 diet: median change in SD of baseline, Wilcoxon P, share of patients going down (n 32)",-0.41 (P 0.014; 69%),-0.32 (P 0.029; 62%),-0.29 (P 0.095; 59%),-0.71 (P 0.00021; 81%),-0.02 (P 0.79; 56%),0.08 (P 0.66; 47%)
 "GSE83452 bariatric surgery: median change in SD of baseline, Wilcoxon P, share of patients going down (n 28)",-1.79 (P 1.5e-05; 86%),-1.95 (P 8e-06; 86%),-1.41 (P 0.00011; 79%),-1.44 (P 1.1e-05; 86%),0.49 (P 0.0095; 29%),-0.75 (P 0.00047; 82%)

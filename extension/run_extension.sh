@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Steps 21b and 31-40 of the extension, from the per-cohort coefficients of step 21. Usage: bash extension/run_extension.sh <inputs_dir> <outdir>
+# Steps 21b and 31-43 of the extension, from the per-cohort coefficients of step 21. Usage: bash extension/run_extension.sh <inputs_dir> <outdir>
 # <inputs_dir> is the folder filled by fetch_inputs.sh. Needs results/intermediate of the main pipeline (step 01).
 set -euo pipefail
 IN=${1:?inputs dir}; OUT=${2:?output dir}; HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); S=$HERE/scripts
@@ -16,3 +16,6 @@ python $S/37_reduced_panel.py $B $PER $OUT/b31/activity_modules.pkl $HERE/metada
 python $S/38_positional_spectra_vs_axes.py $B $OUT/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b31/activity_modules.pkl $OUT/b33/Table_Y4_scores_per_sample_8_cohorts.csv $HERE/results/block8/Table_S1_surgery_score_per_sample.csv $OUT/b38 200
 python $S/39_spectral_parameters_length_control.py $ROOT $OUT/b33/Table_Y4_scores_per_sample_8_cohorts.csv $OUT/b39
 python $S/40_robust_label_sensitivity.py $B $PER $OUT/b40
+python $S/41_within_patient_changes_per_gene.py $B $PER $OUT/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $IN/tx/GSE83452_series_matrix.txt.gz $OUT/b41
+python $S/42_genetic_direction_review.py $HERE/results/block6/Table_F4_genetic_direction_evidence.csv $HERE/results/block6/Table_F5_coloc_GWAS_QTL.csv $HERE/metadata/open_targets_credible_set_coding_variants_2026-12-04.csv $OUT/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b42
+python $S/43_shared_patients_check.py $B $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $OUT/b43 $OUT/b34/Table_W6_untreated_pairs_per_patient.csv

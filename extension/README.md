@@ -7,12 +7,12 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–40 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19–43 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
 | `results/blockN/` | Tables and figures as produced during the analysis, by block |
-| `results/rerun/` | Outputs of steps 21b and 31–40 re-run from the scripts in this folder on 2026-12-04 |
+| `results/rerun/` | Outputs of steps 21b and 31–43 re-run from the scripts in this folder on 2026-12-04 |
 
 ## How to run
 
@@ -32,12 +32,12 @@ Steps 19–30 take their arguments from the command line; each script states its
 |---|---|---|---|
 | 1–4 | Robust meta-analysis, replication cohorts, two-axis models | 19, 20, 21, **21b** | scripted; 21b re-run |
 | 5 | Target tiers and tractability | `asrun/block5_*` | as-run code only |
-| 6 | Tesamorelin, longitudinal per gene, genetic direction, colocalisation | `asrun/block6_*` | as-run code only |
+| 6 | Tesamorelin, longitudinal per gene, genetic direction, colocalisation | **41, 42**; as run in `asrun/block6_*` | scripted, re-run (ext-v0.6.0) |
 | 7 | Reference deconvolution, controls, serum proteomics | 22, 23, 24 | scripted |
 | 8 | Sample type, sensitivity with pyDESeq2 | 25 | scripted |
 | 9 | H3K27ac, regulons, ENCODE binding | 26, 27 | scripted |
 | 10 | Cell type of peaks, motifs; first evolution model | 28, 29 | scripted; 29 is superseded by 34 |
-| 11 | Diet and bariatric cohort GSE83452, per gene | `asrun/block11_*` | as-run code only; the paired score analysis is in 34 |
+| 11 | Diet and bariatric cohort GSE83452, per gene | **41**; as run in `asrun/block11_*` | scripted, re-run, now paired (ext-v0.6.0) |
 | 12 | Liver and plasma proteomes, CollecTRI; De Nardo 2025 | 30; `asrun/block12_*` | scripted except De Nardo |
 | 13 | Dilution, NAS components, sex and age | **33**; male-like score in `asrun/block13_*` | scripted except the male-like score |
 | 14–15 | Tests of the model, paired cohorts, measurement model | **34** | scripted, re-run |
@@ -48,6 +48,7 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 21 | Positional spectra of the main pipeline against composition and activity programmes | **38** | scripted, re-run |
 | 22 | Spectral results of the main pipeline with control for the long-gene axis and composition | **39** | scripted, re-run |
 | 23 | Sensitivity of the robust label (leave-one-cohort-out, Hartung-Knapp) | **40** | scripted, re-run |
+| 24 | Patients shared between cohorts; identity of the labelled pairs | **43** | scripted, re-run |
 
 Re-run check: steps 31–35 reproduce the tables of the analysis (modules identical; `Table_Y1`, `Table_Y5` identical;
 measurement model 0.96 [0.51, 1.34] against 0.96 [0.51, 1.37], the difference is the bootstrap seed).
@@ -77,6 +78,43 @@ Use `results/rerun/b21/Table_D2_two_axes_summary.csv` from now on.
 - **Main pipeline, `scripts/05`**: neighbourhoods "within one TAD" counted the label -1 (outside every domain) as a domain. The
   function is fixed; step 05 has to be re-run and the audit value (now a placeholder, 0.34) set from the new table.
 
+## Steps 41 to 43 (ext-v0.6.0)
+
+**Error corrected.** Step 34 of earlier versions took the treatment arm of GSE150026 from the letter in the sample name
+(`X01N`, `X02M`). That letter is not the arm. The arm is now read from the GEO record (`metadata/GSE150026_samples.csv`:
+18 tesamorelin, 21 placebo). Only the row "tesamorelin vs placebo" of `Table_W2` changes; persistence, the measurement model and
+the panels use all 39 pairs and are unchanged. The as-run block 6 already used the GEO record.
+
+**Step 41, per-gene change within patients** (`results/rerun/b41`). One moderated-t implementation for the three paired cohorts.
+- GSE83452 is now analysed as pairs, with the change of scan batch inside the pair as covariate (follow-up arrays were often
+  scanned in another batch than the baseline). Genes with FDR < 0.05: bariatric surgery 2,791, diet 21, NASH vs no NASH at
+  baseline 0. The unpaired block-11 analysis gave 4,833 and 325.
+- Both interventions move the activity genes against the disease direction (rho with the activity axis: diet −0.19, surgery −0.26).
+  Diet lowers the inflammatory-matrix module (89 % of M3 genes down) and leaves the secreted-protein module unchanged; surgery
+  lowers M3 (93 % down) and restores M1 (86 % up).
+- Tesamorelin against placebo: no gene with FDR < 0.05 and no reversal of the activity genes (rho +0.12).
+- Untreated pairs: the change per point of NAS follows the modules estimated without that cohort (M3 80 %, M1 87 % of genes in
+  the expected direction); no single gene reaches FDR < 0.05.
+
+**Step 42, genetic direction reviewed gene by gene** (`results/rerun/b42/Table_F7`). 34 gene-trait rows, 27 genes.
+- Not interpretable (coding or splice variant of the same gene in the credible set): HSD17B13 (rs72613567, posterior 0.90),
+  PNPLA3 (K434E), GCKR (P446L), FRK (G122R), GPAM for liver fat (I43V). For HSD17B13 the eQTL sign ("higher expression lowers ALT",
+  66 of 66 colocalisations) is the opposite of the established genetics; the rule removes it.
+- Inconsistent signs across tissues, QTL types or traits: APOL3, BLOC1S2, CNGA1, FGF7, GLDC, GPAM, HSD17B11, INSR, PIGV.
+- Supported (liver colocalisation or loss-of-function burden): STARD10 and TNFRSF10B (up in disease, higher activity raises ALT),
+  DMTN and TM6SF2 (up in disease, protective), SLC12A2 (down in disease, harmful when high).
+- Suggestive (consistent, no liver tissue): DHRS9, GINS1, LPL, PKLR, TP53INP1, ATRAID, CRIM1, NIPSNAP2, MTCH2, PEPD.
+`--fetch` downloads the three input tables again from the public Open Targets API.
+
+**Step 43, shared patients** (`results/rerun/b43`). 81 autosomal genes whose expression is fixed within a person (test-retest
+above 0.8 in two trial cohorts); identity score = correlation across those genes minus the hubness of the samples.
+- Between cohorts (13 cohorts, 78 pairs of cohorts, GSE225740 included): largest score 0.19, threshold 0.29, no pair above it.
+- Within cohorts: 2 pairs in GSE130970, 3 samples plus 1 pair in GSE135251 and 5 pairs in GSE193066 look like the same person or
+  a first-degree duplicate (`Table_K3`). They are 11 of 1,323 samples and were not removed.
+- Labelled pairs of GSE193066: in three (HUnafld035, 038, 039) the two biopsies do not correlate (r −0.05 to 0.04) and in two of
+  them another sample matches one of the biopsies. Without them the measurement model does not change (composition persistence
+  0.84, composition at first biopsy against stage at second 0.49, stage reliability 0.18; `Table_K6`).
+
 ## Known limits (see also `results/rerun/b35`)
 
 1. "Composition" means cell-type programmes: markers and deconvolution in bulk tissue cannot separate cell number from cell state.
@@ -87,7 +125,10 @@ Use `results/rerun/b21/Table_D2_two_axes_summary.csv` from now on.
 4. Five cohorts enter the meta-analysis with pyDESeq2 and three with OLS (no raw counts).
 5. The measurement model has one cohort of 58 untreated pairs; the activity side is not identified (intervals from −0.8 to 0.9,
    reliabilities above 1 in `Table_W4` are artefacts of that).
-6. Patients shared between cohorts were not checked. The genetic-direction table of block 6 needs gene-by-gene review.
+6. Step 43 finds no patient shared between cohorts, but its power is low for FFPE cohorts (19 of 58 labelled pairs of GSE193066
+   pass the threshold that all 58 pairs of the two fresh-frozen trial cohorts pass). Step 42 sets the direction aside whenever a
+   coding or splice variant of the gene is in the credible set; the published directions in its `KNOWN` table still need their
+   references checked before they are cited.
 7. Step 36 assumes that a drug that lowers true fibrosis moves the composition score in proportion; no trial of an effective
    drug has tested this. The saving in sample size goes from none to about 20-fold depending on the error of staging and on the
    reliability of the composition score (`Table_T1`, `Table_T3`).
@@ -99,4 +140,4 @@ Use `results/rerun/b21/Table_D2_two_axes_summary.csv` from now on.
 10. Step 39: the long-gene index is not associated with stage (rho -0.05), so it does not explain the stage effects of the main
     pipeline; it is the largest source of variation of the log spectra between samples. Composition explains the stage effect on
     the offset and on the exponent of most chromosomes (11 to 4); chromosome 5 keeps its effect under every model.
-11. Blocks 5, 6, 11 and part of 12 and 13 are not scripts. Their code in `asrun/` uses scratch paths and service clients of the session.
+11. Block 5 and part of blocks 12 and 13 are not scripts. Their code in `asrun/` uses scratch paths and service clients of the session.

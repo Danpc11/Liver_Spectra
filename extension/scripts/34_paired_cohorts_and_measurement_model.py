@@ -38,8 +38,9 @@ HIST = pd.DataFrame({'nas': mm['nafld activity score'].astype(float), 'stage': m
 X = pd.read_csv(f'{GEO}/GSE175448_Centaur_rawReadCount.txt.gz', sep='\t', index_col=0).iloc[:, 7:]; ds = pd.read_csv(f'{META}/GSE175448_sample_descriptions.csv', index_col=0); X = X[[c for c in X.columns if c in ds.index]]
 ds['pat'] = ds.description.str.split('_').str[0]; ds['arm'] = ds.description.str.split('_').str[1]; ds['t'] = np.where(ds.description.str.contains('Baseline'), 0, 1); pv = ds.reset_index().pivot(index='pat', columns='t', values='title').dropna()
 PAIRS['GSE175448 cenicriviroc trial'] = dict(L=size_factor_log(X), i0=pv[0].tolist(), i1=pv[1].tolist(), S=SETS['S8'], improved=ds.loc[pv[1], 'fibrosis_improvement'].tolist(), arm=ds.loc[pv[0], 'arm'].tolist())
+TARM = pd.read_csv(f'{META}/GSE150026_samples.csv', index_col=0).treatment.str.lower()      # arm as deposited in GEO; the letter in the sample name is not the arm
 X = pd.read_csv(TESA, sep='\t', index_col=0); X = X[X.median(axis=1) >= 10]; pats = sorted({c.rsplit('_', 1)[0] for c in X.columns}); pp = [p for p in pats if p + '_pre' in X.columns and p + '_post' in X.columns]
-PAIRS['GSE150026 tesamorelin trial'] = dict(L=np.log2(X + 1), i0=[p + '_pre' for p in pp], i1=[p + '_post' for p in pp], S=SETS['S8'], arm=['placebo' if p.endswith('N') else 'tesamorelin' for p in pp])
+PAIRS['GSE150026 tesamorelin trial'] = dict(L=np.log2(X + 1), i0=[p + '_pre' for p in pp], i1=[p + '_post' for p in pp], S=SETS['S8'], arm=[TARM[p + '_pre'] for p in pp])
 E = pd.read_csv(DIET, sep='\t', comment='!', index_col=0).dropna(how='all'); E.index = E.index.astype(str); mp = pd.read_csv(f'{META}/GPL16686_probe_to_ensembl.csv.gz', index_col=0).iloc[:, 0]; mp.index = mp.index.astype(str)
 G = E.loc[E.index.intersection(mp.index)]; G = G.groupby(mp.reindex(G.index).values).mean(); G = G[G.mean(1) > np.percentile(G.mean(1), 25)]
 dm = pd.read_csv(f'{META}/GSE83452_samples.csv', index_col=0); dm['num'] = dm['sample name'].str.extract(r'patient (\d+)')[0]; dm['base'] = dm['sample name'].str.extract(r'\((\d+)\)')[0]   # "patient 8 (1)" = follow-up of patient 1
