@@ -1,0 +1,9 @@
+profile,lag 1,lag 2,lag 5,lag 10,lag 20,lag 50
+"fibrosis effect, unadjusted (composition)",0.124 (z 15.3),0.045 (z 5.0),0.002 (z 0.3),0.014 (z 1.9),0.002 (z 0.3),-0.003 (z -0.1)
+"fibrosis effect, composition-adjusted",0.133 (z 17.2),0.077 (z 9.1),0.060 (z 6.7),0.034 (z 4.6),0.032 (z 3.8),0.010 (z 1.4)
+"NAS effect, composition-adjusted (activity)",0.103 (z 11.8),0.048 (z 5.7),0.001 (z 0.4),0.006 (z 0.8),0.002 (z 0.4),0.009 (z 1.4)
+"NAS effect, unadjusted",0.115 (z 13.0),0.048 (z 5.6),0.002 (z 0.4),-0.002 (z -0.1),-0.015 (z -1.2),0.004 (z 0.7)
+M1 secreted-protein (membership),0.049 (z 6.5),0.013 (z 2.1),-0.005 (z -0.4),-0.005 (z -0.5),0.013 (z 1.9),-0.006 (z -0.5)
+M2 lipid-metabolic (membership),0.011 (z 1.8),0.021 (z 3.1),-0.009 (z -0.9),0.001 (z 0.2),-0.009 (z -0.8),-0.009 (z -0.7)
+M3 inflammatory-matrix (membership),-0.007 (z -0.6),0.019 (z 2.1),-0.007 (z -0.7),-0.007 (z -0.6),-0.007 (z -0.8),-0.007 (z -0.6)
+M4 long-gene (membership),-0.010 (z -1.0),-0.010 (z -1.3),-0.002 (z 0.0),-0.002 (z -0.0),-0.011 (z -1.0),-0.001 (z 0.0)

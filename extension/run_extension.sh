@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Steps 21b and 31-37 of the extension, from the per-cohort coefficients of step 21. Usage: bash extension/run_extension.sh <inputs_dir> <outdir>
+# Steps 21b and 31-38 of the extension, from the per-cohort coefficients of step 21. Usage: bash extension/run_extension.sh <inputs_dir> <outdir>
 # <inputs_dir> is the folder filled by fetch_inputs.sh. Needs results/intermediate of the main pipeline (step 01).
 set -euo pipefail
 IN=${1:?inputs dir}; OUT=${2:?output dir}; HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); S=$HERE/scripts
@@ -13,3 +13,4 @@ python $S/34_paired_cohorts_and_measurement_model.py $B $OUT/b32/activity_v2_set
 python $S/35_audit.py $B $PER $OUT/b31/activity_modules.pkl $OUT/b35 30 $IN/tx $IN/ref $HERE/metadata
 python $S/36_endpoint_sample_size.py $OUT/b34/Table_W6_untreated_pairs_per_patient.csv $OUT/b36
 python $S/37_reduced_panel.py $B $PER $OUT/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $OUT/b37
+python $S/38_positional_spectra_vs_axes.py $B $OUT/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b31/activity_modules.pkl $OUT/b33/Table_Y4_scores_per_sample_8_cohorts.csv $HERE/results/block8/Table_S1_surgery_score_per_sample.csv $OUT/b38 200

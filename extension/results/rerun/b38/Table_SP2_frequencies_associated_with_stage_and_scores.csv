@@ -1,0 +1,23 @@
+spectra,term,model,frequencies with FDR < 0.05,of
+deviation (z) spectra,stage,stage only,0,10007
+deviation (z) spectra,stage,+ C,0,10007
+deviation (z) spectra,stage,+ H,0,10007
+deviation (z) spectra,stage,+ I,0,10007
+deviation (z) spectra,stage,+ G,0,10007
+deviation (z) spectra,stage,"+ H, I, G",0,10007
+deviation (z) spectra,stage,"+ C, H, I, G",0,10007
+deviation (z) spectra,C,"+ C, H, I, G",26,10007
+deviation (z) spectra,H,"+ C, H, I, G",1,10007
+deviation (z) spectra,I,"+ C, H, I, G",2,10007
+deviation (z) spectra,G,"+ C, H, I, G",13,10007
+log spectra,stage,stage only,5547,10007
+log spectra,stage,+ C,2418,10007
+log spectra,stage,+ H,5541,10007
+log spectra,stage,+ I,4678,10007
+log spectra,stage,+ G,5749,10007
+log spectra,stage,"+ H, I, G",4702,10007
+log spectra,stage,"+ C, H, I, G",2150,10007
+log spectra,C,"+ C, H, I, G",7226,10007
+log spectra,H,"+ C, H, I, G",4912,10007
+log spectra,I,"+ C, H, I, G",6911,10007
+log spectra,G,"+ C, H, I, G",7242,10007
