@@ -1,0 +1,16 @@
+score,nominal panel size,genes actually in the panel (range over folds),"rho with the full score, median (min)",histology,"rho with histology, pooled","rho with histology, range over held-out cohorts","full score, pooled",cohorts with positive rho,folds with the modules defined
+composition,6,6-6,0.85 (0.60),stage,0.46 (P 1.7e-12),0.13 to 0.64,0.49,8/8,8
+composition,10,10-10,0.87 (0.67),stage,0.49 (P 8.1e-20),0.26 to 0.67,0.49,8/8,8
+composition,20,20-20,0.89 (0.82),stage,0.52 (P 7e-25),0.35 to 0.65,0.49,8/8,8
+composition,30,30-30,0.89 (0.83),stage,0.54 (P 8.8e-60),0.45 to 0.63,0.49,8/8,8
+composition,50,50-50,0.90 (0.82),stage,0.53 (P 2.7e-58),0.42 to 0.67,0.49,8/8,8
+inflammatory-matrix (M3),6,6-6,0.77 (0.11),nas,0.23 (P 0.0016),-0.23 to 0.35,0.31,5/6,6
+inflammatory-matrix (M3),10,10-10,0.81 (0.21),nas,0.20 (P 0.01),-0.23 to 0.38,0.31,5/6,6
+inflammatory-matrix (M3),20,15-20,0.83 (0.38),nas,0.19 (P 0.0043),-0.22 to 0.32,0.31,5/6,6
+inflammatory-matrix (M3),30,15-30,0.84 (0.38),nas,0.19 (P 0.0053),-0.24 to 0.32,0.31,5/6,6
+inflammatory-matrix (M3),50,15-49,0.85 (0.38),nas,0.19 (P 0.007),-0.22 to 0.32,0.31,5/6,6
+hepatocyte programme (M2 - M1),6,6-6,0.72 (-0.13),nas,0.23 (P 3.8e-07),0.07 to 0.38,0.24,6/6,6
+hepatocyte programme (M2 - M1),10,10-10,0.69 (-0.03),nas,0.24 (P 2.5e-09),0.08 to 0.35,0.24,6/6,6
+hepatocyte programme (M2 - M1),20,20-20,0.79 (-0.27),nas,0.21 (P 0.00016),-0.01 to 0.34,0.24,5/6,6
+hepatocyte programme (M2 - M1),30,30-30,0.82 (-0.29),nas,0.19 (P 0.0029),-0.06 to 0.34,0.24,5/6,6
+hepatocyte programme (M2 - M1),50,50-50,0.84 (-0.00),nas,0.19 (P 0.013),-0.03 to 0.43,0.24,5/6,6

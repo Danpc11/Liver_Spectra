@@ -1,0 +1,9 @@
+model,cohorts,genes with FDR < 0.05,robust,rho
+base: markers + IEG + NAS,8,89,38,
++ long-gene index,8,172,62,
++ surgery score,8,86,39,
++ long-gene index + surgery score,8,174,66,
+without cirrhosis (F0-F3 and controls),7,21,10,
+"without cirrhosis, + long-gene index + surgery score",7,24,8,
+base: markers + IEG + NAS: correlation of the per-gene effect with log gene length,,,,-0.095
++ long-gene index + surgery score: correlation of the per-gene effect with log gene length,,,,-0.013

@@ -1,0 +1,8 @@
+"scenario (calibration B, true effect 0.5 SD)",reliability of the composition score,share of the effect registered by the score,n per arm: >=1-stage improvement,n per arm: composition score,fold saving
+"full score, reliability at the lower bound",0.55,1.0,63,76,0.8
+full score,0.7,1.0,63,46,1.4
+"full score, point estimate",0.79,1.0,63,32,2.0
+full score,0.95,1.0,63,11,5.7
+"full score, point estimate, score registers half of the effect",0.79,0.5,63,126,0.5
+20-gene panel (persistence 0.68),0.71,1.0,63,45,1.4
+"20-gene panel, score registers half of the effect",0.71,0.5,63,174,0.4

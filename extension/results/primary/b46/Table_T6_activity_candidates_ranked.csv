@@ -1,0 +1,441 @@
+,gene_name,A_nas_z,A_nas_lfc,U_fib_z,A_fib_z,direction in disease,module,stable,surgery t,diet t,reversal,genetics,genetic reading,tier (block 5),"drugs, any indication",drugs in MASLD/MASH,druggable,serum with semaglutide,serum,lines of support
+ENSG00000175336,APOF,-7.554,-0.106,-1.377,1.333,down,M2,True,5.74,-0.88,True,,,"4 tractable, no drug",,,True,higher,True,4
+ENSG00000185267,CDNF,-5.07,-0.051,-3.367,-0.533,down,M2,True,8.26,2.33,True,,,"4 tractable, no drug",,,True,higher,True,4
+ENSG00000117601,SERPINC1,-4.51,-0.033,-2.392,0.739,down,M2,True,6.02,0.16,True,,,3 drug in other indication,BEMIPARIN SODIUM; DALTEPARIN SODIUM; DANAPAROID SODIUM,,True,higher,True,4
+ENSG00000115129,TP53I3,3.686,0.115,2.736,-0.089,up,M3,True,-5.47,-2.67,True,,,"4 tractable, no drug",,,True,lower,True,4
+ENSG00000198848,CES1,7.244,0.063,-2.889,-1.086,up,M2,True,-1.45,0.17,False,,,"4 tractable, no drug",,,True,lower,True,3
+ENSG00000143627,PKLR,6.837,0.084,-4.207,-2.275,up,M2,True,-0.97,0.56,False,suggestive,"concordant: up in disease, and higher expression goes with a higher trait",2 human genetics,ETAVOPIVAT; MITAPIVAT; MITAPIVAT SULFATE,,True,,False,3
+ENSG00000108515,ENO3,6.351,0.103,-2.204,-1.315,up,M2,True,-3.85,-1.77,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000116690,PRG4,5.956,0.07,-3.15,-1.662,up,M2,True,-3.19,-2.15,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000135318,NT5E,-5.826,-0.06,-1.423,0.751,down,M2,True,7.46,-1.74,True,,,3 drug in other indication,OLECLUMAB,,True,,False,3
+ENSG00000161896,IP6K3,5.558,0.205,-2.422,-1.618,up,M3,True,-9.39,-2.43,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000115457,IGFBP2,-5.542,-0.244,2.228,2.602,down,M1,True,6.44,1.54,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000017427,IGF1,-4.731,-0.101,-1.077,1.156,down,M2,True,7.0,0.05,True,,,3 drug in other indication,DUSIGITUMAB; XENTUZUMAB,,True,,False,3
+ENSG00000133026,MYH10,-4.701,-0.036,4.269,2.84,down,M4,True,3.62,-0.74,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000172497,ACOT12,4.625,0.064,0.585,0.937,up,M2,True,-5.51,-2.27,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000157131,C8A,-4.442,-0.035,-3.687,0.593,down,M2,True,3.47,-0.77,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000175445,LPL,4.428,0.379,-2.027,-3.609,up,M3,True,,,False,suggestive,"concordant: up in disease, and higher expression goes with a higher trait",2 human genetics,,,True,,False,3
+ENSG00000186591,UBE2H,4.205,0.022,-3.191,-0.359,up,M3,True,-3.12,-0.7,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000163939,PBRM1,-4.16,-0.018,-0.307,1.435,down,M4,True,3.92,-2.27,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000138085,ATRAID,-4.067,-0.029,0.047,0.36,down,M1,True,0.86,-2.13,False,suggestive,"concordant: down in disease, and higher expression goes with a lower trait",2 human genetics,,,True,,False,3
+ENSG00000101444,AHCY,-3.997,-0.041,-3.299,-1.645,down,M2,True,4.57,-0.72,True,,,2 human genetics,,,True,,False,3
+ENSG00000101160,CTSZ,3.946,0.033,-3.61,-0.997,up,M2,True,-3.29,-2.35,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000129214,SHBG,-3.923,-0.134,1.09,1.294,down,M1,True,3.61,-0.47,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000106366,SERPINE1,3.904,0.113,-3.709,-0.957,up,M3,True,-10.76,-0.86,True,,,"4 tractable, no drug",ALEPLASININ,,True,,False,3
+ENSG00000075239,ACAT1,3.816,0.036,-5.307,-2.689,up,M2,False,-5.84,-2.52,True,,,"4 tractable, no drug",,,True,lower,True,3
+ENSG00000197461,PDGFA,3.721,0.073,3.366,0.92,up,M4,True,-3.88,0.46,True,,,"4 tractable, no drug",,,True,,False,3
+ENSG00000124299,PEPD,3.614,0.05,-4.293,-2.567,up,M2,False,-5.17,-1.78,True,suggestive,"discordant: up in disease, but higher expression goes with a lower trait",2 human genetics,,,True,,False,3
+ENSG00000064651,SLC12A2,-3.551,-0.064,7.834,-0.095,down,M4,True,-0.52,-1.61,False,supported,"discordant: down in disease, but higher expression goes with a higher trait",2 human genetics,,,True,,False,3
+ENSG00000150938,CRIM1,-2.887,-0.032,4.777,0.623,down,M4,False,2.93,-0.68,True,suggestive,"discordant: down in disease, but higher expression goes with a higher trait",2 human genetics,,,True,,False,3
+ENSG00000154309,DISP1,-7.764,-0.062,0.895,1.691,down,M4,True,5.8,0.74,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000100116,GCAT,-6.826,-0.061,-2.964,-0.836,down,M2,True,4.83,-0.48,True,,,5 other,,,False,,False,2
+ENSG00000114248,LRRC31,6.702,0.117,-0.824,1.445,up,,True,-6.03,-1.12,True,,,5 other,,,False,,False,2
+ENSG00000128655,PDE11A,6.615,0.126,-2.617,-1.245,up,M2,True,,,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000139344,AMDHD1,-6.572,-0.099,-0.873,1.711,down,M2,True,2.85,-0.35,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000119927,GPAM,6.55,0.075,-5.652,-2.82,up,M2,True,1.16,1.79,False,,,2 human genetics,,,True,,False,2
+ENSG00000104760,FGL1,-6.454,-0.092,1.203,4.574,down,M1,True,-0.66,-1.38,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000226742,HSBP1L1,-6.399,-0.064,-2.263,0.564,down,M2,True,3.67,-0.78,True,,,5 other,,,False,,False,2
+ENSG00000144481,TRPM8,6.203,0.069,-3.431,-2.036,up,M2,True,-2.34,-0.55,False,,,3 drug in other indication,D-3263; ELISMETREP; MENTHOL,,True,,False,2
+ENSG00000197635,DPP4,6.165,0.055,-3.042,0.041,up,M2,True,0.21,-0.52,False,,,1 clinical in liver disease,ALOGLIPTIN; ALOGLIPTIN BENZOATE; ANAGLIPTIN,"SITAGLIPTIN (inhibitor, PHASE_2); VILDAGLIPTIN (inhibitor, PHASE_3)",True,,False,2
+ENSG00000163347,CLDN1,6.064,0.04,-2.537,-2.211,up,M2,True,-0.31,-1.77,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000115355,CCDC88A,5.984,0.031,-0.37,-1.539,up,M4,True,-1.98,-1.32,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000058085,LAMC2,-5.864,-0.117,8.597,2.11,down,,True,,,False,,,"4 tractable, no drug",OCRIPLASMIN,,True,,False,2
+ENSG00000123240,OPTN,5.804,0.047,-0.457,-0.301,up,M3,True,-3.68,-1.0,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000164171,ITGA2,-5.778,-0.072,8.794,3.055,down,M4,True,,,False,,,3 drug in other indication,VATELIZUMAB,,True,,False,2
+ENSG00000154122,ANKH,5.754,0.031,0.254,-0.232,up,M2,True,-1.51,-1.02,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000166819,PLIN1,5.752,0.103,-4.359,-0.732,up,M2,True,-1.88,-0.94,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000101230,ISM1,5.719,0.1,-1.007,-1.154,up,M2,True,-1.3,-0.42,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000196549,MME,5.6,0.058,-5.509,-4.996,up,M2,True,-2.58,-1.06,False,,,3 drug in other indication,DAGLUTRIL; ILEPATRIL; RACECADOTRIL,,True,,False,2
+ENSG00000101460,MAP1LC3A,5.567,0.055,-0.635,-1.381,up,M2,True,-3.44,-0.51,True,,,,,,False,,False,2
+ENSG00000177943,MAMDC4,5.564,0.1,-0.714,-0.855,up,M2,True,-4.44,-0.07,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000163875,MEAF6,5.526,0.038,3.29,0.996,up,M3,True,-3.13,-0.42,True,,,5 other,,,False,,False,2
+ENSG00000122787,AKR1D1,5.499,0.048,-4.669,-1.651,up,M2,False,2.87,-1.88,False,,,"4 tractable, no drug",,,True,lower,True,2
+ENSG00000177830,CHID1,5.483,0.052,-4.966,-3.792,up,M2,True,-1.36,-1.28,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000214530,STARD10,5.464,0.036,-2.996,-0.496,up,M2,True,-1.0,-0.79,False,supported,"concordant: up in disease, and higher expression goes with a higher trait",2 human genetics,,,False,,False,2
+ENSG00000136295,TTYH3,5.407,0.06,2.811,1.256,up,M3,False,-5.91,-1.72,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000166582,CENPV,-5.394,-0.065,-2.742,0.313,down,M2,True,5.59,0.57,True,,,5 other,,,False,,False,2
+ENSG00000100503,NIN,5.387,0.03,2.606,0.244,up,M4,True,-3.46,-2.47,True,,,,,,False,,False,2
+ENSG00000099284,MACROH2A2,5.36,0.062,5.142,1.164,up,M3,True,-3.43,-3.06,True,,,5 other,,,False,,False,2
+ENSG00000129244,ATP1B2,-5.339,-0.081,2.855,0.53,down,,False,4.3,-0.01,True,,,1 clinical in liver disease,ACETYLDIGITOXIN; DESLANOSIDE; DIGITOXIN,"DIGOXIN (inhibitor, PHASE_2)",True,,False,2
+ENSG00000187045,TMPRSS6,5.318,0.058,-1.259,-1.623,up,M2,True,0.23,1.02,False,,,2 human genetics,SAPABLURSEN,,True,,False,2
+ENSG00000143499,SMYD2,5.268,0.037,1.018,1.228,up,M3,True,-0.67,-1.02,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000130005,GAMT,-5.225,-0.046,-0.564,1.088,down,M2,True,4.64,0.09,True,,,,,,False,,False,2
+ENSG00000111726,CMAS,5.176,0.056,-3.965,-2.059,up,M2,True,-2.79,-2.15,True,,,5 other,,,False,,False,2
+ENSG00000112964,GHR,5.135,0.063,-5.749,-3.145,up,M2,True,-1.06,-1.04,False,,,1 clinical in liver disease,LONAPEGSOMATROPIN; PEGVISOMANT; SOMAPACITAN,"SOMATROPIN (agonist, PHASE_2)",True,,False,2
+ENSG00000160097,FNDC5,5.135,0.097,-0.955,-0.696,up,M2,True,-1.94,-1.65,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000144649,GASK1A,5.133,0.082,-3.34,-2.651,up,M2,True,-1.26,-1.02,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000116478,HDAC1,-5.111,-0.027,2.778,1.022,down,M4,True,2.42,-2.56,False,,,3 drug in other indication,ABEXINOSTAT; BELINOSTAT; CUDC-101,,True,,False,2
+ENSG00000101974,ATP11C,5.105,0.041,-5.697,-1.777,up,M2,True,3.46,0.55,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000099834,CDHR5,5.09,0.053,-4.363,-1.757,up,M2,False,-4.18,-1.53,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000127831,VIL1,-5.03,-0.139,-2.378,-0.704,down,M4,True,3.72,0.72,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000072736,NFATC3,-5.001,-0.031,-1.919,2.263,down,M4,True,2.72,0.55,True,,,2 human genetics,,,False,,False,2
+ENSG00000162065,TBC1D24,4.956,0.057,-2.703,-1.895,up,M2,True,-0.86,-1.14,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000185896,LAMP1,4.87,0.033,-0.529,-0.112,up,M2,True,-2.31,-2.11,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000164056,SPRY1,-4.797,-0.046,2.646,-1.292,down,M4,True,3.0,-0.81,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000122884,P4HA1,-4.773,-0.174,1.221,2.529,down,M4,True,1.95,1.57,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000184743,ATL3,4.725,0.04,-1.088,-1.564,up,M3,True,-4.49,-3.49,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000139269,INHBE,4.722,0.099,-3.533,-1.023,up,M2,True,-4.33,-3.23,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000039537,C6,-4.715,-0.036,-2.282,1.678,down,M2,True,1.74,-1.48,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000032742,IFT88,-4.709,-0.027,-1.283,1.507,down,M4,True,3.01,0.76,True,,,5 other,,,False,,False,2
+ENSG00000085552,IGSF9,4.669,0.112,-1.939,-2.723,up,M2,True,-2.99,-1.49,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000162897,FCAMR,4.658,0.181,1.428,-0.564,up,M3,True,-3.73,-1.92,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000122420,PTGFR,4.647,0.125,0.379,-0.983,up,M3,False,-2.71,-1.56,True,,,3 drug in other indication,AL-12182; BIMATOPROST; CARBOPROST,,True,,False,2
+ENSG00000111906,HDDC2,-4.625,-0.045,3.572,0.898,down,M4,True,3.66,-1.96,True,,,5 other,,,False,,False,2
+ENSG00000000938,FGR,4.622,0.044,-0.561,-2.262,up,M3,False,-2.84,-1.61,True,,,3 drug in other indication,DASATINIB ANHYDROUS; ENMD-981693; ILORASERTIB,,True,,False,2
+ENSG00000136869,TLR4,4.55,0.028,-1.625,-0.618,up,M3,True,-3.52,-2.49,True,,,,,,False,,False,2
+ENSG00000196187,TMEM63A,4.546,0.05,0.342,-1.518,up,M3,True,-2.46,-1.36,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000169410,PTPN9,-4.52,-0.035,2.441,1.706,down,M4,True,-0.12,-0.94,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000108819,PPP1R9B,4.502,0.036,1.225,-0.211,up,M3,True,-4.89,-0.02,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000073737,DHRS9,4.496,0.14,0.065,0.28,up,M3,True,,,False,suggestive,"concordant: up in disease, and higher expression goes with a higher trait",2 human genetics,,,False,,False,2
+ENSG00000103507,BCKDK,4.494,0.039,-3.268,-0.837,up,M2,True,-2.73,-0.6,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000143257,NR1I3,-4.486,-0.033,-2.596,0.574,down,M2,False,5.7,0.44,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000154310,TNIK,-4.481,-0.102,4.059,1.136,down,M4,True,,,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000162989,KCNJ3,4.415,0.094,-4.651,-2.604,up,,True,1.69,-0.24,False,,,3 drug in other indication,VERNAKALANT; VERNAKALANT HYDROCHLORIDE,,True,,False,2
+ENSG00000079215,SLC1A3,4.386,0.098,0.454,-0.903,up,M3,True,,,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000108179,PPIF,4.301,0.064,-1.039,0.139,up,M2,True,-4.54,-1.23,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000164938,TP53INP1,4.276,0.054,-3.426,-1.71,up,M2,False,-11.73,-2.6,True,suggestive,"concordant: up in disease, and higher expression goes with a higher trait",2 human genetics,,,False,,False,2
+ENSG00000008513,ST3GAL1,-4.248,-0.04,-1.742,-0.065,down,M2,False,3.52,-0.03,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000100353,EIF3D,-4.205,-0.023,1.309,0.018,down,M4,True,2.62,0.47,True,,,"4 tractable, no drug",,,False,,False,2
+ENSG00000060642,PIGV,-4.139,-0.029,-2.337,1.038,down,M2,True,4.68,-1.92,True,,,2 human genetics,,,False,,False,2
+ENSG00000135750,KCNK1,-4.091,-0.084,2.007,1.325,down,M4,True,,,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000198189,HSD17B11,-4.031,-0.06,-1.102,0.585,down,M2,True,3.55,-1.26,True,,,2 human genetics,,,False,,False,2
+ENSG00000123700,KCNJ2,-3.989,-0.072,0.491,0.818,down,M3,True,-2.65,-1.76,False,,,2 human genetics,DRONEDARONE; DRONEDARONE HYDROCHLORIDE,,True,,False,2
+ENSG00000143515,ATP8B2,-3.988,-0.043,5.805,1.157,down,M4,True,,,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000141698,NT5C3B,-3.958,-0.043,0.576,1.183,down,M4,True,2.44,-0.95,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000108381,ASPA,-3.924,-0.056,-2.803,0.78,down,M2,False,3.84,2.38,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000060982,BCAT1,3.882,0.124,0.731,-0.249,up,M3,True,,,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000094631,HDAC6,3.833,0.031,0.067,0.768,up,M2,True,1.52,0.74,False,,,3 drug in other indication,ABEXINOSTAT; BELINOSTAT; CUDC-101,,True,,False,2
+ENSG00000139178,C1RL,-3.801,-0.036,-2.998,0.221,down,M2,True,1.66,-1.2,False,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000165828,PRAP1,3.76,0.056,-1.757,-0.59,up,M2,False,-7.17,-1.67,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000119899,SLC17A5,3.651,0.033,-0.85,0.471,up,M3,False,-3.45,-4.5,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000147003,CLTRN,3.602,0.058,-0.699,0.389,up,M2,False,-3.42,-2.13,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000155380,SLC16A1,-3.521,-0.06,-1.362,2.179,down,M1,False,2.68,-0.73,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000167106,EEIG1,3.516,0.062,-0.645,-1.013,up,M3,True,-6.67,-1.12,True,,,5 other,,,False,,False,2
+ENSG00000065833,ME1,3.487,0.104,0.544,-0.063,up,M3,False,-4.89,-2.25,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000105559,PLEKHA4,-3.433,-0.07,3.836,1.263,down,M1,False,4.0,0.05,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000148468,FAM171A1,-3.361,-0.058,3.014,-0.154,down,M1,False,4.65,1.01,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000025708,TYMP,3.338,0.049,1.693,0.786,up,M3,False,-4.8,-0.29,True,,,3 drug in other indication,TIPIRACIL; TIPIRACIL HYDROCHLORIDE,,True,,False,2
+ENSG00000140450,ARRDC4,3.315,0.083,0.317,0.489,up,M3,False,-4.78,-0.11,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000196177,ACADSB,-3.238,-0.046,-4.552,-1.299,down,M2,False,6.52,1.01,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000242265,PEG10,3.145,0.158,-0.855,-0.822,up,M2,False,-3.21,-0.98,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000198668,CALM1,-3.102,-0.033,-2.093,-0.468,down,M4,False,5.64,0.86,True,,,"4 tractable, no drug",BENZIODARONE; PRENYLAMINE,,True,,False,2
+ENSG00000177697,CD151,2.985,0.041,2.524,0.864,up,M2,False,-5.0,-1.61,True,,,"4 tractable, no drug",,,True,,False,2
+ENSG00000198515,CNGA1,-2.939,-0.062,-2.019,-0.449,down,M2,False,5.05,-0.36,True,,,2 human genetics,,,True,,False,2
+ENSG00000120833,SOCS2,-8.792,-0.148,0.424,1.726,down,M4,True,-3.66,-0.73,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000167588,GPD1,6.967,0.057,-3.61,-1.486,up,M2,True,-2.02,-0.74,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000083896,YTHDC1,-6.616,-0.024,-0.853,0.334,down,M4,True,,,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000140285,FGF7,-6.226,-0.122,4.668,-0.59,down,M4,True,,,False,,,2 human genetics,,,False,,False,1
+ENSG00000165972,CCDC38,-6.043,-0.109,0.711,1.907,down,,True,,,False,,,5 other,,,False,,False,1
+ENSG00000155158,TTC39B,-5.944,-0.055,3.309,2.155,down,M4,True,0.59,-1.54,False,,,5 other,,,False,,False,1
+ENSG00000154654,NCAM2,5.84,0.14,-8.171,-3.81,up,M2,False,-2.79,0.04,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000103316,CRYM,5.829,0.088,-1.621,-0.659,up,M2,True,-1.33,-0.65,False,,,,,,False,,False,1
+ENSG00000086696,HSD17B2,-5.804,-0.053,1.567,2.055,down,M1,False,2.6,0.35,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000116171,SCP2,5.639,0.031,-4.139,-1.279,up,M2,True,-0.75,-1.08,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000175189,INHBC,5.632,0.046,-1.93,0.844,up,M2,True,-2.45,-3.23,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000169242,EFNA1,-5.571,-0.052,-3.178,0.543,down,M2,False,-1.05,0.25,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000162415,ZSWIM5,-5.531,-0.109,-0.687,-0.526,down,M4,True,-0.53,1.43,False,,,5 other,,,False,,False,1
+ENSG00000107902,LHPP,5.509,0.039,-5.011,-2.34,up,M2,False,-0.65,-2.24,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000111816,FRK,5.496,0.038,-2.97,-3.52,up,M2,False,2.65,-0.69,False,,,2 human genetics,DASATINIB ANHYDROUS; ENMD-981693; ILORASERTIB,,True,,False,1
+ENSG00000115361,ACADL,5.434,0.035,-3.325,-0.966,up,M2,True,0.74,-1.25,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000169570,DTWD2,5.369,0.042,-0.822,-0.953,up,M3,True,2.13,-1.6,False,,,5 other,,,False,,False,1
+ENSG00000110328,GALNT18,5.329,0.067,0.332,-1.772,up,M3,True,-0.71,0.47,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000113790,EHHADH,5.288,0.031,-3.77,-0.939,up,M2,True,1.53,-2.29,False,,,5 other,,,False,,False,1
+ENSG00000175591,P2RY2,5.172,0.074,-2.348,-1.479,up,M2,False,1.21,-2.49,False,,,2 human genetics,DENUFOSOL; DENUFOSOL TETRASODIUM; DIQUAFOSOL,,True,,False,1
+ENSG00000164142,FHIP1A,-5.12,-0.084,-2.145,-1.596,down,M4,True,,,False,,,5 other,,,False,,False,1
+ENSG00000089050,RBBP9,5.094,0.051,-1.845,-0.935,up,M2,True,-2.37,-1.87,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000164406,LEAP2,5.091,0.058,-0.657,-0.595,up,M2,False,-3.84,-0.73,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000147647,DPYS,5.089,0.033,-6.954,-2.881,up,M2,True,0.67,0.73,False,,,5 other,,,False,,False,1
+ENSG00000106633,GCK,5.053,0.193,-3.059,-2.229,up,M2,False,0.07,-0.64,False,,,3 drug in other indication,AZD-1656; DORZAGLIATIN; LY-2608204,,True,,False,1
+ENSG00000137824,RMDN3,5.027,0.027,-4.677,-2.962,up,M2,False,-3.09,-0.99,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000134755,DSC2,-5.011,-0.038,2.441,0.875,down,M3,False,0.21,-1.66,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000174327,SLC16A13,5.004,0.074,-1.014,0.251,up,M2,False,-5.52,-1.4,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000075539,FRYL,-4.936,-0.019,-1.253,-0.283,down,M4,True,,,False,,,5 other,,,False,,False,1
+ENSG00000105497,ZNF175,-4.91,-0.029,0.897,1.13,down,M4,True,1.33,0.24,False,,,5 other,,,False,,False,1
+ENSG00000100012,SEC14L3,4.904,0.095,-1.318,-0.856,up,,True,-2.26,-1.1,False,,,5 other,,,False,,False,1
+ENSG00000145241,CENPC,-4.88,-0.032,-1.143,0.528,down,,False,3.43,2.17,True,,,,,,False,,False,1
+ENSG00000167910,CYP7A1,4.879,0.162,-0.836,1.121,up,M2,False,-0.24,0.26,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000198429,ZNF69,-4.868,-0.043,0.835,0.121,down,M4,False,4.29,1.81,True,,,,,,False,,False,1
+ENSG00000165457,FOLR2,-4.834,-0.046,-0.158,0.746,down,M3,False,-5.19,-2.25,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000174718,RESF1,-4.829,-0.038,-0.697,0.343,down,M4,False,3.06,0.56,True,,,5 other,,,False,,False,1
+ENSG00000062282,DGAT2,4.802,0.063,-7.386,-2.104,up,M2,False,2.22,0.42,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000136167,LCP1,4.765,0.029,0.787,-0.7,up,M3,False,-5.62,-2.51,True,,,,,,False,,False,1
+ENSG00000161800,RACGAP1,4.7,0.046,1.242,-0.113,up,M3,True,,,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000221983,UBA52,-4.633,-0.024,0.008,-0.124,down,M1,True,0.52,-3.14,False,,,,,,False,,False,1
+ENSG00000163412,EIF4E3,4.617,0.042,-1.096,-1.516,up,M3,False,-2.85,-2.33,True,,,5 other,,,False,,False,1
+ENSG00000188846,RPL14,-4.592,-0.028,-0.826,-0.266,down,M1,True,1.22,-1.41,False,,,,,,False,,False,1
+ENSG00000172594,SMPDL3A,-4.576,-0.039,-3.448,-0.718,down,M2,False,-0.1,-1.86,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000198815,FOXJ3,-4.553,-0.023,-1.117,-0.62,down,M4,False,3.85,-0.01,True,,,5 other,,,False,,False,1
+ENSG00000175707,KDF1,-4.526,-0.058,1.771,0.018,down,M1,True,0.21,-0.3,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000079557,AFM,4.509,0.033,-0.475,1.401,up,M2,False,1.7,1.06,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000187742,SECISBP2,-4.496,-0.016,-0.39,1.657,down,M4,True,1.08,1.4,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000078401,EDN1,-4.491,-0.07,2.584,-0.089,down,M4,True,,,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000177971,IMP3,-4.488,-0.031,-0.223,0.431,down,M1,True,1.43,-1.83,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000100342,APOL1,4.448,0.05,-3.916,-2.128,up,M2,False,-2.38,-1.38,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000196557,CACNA1H,4.441,0.078,-3.777,-3.085,up,M2,False,-1.01,1.52,False,,,3 drug in other indication,ABT-639; APINOCALTAMIDE; ATAGABALIN,,True,,False,1
+ENSG00000137154,RPS6,-4.426,-0.027,0.483,-0.227,down,M1,False,4.2,1.04,True,,,,,,False,,False,1
+ENSG00000160791,CCR5,4.422,0.044,2.423,-0.35,up,M4,False,,,False,,,1 clinical in liver disease,APLAVIROC; APLAVIROC HYDROCHLORIDE; AZD5672,"CENICRIVIROC (antagonist, PHASE_2); CENICRIVIROC (antagonist, PHASE_3); LERONLIMAB (antagonist, PHASE_2)",True,,False,1
+ENSG00000007944,MYLIP,-4.391,-0.04,1.392,-2.091,down,M4,False,0.88,-2.05,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000277893,SRD5A2,4.382,0.124,-2.823,-1.489,up,,False,,,False,,,"4 tractable, no drug",ABIRATERONE; DUTASTERIDE; FINASTERIDE,,True,,False,1
+ENSG00000164089,ETNPPL,4.344,0.098,-1.122,-0.826,up,,False,-3.6,-1.26,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000171766,GATM,4.318,0.038,-3.611,-2.43,up,M2,False,-0.35,-0.44,False,,,"4 tractable, no drug",,,False,lower,True,1
+ENSG00000147408,CSGALNACT1,-4.31,-0.052,3.069,-0.685,down,M4,True,,,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000147576,ADHFE1,-4.307,-0.044,-1.441,2.467,down,M2,False,7.67,0.94,True,,,5 other,,,False,,False,1
+ENSG00000114739,ACVR2B,-4.286,-0.049,-4.376,-1.815,down,M2,False,1.67,-1.01,False,,,3 drug in other indication,BIMAGRUMAB; DIBOTERMIN ALFA,,True,,False,1
+ENSG00000136942,RPL35,-4.282,-0.029,-0.785,-1.623,down,M1,True,0.56,-1.48,False,,,,,,False,,False,1
+ENSG00000137124,ALDH1B1,4.272,0.048,0.455,1.258,up,M2,False,3.1,-1.32,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000151892,GFRA1,4.241,0.045,-5.671,-2.927,up,M2,False,-0.37,-1.38,False,,,"4 tractable, no drug",LIATERMIN,,True,,False,1
+ENSG00000091262,ABCC6,4.237,0.036,-3.505,-1.244,up,M2,False,-2.25,0.91,False,,,2 human genetics,,,True,,False,1
+ENSG00000129757,CDKN1C,-4.221,-0.089,3.32,0.363,down,,True,1.14,0.14,False,,,5 other,,,False,,False,1
+ENSG00000100612,DHRS7,4.221,0.059,-0.272,0.109,up,M2,False,-3.79,-2.79,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000219607,PPP1R3G,-4.207,-0.145,-2.316,-0.893,down,M1,True,-6.62,2.22,False,,,5 other,,,False,,False,1
+ENSG00000135838,NPL,4.172,0.031,-3.398,-1.037,up,M3,False,-4.79,-1.1,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000146729,NIPSNAP2,-4.144,-0.027,1.324,0.078,down,M4,False,0.49,-1.72,False,suggestive,"discordant: down in disease, but higher expression goes with a higher trait",2 human genetics,,,False,,False,1
+ENSG00000136783,NIPSNAP3A,4.092,0.042,-1.222,-1.221,up,M2,False,-3.01,-1.68,True,,,5 other,,,False,,False,1
+ENSG00000197548,ATG7,4.064,0.017,1.824,0.055,up,M4,False,-1.36,-0.94,False,,,2 human genetics,,,True,,False,1
+ENSG00000142168,SOD1,-4.061,-0.022,-4.727,-1.927,down,M2,False,3.58,1.06,True,,,,,,False,,False,1
+ENSG00000116044,NFE2L2,-4.047,-0.028,-0.08,1.17,down,M4,False,1.31,1.58,False,,,3 drug in other indication,BARDOXOLONE METHYL; OMAVELOXOLONE,,True,,False,1
+ENSG00000187955,COL14A1,4.044,0.045,6.636,0.453,up,M4,True,-0.88,-0.64,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000042493,CAPG,4.02,0.11,3.12,-0.691,up,M4,True,,,False,,,5 other,,,False,,False,1
+ENSG00000169398,PTK2,-3.997,-0.019,-2.338,-0.379,down,M4,False,1.09,-0.56,False,,,3 drug in other indication,CEP-37440; CONTELTINIB; DEFACTINIB,,True,,False,1
+ENSG00000165694,FRMD7,3.982,0.148,-3.502,-3.713,up,,True,,,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000125675,GRIA3,3.964,0.06,4.462,3.611,up,M3,False,,,False,,,3 drug in other indication,BECAMPANEL; CX1739; FARAMPATOR,,True,,False,1
+ENSG00000131747,TOP2A,3.958,0.093,1.902,0.513,up,,False,,,False,,,3 drug in other indication,ALDOXORUBICIN; AMRUBICIN; AMSACRINE,,True,,False,1
+ENSG00000136709,WDR33,-3.955,-0.016,-3.673,-0.203,down,M4,False,5.1,0.58,True,,,5 other,,,False,,False,1
+ENSG00000153250,RBMS1,-3.924,-0.056,-1.301,-0.695,down,M4,True,-1.32,2.05,False,,,5 other,,,False,,False,1
+ENSG00000142676,RPL11,-3.905,-0.026,-1.168,-1.211,down,M1,False,2.68,-1.76,True,,,,,,False,,False,1
+ENSG00000168813,ZNF507,-3.895,-0.03,-2.569,-0.608,down,M4,False,3.4,-0.19,True,,,5 other,,,False,,False,1
+ENSG00000151689,INPP1,-3.872,-0.039,-0.513,0.057,down,M4,True,-0.03,-1.24,False,,,5 other,,,False,,False,1
+ENSG00000118515,SGK1,3.861,0.053,-0.778,-0.536,up,M3,False,,,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000154080,CHST9,3.843,0.083,2.649,1.089,up,M3,False,-2.12,-2.89,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000085741,WNT11,3.83,0.12,-3.157,-1.235,up,M2,False,-6.25,-0.26,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000129474,AJUBA,3.774,0.07,4.833,1.616,up,M3,True,-1.25,-2.75,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000182934,SRPRA,3.771,0.03,-5.096,-2.745,up,M2,False,-2.74,-1.89,True,,,,,,False,,False,1
+ENSG00000137177,KIF13A,-3.747,-0.022,0.565,0.96,down,M4,False,2.9,-1.03,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000078687,TNRC6C,-3.721,-0.05,-0.8,-0.932,down,M4,True,,,False,,,5 other,,,False,,False,1
+ENSG00000175048,ZDHHC14,3.715,0.041,-3.847,-3.558,up,M2,True,-0.85,-1.03,False,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000108578,BLMH,-3.715,-0.036,0.113,-0.444,down,M4,False,3.73,1.31,True,,,,,,False,,False,1
+ENSG00000121005,CRISPLD1,3.699,0.058,-3.501,-3.245,up,,False,,,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000147894,C9orf72,-3.695,-0.046,-1.536,0.042,down,M4,False,0.62,2.73,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000179636,TPPP2,-3.684,-0.058,-2.95,-1.041,down,,False,7.97,1.53,True,,,5 other,,,False,,False,1
+ENSG00000120457,KCNJ5,3.665,0.148,0.735,0.239,up,,False,,,False,,,3 drug in other indication,VERNAKALANT; VERNAKALANT HYDROCHLORIDE,,True,,False,1
+ENSG00000065150,IPO5,-3.633,-0.028,-1.883,-0.442,down,M4,False,3.22,0.52,True,,,5 other,,,False,,False,1
+ENSG00000081026,MAGI3,-3.63,-0.036,-2.706,1.235,down,M2,False,5.17,0.46,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000134042,MRO,3.629,0.07,-1.384,0.888,up,M2,False,-4.15,-1.38,True,,,5 other,,,False,,False,1
+ENSG00000066135,KDM4A,3.625,0.028,0.869,0.412,up,M3,False,3.26,-1.06,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000164309,CMYA5,-3.614,-0.121,-0.689,0.116,down,M4,False,5.67,3.19,True,,,5 other,,,False,,False,1
+ENSG00000158856,DMTN,3.604,0.063,1.397,0.721,up,M2,False,0.52,-1.25,False,supported,"discordant: up in disease, but higher expression goes with a lower trait",2 human genetics,,,False,,False,1
+ENSG00000160408,ST6GALNAC6,-3.591,-0.052,3.257,2.019,down,M1,False,3.8,-2.07,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000176485,PLAAT3,-3.578,-0.044,-4.273,-0.193,down,M2,False,0.45,-3.24,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000105088,OLFM2,3.567,0.123,-0.498,0.364,up,M2,False,-1.52,-0.84,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000103479,RBL2,-3.548,-0.023,-5.287,-0.428,down,M4,False,3.5,1.94,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000185000,DGAT1,3.545,0.039,-1.947,-1.068,up,M2,False,-4.52,-2.38,True,,,,,,False,,False,1
+ENSG00000006459,KDM7A,-3.544,-0.039,-1.118,-0.014,down,M4,False,0.5,0.48,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000187545,PRAMEF10,3.524,0.389,3.529,1.814,up,,False,-3.3,-3.29,True,,,5 other,,,False,,False,1
+ENSG00000163818,LZTFL1,-3.522,-0.033,0.026,0.941,down,M4,False,3.71,0.84,True,,,5 other,,,False,,False,1
+ENSG00000117298,ECE1,-3.516,-0.035,-2.15,0.646,down,M2,False,2.11,-0.89,False,,,3 drug in other indication,DAGLUTRIL,,True,,False,1
+ENSG00000108510,MED13,-3.513,-0.02,-2.409,0.029,down,M4,False,7.26,-0.19,True,,,5 other,,,False,,False,1
+ENSG00000021852,C8B,-3.488,-0.034,-2.569,0.553,down,M2,False,2.14,-1.17,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000165609,NUDT5,3.46,0.025,-3.962,-1.995,up,M2,False,-0.39,-1.98,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000106397,PLOD3,3.453,0.028,1.216,0.042,up,M3,False,-2.17,-1.01,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000213996,TM6SF2,3.436,0.05,-2.407,-0.684,up,M2,False,-2.21,-0.51,False,supported,"discordant: up in disease, but higher expression goes with a lower trait",2 human genetics,,,False,,False,1
+ENSG00000143458,GABPB2,-3.423,-0.037,2.232,0.491,down,M4,False,5.23,-0.75,True,,,5 other,,,False,,False,1
+ENSG00000005893,LAMP2,3.42,0.027,0.495,0.893,up,M3,False,-2.86,-2.78,True,,,,,,False,,False,1
+ENSG00000012660,ELOVL5,3.389,0.052,-0.039,0.292,up,M3,False,-3.49,0.17,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000100592,DAAM1,3.368,0.027,-4.031,-3.917,up,M4,False,-5.9,-0.03,True,,,,,,False,,False,1
+ENSG00000182463,TSHZ2,3.362,0.038,1.689,0.945,up,M3,False,-4.35,-1.26,True,,,,,,False,,False,1
+ENSG00000196275,GTF2IRD2,-3.292,-0.053,-0.542,-0.165,down,M4,False,6.18,1.8,True,,,5 other,,,False,,False,1
+ENSG00000189079,ARID2,-3.281,-0.017,0.057,0.533,down,M4,False,3.79,-0.25,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000123575,FAM199X,3.267,0.032,-1.314,-1.532,up,M4,False,-3.94,-2.07,True,,,,,,False,,False,1
+ENSG00000112624,BICRAL,-3.244,-0.019,0.019,0.148,down,M4,False,5.62,0.05,True,,,,,,False,,False,1
+ENSG00000106785,TRIM14,3.202,0.032,0.099,-0.341,up,M3,False,-3.04,-3.87,True,,,,,,False,,False,1
+ENSG00000113600,C9,-3.187,-0.059,-2.033,0.289,down,M2,False,1.03,-1.69,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000177485,ZBTB33,3.186,0.058,2.182,1.161,up,,False,-4.95,-2.26,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000105550,FGF21,3.132,0.109,-0.876,0.5,up,M2,False,-5.42,-0.47,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000101003,GINS1,3.129,0.074,1.809,-0.662,up,,False,,,False,suggestive,"concordant: up in disease, and higher expression goes with a higher trait",2 human genetics,,,False,,False,1
+ENSG00000165914,TTC7B,3.123,0.038,-2.118,-0.62,up,M3,False,-1.91,-2.58,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000100336,APOL4,-3.122,-0.075,1.053,0.479,down,,False,,,False,,,"4 tractable, no drug",,,True,,False,1
+ENSG00000152465,NMT2,-3.109,-0.018,-0.047,0.626,down,M4,False,3.06,0.89,True,,,,,,False,,False,1
+ENSG00000109919,MTCH2,3.08,0.026,-0.655,1.805,up,M2,False,-1.37,-3.33,False,suggestive,"discordant: up in disease, but higher expression goes with a lower trait",2 human genetics,,,False,,False,1
+ENSG00000171848,RRM2,3.061,0.084,2.466,0.283,up,M3,False,,,False,,,3 drug in other indication,CLOFARABINE; FLUDARABINE PHOSPHATE; GALLIUM NITRATE,,True,,False,1
+ENSG00000162704,ARPC5,3.034,0.025,1.955,0.609,up,M3,False,-4.81,-2.47,True,,,,,,False,,False,1
+ENSG00000143801,PSEN2,3.002,0.034,0.603,0.154,up,M3,False,-1.51,-0.42,False,,,3 drug in other indication,AVAGACESTAT; BEGACESTAT; NIROGACESTAT,,True,,False,1
+ENSG00000112149,CD83,2.984,0.084,0.483,-0.525,up,M3,False,-5.94,-2.49,True,,,"4 tractable, no drug",,,False,,False,1
+ENSG00000082212,ME2,2.975,0.025,-1.086,-1.117,up,M3,False,-4.83,-2.36,True,,,,,,False,,False,1
+ENSG00000132294,EFR3A,2.929,0.027,-4.081,-2.63,up,M3,False,-2.63,-1.11,True,,,,,,False,,False,1
+ENSG00000100605,ITPK1,2.84,0.025,-1.078,-2.664,up,M2,False,-4.34,-1.14,True,,,,,,False,,False,1
+ENSG00000135048,CEMIP2,2.839,0.037,0.437,0.914,up,M3,False,-3.81,-0.18,True,,,,,,False,,False,1
+ENSG00000276600,RAB7B,6.488,0.141,1.403,-1.219,up,,False,,,False,,,5 other,,,False,,False,0
+ENSG00000101746,NOL4,5.92,0.095,-2.419,-2.61,up,,False,1.03,-0.27,False,,,5 other,,,False,,False,0
+ENSG00000170312,CDK1,5.357,0.11,-0.169,-1.836,up,,False,,,False,,,,,,False,,False,0
+ENSG00000174373,RALGAPA1,-5.336,-0.021,-1.248,-1.187,down,M4,False,-1.09,-0.01,False,,,,,,False,,False,0
+ENSG00000196329,GIMAP5,-5.209,-0.039,1.112,0.875,down,M3,False,-2.99,-1.44,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000154114,TBCEL,-4.916,-0.032,-0.067,0.996,down,M4,False,-3.66,-1.58,False,,,5 other,,,False,,False,0
+ENSG00000128567,PODXL,-4.798,-0.052,3.443,2.565,down,M4,False,-2.36,-0.89,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000241224,C3orf85,4.781,0.058,-3.569,-1.521,up,,False,,,False,,,5 other,,,False,,False,0
+ENSG00000134258,VTCN1,-4.677,-0.098,5.411,1.611,down,,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000139970,RTN1,4.674,0.095,1.997,-0.046,up,,False,-1.98,0.31,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000137331,IER3,-4.664,-0.087,8.183,2.939,down,,False,-3.97,0.12,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000167861,HID1,-4.619,-0.05,2.731,-0.266,down,M4,False,-0.66,-0.43,False,,,5 other,,,False,,False,0
+ENSG00000183048,SLC25A10,4.612,0.042,-2.974,-2.271,up,,False,0.31,-1.36,False,,,,,,False,,False,0
+ENSG00000062582,MRPS24,-4.608,-0.027,-2.093,-0.296,down,M1,False,,,False,,,,,,False,,False,0
+ENSG00000197958,RPL12,-4.6,-0.032,0.591,-0.572,down,M1,False,-3.18,-0.64,False,,,,,,False,,False,0
+ENSG00000180228,PRKRA,-4.56,-0.03,-0.021,1.497,down,M4,False,0.64,1.16,False,,,5 other,,,False,,False,0
+ENSG00000198826,ARHGAP11A,4.558,0.074,0.425,-0.886,up,,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000147274,RBMX,-4.551,-0.024,1.223,0.029,down,M4,False,2.08,0.12,False,,,5 other,,,False,,False,0
+ENSG00000138942,RNF185,4.55,0.024,-3.275,-1.03,up,M2,False,1.85,-2.27,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000099840,IZUMO4,-4.536,-0.068,-0.53,-0.856,down,,False,0.59,-0.09,False,,,,,,False,,False,0
+ENSG00000211456,SACM1L,4.451,0.022,-0.523,0.054,up,M3,False,-1.74,-1.87,False,,,,,,False,,False,0
+ENSG00000119383,PTPA,4.427,0.034,-0.927,-2.494,up,M2,False,0.63,-2.76,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000118193,KIF14,4.408,0.072,-2.019,-2.076,up,M3,False,,,False,,,,,,False,,False,0
+ENSG00000149743,TRPT1,-4.397,-0.034,1.358,0.967,down,M1,False,2.0,-0.73,False,,,,,,False,,False,0
+ENSG00000010404,IDS,-4.385,-0.026,0.387,0.963,down,,False,1.92,2.35,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000113272,THG1L,-4.363,-0.03,0.082,-0.218,down,M4,False,1.23,-2.05,False,,,,,,False,,False,0
+ENSG00000115649,CNPPD1,4.357,0.027,0.164,-0.062,up,M3,False,-2.01,-1.21,False,,,,,,False,,False,0
+ENSG00000103249,CLCN7,4.354,0.033,1.433,0.604,up,M3,False,-1.51,-1.09,False,,,,,,False,,False,0
+ENSG00000128245,YWHAH,4.35,0.047,2.16,-0.004,up,M3,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000140025,EFCAB11,4.31,0.041,0.909,-0.723,up,M3,False,,,False,,,,,,False,,False,0
+ENSG00000133112,TPT1,-4.308,-0.033,-2.215,-0.891,down,M1,False,-2.33,0.08,False,,,5 other,,,False,,False,0
+ENSG00000008311,AASS,-4.287,-0.073,-2.333,0.15,down,M2,False,1.87,0.76,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000034152,MAP2K3,4.254,0.03,-1.419,-1.284,up,M2,False,-1.22,-1.26,False,,,,,,False,,False,0
+ENSG00000114391,RPL24,-4.238,-0.025,-0.199,-0.351,down,M1,False,2.45,-1.0,False,,,,,,False,,False,0
+ENSG00000142937,RPS8,-4.189,-0.03,0.468,-0.595,down,M1,False,0.7,0.35,False,,,,,,False,,False,0
+ENSG00000079819,EPB41L2,-4.187,-0.023,2.165,0.046,down,M4,False,-2.15,-0.81,False,,,,,,False,,False,0
+ENSG00000174827,PDZK1,4.184,0.026,-2.215,-0.536,up,M2,False,1.72,-1.33,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000115464,USP34,-4.125,-0.014,-1.182,0.396,down,M4,False,1.94,1.82,False,,,,,,False,,False,0
+ENSG00000249948,GBA3,4.095,0.041,-1.634,-0.681,up,,False,,,False,,,5 other,,,False,,False,0
+ENSG00000178445,GLDC,4.092,0.058,-3.352,-3.355,up,M2,False,0.7,0.3,False,,,2 human genetics,,,False,,False,0
+ENSG00000107249,GLIS3,-4.07,-0.033,4.104,1.327,down,M4,False,-1.78,-0.19,False,,,5 other,,,False,,False,0
+ENSG00000075975,MKRN2,-4.044,-0.018,-3.157,0.263,down,M4,False,2.35,-1.76,False,,,5 other,,,False,,False,0
+ENSG00000130255,RPL36,-4.018,-0.028,-0.215,-1.906,down,M1,False,-0.22,-0.55,False,,,,,,False,,False,0
+ENSG00000115137,DNAJC27,-3.991,-0.032,0.417,0.539,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000123349,PFDN5,-3.982,-0.022,-0.08,-0.187,down,M1,False,-0.58,0.31,False,,,,,,False,,False,0
+ENSG00000074276,CDHR2,3.958,0.072,2.512,1.455,up,M2,False,-1.97,-2.82,False,,,,,,False,,False,0
+ENSG00000185347,TEDC1,3.956,0.067,-1.155,-1.706,up,,False,1.25,0.07,False,,,,,,False,,False,0
+ENSG00000113361,CDH6,-3.945,-0.06,5.863,2.747,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000124831,LRRFIP1,-3.927,-0.025,-0.21,1.587,down,M4,False,-1.07,1.66,False,,,,,,False,,False,0
+ENSG00000065809,FAM107B,3.916,0.032,-1.636,-1.146,up,M3,False,-0.61,-0.17,False,,,,,,False,,False,0
+ENSG00000123843,C4BPB,-3.89,-0.039,-1.282,1.706,down,M2,False,1.76,1.55,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000150764,DIXDC1,3.889,0.034,-2.684,-2.23,up,M3,False,,,False,,,,,,False,,False,0
+ENSG00000204161,TMEM273,-3.87,-0.046,2.394,0.45,down,M4,False,-2.67,-0.11,False,,,,,,False,,False,0
+ENSG00000146263,MMS22L,3.868,0.037,1.285,-1.283,up,M4,False,,,False,,,,,,False,,False,0
+ENSG00000066583,ISOC1,3.854,0.026,-2.467,-1.061,up,M2,False,-2.44,-0.88,False,,,5 other,,,False,,False,0
+ENSG00000135390,ATP5MC2,-3.848,-0.02,-0.678,-0.286,down,M1,False,,,False,,,,,,False,,False,0
+ENSG00000047648,ARHGAP6,-3.84,-0.064,0.782,-1.911,down,M4,False,,,False,,,5 other,,,False,,False,0
+ENSG00000261150,EPPK1,3.838,0.144,-0.089,-0.911,up,,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000139291,TMEM19,3.822,0.051,-1.156,-0.898,up,M2,False,-2.39,-2.1,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000173875,ZNF791,-3.818,-0.027,-1.065,-0.516,down,M4,False,0.58,-0.17,False,,,5 other,,,False,,False,0
+ENSG00000092853,CLSPN,3.813,0.119,2.206,-0.146,up,,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000187164,SHTN1,3.794,0.035,-0.333,0.221,up,M3,False,-0.01,0.83,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000262655,SPON1,-3.793,-0.07,6.326,2.151,down,,False,,,False,,,,,,False,,False,0
+ENSG00000122952,ZWINT,3.777,0.09,1.811,0.29,up,,False,,,False,,,5 other,,,False,,False,0
+ENSG00000142534,RPS11,-3.707,-0.024,-0.039,-0.852,down,M1,False,-0.98,-2.2,False,,,,,,False,,False,0
+ENSG00000253368,TRNP1,-3.699,-0.063,5.134,1.026,down,,False,-0.84,1.56,False,,,5 other,,,False,,False,0
+ENSG00000116661,FBXO2,3.698,0.111,2.196,0.413,up,M2,False,-1.81,-0.12,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000137726,FXYD6,-3.656,-0.037,1.088,-0.524,down,M4,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000126246,IGFLR1,-3.644,-0.058,0.54,0.433,down,M1,False,-1.99,-4.31,False,,,,,,False,,False,0
+ENSG00000265590,CFAP298-TCP10L,-3.623,-0.048,-0.436,-0.211,down,,False,,,False,,,5 other,,,False,,False,0
+ENSG00000164715,LMTK2,-3.601,-0.021,-1.243,0.637,down,M4,False,1.05,0.28,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000143575,HAX1,-3.585,-0.018,-1.578,-0.1,down,M1,False,0.23,-1.16,False,,,,,,False,,False,0
+ENSG00000196531,NACA,-3.58,-0.02,-0.649,-0.567,down,M1,False,1.57,0.15,False,,,,,,False,,False,0
+ENSG00000122970,IFT81,-3.577,-0.053,0.485,0.188,down,M4,False,1.66,0.06,False,,,2 human genetics,,,False,,False,0
+ENSG00000159461,AMFR,3.572,0.028,-0.298,0.296,up,M2,False,-1.35,-2.7,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000198208,RPS6KL1,3.556,0.079,0.254,-0.903,up,M3,False,-1.26,1.0,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000144655,CSRNP1,-3.542,-0.042,-2.266,-1.095,down,M1,False,-4.75,-0.0,False,,,5 other,,,False,,False,0
+ENSG00000187017,ESPN,3.541,0.037,-3.732,-1.758,up,M2,False,-0.25,1.28,False,,,,,,False,,False,0
+ENSG00000169116,PARM1,-3.539,-0.082,4.016,-0.334,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000124713,GNMT,-3.523,-0.057,-6.929,-1.503,down,M2,False,2.17,-1.04,False,,,,,,False,,False,0
+ENSG00000178904,DPY19L3,-3.517,-0.027,-0.471,-1.0,down,M4,False,-0.96,-2.35,False,,,,,,False,,False,0
+ENSG00000089009,RPL6,-3.508,-0.023,-0.58,-1.178,down,M1,False,1.32,-1.74,False,,,,,,False,,False,0
+ENSG00000148303,RPL7A,-3.507,-0.023,0.426,-1.006,down,M1,False,0.1,-0.17,False,,,,,,False,,False,0
+ENSG00000166526,ZNF3,-3.499,-0.023,1.051,1.963,down,M4,False,0.33,-2.18,False,,,5 other,,,False,,False,0
+ENSG00000039139,DNAH5,-3.498,-0.162,2.794,2.081,down,,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000066933,MYO9A,-3.478,-0.028,-3.541,-1.461,down,M4,False,-0.1,-0.08,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000197555,SIPA1L1,-3.474,-0.022,0.365,1.232,down,M4,False,0.66,-0.6,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000143543,JTB,-3.473,-0.017,-1.453,-0.221,down,M1,False,-0.04,-1.83,False,,,,,,False,,False,0
+ENSG00000117448,AKR1A1,3.473,0.027,0.145,2.391,up,M2,False,-0.57,-2.59,False,,,,,,False,,False,0
+ENSG00000197961,ZNF121,-3.467,-0.024,-1.166,-0.332,down,M4,False,0.58,-0.12,False,,,5 other,,,False,,False,0
+ENSG00000139946,PELI2,-3.458,-0.091,0.484,-1.624,down,M4,False,1.24,0.02,False,,,5 other,,,False,,False,0
+ENSG00000138670,RASGEF1B,-3.447,-0.038,-1.491,-0.753,down,M4,False,-0.17,-1.01,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000082458,DLG3,-3.444,-0.042,8.181,-0.014,down,M4,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000128284,APOL3,3.443,0.081,3.955,1.98,up,M3,False,-0.15,-1.92,False,,,2 human genetics,,,False,,False,0
+ENSG00000073282,TP63,3.416,0.134,-0.734,-1.733,up,,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000187240,DYNC2H1,-3.416,-0.029,3.336,-0.536,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000100344,PNPLA3,3.412,0.062,-3.112,-1.469,up,M2,False,-1.68,-0.62,False,,,2 human genetics,,,False,,False,0
+ENSG00000172348,RCAN2,-3.409,-0.057,3.256,-0.075,down,M4,False,0.78,-0.42,False,,,,,,False,,False,0
+ENSG00000173281,PPP1R3B,3.403,0.05,0.194,1.359,up,M2,False,0.27,-0.73,False,,,,,,False,,False,0
+ENSG00000141736,ERBB2,3.403,0.045,0.524,-0.386,up,M2,False,-2.3,-0.67,False,,,,,,False,,False,0
+ENSG00000278311,GGNBP2,-3.402,-0.014,-0.446,1.023,down,,False,,,False,,,,,,False,,False,0
+ENSG00000273173,SNURF,-3.399,-0.035,1.584,-0.935,down,,False,,,False,,,,,,False,,False,0
+ENSG00000229809,ZNF688,-3.385,-0.034,-0.269,-0.612,down,M1,False,1.27,-0.16,False,,,,,,False,,False,0
+ENSG00000152082,MZT2B,-3.384,-0.039,-0.662,-1.032,down,M1,False,-0.9,-0.01,False,,,,,,False,,False,0
+ENSG00000074657,ZNF532,-3.378,-0.031,5.62,0.756,down,M4,False,1.81,-0.33,False,,,5 other,,,False,,False,0
+ENSG00000145362,ANK2,-3.374,-0.049,2.244,-1.219,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000166348,USP54,-3.368,-0.039,1.402,0.487,down,M4,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000137944,KYAT3,-3.367,-0.03,0.162,0.881,down,M4,False,2.19,-0.26,False,,,,,,False,,False,0
+ENSG00000204628,RACK1,-3.357,-0.022,0.961,-0.097,down,M1,False,1.6,-1.94,False,,,,,,False,,False,0
+ENSG00000124120,TTPAL,3.353,0.046,-4.211,-1.776,up,M2,False,-2.1,-2.65,False,,,5 other,,,False,,False,0
+ENSG00000006740,ARHGAP44,-3.343,-0.064,3.444,-1.158,down,M4,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000198832,SELENOM,-3.316,-0.053,7.469,0.679,down,M4,False,-0.46,0.12,False,,,,,,False,,False,0
+ENSG00000146247,PHIP,-3.314,-0.017,-0.452,-1.937,down,M4,False,1.66,1.64,False,,,,,,False,,False,0
+ENSG00000248672,LY75-CD302,-3.314,-0.04,-1.937,-0.668,down,,False,,,False,,,5 other,,,False,,False,0
+ENSG00000143341,HMCN1,3.302,0.048,2.191,0.787,up,M4,False,-0.5,-0.47,False,,,2 human genetics,,,False,,False,0
+ENSG00000177138,FAM9B,-3.3,-0.174,-0.858,0.512,down,,False,,,False,,,5 other,,,False,,False,0
+ENSG00000111596,CNOT2,-3.279,-0.012,-1.392,0.769,down,M4,False,1.85,-0.86,False,,,,,,False,,False,0
+ENSG00000084734,GCKR,3.278,0.037,-2.164,-1.005,up,M2,False,2.75,1.32,False,,,2 human genetics,,,False,,False,0
+ENSG00000066279,ASPM,3.274,0.072,0.275,-0.019,up,,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000120162,MOB3B,-3.273,-0.061,6.166,0.423,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000214274,ANG,-3.264,-0.049,-1.474,0.73,down,M2,False,,,False,,,,,,False,,False,0
+ENSG00000165617,DACT1,-3.26,-0.065,5.239,1.761,down,M4,False,,,False,,,5 other,,,False,,False,0
+ENSG00000172995,ARPP21,3.257,0.125,0.589,-0.109,up,,False,,,False,,,5 other,,,False,,False,0
+ENSG00000177954,RPS27,-3.252,-0.036,-0.335,-1.137,down,M1,False,-1.1,-0.88,False,,,,,,False,,False,0
+ENSG00000153560,UBP1,3.25,0.029,0.094,-0.838,up,M4,False,,,False,,,5 other,,,False,,False,0
+ENSG00000111319,SCNN1A,-3.217,-0.05,3.05,0.423,down,M1,False,-0.08,-0.81,False,,,,,,False,,False,0
+ENSG00000109381,ELF2,-3.213,-0.022,-2.856,1.218,down,M4,False,-0.81,-0.83,False,,,,,,False,,False,0
+ENSG00000105852,PON3,-3.21,-0.053,-2.345,0.127,down,M2,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000057935,MTA3,-3.208,-0.024,-0.174,-0.049,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000169100,SLC25A6,-3.205,-0.037,2.035,0.595,down,,False,-0.73,0.7,False,,,,,,False,,False,0
+ENSG00000160293,VAV2,3.204,0.03,0.584,0.276,up,M2,False,0.67,0.55,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000048544,MRPS10,3.196,0.021,-1.706,-0.298,up,M3,False,0.39,-2.62,False,,,,,,False,,False,0
+ENSG00000143061,IGSF3,3.192,0.084,4.432,-0.065,up,M4,False,,,False,,,,,,False,,False,0
+ENSG00000180354,MTURN,-3.179,-0.054,1.343,-1.615,down,M4,False,0.46,0.48,False,,,5 other,,,False,,False,0
+ENSG00000205544,TMEM256,-3.179,-0.033,-2.075,-0.346,down,M1,False,,,False,,,,,,False,,False,0
+ENSG00000131951,LRRC9,3.163,0.08,-0.946,-0.915,up,,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000095564,BTAF1,-3.15,-0.019,0.654,2.162,down,M4,False,1.75,1.76,False,,,,,,False,,False,0
+ENSG00000151491,EPS8,-3.149,-0.02,0.242,0.5,down,M4,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000116704,SLC35D1,3.143,0.023,-3.427,-2.056,up,M2,False,-0.61,-1.36,False,,,,,,False,,False,0
+ENSG00000164244,PRRC1,3.139,0.032,0.022,-0.061,up,M3,False,-0.86,-3.54,False,,,5 other,,,False,,False,0
+ENSG00000106025,TSPAN12,3.116,0.029,-1.737,-1.476,up,M2,False,-2.07,-1.98,False,,,,,,False,,False,0
+ENSG00000151468,CCDC3,-3.114,-0.037,6.557,3.62,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000186907,RTN4RL2,3.105,0.061,-2.184,-2.662,up,M2,False,0.33,-0.52,False,,,,,,False,,False,0
+ENSG00000241399,CD302,-3.091,-0.039,-2.839,-0.796,down,M2,False,,,False,,,,,,False,,False,0
+ENSG00000163082,SGPP2,-3.088,-0.074,3.307,-0.159,down,,False,,,False,,,2 human genetics,,,False,,False,0
+ENSG00000145741,BTF3,-3.088,-0.024,-1.216,-0.947,down,M1,False,0.8,-0.14,False,,,,,,False,,False,0
+ENSG00000111058,ACSS3,3.056,0.039,-1.822,0.323,up,M2,False,-1.84,0.28,False,,,5 other,,,False,,False,0
+ENSG00000126226,PCID2,-3.051,-0.023,-1.064,0.264,down,M4,False,1.95,1.04,False,,,,,,False,,False,0
+ENSG00000025156,HSF2,-3.04,-0.027,0.012,0.716,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000113209,PCDHB5,-3.035,-0.08,0.703,-0.388,down,,False,,,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000120053,GOT1,-3.019,-0.051,-0.486,1.193,down,M1,False,-2.27,-2.45,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000118564,FBXL5,2.986,0.019,-4.419,-2.044,up,M2,False,-0.64,-2.04,False,,,,,,False,,False,0
+ENSG00000164494,PDSS2,2.964,0.024,-1.458,0.281,up,M2,False,0.02,-3.08,False,,,5 other,,,False,,False,0
+ENSG00000170509,HSD17B13,2.959,0.053,-2.998,-0.044,up,M2,False,0.21,0.16,False,,,,,,False,,False,0
+ENSG00000149050,ZNF214,-2.958,-0.045,-0.84,0.081,down,,False,,,False,,,,,,False,,False,0
+ENSG00000197956,S100A6,-2.949,-0.059,5.832,-2.404,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000092036,HAUS4,-2.943,-0.044,-0.911,-0.142,down,M4,False,,,False,,,,,,False,,False,0
+ENSG00000151632,AKR1C2,2.931,0.073,-2.253,-1.14,up,M2,False,,,False,,,,,,False,,False,0
+ENSG00000169607,CKAP2L,2.93,0.099,-0.358,-1.32,up,,False,,,False,,,,,,False,,False,0
+ENSG00000076067,RBMS2,-2.918,-0.034,4.411,0.816,down,M4,False,-3.05,-0.39,False,,,5 other,,,False,,False,0
+ENSG00000128335,APOL2,2.917,0.04,0.965,0.42,up,M3,False,-2.13,-2.35,False,,,"4 tractable, no drug",,,False,,False,0
+ENSG00000132879,FBXO44,2.916,0.041,0.72,-0.292,up,M2,False,-2.41,0.54,False,,,,,,False,,False,0
+ENSG00000105647,PIK3R2,2.913,0.049,-0.744,-0.833,up,,False,-2.49,-1.49,False,,,,,,False,,False,0
+ENSG00000159147,DONSON,2.907,0.029,-0.343,0.139,up,M3,False,-0.65,-0.97,False,,,5 other,,,False,,False,0
+ENSG00000165507,DEPP1,-2.899,-0.084,2.969,1.82,down,M1,False,-4.48,-0.77,False,,,,,,False,,False,0
+ENSG00000057294,PKP2,2.899,0.04,-3.244,-1.829,up,M2,False,-0.53,-2.03,False,,,,,,False,,False,0
+ENSG00000275718,CCL15,-2.898,-0.082,1.714,1.266,down,,False,,,False,,,,,,False,,False,0
+ENSG00000179632,MAF1,-2.897,-0.028,0.266,0.333,down,M1,False,-3.14,-1.14,False,,,,,,False,,False,0
+ENSG00000099910,KLHL22,2.889,0.024,1.263,0.243,up,M3,False,,,False,,,,,,False,,False,0
+ENSG00000162244,RPL29,-2.857,-0.021,-1.06,-1.288,down,M1,False,-0.38,-0.95,False,,,,,,False,,False,0
+ENSG00000170275,CRTAP,-2.847,-0.019,0.155,-0.968,down,M4,False,-0.41,-2.21,False,,,,,,False,,False,0
+ENSG00000146678,IGFBP1,-2.835,-0.173,-0.498,2.465,down,M1,False,-4.19,2.78,False,,,,,,False,,False,0
+ENSG00000114942,EEF1B2,-2.834,-0.026,-1.243,-0.857,down,M1,False,0.17,-0.91,False,,,,,,False,,False,0
+ENSG00000164976,MYORG,2.833,0.04,-1.352,-1.357,up,M2,False,0.3,-1.36,False,,,,,,False,,False,0
+ENSG00000174885,NLRP6,2.831,0.084,-3.666,-2.369,up,,False,-1.01,0.5,False,,,,,,False,,False,0

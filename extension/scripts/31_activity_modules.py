@@ -1,8 +1,8 @@
 """31 — Co-expression modules of the activity axis.
 
 The robust composition-adjusted NAS genes (step 21b) are clustered on their mean within-cohort correlation in seven cohorts with
-sex annotation (Ward linkage, four clusters). Result: M1 secreted-protein (down), M2 lipid-metabolic (up), M3 inflammatory-matrix (up),
-M4 long-gene (down). Average linkage recovers M1-M3 (sensitivity table).
+sex annotation (Ward linkage, four clusters). Modules are named by rule (direction and size); Table_X1b gives their content (gene families, gene length, hub genes).
+With the per-cohort coefficients of step 21 the four were: secreted-protein (M1), lipid-metabolic (M2), inflammatory-matrix (M3), long-gene (M4). Average linkage recovers M1-M3 (sensitivity table).
 
 Usage: python 31_activity_modules.py <repo_root> <geo_dir> <geo_series.pkl> <two_axes_per_cohort.pkl> <outdir> [CollecTRI_regulons.csv]
 Output: Table_X1_activity_modules_genes.csv, Table_X1b_module_summary.csv, Table_X1c_clustering_sensitivity.csv, activity_modules.pkl
@@ -17,7 +17,11 @@ from ext_common import COHORTS, NAMES, load, to_ids, dl_meta
 
 PER = pickle.load(open(sys.argv[4], 'rb')); OUT = sys.argv[5]; os.makedirs(OUT, exist_ok=True); CT = sys.argv[6] if len(sys.argv) > 6 else None
 SEVEN = ['GSE130970', 'GSE162694', 'GSE174478', 'GSE281797', 'GSE193066', 'GSE192959', 'GSE193080']
-NAME = {1: 'M1 secreted-protein (down)', 2: 'M2 lipid-metabolic (up)', 3: 'M3 inflammatory-matrix (up)', 4: 'M4 long-gene (down)'}
+NAME = {1: 'M1 (mostly down, smaller)', 2: 'M2 (mostly up, larger)', 3: 'M3 (mostly up, smaller)', 4: 'M4 (mostly down, larger)'}      # named by rule; the content of each module is in Table_X1b
+import re, pyannotables as pa
+_T = pa.tables()['homo_sapiens-GRCh38-ensembl100']; _T = _T[~_T.index.duplicated()]; GLEN = (_T['End'] - _T['Start']).astype(float)
+FAM = {'ribosomal and translation': r'^(RP[LS][0-9]|RPLP|EEF1|EIF[3-4]|UBA52|RACK1|NACA|BTF3)', 'immune and matrix': r'^(CD[0-9]+[A-Z]?$|HLA-|CXCL|CCL[0-9]|CCR[0-9]|IL[0-9]+R|TNF|LCP|FCGR|C1Q|TLR[0-9]|IRF|STAT[1-6]|IFI|GBP[1-7]|TREM|S100A|COL[0-9]+A|MMP[0-9]|TIMP[1-4]|LAM[ABC][0-9]|ITGA|ITGB|THBS|SERPINE|PDGF|TGFB|LGALS|ANXA|VIM$|TNC$)',
+       'hepatocyte metabolism': r'^(CYP[0-9]|APO[A-Z]|UGT[12]|SLC2[257]A|SLCO1|ADH[1-7]|ALDH|HSD|AKR1|ACS[LMS]|ACA[ACDT]|ACOX|ACOT|CPT[12]|FASN$|SCD$|DGAT|GPAM|GPD1|PKLR|PCK|G6PC|ME[1-3]$|ELOVL|FADS|PPAR|EHHADH|HADH|CES[12]|PNPLA|PLIN|LPIN|MOGAT|AGPAT|FABP|INSIG|SREBF|TM6SF2)'}
 
 E = {}
 for acc in SEVEN:
@@ -42,7 +46,8 @@ for i in MOD:
             if len(tg) < 15: continue
             k = len(set(nm) & tg)
             if k >= 4: enr.append((tf, k, stats.fisher_exact([[k, len(nm) - k], [len(tg) - k, len(bg) - len(tg) - len(nm) + k]], alternative='greater')[1]))
-    rows.append({'module': NAME[i], 'genes': len(MOD[i]), 'share up': round(np.mean([g in up for g in MOD[i]]), 2), 'hub genes': ', '.join(cen.index[:20]),
+    nms = pd.Series(nm).dropna().astype(str)
+    rows.append({'module': NAME[i], 'genes': len(MOD[i]), 'share up': round(np.mean([g in up for g in MOD[i]]), 2), **{f'{k} genes (%)': round(100 * nms.str.match(p).mean(), 1) for k, p in FAM.items()}, 'median genomic length (kb)': round(GLEN.reindex(MOD[i]).median() / 1e3, 1), 'hub genes': ', '.join(cen.index[:20]),
                  'CollecTRI regulons (targets in module, P)': '; '.join('%s (%d, %.1e)' % e for e in sorted(enr, key=lambda x: x[2])[:6])})
 pd.DataFrame(rows).to_csv(f'{OUT}/Table_X1b_module_summary.csv', index=False)
 

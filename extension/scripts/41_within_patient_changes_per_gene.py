@@ -11,7 +11,7 @@ Replaces the unscripted blocks 6 (tesamorelin, longitudinal) and 11 (GSE83452). 
                             composition scores as covariates.
     GSE193066 (58 untreated pairs, normalised values as deposited)
                             change between biopsies regressed on the change in NAS and in fibrosis stage; the axes used for
-                            comparison are re-estimated without this cohort.
+                            comparison, and the modules, are re-estimated without this cohort.
 Each contrast is compared with the two axes (Spearman over genes) and with the gene sets (activity up and down, composition up and
 down, modules M1 to M4): median t, share of genes in the direction of the set, Mann-Whitney P against all other genes.
 
@@ -63,9 +63,9 @@ C8 = ec.COHORTS; C7 = [c for c in C8 if c != 'GSE193066']
 
 
 def axes(cohorts):
-    a = ec.dl_meta(PER, 'A_nas', cohorts); f = ec.dl_meta(PER, 'U_fib', cohorts)
+    a = ec.dl_meta(PER, 'A_nas', cohorts); f = ec.dl_meta(PER, 'U_fib', cohorts); mod = MOD if len(cohorts) == len(C8) else ec.modules_from(PER, cohorts)      # modules also without the held-out cohort
     sets = {'activity up': (set(a.index[a.robust & (a.z > 0)]), 1), 'activity down': (set(a.index[a.robust & (a.z < 0)]), -1), 'composition up': (set(f.index[f.robust & (f.z > 0)]), 1), 'composition down': (set(f.index[f.robust & (f.z < 0)]), -1)}
-    for i, sg in [(1, -1), (2, 1), (3, 1), (4, -1)]: sets[MODF['names'][i]] = (set(MOD[i]), sg)
+    for i, sg in ([(1, -1), (2, 1), (3, 1), (4, -1)] if mod is not None else []): sets[MODF['names'][i]] = (set(mod[i]) & (set(a.index[a.robust & (a.z * sg > 0)])), sg)
     return a.z, f.z, sets
 
 

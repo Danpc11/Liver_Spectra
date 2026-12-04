@@ -7,7 +7,7 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–49 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19–54 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
@@ -238,13 +238,92 @@ Of the 13 plasma proteins that follow NAS in ATLAS, 8 are measured; 7 go in the 
 enriched measurement does not (rho -0.09). No further liver-tissue proteome could be added: the PRIDE file server is not
 reachable from the analysis machine, and the candidates need their processed tables supplied by hand.
 
+## Everything on the primary model (ext-v0.10.0)
+
+`results/primary/bNN` now holds steps 21b, 31 to 41, 43 and 46 run on `intermediate/primary_per_cohort.pkl`, with three changes
+asked for by the second review:
+- **Modules are named by rule** (step 31): M1 mostly down, smaller; M2 mostly up, larger; M3 mostly up, smaller; M4 mostly down,
+  larger. Their content is in `b31/Table_X1b`: M1 is ribosomal and translation genes (38 % of its 47 genes, median length 6 kb),
+  M2 hepatocyte lipid metabolism (PPARA, SREBF1 and HNF4A targets), M4 long genes (median 93 kb). M3 keeps 47 of the 69 genes of
+  the earlier inflammatory-matrix module; the score tables still print the earlier names of M3 and M4.
+- **No fall-back to the modules of all cohorts.** Step 37 gives no M3 or M2 - M1 panel in a fold without four modules (6 of 8 folds
+  have them); step 41 builds the modules for the untreated pairs without GSE193066.
+- **Null with the fits of the primary model itself** (step 50, `rerun/b50`): NAS permuted within cohort and stage, pyDESeq2 refitted.
+  The table lists the permutations finished here; the script resumes and takes the number of permutations as an argument.
+
+Numbers that the manuscript should quote from `results/primary`:
+- Cross-section (b33): A ~ NAS 0.32, M3 ~ NAS 0.28, M2 - M1 ~ NAS 0.16 (8/8). External GSE225740: M3 rho 0.53 with NAS,
+  composition rho 0.60 with stage.
+- Paired cohorts (b34): composition persistence 0.76, 0.65, 0.55, 0.43, 0.51; measurement model in GSE193066: stability 0.91
+  [0.51, 1.23], reliability of the score 0.84 [0.59, 1.25], of stage 0.20 [-0.09, 0.51].
+- Panels (b37): composition, 20 genes, rho 0.52 with stage in held-out cohorts (0.35 to 0.65, 8/8). M3 and M2 - M1 panels:
+  0.19 and 0.21 with NAS, positive in 5 of 6 folds; not ready.
+- Interventions per gene (b41): bariatric surgery 2,791 genes and diet 21 with FDR < 0.05; rho with the activity axis -0.25 and
+  -0.17. Surgery reverses M3 (95 % of its genes down) and M2 (75 %); diet reverses M3 (93 %) and M2 (82 %). Untreated pairs, with
+  modules built without that cohort: change per point of NAS follows M1 (81 %), M3 (67 %) and M4 (67 %), not M2 (53 %).
+- Sample size (b36) still takes the staging error of GSE193066 as one of its two calibrations. After step 45 that calibration
+  is one cohort's value, not a general one; the table is a conditional projection.
+- `Table_Z2` of step 35 keeps the modules of all cohorts for H and I; the held-out figures to quote are those of step 48.
+
+## Chromatin, reversibility, mechanism and integrated targets (ext-v0.11.0)
+
+**Step 50, null with the fits of the primary model**: 10 permutations of NAS within cohort and stage with pyDESeq2 refitted:
+median 0 and maximum 8 robust activity genes, against 440 observed.
+
+**Step 51, the two axes in chromatin** (H3K27ac, 99 biopsies, GSE267119; cell-type scores from peaks accessible in one cell type
+of a liver multiome; `rerun/b51`).
+
+| | not adjusted | cell-type-adjusted | adjusted / unadjusted effect |
+|---|---|---|---|
+| peaks with FDR < 0.05, fibrosis stage | 17,894 | 0 | 0.23 (0.22 to 0.23) |
+| peaks with FDR < 0.05, NAS | 2,944 | 2,434 | 0.91 (0.91 to 0.92) |
+
+Promoter acetylation follows the RNA axes: 82 % of 970 composition genes and 77 % of 304 activity genes in the same direction.
+The same contrast now holds in three layers: the cell-type scores absorb 73 % of the fibrosis effect in RNA, 77 % in H3K27ac and
+all significant stage proteins in two proteomes, and 21 % and 9 % of the NAS effect. No second chromatin cohort with histology
+was found in GEO; the candidate for an epigenome replication is DNA methylation (GSE180474, 341 livers with fibrosis stage).
+
+**Step 52, reversibility** (GSE83452; `rerun/b52`). Shifts are expressed in the histological units of the primary model: the
+number of NAS points, or fibrosis stages, that would move the same genes by the same amount. The disease effect is estimated
+in patients without a second biopsy, so it shares no sample with the change.
+
+| programme | gap NASH - no NASH | surgery, NASH resolved (n 14) | diet, NASH resolved (n 6) | diet, NASH persists (n 16) |
+|---|---|---|---|---|
+| activity, NAS points | 1.17 (0.28 to 1.94) | -3.68 (-4.73 to -2.90) | -0.64 (-1.23 to -0.15) | -0.32 (-1.36 to 0.78) |
+| module M3, NAS points | 1.37 (0.35 to 2.40) | -6.53 (-7.81 to -5.19) | -1.48 (-2.70 to -0.29) | -1.06 (-2.64 to 0.62) |
+| module M2, NAS points | 1.36 (0.19 to 2.34) | -3.95 (-5.12 to -2.86) | -0.39 (-1.33 to 0.84) | -0.70 (-2.08 to 0.75) |
+| composition, fibrosis stages | 0.36 (0.02 to 0.74) | -0.29 (-0.54 to -0.10) | -0.06 (-0.36 to 0.59) | 0.13 (-0.16 to 0.41) |
+
+- The activity programme is reversible within a year and the size of the reversal follows the outcome: several NAS points after
+  surgery, under one point after diet with resolution, none measurable when NASH persists.
+- Composition moves by a third of a stage after surgery and not at all with diet.
+- The ratio change / gap (reversal fraction, with the exponential half-time derived from it) is in `Table_RM1`; the gap in this
+  obese cohort is small and its interval wide, so the ratios are unstable (surgery goes beyond the level of obese patients
+  without NASH). The changes in units are the robust quantity. Microarray compression makes them lower bounds.
+
+**Step 53, mechanism across layers** (`rerun/b53`).
+- GSEA (Hallmark): the activity axis is lipid and sterol metabolism (fatty acid metabolism, peroxisome, adipogenesis, cholesterol
+  homeostasis, bile acid metabolism, mTORC1), with support in the Niu proteome and reversed by surgery. The inflammatory sets
+  (TNF-NFkB, IL6-JAK-STAT3, allograft rejection, EMT) belong to the composition axis in cross-section and fall after surgery.
+- Regulons (CollecTRI, the successor of DoRothEA): SREBF2, MLXIPL (ChREBP) and SREBF1 lead the activity axis, with support in
+  protein (Niu, t 4.3 and 4.5 for the SREBFs), in promoter H3K27ac (3.4 and 3.5) and with reversal after surgery (-4.2 and -4.0).
+- Co-expression network on composition-adjusted residuals (4,000 genes, 14 modules): N3 (372 genes; cholesterol synthesis and
+  cell cycle; SREBF1/2 and E2F regulons; hubs ME1, IDI1, SQLE, FDFT1, HMGCS1, ELOVL6, DHCR7) rises with NAS in 8/8 cohorts and
+  falls after surgery. N4 (185 genes; PLIN1, FNDC5, CES3, ENO3, INHBE, CEBPA) rises with NAS and falls with stage. N7 (117 genes;
+  glucocorticoid and fasting programme: TAT, PPARGC1A, PER1, KLF15, KLF9, TSC22D3; NR3C1 regulon) falls with NAS.
+
+**Step 54, integrated targets** (`rerun/b54/Table_T8`, `Fig_integrated_targets.png`). Eight independent layers for the 440 activity
+genes. Five layers: ACOT12, APOF, TP53I3. Four: GCAT, AMDHD1, P4HA1, PPIF, CES1, PKLR, ENO3, NT5E, MYH10, ME1, CD151, CDNF,
+SERPINC1, ACAT1, PEPD. Of the activity genes measured in each layer, 32 % have support in liver protein, 22 % in promoter
+H3K27ac and 11 % in plasma. A count of layers ranks hypotheses; it is not evidence of benefit from intervention.
+
 ## Known limits (see also `results/rerun/b35`)
 
 1. "Composition" means cell-type programmes: markers and deconvolution in bulk tissue cannot separate cell number from cell state.
 2. Modules and the hepatocyte contrast H = M2 − M1 were defined after looking at the data; results that rest on them are exploratory.
    They hold when genes are selected in seven cohorts and tested in the eighth (`Table_Z2`).
-3. The primary model (step 44) is the source of the headline numbers. Steps 33 and 36 to 43 still use the gene sets of step 21
-   and have to be re-run on `results/primary` before the manuscript quotes them. Step 46 mixes the primary model with tables of steps 41 and 42
+3. The primary model (step 44) is the source of the headline numbers, and `results/primary` holds every step re-run on it
+   (ext-v0.10.0). `results/rerun/b21` to `b43` and `results/blockN` are the earlier model and are kept as the record. Step 46 mixes the primary model with tables of steps 41 and 42
    and of blocks 5 and 7, which predate it.
 4. Five cohorts enter the meta-analysis with pyDESeq2 and three with OLS (no raw counts).
 5. The measurement model with liver RNA has one cohort of 58 untreated pairs, and its two clinical conclusions do not replicate

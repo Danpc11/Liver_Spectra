@@ -1,0 +1,4 @@
+pairs,n,"composition score, first vs second biopsy",hepatocyte contrast H,inflammatory-matrix I,fibrosis stage,NAS,composition at first biopsy vs stage at second,"stability (composition, stage)",reliability of the composition score,reliability of stage
+all labelled pairs,58,0.76 (P 3.4e-12),0.25 (P 0.058),0.45 (P 0.00043),0.19 (P 0.16),0.22 (P 0.095),0.49 (P 9.3e-05),0.93,0.86,0.2
+"without the pairs with r < 0.1 (HUnafld039, HUnafld038, HUnafld035)",55,0.82 (P 3e-14),0.27 (P 0.047),0.46 (P 0.00039),0.18 (P 0.18),0.21 (P 0.13),0.50 (P 0.00011),0.93,0.88,0.19
+identity supported,19,0.78 (P 9e-05),0.18 (P 0.45),0.51 (P 0.026),-0.20 (P 0.42),0.40 (P 0.09),0.56 (P 0.012),0.65,1.13,-0.31

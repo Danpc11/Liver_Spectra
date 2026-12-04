@@ -1,386 +1,386 @@
 module,gene,gene_id,direction
-M1 secreted-protein (down),MRPS24,ENSG00000062582,down
-M1 secreted-protein (down),HSD17B2,ENSG00000086696,down
-M1 secreted-protein (down),RPL6,ENSG00000089009,down
-M1 secreted-protein (down),FGL1,ENSG00000104760,down
-M1 secreted-protein (down),PLEKHA4,ENSG00000105559,down
-M1 secreted-protein (down),SCNN1A,ENSG00000111319,down
-M1 secreted-protein (down),RPL24,ENSG00000114391,down
-M1 secreted-protein (down),EEF1B2,ENSG00000114942,down
-M1 secreted-protein (down),IGFBP2,ENSG00000115457,down
-M1 secreted-protein (down),GOT1,ENSG00000120053,down
-M1 secreted-protein (down),PFDN5,ENSG00000123349,down
-M1 secreted-protein (down),IGFLR1,ENSG00000126246,down
-M1 secreted-protein (down),SHBG,ENSG00000129214,down
-M1 secreted-protein (down),RPL36,ENSG00000130255,down
-M1 secreted-protein (down),TPT1,ENSG00000133112,down
-M1 secreted-protein (down),ATP5MC2,ENSG00000135390,down
-M1 secreted-protein (down),RPL35,ENSG00000136942,down
-M1 secreted-protein (down),RPS6,ENSG00000137154,down
-M1 secreted-protein (down),ATRAID,ENSG00000138085,down
-M1 secreted-protein (down),RPS11,ENSG00000142534,down
-M1 secreted-protein (down),RPL11,ENSG00000142676,down
-M1 secreted-protein (down),RPS8,ENSG00000142937,down
-M1 secreted-protein (down),JTB,ENSG00000143543,down
-M1 secreted-protein (down),HAX1,ENSG00000143575,down
-M1 secreted-protein (down),CSRNP1,ENSG00000144655,down
-M1 secreted-protein (down),BTF3,ENSG00000145741,down
-M1 secreted-protein (down),IGFBP1,ENSG00000146678,down
-M1 secreted-protein (down),RPL7A,ENSG00000148303,down
-M1 secreted-protein (down),FAM171A1,ENSG00000148468,down
-M1 secreted-protein (down),TRPT1,ENSG00000149743,down
-M1 secreted-protein (down),MZT2B,ENSG00000152082,down
-M1 secreted-protein (down),SLC16A1,ENSG00000155380,down
-M1 secreted-protein (down),ST6GALNAC6,ENSG00000160408,down
-M1 secreted-protein (down),RPL29,ENSG00000162244,down
-M1 secreted-protein (down),DEPP1,ENSG00000165507,down
-M1 secreted-protein (down),KDF1,ENSG00000175707,down
-M1 secreted-protein (down),RPS27,ENSG00000177954,down
-M1 secreted-protein (down),IMP3,ENSG00000177971,down
-M1 secreted-protein (down),MAF1,ENSG00000179632,down
-M1 secreted-protein (down),RPL14,ENSG00000188846,down
-M1 secreted-protein (down),NACA,ENSG00000196531,down
-M1 secreted-protein (down),RPL12,ENSG00000197958,down
-M1 secreted-protein (down),RACK1,ENSG00000204628,down
-M1 secreted-protein (down),TMEM256,ENSG00000205544,down
-M1 secreted-protein (down),PPP1R3G,ENSG00000219607,down
-M1 secreted-protein (down),UBA52,ENSG00000221983,down
-M1 secreted-protein (down),ZNF688,ENSG00000229809,down
-M2 lipid-metabolic (up),AASS,ENSG00000008311,down
-M2 lipid-metabolic (up),ST3GAL1,ENSG00000008513,down
-M2 lipid-metabolic (up),IGF1,ENSG00000017427,down
-M2 lipid-metabolic (up),C8B,ENSG00000021852,down
-M2 lipid-metabolic (up),MAP2K3,ENSG00000034152,up
-M2 lipid-metabolic (up),C6,ENSG00000039537,down
-M2 lipid-metabolic (up),PKP2,ENSG00000057294,up
-M2 lipid-metabolic (up),PIGV,ENSG00000060642,down
-M2 lipid-metabolic (up),DGAT2,ENSG00000062282,up
-M2 lipid-metabolic (up),ISOC1,ENSG00000066583,up
-M2 lipid-metabolic (up),CDHR2,ENSG00000074276,up
-M2 lipid-metabolic (up),ACAT1,ENSG00000075239,up
-M2 lipid-metabolic (up),AFM,ENSG00000079557,up
-M2 lipid-metabolic (up),MAGI3,ENSG00000081026,down
-M2 lipid-metabolic (up),GCKR,ENSG00000084734,up
-M2 lipid-metabolic (up),IGSF9,ENSG00000085552,up
-M2 lipid-metabolic (up),WNT11,ENSG00000085741,up
-M2 lipid-metabolic (up),RBBP9,ENSG00000089050,up
-M2 lipid-metabolic (up),ABCC6,ENSG00000091262,up
-M2 lipid-metabolic (up),HDAC6,ENSG00000094631,up
-M2 lipid-metabolic (up),CDHR5,ENSG00000099834,up
-M2 lipid-metabolic (up),GCAT,ENSG00000100116,down
-M2 lipid-metabolic (up),APOL1,ENSG00000100342,up
-M2 lipid-metabolic (up),PNPLA3,ENSG00000100344,up
-M2 lipid-metabolic (up),ITPK1,ENSG00000100605,up
-M2 lipid-metabolic (up),DHRS7,ENSG00000100612,up
-M2 lipid-metabolic (up),CTSZ,ENSG00000101160,up
-M2 lipid-metabolic (up),ISM1,ENSG00000101230,up
-M2 lipid-metabolic (up),AHCY,ENSG00000101444,down
-M2 lipid-metabolic (up),MAP1LC3A,ENSG00000101460,up
-M2 lipid-metabolic (up),ATP11C,ENSG00000101974,up
-M2 lipid-metabolic (up),CRYM,ENSG00000103316,up
-M2 lipid-metabolic (up),BCKDK,ENSG00000103507,up
-M2 lipid-metabolic (up),OLFM2,ENSG00000105088,up
-M2 lipid-metabolic (up),FGF21,ENSG00000105550,up
-M2 lipid-metabolic (up),PON3,ENSG00000105852,down
-M2 lipid-metabolic (up),TSPAN12,ENSG00000106025,up
-M2 lipid-metabolic (up),GCK,ENSG00000106633,up
-M2 lipid-metabolic (up),LHPP,ENSG00000107902,up
-M2 lipid-metabolic (up),PPIF,ENSG00000108179,up
-M2 lipid-metabolic (up),ASPA,ENSG00000108381,down
-M2 lipid-metabolic (up),ENO3,ENSG00000108515,up
-M2 lipid-metabolic (up),MTCH2,ENSG00000109919,up
-M2 lipid-metabolic (up),ACSS3,ENSG00000111058,up
-M2 lipid-metabolic (up),CMAS,ENSG00000111726,up
-M2 lipid-metabolic (up),FRK,ENSG00000111816,up
-M2 lipid-metabolic (up),GHR,ENSG00000112964,up
-M2 lipid-metabolic (up),C9,ENSG00000113600,down
-M2 lipid-metabolic (up),EHHADH,ENSG00000113790,up
-M2 lipid-metabolic (up),ACVR2B,ENSG00000114739,down
-M2 lipid-metabolic (up),ACADL,ENSG00000115361,up
-M2 lipid-metabolic (up),SCP2,ENSG00000116171,up
-M2 lipid-metabolic (up),FBXO2,ENSG00000116661,up
-M2 lipid-metabolic (up),PRG4,ENSG00000116690,up
-M2 lipid-metabolic (up),SLC35D1,ENSG00000116704,up
-M2 lipid-metabolic (up),ECE1,ENSG00000117298,down
-M2 lipid-metabolic (up),AKR1A1,ENSG00000117448,up
-M2 lipid-metabolic (up),SERPINC1,ENSG00000117601,down
-M2 lipid-metabolic (up),FBXL5,ENSG00000118564,up
-M2 lipid-metabolic (up),PTPA,ENSG00000119383,up
-M2 lipid-metabolic (up),GPAM,ENSG00000119927,up
-M2 lipid-metabolic (up),AKR1D1,ENSG00000122787,up
-M2 lipid-metabolic (up),C4BPB,ENSG00000123843,down
-M2 lipid-metabolic (up),TTPAL,ENSG00000124120,up
-M2 lipid-metabolic (up),PEPD,ENSG00000124299,up
-M2 lipid-metabolic (up),GNMT,ENSG00000124713,down
-M2 lipid-metabolic (up),PDE11A,ENSG00000128655,up
-M2 lipid-metabolic (up),GAMT,ENSG00000130005,down
-M2 lipid-metabolic (up),FBXO44,ENSG00000132879,up
-M2 lipid-metabolic (up),MRO,ENSG00000134042,up
-M2 lipid-metabolic (up),NT5E,ENSG00000135318,down
-M2 lipid-metabolic (up),NIPSNAP3A,ENSG00000136783,up
-M2 lipid-metabolic (up),ALDH1B1,ENSG00000137124,up
-M2 lipid-metabolic (up),RMDN3,ENSG00000137824,up
-M2 lipid-metabolic (up),RNF185,ENSG00000138942,up
-M2 lipid-metabolic (up),C1RL,ENSG00000139178,down
-M2 lipid-metabolic (up),INHBE,ENSG00000139269,up
-M2 lipid-metabolic (up),TMEM19,ENSG00000139291,up
-M2 lipid-metabolic (up),AMDHD1,ENSG00000139344,down
-M2 lipid-metabolic (up),ERBB2,ENSG00000141736,up
-M2 lipid-metabolic (up),SOD1,ENSG00000142168,down
-M2 lipid-metabolic (up),NR1I3,ENSG00000143257,down
-M2 lipid-metabolic (up),PKLR,ENSG00000143627,up
-M2 lipid-metabolic (up),TRPM8,ENSG00000144481,up
-M2 lipid-metabolic (up),GASK1A,ENSG00000144649,up
-M2 lipid-metabolic (up),CLTRN,ENSG00000147003,up
-M2 lipid-metabolic (up),ADHFE1,ENSG00000147576,down
-M2 lipid-metabolic (up),DPYS,ENSG00000147647,up
-M2 lipid-metabolic (up),AKR1C2,ENSG00000151632,up
-M2 lipid-metabolic (up),GFRA1,ENSG00000151892,up
-M2 lipid-metabolic (up),ANKH,ENSG00000154122,up
-M2 lipid-metabolic (up),NCAM2,ENSG00000154654,up
-M2 lipid-metabolic (up),C8A,ENSG00000157131,down
-M2 lipid-metabolic (up),DMTN,ENSG00000158856,up
-M2 lipid-metabolic (up),AMFR,ENSG00000159461,up
-M2 lipid-metabolic (up),FNDC5,ENSG00000160097,up
-M2 lipid-metabolic (up),VAV2,ENSG00000160293,up
-M2 lipid-metabolic (up),TBC1D24,ENSG00000162065,up
-M2 lipid-metabolic (up),CLDN1,ENSG00000163347,up
-M2 lipid-metabolic (up),LEAP2,ENSG00000164406,up
-M2 lipid-metabolic (up),PDSS2,ENSG00000164494,up
-M2 lipid-metabolic (up),TP53INP1,ENSG00000164938,up
-M2 lipid-metabolic (up),MYORG,ENSG00000164976,up
-M2 lipid-metabolic (up),NUDT5,ENSG00000165609,up
-M2 lipid-metabolic (up),PRAP1,ENSG00000165828,up
-M2 lipid-metabolic (up),CENPV,ENSG00000166582,down
-M2 lipid-metabolic (up),PLIN1,ENSG00000166819,up
-M2 lipid-metabolic (up),GPD1,ENSG00000167588,up
-M2 lipid-metabolic (up),CYP7A1,ENSG00000167910,up
-M2 lipid-metabolic (up),EFNA1,ENSG00000169242,down
-M2 lipid-metabolic (up),HSD17B13,ENSG00000170509,up
-M2 lipid-metabolic (up),GATM,ENSG00000171766,up
-M2 lipid-metabolic (up),ACOT12,ENSG00000172497,up
-M2 lipid-metabolic (up),SMPDL3A,ENSG00000172594,down
-M2 lipid-metabolic (up),PPP1R3B,ENSG00000173281,up
-M2 lipid-metabolic (up),SLC16A13,ENSG00000174327,up
-M2 lipid-metabolic (up),PDZK1,ENSG00000174827,up
-M2 lipid-metabolic (up),ZDHHC14,ENSG00000175048,up
-M2 lipid-metabolic (up),INHBC,ENSG00000175189,up
-M2 lipid-metabolic (up),APOF,ENSG00000175336,down
-M2 lipid-metabolic (up),P2RY2,ENSG00000175591,up
-M2 lipid-metabolic (up),PLAAT3,ENSG00000176485,down
-M2 lipid-metabolic (up),CD151,ENSG00000177697,up
-M2 lipid-metabolic (up),CHID1,ENSG00000177830,up
-M2 lipid-metabolic (up),MAMDC4,ENSG00000177943,up
-M2 lipid-metabolic (up),GLDC,ENSG00000178445,up
-M2 lipid-metabolic (up),SRPRA,ENSG00000182934,up
-M2 lipid-metabolic (up),DGAT1,ENSG00000185000,up
-M2 lipid-metabolic (up),CDNF,ENSG00000185267,down
-M2 lipid-metabolic (up),LAMP1,ENSG00000185896,up
-M2 lipid-metabolic (up),RTN4RL2,ENSG00000186907,up
-M2 lipid-metabolic (up),ESPN,ENSG00000187017,up
-M2 lipid-metabolic (up),TMPRSS6,ENSG00000187045,up
-M2 lipid-metabolic (up),ACADSB,ENSG00000196177,down
-M2 lipid-metabolic (up),MME,ENSG00000196549,up
-M2 lipid-metabolic (up),CACNA1H,ENSG00000196557,up
-M2 lipid-metabolic (up),DPP4,ENSG00000197635,up
-M2 lipid-metabolic (up),HSD17B11,ENSG00000198189,down
-M2 lipid-metabolic (up),CNGA1,ENSG00000198515,down
-M2 lipid-metabolic (up),CES1,ENSG00000198848,up
-M2 lipid-metabolic (up),TM6SF2,ENSG00000213996,up
-M2 lipid-metabolic (up),ANG,ENSG00000214274,down
-M2 lipid-metabolic (up),STARD10,ENSG00000214530,up
-M2 lipid-metabolic (up),HSBP1L1,ENSG00000226742,down
-M2 lipid-metabolic (up),CD302,ENSG00000241399,down
-M2 lipid-metabolic (up),PEG10,ENSG00000242265,up
-M3 inflammatory-matrix (up),FGR,ENSG00000000938,up
-M3 inflammatory-matrix (up),LAMP2,ENSG00000005893,up
-M3 inflammatory-matrix (up),ELOVL5,ENSG00000012660,up
-M3 inflammatory-matrix (up),TYMP,ENSG00000025708,up
-M3 inflammatory-matrix (up),MRPS10,ENSG00000048544,up
-M3 inflammatory-matrix (up),BCAT1,ENSG00000060982,up
-M3 inflammatory-matrix (up),FAM107B,ENSG00000065809,up
-M3 inflammatory-matrix (up),ME1,ENSG00000065833,up
-M3 inflammatory-matrix (up),KDM4A,ENSG00000066135,up
-M3 inflammatory-matrix (up),DHRS9,ENSG00000073737,up
-M3 inflammatory-matrix (up),SLC1A3,ENSG00000079215,up
-M3 inflammatory-matrix (up),ME2,ENSG00000082212,up
-M3 inflammatory-matrix (up),MACROH2A2,ENSG00000099284,up
-M3 inflammatory-matrix (up),KLHL22,ENSG00000099910,up
-M3 inflammatory-matrix (up),CLCN7,ENSG00000103249,up
-M3 inflammatory-matrix (up),SERPINE1,ENSG00000106366,up
-M3 inflammatory-matrix (up),PLOD3,ENSG00000106397,up
-M3 inflammatory-matrix (up),TRIM14,ENSG00000106785,up
-M3 inflammatory-matrix (up),PPP1R9B,ENSG00000108819,up
-M3 inflammatory-matrix (up),GALNT18,ENSG00000110328,up
-M3 inflammatory-matrix (up),CD83,ENSG00000112149,up
-M3 inflammatory-matrix (up),TP53I3,ENSG00000115129,up
-M3 inflammatory-matrix (up),CNPPD1,ENSG00000115649,up
-M3 inflammatory-matrix (up),KIF14,ENSG00000118193,up
-M3 inflammatory-matrix (up),SGK1,ENSG00000118515,up
-M3 inflammatory-matrix (up),SLC17A5,ENSG00000119899,up
-M3 inflammatory-matrix (up),PTGFR,ENSG00000122420,up
-M3 inflammatory-matrix (up),OPTN,ENSG00000123240,up
-M3 inflammatory-matrix (up),KCNJ2,ENSG00000123700,down
-M3 inflammatory-matrix (up),GRIA3,ENSG00000125675,up
-M3 inflammatory-matrix (up),YWHAH,ENSG00000128245,up
-M3 inflammatory-matrix (up),APOL3,ENSG00000128284,up
-M3 inflammatory-matrix (up),APOL2,ENSG00000128335,up
-M3 inflammatory-matrix (up),AJUBA,ENSG00000129474,up
-M3 inflammatory-matrix (up),EFR3A,ENSG00000132294,up
-M3 inflammatory-matrix (up),DSC2,ENSG00000134755,down
-M3 inflammatory-matrix (up),CEMIP2,ENSG00000135048,up
-M3 inflammatory-matrix (up),NPL,ENSG00000135838,up
-M3 inflammatory-matrix (up),LCP1,ENSG00000136167,up
-M3 inflammatory-matrix (up),TTYH3,ENSG00000136295,up
-M3 inflammatory-matrix (up),TLR4,ENSG00000136869,up
-M3 inflammatory-matrix (up),EFCAB11,ENSG00000140025,up
-M3 inflammatory-matrix (up),ARRDC4,ENSG00000140450,up
-M3 inflammatory-matrix (up),SMYD2,ENSG00000143499,up
-M3 inflammatory-matrix (up),PSEN2,ENSG00000143801,up
-M3 inflammatory-matrix (up),DIXDC1,ENSG00000150764,up
-M3 inflammatory-matrix (up),CHST9,ENSG00000154080,up
-M3 inflammatory-matrix (up),DONSON,ENSG00000159147,up
-M3 inflammatory-matrix (up),RACGAP1,ENSG00000161800,up
-M3 inflammatory-matrix (up),IP6K3,ENSG00000161896,up
-M3 inflammatory-matrix (up),ARPC5,ENSG00000162704,up
-M3 inflammatory-matrix (up),FCAMR,ENSG00000162897,up
-M3 inflammatory-matrix (up),EIF4E3,ENSG00000163412,up
-M3 inflammatory-matrix (up),MEAF6,ENSG00000163875,up
-M3 inflammatory-matrix (up),PRRC1,ENSG00000164244,up
-M3 inflammatory-matrix (up),FOLR2,ENSG00000165457,down
-M3 inflammatory-matrix (up),TTC7B,ENSG00000165914,up
-M3 inflammatory-matrix (up),EEIG1,ENSG00000167106,up
-M3 inflammatory-matrix (up),DTWD2,ENSG00000169570,up
-M3 inflammatory-matrix (up),RRM2,ENSG00000171848,up
-M3 inflammatory-matrix (up),LPL,ENSG00000175445,up
-M3 inflammatory-matrix (up),TSHZ2,ENSG00000182463,up
-M3 inflammatory-matrix (up),ATL3,ENSG00000184743,up
-M3 inflammatory-matrix (up),UBE2H,ENSG00000186591,up
-M3 inflammatory-matrix (up),SHTN1,ENSG00000187164,up
-M3 inflammatory-matrix (up),TMEM63A,ENSG00000196187,up
-M3 inflammatory-matrix (up),GIMAP5,ENSG00000196329,down
-M3 inflammatory-matrix (up),RPS6KL1,ENSG00000198208,up
-M3 inflammatory-matrix (up),SACM1L,ENSG00000211456,up
-M4 long-gene (down),KDM7A,ENSG00000006459,down
-M4 long-gene (down),ARHGAP44,ENSG00000006740,down
-M4 long-gene (down),MYLIP,ENSG00000007944,down
-M4 long-gene (down),HSF2,ENSG00000025156,down
-M4 long-gene (down),IFT88,ENSG00000032742,down
-M4 long-gene (down),CAPG,ENSG00000042493,up
-M4 long-gene (down),ARHGAP6,ENSG00000047648,down
-M4 long-gene (down),MTA3,ENSG00000057935,down
-M4 long-gene (down),SLC12A2,ENSG00000064651,down
-M4 long-gene (down),IPO5,ENSG00000065150,down
-M4 long-gene (down),MYO9A,ENSG00000066933,down
-M4 long-gene (down),NFATC3,ENSG00000072736,down
-M4 long-gene (down),ZNF532,ENSG00000074657,down
-M4 long-gene (down),FRYL,ENSG00000075539,down
-M4 long-gene (down),MKRN2,ENSG00000075975,down
-M4 long-gene (down),RBMS2,ENSG00000076067,down
-M4 long-gene (down),EDN1,ENSG00000078401,down
-M4 long-gene (down),TNRC6C,ENSG00000078687,down
-M4 long-gene (down),EPB41L2,ENSG00000079819,down
-M4 long-gene (down),DLG3,ENSG00000082458,down
-M4 long-gene (down),YTHDC1,ENSG00000083896,down
-M4 long-gene (down),HAUS4,ENSG00000092036,down
-M4 long-gene (down),BTAF1,ENSG00000095564,down
-M4 long-gene (down),EIF3D,ENSG00000100353,down
-M4 long-gene (down),NIN,ENSG00000100503,up
-M4 long-gene (down),DAAM1,ENSG00000100592,up
-M4 long-gene (down),RBL2,ENSG00000103479,down
-M4 long-gene (down),ZNF175,ENSG00000105497,down
-M4 long-gene (down),GLIS3,ENSG00000107249,down
-M4 long-gene (down),MED13,ENSG00000108510,down
-M4 long-gene (down),BLMH,ENSG00000108578,down
-M4 long-gene (down),ELF2,ENSG00000109381,down
-M4 long-gene (down),CNOT2,ENSG00000111596,down
-M4 long-gene (down),HDDC2,ENSG00000111906,down
-M4 long-gene (down),BICRAL,ENSG00000112624,down
-M4 long-gene (down),THG1L,ENSG00000113272,down
-M4 long-gene (down),CDH6,ENSG00000113361,down
-M4 long-gene (down),DNAJC27,ENSG00000115137,down
-M4 long-gene (down),CCDC88A,ENSG00000115355,up
-M4 long-gene (down),USP34,ENSG00000115464,down
-M4 long-gene (down),NFE2L2,ENSG00000116044,down
-M4 long-gene (down),HDAC1,ENSG00000116478,down
-M4 long-gene (down),MOB3B,ENSG00000120162,down
-M4 long-gene (down),SOCS2,ENSG00000120833,down
-M4 long-gene (down),P4HA1,ENSG00000122884,down
-M4 long-gene (down),IFT81,ENSG00000122970,down
-M4 long-gene (down),FAM199X,ENSG00000123575,up
-M4 long-gene (down),LRRFIP1,ENSG00000124831,down
-M4 long-gene (down),PCID2,ENSG00000126226,down
-M4 long-gene (down),VIL1,ENSG00000127831,down
-M4 long-gene (down),PODXL,ENSG00000128567,down
-M4 long-gene (down),MYH10,ENSG00000133026,down
-M4 long-gene (down),KCNK1,ENSG00000135750,down
-M4 long-gene (down),WDR33,ENSG00000136709,down
-M4 long-gene (down),KIF13A,ENSG00000137177,down
-M4 long-gene (down),FXYD6,ENSG00000137726,down
-M4 long-gene (down),KYAT3,ENSG00000137944,down
-M4 long-gene (down),RASGEF1B,ENSG00000138670,down
-M4 long-gene (down),PELI2,ENSG00000139946,down
-M4 long-gene (down),FGF7,ENSG00000140285,down
-M4 long-gene (down),NT5C3B,ENSG00000141698,down
-M4 long-gene (down),IGSF3,ENSG00000143061,up
-M4 long-gene (down),HMCN1,ENSG00000143341,up
-M4 long-gene (down),GABPB2,ENSG00000143458,down
-M4 long-gene (down),ATP8B2,ENSG00000143515,down
-M4 long-gene (down),ANK2,ENSG00000145362,down
-M4 long-gene (down),PHIP,ENSG00000146247,down
-M4 long-gene (down),MMS22L,ENSG00000146263,up
-M4 long-gene (down),NIPSNAP2,ENSG00000146729,down
-M4 long-gene (down),RBMX,ENSG00000147274,down
-M4 long-gene (down),CSGALNACT1,ENSG00000147408,down
-M4 long-gene (down),C9orf72,ENSG00000147894,down
-M4 long-gene (down),CRIM1,ENSG00000150938,down
-M4 long-gene (down),CCDC3,ENSG00000151468,down
-M4 long-gene (down),EPS8,ENSG00000151491,down
-M4 long-gene (down),INPP1,ENSG00000151689,down
-M4 long-gene (down),NMT2,ENSG00000152465,down
-M4 long-gene (down),RBMS1,ENSG00000153250,down
-M4 long-gene (down),UBP1,ENSG00000153560,up
-M4 long-gene (down),TBCEL,ENSG00000154114,down
-M4 long-gene (down),DISP1,ENSG00000154309,down
-M4 long-gene (down),TNIK,ENSG00000154310,down
-M4 long-gene (down),TTC39B,ENSG00000155158,down
-M4 long-gene (down),CCR5,ENSG00000160791,up
-M4 long-gene (down),ZSWIM5,ENSG00000162415,down
-M4 long-gene (down),LZTFL1,ENSG00000163818,down
-M4 long-gene (down),PBRM1,ENSG00000163939,down
-M4 long-gene (down),SPRY1,ENSG00000164056,down
-M4 long-gene (down),FHIP1A,ENSG00000164142,down
-M4 long-gene (down),ITGA2,ENSG00000164171,down
-M4 long-gene (down),CMYA5,ENSG00000164309,down
-M4 long-gene (down),LMTK2,ENSG00000164715,down
-M4 long-gene (down),DACT1,ENSG00000165617,down
-M4 long-gene (down),USP54,ENSG00000166348,down
-M4 long-gene (down),ZNF3,ENSG00000166526,down
-M4 long-gene (down),HID1,ENSG00000167861,down
-M4 long-gene (down),ZNF507,ENSG00000168813,down
-M4 long-gene (down),PARM1,ENSG00000169116,down
-M4 long-gene (down),PTK2,ENSG00000169398,down
-M4 long-gene (down),PTPN9,ENSG00000169410,down
-M4 long-gene (down),CRTAP,ENSG00000170275,down
-M4 long-gene (down),RCAN2,ENSG00000172348,down
-M4 long-gene (down),ZNF791,ENSG00000173875,down
-M4 long-gene (down),RALGAPA1,ENSG00000174373,down
-M4 long-gene (down),RESF1,ENSG00000174718,down
-M4 long-gene (down),DPY19L3,ENSG00000178904,down
-M4 long-gene (down),PRKRA,ENSG00000180228,down
-M4 long-gene (down),MTURN,ENSG00000180354,down
-M4 long-gene (down),DYNC2H1,ENSG00000187240,down
-M4 long-gene (down),SECISBP2,ENSG00000187742,down
-M4 long-gene (down),COL14A1,ENSG00000187955,up
-M4 long-gene (down),ARID2,ENSG00000189079,down
-M4 long-gene (down),GTF2IRD2,ENSG00000196275,down
-M4 long-gene (down),PDGFA,ENSG00000197461,up
-M4 long-gene (down),ATG7,ENSG00000197548,up
-M4 long-gene (down),SIPA1L1,ENSG00000197555,down
-M4 long-gene (down),S100A6,ENSG00000197956,down
-M4 long-gene (down),ZNF121,ENSG00000197961,down
-M4 long-gene (down),ZNF69,ENSG00000198429,down
-M4 long-gene (down),CALM1,ENSG00000198668,down
-M4 long-gene (down),FOXJ3,ENSG00000198815,down
-M4 long-gene (down),SELENOM,ENSG00000198832,down
-M4 long-gene (down),TMEM273,ENSG00000204161,down
+"M1 (mostly down, smaller)",MRPS24,ENSG00000062582,down
+"M1 (mostly down, smaller)",HSD17B2,ENSG00000086696,down
+"M1 (mostly down, smaller)",RPL6,ENSG00000089009,down
+"M1 (mostly down, smaller)",FGL1,ENSG00000104760,down
+"M1 (mostly down, smaller)",PLEKHA4,ENSG00000105559,down
+"M1 (mostly down, smaller)",SCNN1A,ENSG00000111319,down
+"M1 (mostly down, smaller)",RPL24,ENSG00000114391,down
+"M1 (mostly down, smaller)",EEF1B2,ENSG00000114942,down
+"M1 (mostly down, smaller)",IGFBP2,ENSG00000115457,down
+"M1 (mostly down, smaller)",GOT1,ENSG00000120053,down
+"M1 (mostly down, smaller)",PFDN5,ENSG00000123349,down
+"M1 (mostly down, smaller)",IGFLR1,ENSG00000126246,down
+"M1 (mostly down, smaller)",SHBG,ENSG00000129214,down
+"M1 (mostly down, smaller)",RPL36,ENSG00000130255,down
+"M1 (mostly down, smaller)",TPT1,ENSG00000133112,down
+"M1 (mostly down, smaller)",ATP5MC2,ENSG00000135390,down
+"M1 (mostly down, smaller)",RPL35,ENSG00000136942,down
+"M1 (mostly down, smaller)",RPS6,ENSG00000137154,down
+"M1 (mostly down, smaller)",ATRAID,ENSG00000138085,down
+"M1 (mostly down, smaller)",RPS11,ENSG00000142534,down
+"M1 (mostly down, smaller)",RPL11,ENSG00000142676,down
+"M1 (mostly down, smaller)",RPS8,ENSG00000142937,down
+"M1 (mostly down, smaller)",JTB,ENSG00000143543,down
+"M1 (mostly down, smaller)",HAX1,ENSG00000143575,down
+"M1 (mostly down, smaller)",CSRNP1,ENSG00000144655,down
+"M1 (mostly down, smaller)",BTF3,ENSG00000145741,down
+"M1 (mostly down, smaller)",IGFBP1,ENSG00000146678,down
+"M1 (mostly down, smaller)",RPL7A,ENSG00000148303,down
+"M1 (mostly down, smaller)",FAM171A1,ENSG00000148468,down
+"M1 (mostly down, smaller)",TRPT1,ENSG00000149743,down
+"M1 (mostly down, smaller)",MZT2B,ENSG00000152082,down
+"M1 (mostly down, smaller)",SLC16A1,ENSG00000155380,down
+"M1 (mostly down, smaller)",ST6GALNAC6,ENSG00000160408,down
+"M1 (mostly down, smaller)",RPL29,ENSG00000162244,down
+"M1 (mostly down, smaller)",DEPP1,ENSG00000165507,down
+"M1 (mostly down, smaller)",KDF1,ENSG00000175707,down
+"M1 (mostly down, smaller)",RPS27,ENSG00000177954,down
+"M1 (mostly down, smaller)",IMP3,ENSG00000177971,down
+"M1 (mostly down, smaller)",MAF1,ENSG00000179632,down
+"M1 (mostly down, smaller)",RPL14,ENSG00000188846,down
+"M1 (mostly down, smaller)",NACA,ENSG00000196531,down
+"M1 (mostly down, smaller)",RPL12,ENSG00000197958,down
+"M1 (mostly down, smaller)",RACK1,ENSG00000204628,down
+"M1 (mostly down, smaller)",TMEM256,ENSG00000205544,down
+"M1 (mostly down, smaller)",PPP1R3G,ENSG00000219607,down
+"M1 (mostly down, smaller)",UBA52,ENSG00000221983,down
+"M1 (mostly down, smaller)",ZNF688,ENSG00000229809,down
+"M2 (mostly up, larger)",AASS,ENSG00000008311,down
+"M2 (mostly up, larger)",ST3GAL1,ENSG00000008513,down
+"M2 (mostly up, larger)",IGF1,ENSG00000017427,down
+"M2 (mostly up, larger)",C8B,ENSG00000021852,down
+"M2 (mostly up, larger)",MAP2K3,ENSG00000034152,up
+"M2 (mostly up, larger)",C6,ENSG00000039537,down
+"M2 (mostly up, larger)",PKP2,ENSG00000057294,up
+"M2 (mostly up, larger)",PIGV,ENSG00000060642,down
+"M2 (mostly up, larger)",DGAT2,ENSG00000062282,up
+"M2 (mostly up, larger)",ISOC1,ENSG00000066583,up
+"M2 (mostly up, larger)",CDHR2,ENSG00000074276,up
+"M2 (mostly up, larger)",ACAT1,ENSG00000075239,up
+"M2 (mostly up, larger)",AFM,ENSG00000079557,up
+"M2 (mostly up, larger)",MAGI3,ENSG00000081026,down
+"M2 (mostly up, larger)",GCKR,ENSG00000084734,up
+"M2 (mostly up, larger)",IGSF9,ENSG00000085552,up
+"M2 (mostly up, larger)",WNT11,ENSG00000085741,up
+"M2 (mostly up, larger)",RBBP9,ENSG00000089050,up
+"M2 (mostly up, larger)",ABCC6,ENSG00000091262,up
+"M2 (mostly up, larger)",HDAC6,ENSG00000094631,up
+"M2 (mostly up, larger)",CDHR5,ENSG00000099834,up
+"M2 (mostly up, larger)",GCAT,ENSG00000100116,down
+"M2 (mostly up, larger)",APOL1,ENSG00000100342,up
+"M2 (mostly up, larger)",PNPLA3,ENSG00000100344,up
+"M2 (mostly up, larger)",ITPK1,ENSG00000100605,up
+"M2 (mostly up, larger)",DHRS7,ENSG00000100612,up
+"M2 (mostly up, larger)",CTSZ,ENSG00000101160,up
+"M2 (mostly up, larger)",ISM1,ENSG00000101230,up
+"M2 (mostly up, larger)",AHCY,ENSG00000101444,down
+"M2 (mostly up, larger)",MAP1LC3A,ENSG00000101460,up
+"M2 (mostly up, larger)",ATP11C,ENSG00000101974,up
+"M2 (mostly up, larger)",CRYM,ENSG00000103316,up
+"M2 (mostly up, larger)",BCKDK,ENSG00000103507,up
+"M2 (mostly up, larger)",OLFM2,ENSG00000105088,up
+"M2 (mostly up, larger)",FGF21,ENSG00000105550,up
+"M2 (mostly up, larger)",PON3,ENSG00000105852,down
+"M2 (mostly up, larger)",TSPAN12,ENSG00000106025,up
+"M2 (mostly up, larger)",GCK,ENSG00000106633,up
+"M2 (mostly up, larger)",LHPP,ENSG00000107902,up
+"M2 (mostly up, larger)",PPIF,ENSG00000108179,up
+"M2 (mostly up, larger)",ASPA,ENSG00000108381,down
+"M2 (mostly up, larger)",ENO3,ENSG00000108515,up
+"M2 (mostly up, larger)",MTCH2,ENSG00000109919,up
+"M2 (mostly up, larger)",ACSS3,ENSG00000111058,up
+"M2 (mostly up, larger)",CMAS,ENSG00000111726,up
+"M2 (mostly up, larger)",FRK,ENSG00000111816,up
+"M2 (mostly up, larger)",GHR,ENSG00000112964,up
+"M2 (mostly up, larger)",C9,ENSG00000113600,down
+"M2 (mostly up, larger)",EHHADH,ENSG00000113790,up
+"M2 (mostly up, larger)",ACVR2B,ENSG00000114739,down
+"M2 (mostly up, larger)",ACADL,ENSG00000115361,up
+"M2 (mostly up, larger)",SCP2,ENSG00000116171,up
+"M2 (mostly up, larger)",FBXO2,ENSG00000116661,up
+"M2 (mostly up, larger)",PRG4,ENSG00000116690,up
+"M2 (mostly up, larger)",SLC35D1,ENSG00000116704,up
+"M2 (mostly up, larger)",ECE1,ENSG00000117298,down
+"M2 (mostly up, larger)",AKR1A1,ENSG00000117448,up
+"M2 (mostly up, larger)",SERPINC1,ENSG00000117601,down
+"M2 (mostly up, larger)",FBXL5,ENSG00000118564,up
+"M2 (mostly up, larger)",PTPA,ENSG00000119383,up
+"M2 (mostly up, larger)",GPAM,ENSG00000119927,up
+"M2 (mostly up, larger)",AKR1D1,ENSG00000122787,up
+"M2 (mostly up, larger)",C4BPB,ENSG00000123843,down
+"M2 (mostly up, larger)",TTPAL,ENSG00000124120,up
+"M2 (mostly up, larger)",PEPD,ENSG00000124299,up
+"M2 (mostly up, larger)",GNMT,ENSG00000124713,down
+"M2 (mostly up, larger)",PDE11A,ENSG00000128655,up
+"M2 (mostly up, larger)",GAMT,ENSG00000130005,down
+"M2 (mostly up, larger)",FBXO44,ENSG00000132879,up
+"M2 (mostly up, larger)",MRO,ENSG00000134042,up
+"M2 (mostly up, larger)",NT5E,ENSG00000135318,down
+"M2 (mostly up, larger)",NIPSNAP3A,ENSG00000136783,up
+"M2 (mostly up, larger)",ALDH1B1,ENSG00000137124,up
+"M2 (mostly up, larger)",RMDN3,ENSG00000137824,up
+"M2 (mostly up, larger)",RNF185,ENSG00000138942,up
+"M2 (mostly up, larger)",C1RL,ENSG00000139178,down
+"M2 (mostly up, larger)",INHBE,ENSG00000139269,up
+"M2 (mostly up, larger)",TMEM19,ENSG00000139291,up
+"M2 (mostly up, larger)",AMDHD1,ENSG00000139344,down
+"M2 (mostly up, larger)",ERBB2,ENSG00000141736,up
+"M2 (mostly up, larger)",SOD1,ENSG00000142168,down
+"M2 (mostly up, larger)",NR1I3,ENSG00000143257,down
+"M2 (mostly up, larger)",PKLR,ENSG00000143627,up
+"M2 (mostly up, larger)",TRPM8,ENSG00000144481,up
+"M2 (mostly up, larger)",GASK1A,ENSG00000144649,up
+"M2 (mostly up, larger)",CLTRN,ENSG00000147003,up
+"M2 (mostly up, larger)",ADHFE1,ENSG00000147576,down
+"M2 (mostly up, larger)",DPYS,ENSG00000147647,up
+"M2 (mostly up, larger)",AKR1C2,ENSG00000151632,up
+"M2 (mostly up, larger)",GFRA1,ENSG00000151892,up
+"M2 (mostly up, larger)",ANKH,ENSG00000154122,up
+"M2 (mostly up, larger)",NCAM2,ENSG00000154654,up
+"M2 (mostly up, larger)",C8A,ENSG00000157131,down
+"M2 (mostly up, larger)",DMTN,ENSG00000158856,up
+"M2 (mostly up, larger)",AMFR,ENSG00000159461,up
+"M2 (mostly up, larger)",FNDC5,ENSG00000160097,up
+"M2 (mostly up, larger)",VAV2,ENSG00000160293,up
+"M2 (mostly up, larger)",TBC1D24,ENSG00000162065,up
+"M2 (mostly up, larger)",CLDN1,ENSG00000163347,up
+"M2 (mostly up, larger)",LEAP2,ENSG00000164406,up
+"M2 (mostly up, larger)",PDSS2,ENSG00000164494,up
+"M2 (mostly up, larger)",TP53INP1,ENSG00000164938,up
+"M2 (mostly up, larger)",MYORG,ENSG00000164976,up
+"M2 (mostly up, larger)",NUDT5,ENSG00000165609,up
+"M2 (mostly up, larger)",PRAP1,ENSG00000165828,up
+"M2 (mostly up, larger)",CENPV,ENSG00000166582,down
+"M2 (mostly up, larger)",PLIN1,ENSG00000166819,up
+"M2 (mostly up, larger)",GPD1,ENSG00000167588,up
+"M2 (mostly up, larger)",CYP7A1,ENSG00000167910,up
+"M2 (mostly up, larger)",EFNA1,ENSG00000169242,down
+"M2 (mostly up, larger)",HSD17B13,ENSG00000170509,up
+"M2 (mostly up, larger)",GATM,ENSG00000171766,up
+"M2 (mostly up, larger)",ACOT12,ENSG00000172497,up
+"M2 (mostly up, larger)",SMPDL3A,ENSG00000172594,down
+"M2 (mostly up, larger)",PPP1R3B,ENSG00000173281,up
+"M2 (mostly up, larger)",SLC16A13,ENSG00000174327,up
+"M2 (mostly up, larger)",PDZK1,ENSG00000174827,up
+"M2 (mostly up, larger)",ZDHHC14,ENSG00000175048,up
+"M2 (mostly up, larger)",INHBC,ENSG00000175189,up
+"M2 (mostly up, larger)",APOF,ENSG00000175336,down
+"M2 (mostly up, larger)",P2RY2,ENSG00000175591,up
+"M2 (mostly up, larger)",PLAAT3,ENSG00000176485,down
+"M2 (mostly up, larger)",CD151,ENSG00000177697,up
+"M2 (mostly up, larger)",CHID1,ENSG00000177830,up
+"M2 (mostly up, larger)",MAMDC4,ENSG00000177943,up
+"M2 (mostly up, larger)",GLDC,ENSG00000178445,up
+"M2 (mostly up, larger)",SRPRA,ENSG00000182934,up
+"M2 (mostly up, larger)",DGAT1,ENSG00000185000,up
+"M2 (mostly up, larger)",CDNF,ENSG00000185267,down
+"M2 (mostly up, larger)",LAMP1,ENSG00000185896,up
+"M2 (mostly up, larger)",RTN4RL2,ENSG00000186907,up
+"M2 (mostly up, larger)",ESPN,ENSG00000187017,up
+"M2 (mostly up, larger)",TMPRSS6,ENSG00000187045,up
+"M2 (mostly up, larger)",ACADSB,ENSG00000196177,down
+"M2 (mostly up, larger)",MME,ENSG00000196549,up
+"M2 (mostly up, larger)",CACNA1H,ENSG00000196557,up
+"M2 (mostly up, larger)",DPP4,ENSG00000197635,up
+"M2 (mostly up, larger)",HSD17B11,ENSG00000198189,down
+"M2 (mostly up, larger)",CNGA1,ENSG00000198515,down
+"M2 (mostly up, larger)",CES1,ENSG00000198848,up
+"M2 (mostly up, larger)",TM6SF2,ENSG00000213996,up
+"M2 (mostly up, larger)",ANG,ENSG00000214274,down
+"M2 (mostly up, larger)",STARD10,ENSG00000214530,up
+"M2 (mostly up, larger)",HSBP1L1,ENSG00000226742,down
+"M2 (mostly up, larger)",CD302,ENSG00000241399,down
+"M2 (mostly up, larger)",PEG10,ENSG00000242265,up
+"M3 (mostly up, smaller)",FGR,ENSG00000000938,up
+"M3 (mostly up, smaller)",LAMP2,ENSG00000005893,up
+"M3 (mostly up, smaller)",ELOVL5,ENSG00000012660,up
+"M3 (mostly up, smaller)",TYMP,ENSG00000025708,up
+"M3 (mostly up, smaller)",MRPS10,ENSG00000048544,up
+"M3 (mostly up, smaller)",BCAT1,ENSG00000060982,up
+"M3 (mostly up, smaller)",FAM107B,ENSG00000065809,up
+"M3 (mostly up, smaller)",ME1,ENSG00000065833,up
+"M3 (mostly up, smaller)",KDM4A,ENSG00000066135,up
+"M3 (mostly up, smaller)",DHRS9,ENSG00000073737,up
+"M3 (mostly up, smaller)",SLC1A3,ENSG00000079215,up
+"M3 (mostly up, smaller)",ME2,ENSG00000082212,up
+"M3 (mostly up, smaller)",MACROH2A2,ENSG00000099284,up
+"M3 (mostly up, smaller)",KLHL22,ENSG00000099910,up
+"M3 (mostly up, smaller)",CLCN7,ENSG00000103249,up
+"M3 (mostly up, smaller)",SERPINE1,ENSG00000106366,up
+"M3 (mostly up, smaller)",PLOD3,ENSG00000106397,up
+"M3 (mostly up, smaller)",TRIM14,ENSG00000106785,up
+"M3 (mostly up, smaller)",PPP1R9B,ENSG00000108819,up
+"M3 (mostly up, smaller)",GALNT18,ENSG00000110328,up
+"M3 (mostly up, smaller)",CD83,ENSG00000112149,up
+"M3 (mostly up, smaller)",TP53I3,ENSG00000115129,up
+"M3 (mostly up, smaller)",CNPPD1,ENSG00000115649,up
+"M3 (mostly up, smaller)",KIF14,ENSG00000118193,up
+"M3 (mostly up, smaller)",SGK1,ENSG00000118515,up
+"M3 (mostly up, smaller)",SLC17A5,ENSG00000119899,up
+"M3 (mostly up, smaller)",PTGFR,ENSG00000122420,up
+"M3 (mostly up, smaller)",OPTN,ENSG00000123240,up
+"M3 (mostly up, smaller)",KCNJ2,ENSG00000123700,down
+"M3 (mostly up, smaller)",GRIA3,ENSG00000125675,up
+"M3 (mostly up, smaller)",YWHAH,ENSG00000128245,up
+"M3 (mostly up, smaller)",APOL3,ENSG00000128284,up
+"M3 (mostly up, smaller)",APOL2,ENSG00000128335,up
+"M3 (mostly up, smaller)",AJUBA,ENSG00000129474,up
+"M3 (mostly up, smaller)",EFR3A,ENSG00000132294,up
+"M3 (mostly up, smaller)",DSC2,ENSG00000134755,down
+"M3 (mostly up, smaller)",CEMIP2,ENSG00000135048,up
+"M3 (mostly up, smaller)",NPL,ENSG00000135838,up
+"M3 (mostly up, smaller)",LCP1,ENSG00000136167,up
+"M3 (mostly up, smaller)",TTYH3,ENSG00000136295,up
+"M3 (mostly up, smaller)",TLR4,ENSG00000136869,up
+"M3 (mostly up, smaller)",EFCAB11,ENSG00000140025,up
+"M3 (mostly up, smaller)",ARRDC4,ENSG00000140450,up
+"M3 (mostly up, smaller)",SMYD2,ENSG00000143499,up
+"M3 (mostly up, smaller)",PSEN2,ENSG00000143801,up
+"M3 (mostly up, smaller)",DIXDC1,ENSG00000150764,up
+"M3 (mostly up, smaller)",CHST9,ENSG00000154080,up
+"M3 (mostly up, smaller)",DONSON,ENSG00000159147,up
+"M3 (mostly up, smaller)",RACGAP1,ENSG00000161800,up
+"M3 (mostly up, smaller)",IP6K3,ENSG00000161896,up
+"M3 (mostly up, smaller)",ARPC5,ENSG00000162704,up
+"M3 (mostly up, smaller)",FCAMR,ENSG00000162897,up
+"M3 (mostly up, smaller)",EIF4E3,ENSG00000163412,up
+"M3 (mostly up, smaller)",MEAF6,ENSG00000163875,up
+"M3 (mostly up, smaller)",PRRC1,ENSG00000164244,up
+"M3 (mostly up, smaller)",FOLR2,ENSG00000165457,down
+"M3 (mostly up, smaller)",TTC7B,ENSG00000165914,up
+"M3 (mostly up, smaller)",EEIG1,ENSG00000167106,up
+"M3 (mostly up, smaller)",DTWD2,ENSG00000169570,up
+"M3 (mostly up, smaller)",RRM2,ENSG00000171848,up
+"M3 (mostly up, smaller)",LPL,ENSG00000175445,up
+"M3 (mostly up, smaller)",TSHZ2,ENSG00000182463,up
+"M3 (mostly up, smaller)",ATL3,ENSG00000184743,up
+"M3 (mostly up, smaller)",UBE2H,ENSG00000186591,up
+"M3 (mostly up, smaller)",SHTN1,ENSG00000187164,up
+"M3 (mostly up, smaller)",TMEM63A,ENSG00000196187,up
+"M3 (mostly up, smaller)",GIMAP5,ENSG00000196329,down
+"M3 (mostly up, smaller)",RPS6KL1,ENSG00000198208,up
+"M3 (mostly up, smaller)",SACM1L,ENSG00000211456,up
+"M4 (mostly down, larger)",KDM7A,ENSG00000006459,down
+"M4 (mostly down, larger)",ARHGAP44,ENSG00000006740,down
+"M4 (mostly down, larger)",MYLIP,ENSG00000007944,down
+"M4 (mostly down, larger)",HSF2,ENSG00000025156,down
+"M4 (mostly down, larger)",IFT88,ENSG00000032742,down
+"M4 (mostly down, larger)",CAPG,ENSG00000042493,up
+"M4 (mostly down, larger)",ARHGAP6,ENSG00000047648,down
+"M4 (mostly down, larger)",MTA3,ENSG00000057935,down
+"M4 (mostly down, larger)",SLC12A2,ENSG00000064651,down
+"M4 (mostly down, larger)",IPO5,ENSG00000065150,down
+"M4 (mostly down, larger)",MYO9A,ENSG00000066933,down
+"M4 (mostly down, larger)",NFATC3,ENSG00000072736,down
+"M4 (mostly down, larger)",ZNF532,ENSG00000074657,down
+"M4 (mostly down, larger)",FRYL,ENSG00000075539,down
+"M4 (mostly down, larger)",MKRN2,ENSG00000075975,down
+"M4 (mostly down, larger)",RBMS2,ENSG00000076067,down
+"M4 (mostly down, larger)",EDN1,ENSG00000078401,down
+"M4 (mostly down, larger)",TNRC6C,ENSG00000078687,down
+"M4 (mostly down, larger)",EPB41L2,ENSG00000079819,down
+"M4 (mostly down, larger)",DLG3,ENSG00000082458,down
+"M4 (mostly down, larger)",YTHDC1,ENSG00000083896,down
+"M4 (mostly down, larger)",HAUS4,ENSG00000092036,down
+"M4 (mostly down, larger)",BTAF1,ENSG00000095564,down
+"M4 (mostly down, larger)",EIF3D,ENSG00000100353,down
+"M4 (mostly down, larger)",NIN,ENSG00000100503,up
+"M4 (mostly down, larger)",DAAM1,ENSG00000100592,up
+"M4 (mostly down, larger)",RBL2,ENSG00000103479,down
+"M4 (mostly down, larger)",ZNF175,ENSG00000105497,down
+"M4 (mostly down, larger)",GLIS3,ENSG00000107249,down
+"M4 (mostly down, larger)",MED13,ENSG00000108510,down
+"M4 (mostly down, larger)",BLMH,ENSG00000108578,down
+"M4 (mostly down, larger)",ELF2,ENSG00000109381,down
+"M4 (mostly down, larger)",CNOT2,ENSG00000111596,down
+"M4 (mostly down, larger)",HDDC2,ENSG00000111906,down
+"M4 (mostly down, larger)",BICRAL,ENSG00000112624,down
+"M4 (mostly down, larger)",THG1L,ENSG00000113272,down
+"M4 (mostly down, larger)",CDH6,ENSG00000113361,down
+"M4 (mostly down, larger)",DNAJC27,ENSG00000115137,down
+"M4 (mostly down, larger)",CCDC88A,ENSG00000115355,up
+"M4 (mostly down, larger)",USP34,ENSG00000115464,down
+"M4 (mostly down, larger)",NFE2L2,ENSG00000116044,down
+"M4 (mostly down, larger)",HDAC1,ENSG00000116478,down
+"M4 (mostly down, larger)",MOB3B,ENSG00000120162,down
+"M4 (mostly down, larger)",SOCS2,ENSG00000120833,down
+"M4 (mostly down, larger)",P4HA1,ENSG00000122884,down
+"M4 (mostly down, larger)",IFT81,ENSG00000122970,down
+"M4 (mostly down, larger)",FAM199X,ENSG00000123575,up
+"M4 (mostly down, larger)",LRRFIP1,ENSG00000124831,down
+"M4 (mostly down, larger)",PCID2,ENSG00000126226,down
+"M4 (mostly down, larger)",VIL1,ENSG00000127831,down
+"M4 (mostly down, larger)",PODXL,ENSG00000128567,down
+"M4 (mostly down, larger)",MYH10,ENSG00000133026,down
+"M4 (mostly down, larger)",KCNK1,ENSG00000135750,down
+"M4 (mostly down, larger)",WDR33,ENSG00000136709,down
+"M4 (mostly down, larger)",KIF13A,ENSG00000137177,down
+"M4 (mostly down, larger)",FXYD6,ENSG00000137726,down
+"M4 (mostly down, larger)",KYAT3,ENSG00000137944,down
+"M4 (mostly down, larger)",RASGEF1B,ENSG00000138670,down
+"M4 (mostly down, larger)",PELI2,ENSG00000139946,down
+"M4 (mostly down, larger)",FGF7,ENSG00000140285,down
+"M4 (mostly down, larger)",NT5C3B,ENSG00000141698,down
+"M4 (mostly down, larger)",IGSF3,ENSG00000143061,up
+"M4 (mostly down, larger)",HMCN1,ENSG00000143341,up
+"M4 (mostly down, larger)",GABPB2,ENSG00000143458,down
+"M4 (mostly down, larger)",ATP8B2,ENSG00000143515,down
+"M4 (mostly down, larger)",ANK2,ENSG00000145362,down
+"M4 (mostly down, larger)",PHIP,ENSG00000146247,down
+"M4 (mostly down, larger)",MMS22L,ENSG00000146263,up
+"M4 (mostly down, larger)",NIPSNAP2,ENSG00000146729,down
+"M4 (mostly down, larger)",RBMX,ENSG00000147274,down
+"M4 (mostly down, larger)",CSGALNACT1,ENSG00000147408,down
+"M4 (mostly down, larger)",C9orf72,ENSG00000147894,down
+"M4 (mostly down, larger)",CRIM1,ENSG00000150938,down
+"M4 (mostly down, larger)",CCDC3,ENSG00000151468,down
+"M4 (mostly down, larger)",EPS8,ENSG00000151491,down
+"M4 (mostly down, larger)",INPP1,ENSG00000151689,down
+"M4 (mostly down, larger)",NMT2,ENSG00000152465,down
+"M4 (mostly down, larger)",RBMS1,ENSG00000153250,down
+"M4 (mostly down, larger)",UBP1,ENSG00000153560,up
+"M4 (mostly down, larger)",TBCEL,ENSG00000154114,down
+"M4 (mostly down, larger)",DISP1,ENSG00000154309,down
+"M4 (mostly down, larger)",TNIK,ENSG00000154310,down
+"M4 (mostly down, larger)",TTC39B,ENSG00000155158,down
+"M4 (mostly down, larger)",CCR5,ENSG00000160791,up
+"M4 (mostly down, larger)",ZSWIM5,ENSG00000162415,down
+"M4 (mostly down, larger)",LZTFL1,ENSG00000163818,down
+"M4 (mostly down, larger)",PBRM1,ENSG00000163939,down
+"M4 (mostly down, larger)",SPRY1,ENSG00000164056,down
+"M4 (mostly down, larger)",FHIP1A,ENSG00000164142,down
+"M4 (mostly down, larger)",ITGA2,ENSG00000164171,down
+"M4 (mostly down, larger)",CMYA5,ENSG00000164309,down
+"M4 (mostly down, larger)",LMTK2,ENSG00000164715,down
+"M4 (mostly down, larger)",DACT1,ENSG00000165617,down
+"M4 (mostly down, larger)",USP54,ENSG00000166348,down
+"M4 (mostly down, larger)",ZNF3,ENSG00000166526,down
+"M4 (mostly down, larger)",HID1,ENSG00000167861,down
+"M4 (mostly down, larger)",ZNF507,ENSG00000168813,down
+"M4 (mostly down, larger)",PARM1,ENSG00000169116,down
+"M4 (mostly down, larger)",PTK2,ENSG00000169398,down
+"M4 (mostly down, larger)",PTPN9,ENSG00000169410,down
+"M4 (mostly down, larger)",CRTAP,ENSG00000170275,down
+"M4 (mostly down, larger)",RCAN2,ENSG00000172348,down
+"M4 (mostly down, larger)",ZNF791,ENSG00000173875,down
+"M4 (mostly down, larger)",RALGAPA1,ENSG00000174373,down
+"M4 (mostly down, larger)",RESF1,ENSG00000174718,down
+"M4 (mostly down, larger)",DPY19L3,ENSG00000178904,down
+"M4 (mostly down, larger)",PRKRA,ENSG00000180228,down
+"M4 (mostly down, larger)",MTURN,ENSG00000180354,down
+"M4 (mostly down, larger)",DYNC2H1,ENSG00000187240,down
+"M4 (mostly down, larger)",SECISBP2,ENSG00000187742,down
+"M4 (mostly down, larger)",COL14A1,ENSG00000187955,up
+"M4 (mostly down, larger)",ARID2,ENSG00000189079,down
+"M4 (mostly down, larger)",GTF2IRD2,ENSG00000196275,down
+"M4 (mostly down, larger)",PDGFA,ENSG00000197461,up
+"M4 (mostly down, larger)",ATG7,ENSG00000197548,up
+"M4 (mostly down, larger)",SIPA1L1,ENSG00000197555,down
+"M4 (mostly down, larger)",S100A6,ENSG00000197956,down
+"M4 (mostly down, larger)",ZNF121,ENSG00000197961,down
+"M4 (mostly down, larger)",ZNF69,ENSG00000198429,down
+"M4 (mostly down, larger)",CALM1,ENSG00000198668,down
+"M4 (mostly down, larger)",FOXJ3,ENSG00000198815,down
+"M4 (mostly down, larger)",SELENOM,ENSG00000198832,down
+"M4 (mostly down, larger)",TMEM273,ENSG00000204161,down

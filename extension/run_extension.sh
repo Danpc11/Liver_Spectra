@@ -33,3 +33,18 @@ python $S/46_targets_and_drugs_primary_model.py $OUT/primary/b21/Table_D1_two_ax
 [ -n "${ATLAS:-}" ] && python $S/47_two_axes_in_proteomes.py $ATLAS $ROOT $OUT/primary/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47
 python $S/48_review_checks_primary_model.py $B $P $OUT/b48 30
 [ -n "${ATLAS:-}" ] && python $S/49_plasma_replication_DeNardo.py $ATLAS $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/primary/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b49
+# remaining steps on the primary model, and the permutation null with its own fits (slow: one full refit per permutation)
+Q=$OUT/primary
+python $S/33_scores_cross_section.py $B $Q/b32/activity_v2_sets.pkl $Q/b31/activity_modules.pkl $HERE/results/block7/Table_G2_fractions_per_sample.csv $Q/b33 $HERE/results/block9/Table_C2_H3K27ac_per_gene.csv $HERE/results/block12/Table_Q1_liver_proteome_Boel_per_protein.csv $HERE/results/block12/Table_Q4_liver_proteome_Niu_per_protein.csv
+python $S/36_endpoint_sample_size.py $Q/b34/Table_W6_untreated_pairs_per_patient.csv $Q/b36
+python $S/37_reduced_panel.py $B $P $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $Q/b37
+python $S/41_within_patient_changes_per_gene.py $B $P $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $IN/tx/GSE83452_series_matrix.txt.gz $Q/b41
+python $S/43_shared_patients_check.py $B $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $Q/b43 $Q/b34/Table_W6_untreated_pairs_per_patient.csv
+python $S/38_positional_spectra_vs_axes.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $Q/b31/activity_modules.pkl $Q/b33/Table_Y4_scores_per_sample_8_cohorts.csv $HERE/results/block8/Table_S1_surgery_score_per_sample.csv $Q/b38 200
+python $S/39_spectral_parameters_length_control.py $ROOT $Q/b33/Table_Y4_scores_per_sample_8_cohorts.csv $Q/b39
+python $S/50_permutation_null_pydeseq2.py $B $P $OUT/b50 ${NPERM:-30}
+# chromatin, reversibility, mechanism, integrated targets ($CHROM holds GSE267119 counts, its metadata pickle and the GSE296875 peak annotation; $HALLMARK the MSigDB gmt)
+[ -n "${CHROM:-}" ] && python $S/51_two_axes_in_chromatin.py $CHROM/GSE267119_liver_biopsies_h3k27ac_cutrun_cnts.txt.gz $CHROM/h3k27ac_meta.pkl $CHROM/GSE296875_peaks_celltype.bed.gz $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b51
+python $S/52_reversibility_model.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE83452_series_matrix.txt.gz $OUT/b52 500
+[ -n "${HALLMARK:-}" ] && python $S/53_pathways_regulons_networks.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $HALLMARK $COLLECTRI $OUT/b53
+python $S/54_integrated_targets.py $Q/b46/Table_T6_activity_candidates_ranked.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/b49/Table_PL1_DeNardo_plasma_per_protein.csv $OUT/b54

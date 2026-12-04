@@ -1,4 +1,4 @@
-linkage,clusters,cluster size,M1 secreted-protein (down),M2 lipid-metabolic (up),M3 inflammatory-matrix (up),M4 long-gene (down)
+linkage,clusters,cluster size,"M1 (mostly down, smaller)","M2 (mostly up, larger)","M3 (mostly up, smaller)","M4 (mostly down, larger)"
 ward,4,146,0,146,0,0
 ward,4,123,0,0,0,123
 ward,4,47,47,0,0,0

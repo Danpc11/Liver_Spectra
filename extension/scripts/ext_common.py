@@ -128,7 +128,7 @@ def design_covariates(acc):
     return L, Z, md, cov
 
 
-SCORE_NAMES = {'A1': 'activity, all robust genes', 'Ac': 'activity without M4', 'H': 'hepatocyte programme (M2 - M1)', 'I': 'inflammatory-matrix (M3)', 'G': 'long-gene module (M4)', 'C': 'composition'}
+SCORE_NAMES = {'A1': 'activity, all robust genes', 'Ac': 'activity without M4', 'H': 'M2 - M1 contrast (H)', 'I': 'inflammatory-matrix (M3)', 'G': 'long-gene module (M4)', 'C': 'composition'}
 
 
 def axis_scores(L, S, MOD):
@@ -137,3 +137,15 @@ def axis_scores(L, S, MOD):
     Z = zmat(L); M4 = set(MOD[4])
     return pd.DataFrame({'A1': set_score(Z, S['A_up_v1'], S['A_dn_v1']), 'Ac': set_score(Z, [g for g in S['A_up'] if g not in M4], [g for g in S['A_dn'] if g not in M4]),
                          'H': set_score(Z, MOD[2], MOD[1]), 'I': set_score(Z, MOD[3]), 'G': set_score(Z, MOD[4]), 'C': set_score(Z, S['C_up'], S['C_dn'])})
+
+
+def modules_from(PER, cohorts, min_each=2):
+    """Modules of the activity genes built only with the cohorts given: genes robust in those cohorts, Ward clustering (4 clusters)
+    of their mean within-cohort correlation, named by the rule of step 31 (mostly-up clusters: larger = 2, smaller = 3; the others:
+    smaller = 1, larger = 4). Returns None when the rule does not find two clusters of each kind."""
+    from scipy.cluster.hierarchy import linkage, fcluster
+    a = dl_meta(PER, 'A_nas', cohorts); up = set(a.index[a.robust & (a.z > 0)]); D = {c: lognorm(c)[0] for c in cohorts}; genes = [g for g in a.index[a.robust] if all(g in D[c].index for c in cohorts)]
+    R = sum(np.corrcoef(D[c].loc[genes].values) for c in cohorts) / len(cohorts); cl = pd.Series(fcluster(linkage(R, method='ward'), 4, 'maxclust'), index=genes)
+    fu = cl.groupby(cl).apply(lambda v: np.mean([g in up for g in v.index])); sz = cl.value_counts(); dn = sorted([c for c in sz.index if fu[c] < .5], key=lambda c: sz[c]); upc = sorted([c for c in sz.index if fu[c] >= .5], key=lambda c: -sz[c])
+    if len(dn) < min_each or len(upc) < min_each: return None
+    return {1: list(cl.index[cl == dn[0]]), 2: list(cl.index[cl == upc[0]]), 3: list(cl.index[cl == upc[1]]), 4: list(cl.index[cl == dn[1]])}

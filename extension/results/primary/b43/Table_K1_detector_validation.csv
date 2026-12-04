@@ -1,0 +1,4 @@
+cohort,role,labelled same-patient pairs,r: median (min),identity score: median (min),pairs with identity score above the threshold
+GSE193066 (164 biopsies),not used to select the genes (FFPE),58,0.63 (-0.05),0.22 (-0.50),19/58
+GSE175448,used to select the genes,19,0.89 (0.75),0.51 (0.38),19/19
+GSE150026,used to select the genes,39,0.88 (0.79),0.51 (0.33),39/39

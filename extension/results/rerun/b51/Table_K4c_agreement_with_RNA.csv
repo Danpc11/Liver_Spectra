@@ -1,0 +1,6 @@
+promoter H3K27ac,RNA axis (primary model),genes with a promoter peak,Spearman rho,P,robust RNA genes with a promoter peak,same direction (%),sign test P
+"fibrosis stage, not adjusted","fibrosis, not adjusted (composition)",9625,0.364,1.1461555439338706e-299,970,82.1,1.3128911228542343e-95
+"fibrosis stage, adjusted","fibrosis, composition-adjusted",9625,0.028,0.005866270353639732,20,50.0,1.0
+"NAS, not adjusted","NAS, not adjusted",9625,0.252,1.2261447458926408e-139,417,76.3,7.084906579723141e-28
+"NAS, adjusted","NAS, composition-adjusted (activity)",9625,0.234,9.462639946541901e-120,304,77.0,8.220973147397304e-22
+"NAS, not adjusted","NAS, composition-adjusted (activity)",9625,0.21,1.4476654268401642e-96,304,73.7,6.061344712370129e-17

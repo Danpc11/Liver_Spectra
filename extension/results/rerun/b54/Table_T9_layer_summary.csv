@@ -1,0 +1,9 @@
+layer,activity genes with support,activity genes measured,support among measured (%)
+RNA stable,134,440,30.5
+Liver protein,76,238,31.9
+Promoter H3K27ac,66,304,21.7
+Plasma protein,3,27,11.1
+Reversed by surgery or diet,131,440,29.8
+"Genetics (ALT, MASLD, liver fat)",14,440,3.2
+Druggable,132,440,30.0
+"Serum, semaglutide",8,440,1.8

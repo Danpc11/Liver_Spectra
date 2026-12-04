@@ -1,4 +1,4 @@
-contrast,"activity, all robust genes",activity without M4,hepatocyte programme (M2 - M1),inflammatory-matrix (M3),long-gene module (M4),composition
+contrast,"activity, all robust genes",activity without M4,M2 - M1 contrast (H),inflammatory-matrix (M3),long-gene module (M4),composition
 "GSE175448 cenicriviroc trial: median change in SD of baseline, Wilcoxon P, share of patients going down (n 19)",-0.09 (P 0.42; 58%),-0.19 (P 0.17; 63%),-0.05 (P 0.49; 63%),0.07 (P 0.68; 47%),0.14 (P 0.77; 37%),-0.11 (P 0.89; 53%)
 "cenicriviroc trial: median change, fibrosis improved vs not, Mann-Whitney P (n 7 vs 12)",-0.09 vs 0.07 (P 0.97),-0.15 vs -0.23 (P 0.9),-0.05 vs -0.05 (P 0.84),0.07 vs -0.01 (P 0.48),0.01 vs 0.27 (P 0.48),-0.12 vs 0.26 (P 0.97)
 "tesamorelin vs placebo: difference of median change, Mann-Whitney P (n 18 vs 21)",0.12 (P 0.33),-0.03 (P 0.81),0.40 (P 0.39),-0.17 (P 0.9),-1.18 (P 0.078),-0.40 (P 0.29)

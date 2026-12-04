@@ -1,0 +1,5 @@
+reference set,targets among the tested genes,axis,targets on the axis,share of targets (%),share of all tested genes (%),odds ratio,Fisher P
+targets of drugs in phase 2 or later for MASLD/MASH,116,"composition (fibrosis stage, not adjusted)",22,19.0,11.9,1.75,0.028849533771915917
+targets of drugs in phase 2 or later for MASLD/MASH,116,"activity (NAS, composition-adjusted)",5,4.3,3.3,1.31,0.44103515339912863
+targets of phase 3 or approved drugs for MASLD/MASH,81,"composition (fibrosis stage, not adjusted)",10,12.3,11.9,1.05,0.8629462202448739
+targets of phase 3 or approved drugs for MASLD/MASH,81,"activity (NAS, composition-adjusted)",2,2.5,3.3,0.73,1.0

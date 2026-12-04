@@ -1,0 +1,5 @@
+module,genes,promoter H3K27ac vs NAS,liver protein vs NAS (Boel),"liver protein, NASH vs control (Niu)"
+"M1 (mostly down, smaller)",47,"n 41, concordant 66% (all genes 59%), P 0.44","n 29, concordant 41% (all genes 42%), P 0.079","n 30, concordant 67% (all genes 55%), P 0.006"
+"M2 (mostly up, larger)",146,"n 122, concordant 52% (all genes 41%), P 4.8e-05","n 105, concordant 59% (all genes 58%), P 0.23","n 92, concordant 68% (all genes 45%), P 3.4e-08"
+"M3 (mostly up, smaller)",69,"n 51, concordant 71% (all genes 41%), P 1.5e-09","n 31, concordant 77% (all genes 58%), P 3.2e-05","n 29, concordant 59% (all genes 45%), P 0.009"
+"M4 (mostly down, larger)",123,"n 95, concordant 83% (all genes 59%), P 2.9e-12","n 43, concordant 42% (all genes 42%), P 0.45","n 48, concordant 71% (all genes 55%), P 0.019"

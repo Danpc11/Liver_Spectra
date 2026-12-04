@@ -1,0 +1,12 @@
+{'labels': 'permutation 1', 'robust genes': 2, 'genes with FDR < 0.05': 4}
+{'labels': 'permutation 2', 'robust genes': 0, 'genes with FDR < 0.05': 0}
+{'labels': 'permutation 3', 'robust genes': 0, 'genes with FDR < 0.05': 0}
+{'labels': 'permutation 4', 'robust genes': 8, 'genes with FDR < 0.05': 18}
+{'labels': 'permutation 5', 'robust genes': 1, 'genes with FDR < 0.05': 1}
+{'labels': 'permutation 6', 'robust genes': 0, 'genes with FDR < 0.05': 2}
+{'labels': 'permutation 7', 'robust genes': 0, 'genes with FDR < 0.05': 0}
+{'labels': 'permutation 8', 'robust genes': 2, 'genes with FDR < 0.05': 2}
+{'labels': 'permutation 9', 'robust genes': 0, 'genes with FDR < 0.05': 0}
+{'labels': 'permutation 10', 'robust genes': 0, 'genes with FDR < 0.05': 0}
+observed robust 440 | 10 permutations within stage: median 0, maximum 8
+DONE

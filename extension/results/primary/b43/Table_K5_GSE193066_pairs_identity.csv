@@ -1,0 +1,59 @@
+patient,r between the two labelled biopsies,identity score,identity supported,best other match of the first biopsy,best other match of the second biopsy,another sample matches above the threshold
+HUnafld039,-0.046,-0.503,False,HUnafld036 (0.42),GSM3998243 (0.04),True
+HUnafld038,0.043,-0.398,False,HUnafld048_2 (0.25),Patient_63 (0.05),False
+HUnafld035,-0.004,-0.384,False,Liver sample 75 (0.03),HUnafld044 (0.34),True
+HUnafld068,0.164,-0.181,False,Patient_42 (0.00),TUnafld019 (0.18),False
+HUnafld108,0.237,-0.142,False,Patient_82 (0.09),S332 (0.01),False
+HUnafld057,0.421,-0.137,False,HUnafld109_2 (0.05),GSM3998376 (0.04),False
+HUnafld049,0.402,-0.066,False,KU072a (-0.03),KU079a (-0.00),False
+HUnafld082,0.294,-0.056,False,HUnafld017 (0.02),Liver sample 82 (0.02),False
+HUnafld102,0.393,-0.05,False,HUnafld095_2 (-0.03),X40M_pre (0.07),False
+HUnafld047,0.427,-0.011,False,HUnafld041 (0.32),HUnafld041 (-0.03),True
+HUnafld096,0.365,-0.01,False,GSE225740_80 (0.01),GSM3758081 (-0.02),False
+HUnafld110,0.417,0.03,False,GSM3998174 (0.06),GSE225740_31 (0.05),False
+HUnafld080,0.488,0.054,False,s7068-04-001-040 (0.02),s7068-04-001-001 (0.04),False
+HUnafld103,0.455,0.086,False,s7068-04-001-012 (0.05),Patient_40 (0.06),False
+HUnafld099,0.468,0.095,False,GSM3998339 (0.04),X63M_post (0.04),False
+HUnafld048,0.484,0.11,False,HUnafld038_1 (0.18),HUnafld038_1 (0.25),False
+HUnafld077,0.584,0.117,False,GSM4957428 (0.04),GSM3998276 (0.05),False
+HUnafld054,0.54,0.139,False,GSM4957383 (0.10),HUnafld015 (0.07),False
+HUnafld095,0.84,0.15,False,GSM4957349 (0.05),s7068-04-001-032 (0.08),False
+HUnafld063,0.616,0.163,False,HUnafld069_1 (0.10),GSM4957451 (0.02),False
+HUnafld067,0.662,0.17,False,s7068-04-001-023 (0.01),s7068-04-001-028 (-0.00),False
+HUnafld069,0.618,0.176,False,HUnafld063_1 (0.10),GSM4957353 (0.02),False
+HUnafld097,0.577,0.19,False,HUnafld023 (0.21),HUnafld023 (0.21),False
+HUnafld085,0.577,0.194,False,Patient_70 (0.10),GSM4957361 (0.01),False
+HUnafld090,0.534,0.194,False,GSM3758035 (0.05),GSM3998299 (0.06),False
+HUnafld058,0.556,0.206,False,TBRT2203_10 (0.05),HUnafld069_1 (-0.02),False
+HUnafld059,0.566,0.214,False,Patient_79 (0.08),TUnafld041 (-0.04),False
+HUnafld064,0.604,0.217,False,Patient_77 (0.03),Patient_71 (0.05),False
+HUnafld107,0.684,0.217,False,KU101a (0.00),HUnafld095_1 (0.01),False
+HUnafld056,0.601,0.226,False,GSM4957359 (0.03),Patient_12 (0.07),False
+HUnafld106,0.74,0.229,False,GSM3998226 (0.05),s7068-04-001-032 (0.01),False
+HUnafld101,0.612,0.235,False,Patient_98 (0.05),S398 (0.06),False
+HUnafld060,0.638,0.236,False,Patient_57 (0.06),GSM3758023 (0.06),False
+HUnafld081,0.633,0.237,False,TBRT2203_40 (0.04),S321 (0.02),False
+HUnafld094,0.589,0.238,False,GSM3998329 (0.02),X51M_post (0.06),False
+HUnafld074,0.647,0.241,False,GSM4957333 (0.10),Liver sample 145 (0.06),False
+HUnafld088,0.649,0.256,False,GSM3998343 (0.04),Liver sample 154 (0.05),False
+HUnafld052,0.661,0.257,False,HUnafld091_2 (0.04),GSM4957330 (0.06),False
+HUnafld109,0.91,0.28,False,s7068-04-001-035 (0.03),s7068-04-001-028 (0.04),False
+HUnafld079,0.768,0.299,True,TBRT2203_31 (0.05),GSM4957358 (0.07),False
+HUnafld075,0.669,0.303,True,HUnafld111_2 (0.03),GSE225740_51 (0.04),False
+HUnafld072,0.673,0.307,True,GSM3758006 (0.03),GSM3998244 (0.01),False
+HUnafld111,0.736,0.33,True,Patient_122 (0.02),Patient_122 (0.03),False
+HUnafld050,0.736,0.331,True,GSE225740_74 (0.02),GSM4957411 (0.09),False
+HUnafld066,0.8,0.333,True,GSM4957357 (0.03),s7068-04-001-003 (0.03),False
+HUnafld089,0.714,0.335,True,GSM3998362 (0.01),GSM3998226 (-0.01),False
+HUnafld053,0.665,0.337,True,GSM3998233 (-0.01),s7068-04-001-049 (0.03),False
+HUnafld098,0.735,0.345,True,X30M_post (0.02),Patient_40 (0.09),False
+HUnafld070,0.741,0.351,True,GSM3998262 (-0.04),s7068-04-001-058 (0.04),False
+HUnafld078,0.777,0.378,True,HUnafld013 (0.01),HUnafld013 (0.06),False
+HUnafld093,0.808,0.382,True,GSM3998381 (0.03),GSM3998345 (0.08),False
+HUnafld071,0.788,0.383,True,GSM4957449 (0.04),GSM3998270 (0.05),False
+HUnafld092,0.786,0.398,True,KU068a (0.01),HUnafld010 (0.05),False
+HUnafld112,0.774,0.411,True,GSM3758066 (0.04),S402 (0.12),False
+HUnafld076,0.799,0.433,True,GSE225740_33 (0.02),s7068-04-001-067 (0.02),False
+HUnafld046,0.822,0.439,True,GSM3998339 (0.05),GSM3998339 (0.14),False
+HUnafld091,0.843,0.447,True,X38M_pre (0.06),HUnafld052_1 (0.04),False
+HUnafld087,0.813,0.463,True,Patient_1 (-0.02),S320 (0.01),False

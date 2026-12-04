@@ -60,10 +60,10 @@ def panel(full, z, name, k):
 
 HIST = {'C': 'stage', 'I': 'nas', 'H': 'nas'}; LAB = {'C': 'composition', 'I': 'inflammatory-matrix (M3)', 'H': 'hepatocyte programme (M2 - M1)'}
 # ---------- (1) leave-one-cohort-out: ranking, expression filter and modules use the seven training cohorts only ----------
-rows, fold_panels = [], {n: [] for n in 'CIH'}
+rows, fold_panels = [], {n: [] for n in 'CIH'}      # no fall-back to the modules of all cohorts: a fold without four modules gives no I or H panel
 for test in COHORTS:
-    tr = [c for c in COHORTS if c != test]; mod = modules_from(tr, dl_meta(PER, 'A_nas', tr)) or MOD; full, z = rank(tr, mod); L, m = DATA[test]; Z = zmat(L); d = pd.DataFrame({'stage': m.fib.values - 1, 'nas': m.nas.values}, index=L.columns); keep = d.stage >= 0
-    for name in 'CIH':
+    tr = [c for c in COHORTS if c != test]; mod = modules_from(tr, dl_meta(PER, 'A_nas', tr)); has_mod = mod is not None; full, z = rank(tr, mod or {i: [] for i in range(1, 5)}); L, m = DATA[test]; Z = zmat(L); d = pd.DataFrame({'stage': m.fib.values - 1, 'nas': m.nas.values}, index=L.columns); keep = d.stage >= 0
+    for name in ('CIH' if has_mod else 'C'):
         fs = set_score(Z, *full[name]); fold_panels[name].append(set(sum([x for x in panel(full, z, name, K) if x], [])))
         for k in [6, 10, 20, 30, 50]:
             pn = panel(full, z, name, k); eff = len([g for g in pn[0] + (pn[1] or []) if g in Z.index]); ps = set_score(Z, *pn); r = stats.spearmanr(ps[keep], d.loc[keep, HIST[name]])[0]; n = keep.sum()
@@ -72,7 +72,7 @@ R = pd.DataFrame(rows); out = []
 for (name, k), g in R.groupby(['score', 'k']):
     b, s, p = dl_scalar(g.z_hist, g.se); bf, _, _ = dl_scalar(g.z_hist_full, g.se)
     out.append({'score': LAB[name], 'nominal panel size': k, 'genes actually in the panel (range over folds)': '%d-%d' % (g.eff.min(), g.eff.max()), 'rho with the full score, median (min)': '%.2f (%.2f)' % (g.rho_full.median(), g.rho_full.min()), 'histology': HIST[name],
-                'rho with histology, pooled': '%.2f (P %.2g)' % (np.tanh(b), p), 'rho with histology, range over held-out cohorts': '%.2f to %.2f' % (g.rho_hist.min(), g.rho_hist.max()), 'full score, pooled': '%.2f' % np.tanh(bf), 'cohorts with positive rho': '%d/%d' % ((g.z_hist > 0).sum(), len(g))})
+                'rho with histology, pooled': '%.2f (P %.2g)' % (np.tanh(b), p), 'rho with histology, range over held-out cohorts': '%.2f to %.2f' % (g.rho_hist.min(), g.rho_hist.max()), 'full score, pooled': '%.2f' % np.tanh(bf), 'cohorts with positive rho': '%d/%d' % ((g.z_hist > 0).sum(), len(g)), 'folds with the modules defined': len(g)})
 P1 = pd.DataFrame(out); P1['_o'] = P1.score.map({v: i for i, v in enumerate(LAB.values())}); P1 = P1.sort_values(['_o', 'nominal panel size']).drop(columns='_o'); P1.to_csv(f'{OUT}/Table_P1_panel_size_leave_one_cohort_out.csv', index=False)
 pd.set_option('display.width', 250, 'display.max_colwidth', 60); print(P1.to_string(index=False), flush=True)
 
@@ -80,11 +80,11 @@ pd.set_option('display.width', 250, 'display.max_colwidth', 60); print(P1.to_str
 full8, z8 = rank(COHORTS); rows = []
 for name in 'CIH':
     up, dn = panel(full8, z8, name, K)
-    for g in up: rows.append({'panel': LAB[name], 'gene': NAMES.get(g, g), 'gene_id': g, 'direction': 'up', 'meta z': round(z8[name][g], 2), 'folds (of 8) whose panel contains the gene': sum(g in fp for fp in fold_panels[name])})
-    for g in (dn or []): rows.append({'panel': LAB[name], 'gene': NAMES.get(g, g), 'gene_id': g, 'direction': 'down', 'meta z': round(z8[name][g], 2), 'folds (of 8) whose panel contains the gene': sum(g in fp for fp in fold_panels[name])})
+    for g in up: rows.append({'panel': LAB[name], 'gene': NAMES.get(g, g), 'gene_id': g, 'direction': 'up', 'meta z': round(z8[name][g], 2), 'folds whose panel contains the gene': '%d/%d' % (sum(g in fp for fp in fold_panels[name]), len(fold_panels[name]))})
+    for g in (dn or []): rows.append({'panel': LAB[name], 'gene': NAMES.get(g, g), 'gene_id': g, 'direction': 'down', 'meta z': round(z8[name][g], 2), 'folds whose panel contains the gene': '%d/%d' % (sum(g in fp for fp in fold_panels[name]), len(fold_panels[name]))})
 P2 = pd.DataFrame(rows); P2.to_csv(f'{OUT}/Table_P2_final_panels.csv', index=False)
 for nm, g in P2.groupby('panel', sort=False): print(nm, '| up:', ', '.join(g.gene[g.direction == 'up']), '| down:', ', '.join(g.gene[g.direction == 'down']), flush=True)
-print('distinct genes in the three panels:', P2.gene_id.nunique(), '| genes of each final panel present in all 8 fold panels:', P2[P2['folds (of 8) whose panel contains the gene'] == 8].groupby('panel').size().to_dict())
+print('distinct genes in the three panels:', P2.gene_id.nunique(), '| genes of each final panel present in every fold panel:', P2[P2['folds whose panel contains the gene'].map(lambda v: v.split('/')[0] == v.split('/')[1])].groupby('panel').size().to_dict())
 
 # ---------- (2b) scoring against a fixed reference: half of each cohort gives gene-wise mean and SD, the other half is scored sample by sample ----------
 rows = []; rng = np.random.default_rng(11)

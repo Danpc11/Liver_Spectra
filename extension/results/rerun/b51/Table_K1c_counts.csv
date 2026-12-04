@@ -1,0 +1,5 @@
+contrast,model,peaks tested,FDR < 0.05,gained,lost,P < 0.01
+fibrosis stage,not adjusted,69622,17894,10690,7204,16473
+fibrosis stage,cell-type-adjusted,69622,0,0,0,654
+NAS,not adjusted,69622,2944,1697,1247,5837
+NAS,cell-type-adjusted,69622,2434,1323,1111,5373
