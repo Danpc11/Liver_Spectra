@@ -1,0 +1,67 @@
+"""36 — Sample size of a trial by fibrosis endpoint, under the two-indicator measurement model of step 34.
+
+Model. Latent fibrosis burden F ~ N(0, 1), stable between biopsies (0.96); treatment lowers F by delta SD. Each biopsy gives two
+readings: the composition score (continuous, reliability = persistence / stability) and the histological stage (ordinal: a noisy
+continuous reading cut at the quantiles of the stage distribution of the paired cohort). Patients are enrolled on a reading of F2-F3.
+The error of staging is calibrated in two ways:
+    A  to the untreated pairs of GSE193066 (ordinal test-retest between biopsies)
+    B  to placebo-controlled trials (share of placebo patients who improve >= 1 stage; default 0.18)
+Endpoints: >= 1-stage improvement (two proportions), change in stage and change in composition score (ANCOVA on the baseline reading).
+n per arm for 80% power, two-sided alpha 0.05, from one large simulated trial per scenario.
+
+Usage: python 36_endpoint_sample_size.py <Table_W6_untreated_pairs_per_patient.csv> <outdir> [placebo_rate=0.18]
+Output: Table_T1_sample_size_by_endpoint.csv, Table_T2_model_check_untreated_pairs.csv, Table_T3_sensitivity_composition_reliability.csv
+"""
+import os, sys, numpy as np, pandas as pd
+from scipy import stats, optimize
+
+F = pd.read_csv(sys.argv[1], index_col=0); OUT = sys.argv[2]; PLACEBO = float(sys.argv[3]) if len(sys.argv) > 3 else 0.18; os.makedirs(OUT, exist_ok=True)
+STAB = 0.96; pp = pd.concat([F.S0, F.S1]).value_counts(normalize=True).sort_index(); LEV = pp.index.values.astype(int); THR = stats.norm.ppf(np.cumsum(pp.values)[:-1])
+OBS_R = stats.spearmanr(F.S0, F.S1)[0]; REL_C = stats.spearmanr(F.C0, F.C1)[0] / STAB; za, zb = stats.norm.ppf(0.975), stats.norm.ppf(0.8)
+
+
+def sim(rel_s, rel_c, delta, N=400000, enrol=(2, 3), seed=1):
+    r = np.random.default_rng(seed); F0 = r.standard_normal(N); arm = r.integers(0, 2, N); F1 = STAB * F0 + np.sqrt(1 - STAB ** 2) * r.standard_normal(N) - delta * arm
+    obs = lambda v, rel: np.sqrt(rel) * v + np.sqrt(1 - rel) * r.standard_normal(N)
+    s0 = LEV[np.digitize(obs(F0, rel_s), THR)]; s1 = LEV[np.digitize(obs(F1, rel_s), THR)]; c0 = obs(F0, rel_c); c1 = obs(F1, rel_c); k = np.isin(s0, enrol)
+    return dict(s0=s0[k], s1=s1[k], c0=c0[k], c1=c1[k], arm=arm[k])
+
+
+def retest(x):
+    d = sim(x, REL_C, 0, N=200000, enrol=tuple(LEV)); return stats.spearmanr(d['s0'], d['s1'])[0]
+
+
+def placebo(x):
+    d = sim(x, REL_C, 0, N=200000); return (d['s1'] <= d['s0'] - 1).mean()
+
+
+def ancova(y1, y0, arm):
+    X = np.column_stack([np.ones(len(arm)), arm, y0]); b = np.linalg.lstsq(X, y1, rcond=None)[0]; return abs(b[1]), (y1 - X @ b).std()
+
+
+def n_per_arm(d):
+    a = d['arm'] == 1; imp = d['s1'] <= d['s0'] - 1; p1, p0 = imp[a].mean(), imp[~a].mean(); pb = (p1 + p0) / 2
+    nb = (za * np.sqrt(2 * pb * (1 - pb)) + zb * np.sqrt(p1 * (1 - p1) + p0 * (1 - p0))) ** 2 / (p1 - p0) ** 2
+    ds, ss = ancova(d['s1'].astype(float), d['s0'].astype(float), d['arm']); dc, sc = ancova(d['c1'], d['c0'], d['arm'])
+    return p0, p1, nb, 2 * (za + zb) ** 2 * ss ** 2 / ds ** 2, 2 * (za + zb) ** 2 * sc ** 2 / dc ** 2
+
+
+CAL = {'A: test-retest of staging as in the untreated pairs (%.2f)' % OBS_R: optimize.brentq(lambda x: retest(x) - OBS_R, 0.02, 0.98, xtol=1e-3),
+       'B: placebo improvement as in trials (%.0f%%)' % (100 * PLACEBO): optimize.brentq(lambda x: placebo(x) - PLACEBO, 0.05, 0.995, xtol=1e-3)}
+rows, chk = [], []
+for lab, rs in CAL.items():
+    d = sim(rs, REL_C, 0, enrol=tuple(LEV))
+    chk.append({'calibration': lab, 'latent-scale reliability of staging': round(rs, 2), 'ordinal test-retest': round(stats.spearmanr(d['s0'], d['s1'])[0], 2), 'all patients, no true change: improved (%)': round(100 * (d['s1'] < d['s0']).mean()),
+                'worsened (%)': round(100 * (d['s1'] > d['s0']).mean()), 'improved from F1 / F2 / F3 (%)': ' / '.join(str(round(100 * (d['s1'][d['s0'] == s] < s).mean())) for s in (1, 2, 3)), 'enrolled F2-F3, placebo improved (%)': round(100 * placebo(rs))})
+    for delta in [0.25, 0.5, 0.75]:
+        p0, p1, nb, ns, nc = n_per_arm(sim(rs, REL_C, delta))
+        rows.append({'calibration of staging error': lab, 'true effect (latent SD)': delta, 'placebo improved >=1 stage (%)': round(100 * p0, 1), 'treated improved >=1 stage (%)': round(100 * p1, 1), 'n per arm: >=1-stage improvement': int(np.ceil(nb)),
+                     'n per arm: change in stage, ANCOVA': int(np.ceil(ns)), 'n per arm: composition score, ANCOVA': int(np.ceil(nc)), 'fold saving vs >=1-stage': round(nb / nc, 1)})
+chk.append({'calibration': 'observed in the %d untreated pairs' % len(F), 'ordinal test-retest': round(OBS_R, 2), 'all patients, no true change: improved (%)': round(100 * (F.S1 < F.S0).mean()), 'worsened (%)': round(100 * (F.S1 > F.S0).mean()),
+            'improved from F1 / F2 / F3 (%)': ' / '.join('%d of %d' % ((F.S1[F.S0 == s] < s).sum(), (F.S0 == s).sum()) for s in (1, 2, 3))})
+T1 = pd.DataFrame(rows); T1.to_csv(f'{OUT}/Table_T1_sample_size_by_endpoint.csv', index=False); T2 = pd.DataFrame(chk); T2.to_csv(f'{OUT}/Table_T2_model_check_untreated_pairs.csv', index=False)
+rsB = list(CAL.values())[1]; rows = []
+for rc in [0.55, 0.70, round(REL_C, 2), 0.95]:
+    p0, p1, nb, ns, nc = n_per_arm(sim(rsB, rc, 0.5)); rows.append({'reliability of the composition score': rc, 'n per arm: >=1-stage improvement': int(np.ceil(nb)), 'n per arm: composition score': int(np.ceil(nc)), 'fold saving': round(nb / nc, 1)})
+T3 = pd.DataFrame(rows); T3.to_csv(f'{OUT}/Table_T3_sensitivity_composition_reliability.csv', index=False)
+pd.set_option('display.width', 250, 'display.max_colwidth', 60); print(T2.T.to_string()); print(T1.to_string()); print(T3.to_string()); print('DONE')

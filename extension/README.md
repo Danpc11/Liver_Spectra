@@ -7,12 +7,12 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–35 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b and 31–35) |
+| `scripts/` | Steps 19–37 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35 and 37) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
 | `results/blockN/` | Tables and figures as produced during the analysis, by block |
-| `results/rerun/` | Outputs of steps 21b and 31–35 re-run from the scripts in this folder on 2026-12-04 |
+| `results/rerun/` | Outputs of steps 21b and 31–37 re-run from the scripts in this folder on 2026-12-04 |
 
 ## How to run
 
@@ -43,6 +43,8 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 14–15 | Tests of the model, paired cohorts, measurement model | **34** | scripted, re-run |
 | 16–17 | Activity modules, length-adjusted axis, scores | **31, 32, 33** | scripted, re-run |
 | 18 | Audit | **35** | scripted, re-run |
+| 19 | Sample size of a trial by fibrosis endpoint | **36** | scripted, re-run |
+| 20 | Reduced gene panels (20 genes per score) | **37** | scripted, re-run |
 
 Re-run check: steps 31–35 reproduce the tables of the analysis (modules identical; `Table_Y1`, `Table_Y5` identical;
 measurement model 0.96 [0.51, 1.34] against 0.96 [0.51, 1.37], the difference is the bootstrap seed).
@@ -64,4 +66,9 @@ Use `results/rerun/b21/Table_D2_two_axes_summary.csv` from now on.
 5. The measurement model has one cohort of 58 untreated pairs; the activity side is not identified (intervals from −0.8 to 0.9,
    reliabilities above 1 in `Table_W4` are artefacts of that).
 6. Patients shared between cohorts were not checked. The genetic-direction table of block 6 needs gene-by-gene review.
-7. Blocks 5, 6, 11 and part of 12 and 13 are not scripts. Their code in `asrun/` uses scratch paths and service clients of the session.
+7. Step 36 assumes that a drug that lowers true fibrosis moves the composition score in proportion; no trial of an effective
+   drug has tested this. The saving in sample size goes from none to about 20-fold depending on the error of staging and on the
+   reliability of the composition score (`Table_T1`, `Table_T3`).
+8. Step 37: the 20-gene composition panel holds in held-out cohorts and in FFPE pairs; the reduced inflammatory-matrix and
+   hepatocyte panels lose performance in FFPE pairs and are not ready (`Table_P3`).
+9. Blocks 5, 6, 11 and part of 12 and 13 are not scripts. Their code in `asrun/` uses scratch paths and service clients of the session.

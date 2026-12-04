@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Steps 21b and 31-35 of the extension, from the per-cohort coefficients of step 21. Usage: bash extension/run_extension.sh <inputs_dir> <outdir>
+# Steps 21b and 31-37 of the extension, from the per-cohort coefficients of step 21. Usage: bash extension/run_extension.sh <inputs_dir> <outdir>
 # <inputs_dir> is the folder filled by fetch_inputs.sh. Needs results/intermediate of the main pipeline (step 01).
 set -euo pipefail
 IN=${1:?inputs dir}; OUT=${2:?output dir}; HERE=$(cd "$(dirname "$0")" && pwd); ROOT=$(dirname "$HERE"); S=$HERE/scripts
@@ -11,3 +11,5 @@ python $S/33_scores_cross_section.py $B $OUT/b32/activity_v2_sets.pkl $OUT/b31/a
        $HERE/results/block9/Table_C2_H3K27ac_per_gene.csv $HERE/results/block12/Table_Q1_liver_proteome_Boel_per_protein.csv $HERE/results/block12/Table_Q4_liver_proteome_Niu_per_protein.csv
 python $S/34_paired_cohorts_and_measurement_model.py $B $OUT/b32/activity_v2_sets.pkl $OUT/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $IN/tx/GSE83452_series_matrix.txt.gz $OUT/b34
 python $S/35_audit.py $B $PER $OUT/b31/activity_modules.pkl $OUT/b35 30 $IN/tx $IN/ref $HERE/metadata
+python $S/36_endpoint_sample_size.py $OUT/b34/Table_W6_untreated_pairs_per_patient.csv $OUT/b36
+python $S/37_reduced_panel.py $B $PER $OUT/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $OUT/b37
