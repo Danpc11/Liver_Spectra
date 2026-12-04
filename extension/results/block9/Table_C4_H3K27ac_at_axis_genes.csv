@@ -1,0 +1,17 @@
+H3K27ac,gene set,genes,median t,"median t, other genes",share t>0,"share t>0, other genes",Mann-Whitney P
+"promoter, t for NAS",activity up (robust),163,0.8,-0.31,0.669,0.41,3.1233907744438833e-19
+"promoter, t for NAS",activity down (robust),149,-1.06,-0.29,0.215,0.417,1.1272413276308096e-13
+"promoter, t for NAS","fibrosis up, unadjusted (robust)",649,0.32,-0.33,0.589,0.403,1.8415563959630734e-29
+"promoter, t for NAS","fibrosis down, unadjusted (robust)",834,-0.34,-0.3,0.403,0.415,0.03541568467362975
+"promoter, t for fibrosis",activity up (robust),163,-1.1,0.41,0.319,0.582,3.4911372300856424e-17
+"promoter, t for fibrosis",activity down (robust),149,-0.0,0.4,0.497,0.579,0.005304556289125461
+"promoter, t for fibrosis","fibrosis up, unadjusted (robust)",649,2.15,0.27,0.894,0.558,1.5225673572523764e-128
+"promoter, t for fibrosis","fibrosis down, unadjusted (robust)",834,-1.68,0.53,0.189,0.611,5.21184328092143e-167
+"region, t for NAS",activity up (robust),203,0.55,-0.03,0.749,0.488,1.2183985046561234e-19
+"region, t for NAS",activity down (robust),187,-0.63,-0.01,0.246,0.495,5.741494155230309e-16
+"region, t for NAS","fibrosis up, unadjusted (robust)",1035,0.18,-0.04,0.575,0.485,3.313546557874834e-14
+"region, t for NAS","fibrosis down, unadjusted (robust)",961,-0.14,-0.01,0.432,0.497,1.1958725566918889e-05
+"region, t for fibrosis",activity up (robust),203,-0.65,0.22,0.325,0.552,1.465531863480412e-13
+"region, t for fibrosis",activity down (robust),187,0.01,0.21,0.503,0.55,0.11102617102688443
+"region, t for fibrosis","fibrosis up, unadjusted (robust)",1035,1.54,0.1,0.845,0.524,2.047201320484553e-155
+"region, t for fibrosis","fibrosis down, unadjusted (robust)",961,-1.25,0.3,0.173,0.578,4.790371215245338e-187

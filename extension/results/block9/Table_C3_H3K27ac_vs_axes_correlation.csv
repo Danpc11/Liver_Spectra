@@ -1,0 +1,17 @@
+H3K27ac,compared with,genes,Spearman rho,P
+"promoter, activity (t for NAS)",A_nas_z,10722,0.238,2.1893244688202274e-137
+"promoter, activity (t for NAS)",U_nas_z,10722,0.248,1.5348292414899474e-150
+"promoter, activity (t for NAS)",A_fib_z,10722,0.154,1.1825115709953154e-57
+"promoter, activity (t for NAS)",U_fib_z,10722,0.12,2.0555038205747191e-35
+"promoter, fibrosis (t for fibrosis)",A_nas_z,10722,-0.082,1.623166950408276e-17
+"promoter, fibrosis (t for fibrosis)",U_nas_z,10722,0.187,1.3760749174287055e-84
+"promoter, fibrosis (t for fibrosis)",A_fib_z,10722,0.015,0.10944652059257579
+"promoter, fibrosis (t for fibrosis)",U_fib_z,10722,0.438,0.0
+"region, activity (t for NAS)",A_nas_z,13396,0.242,1.4058247466610747e-177
+"region, activity (t for NAS)",U_nas_z,13396,0.233,4.990502024837233e-164
+"region, activity (t for NAS)",A_fib_z,13396,0.139,1.2520449242481318e-58
+"region, activity (t for NAS)",U_fib_z,13396,0.094,1.4191163698759516e-27
+"region, fibrosis (t for fibrosis)",A_nas_z,13396,-0.091,3.435394457015456e-26
+"region, fibrosis (t for fibrosis)",U_nas_z,13396,0.164,4.268856586203727e-81
+"region, fibrosis (t for fibrosis)",A_fib_z,13396,0.041,1.5950934986915561e-06
+"region, fibrosis (t for fibrosis)",U_fib_z,13396,0.421,0.0

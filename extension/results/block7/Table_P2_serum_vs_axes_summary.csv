@@ -1,0 +1,13 @@
+protein set,axis,proteins,Spearman rho (protein t vs gene z),P,robust axis genes measured,same sign in serum,share,sign test P
+all proteins with a measured gene,U_nas_z,895,0.071,0.03459169416097103,52,29,0.558,0.48845566937989204
+all proteins with a measured gene,A_nas_z,895,0.027,0.41363765816820225,39,20,0.513,1.0
+all proteins with a measured gene,U_fib_z,895,0.125,0.00017793394712459484,207,121,0.585,0.017905614973719838
+all proteins with a measured gene,A_fib_z,895,0.141,2.2776630737528094e-05,5,3,0.6,1.0
+hepatocyte-enriched genes,U_nas_z,61,0.225,0.08132199704360417,13,9,0.692,0.266845703125
+hepatocyte-enriched genes,A_nas_z,61,0.167,0.19873758604095465,10,7,0.7,0.34375
+hepatocyte-enriched genes,U_fib_z,61,0.376,0.0028158695783572656,24,18,0.75,0.022655844688415527
+hepatocyte-enriched genes,A_fib_z,61,0.257,0.04546384448487582,0,0,,
+not hepatocyte-enriched,U_nas_z,834,0.038,0.26905529838385983,39,20,0.513,1.0
+not hepatocyte-enriched,A_nas_z,834,0.006,0.8699864225985471,29,13,0.448,0.711071103811264
+not hepatocyte-enriched,U_fib_z,834,0.098,0.00482816697106833,183,103,0.563,0.10362951684245049
+not hepatocyte-enriched,A_fib_z,834,0.139,5.415784924095331e-05,5,3,0.6,1.0

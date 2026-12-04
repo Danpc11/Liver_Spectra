@@ -1,0 +1,6 @@
+module,genes,kept_v2,median_z_before,median_z_after,median_length_kb
+M1,56,52,-4.0,-4.12,20.2
+M2,101,100,4.43,4.69,30.8
+M3,77,75,3.91,3.9,37.4
+M4,119,113,-3.83,-3.76,70.6
+unassigned,46,45,3.63,3.64,44.55

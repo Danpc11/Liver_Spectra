@@ -1,0 +1,19 @@
+test,result
+"Internal reliability (split-half, Spearman-Brown)",activity 0.95; composition 1.00
+"Persistence between biopsies, 58 pairs",activity rho 0.23; composition rho 0.79
+Persistence of size-matched random gene sets,"median 0.18 (2.5-97.5%: -0.10 to 0.46); composition above all 2,000; activity at 62nd percentile"
+Composition with as many genes as activity,0.77 (0.74-0.80)
+Persistence adjusted for sex and age,activity 0.26; composition 0.74
+"Second biopsies, out of sample",A~NAS rho 0.26 (P 0.053); C~stage rho 0.48 (P 1.6e-4)
+Stage at second biopsy predicted by,"C0 rho 0.49 (P 1.1e-4); stage0 rho 0.19 (P 0.16); difference 0.30, bootstrap 95% CI -0.02 to 0.60"
+stage1 ~ stage0 + C0 (standardised),"C0 0.56 [0.32, 0.80] P 2.3e-5; stage0 -0.02 P 0.87"
+AUC for F3-4 at second biopsy,C0 0.79; stage0 0.66; NAS0 0.57; A0 0.44
+Change in composition by histological change,"progress vs regress, Mann-Whitney P 0.74 (15 vs 15)"
+dA ~ dNAS,"0.26 [0.00, 0.52] P 0.048"
+Coupling A0 -> dC,"-0.02 [-0.32, 0.28] P 0.92"
+External GSE225740 (n 87),"A~NAS rho 0.55 (P 4.7e-8); C~stage rho 0.60 (P 1e-9); A~C rho -0.01; curvature of A -0.18 (P 0.014); F3-4 effect on A at equal NAS -0.48 (P 0.036), -0.12 (P 0.63) adjusted for C"
+External GSE240729 FFPE (n 67),C~stage rho 0.74 (P 5e-13); curvature of A -0.14 (P 0.079)
+"External GSE276114, by aetiology","C~stage: MASLD rho 0.69, viral rho 0.29 (P 0.0075); F4 scores do not differ by aetiology (P 0.29, 0.40); A higher in MASLD than viral before F4 (P 0.0022)"
+"Leave-one-cohort-out, curvature of A",-0.09 to -0.15; P 0.00025 to 0.083
+"Leave-one-cohort-out, F3-4 effect on A at equal NAS","-0.34 to -0.43, all P < 0.003; adjusted for C -0.13 to 0.01, all P > 0.2"
+"PLS-NAFLD high-risk label, 106 first biopsies","OR per SD: C 3.43 (P 0.0043), A 2.70 (P 0.0014), stage 1.62 (P 0.089), NAS 0.88 (P 0.69)"

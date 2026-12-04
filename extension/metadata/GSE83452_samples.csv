@@ -1,0 +1,232 @@
+gsm,title,sample name,liver status,type of intervention,time,age,gender,scan date,tissue
+GSM2203254,liver biopsy 1,patient 1,no NASH,BS,baseline,23,female,10/30/2013,liver biopsy
+GSM2203255,liver biopsy 2,patient 2,NASH,BS,baseline,36,male,10/30/2013,liver biopsy
+GSM2203256,liver biopsy 3,patient 3,no NASH,Diet,follow-up,63,female,10/30/2013,liver biopsy
+GSM2203257,liver biopsy 4,patient 4,no NASH,BS,follow-up,51,female,10/30/2013,liver biopsy
+GSM2203258,liver biopsy 5,patient 5,NASH,Diet,baseline,27,female,10/30/2013,liver biopsy
+GSM2203259,liver biopsy 6,patient 6,NASH,Diet,baseline,48,male,10/30/2013,liver biopsy
+GSM2203260,liver biopsy 7 (9),patient 7 (9),no NASH,Diet,follow-up,56,female,10/30/2013,liver biopsy
+GSM2203261,liver biopsy 8 (1),patient 8 (1),no NASH,BS,follow-up,24,female,10/30/2013,liver biopsy
+GSM2203262,liver biopsy 9,patient 9,undefined,Diet,baseline,54,female,10/30/2013,liver biopsy
+GSM2203263,liver biopsy 11,patient 11,NASH,Diet,follow-up,57,male,10/30/2013,liver biopsy
+GSM2203264,liver biopsy 12 (42),patient 12 (42),no NASH,BS,follow-up,48,female,10/30/2013,liver biopsy
+GSM2203265,liver biopsy 13,patient 13,NASH,Diet,baseline,48,female,10/30/2013,liver biopsy
+GSM2203266,liver biopsy 15 (45),patient 15 (45),no NASH,Diet,follow-up,47,female,10/30/2013,liver biopsy
+GSM2203267,liver biopsy 16 (94),patient 16 (94),no NASH,Diet,follow-up,60,male,10/30/2013,liver biopsy
+GSM2203268,liver biopsy 17,patient 17,no NASH,Diet,baseline,37,female,10/30/2013,liver biopsy
+GSM2203269,liver biopsy 18,patient 18,NASH,Diet,baseline,55,male,10/30/2013,liver biopsy
+GSM2203270,liver biopsy 19 (69),patient 19 (69),NASH,Diet,follow-up,27,female,10/30/2013,liver biopsy
+GSM2203271,liver biopsy 20 (107),patient 20 (107),undefined,Diet,follow-up,51,male,10/30/2013,liver biopsy
+GSM2203272,liver biopsy 21,patient 21,no NASH,Diet,baseline,45,male,10/30/2013,liver biopsy
+GSM2203273,liver biopsy 22,patient 22,no NASH,BS,baseline,44,male,10/30/2013,liver biopsy
+GSM2203274,liver biopsy 23,patient 23,no NASH,BS,follow-up,46,female,10/30/2013,liver biopsy
+GSM2203275,liver biopsy 24 (33),patient 24 (33),NASH,Diet,follow-up,56,female,10/30/2013,liver biopsy
+GSM2203276,liver biopsy 25,patient 25,NASH,Diet,baseline,63,male,11/13/2013,liver biopsy
+GSM2203277,liver biopsy 26,patient 26,NASH,BS,baseline,56,female,11/13/2013,liver biopsy
+GSM2203278,liver biopsy 27 (13),patient 27 (13),no NASH,Diet,follow-up,49,female,11/13/2013,liver biopsy
+GSM2203279,liver biopsy 28 (41),patient 28 (41),no NASH,BS,follow-up,25,female,11/13/2013,liver biopsy
+GSM2203280,liver biopsy 29,patient 29,no NASH,Diet,baseline,58,female,11/13/2013,liver biopsy
+GSM2203281,liver biopsy 30,patient 30,NASH,Diet,baseline,42,female,11/13/2013,liver biopsy
+GSM2203282,liver biopsy 31 (95),patient 31 (95),no NASH,Diet,follow-up,34,female,11/13/2013,liver biopsy
+GSM2203283,liver biopsy 32 (109),patient 32 (109),no NASH,BS,follow-up,49,male,11/13/2013,liver biopsy
+GSM2203284,liver biopsy 33,patient 33,NASH,Diet,baseline,55,female,11/13/2013,liver biopsy
+GSM2203285,liver biopsy 34,patient 34,no NASH,Diet,baseline,55,female,11/13/2013,liver biopsy
+GSM2203286,liver biopsy 35 (17),patient 35 (17),NASH,Diet,follow-up,38,female,11/13/2013,liver biopsy
+GSM2203287,liver biopsy 36 (66),patient 36 (66),no NASH,Diet,follow-up,41,female,11/13/2013,liver biopsy
+GSM2203288,liver biopsy 37,patient 37,NASH,Diet,baseline,49,male,11/13/2013,liver biopsy
+GSM2203289,liver biopsy 38,patient 38,NASH,BS,baseline,42,male,11/13/2013,liver biopsy
+GSM2203290,liver biopsy 39 (53),patient 39 (53),NASH,Diet,follow-up,59,male,11/13/2013,liver biopsy
+GSM2203291,liver biopsy 40 (57),patient 40 (57),NASH,Diet,follow-up,52,female,11/13/2013,liver biopsy
+GSM2203292,liver biopsy 41,patient 41,no NASH,BS,baseline,24,female,11/13/2013,liver biopsy
+GSM2203293,liver biopsy 42,patient 42,NASH,BS,baseline,47,female,11/13/2013,liver biopsy
+GSM2203294,liver biopsy 43 (70),patient 43 (70),no NASH,Diet,follow-up,65,female,11/13/2013,liver biopsy
+GSM2203295,liver biopsy 44,patient 44,no NASH,BS,follow-up,39,female,11/13/2013,liver biopsy
+GSM2203296,liver biopsy 45,patient 45,NASH,Diet,baseline,46,female,11/14/2013,liver biopsy
+GSM2203297,liver biopsy 46,patient 46,NASH,Diet,baseline,71,female,11/14/2013,liver biopsy
+GSM2203298,liver biopsy 47 (97),patient 47 (97),NASH,Diet,follow-up,42,male,11/14/2013,liver biopsy
+GSM2203299,liver biopsy 48 (135),patient 48 (135),no NASH,BS,follow-up,44,male,11/14/2013,liver biopsy
+GSM2203300,liver biopsy 49,patient 49,NASH,Diet,baseline,65,female,11/14/2013,liver biopsy
+GSM2203301,liver biopsy 50,patient 50,no NASH,Diet,baseline,59,male,11/14/2013,liver biopsy
+GSM2203302,liver biopsy 51,patient 51,NASH,Diet,follow-up,39,female,11/14/2013,liver biopsy
+GSM2203303,liver biopsy 52,patient 52,no NASH,BS,follow-up,35,female,11/14/2013,liver biopsy
+GSM2203304,liver biopsy 53,patient 53,NASH,Diet,baseline,58,male,11/14/2013,liver biopsy
+GSM2203305,liver biopsy 54,patient 54,NASH,BS,baseline,60,female,11/14/2013,liver biopsy
+GSM2203306,liver biopsy 55 (29),patient 55 (29),no NASH,Diet,follow-up,59,female,11/14/2013,liver biopsy
+GSM2203307,liver biopsy 56,patient 56,no NASH,BS,follow-up,37,male,11/14/2013,liver biopsy
+GSM2203308,liver biopsy 57,patient 57,NASH,Diet,baseline,50,female,11/14/2013,liver biopsy
+GSM2203309,liver biopsy 58 (113),patient 58 (113),NASH,Diet,follow-up,25,male,11/14/2013,liver biopsy
+GSM2203310,liver biopsy 59,patient 59,NASH,BS,baseline,58,male,11/14/2013,liver biopsy
+GSM2203311,liver biopsy 60 (46),patient 60 (46),NASH,Diet,follow-up,72,female,11/21/2013,liver biopsy
+GSM2203312,liver biopsy 61,patient 61,no NASH,Diet,follow-up,51,female,11/14/2013,liver biopsy
+GSM2203313,liver biopsy 62 (116),patient 62 (116),no NASH,Diet,follow-up,52,female,11/14/2013,liver biopsy
+GSM2203314,liver biopsy 63 (30),patient 63 (30),NASH,Diet,follow-up,43,female,11/14/2013,liver biopsy
+GSM2203315,liver biopsy 64 (117),patient 64 (117),no NASH,BS,follow-up,51,female,11/14/2013,liver biopsy
+GSM2203316,liver biopsy 66,patient 66,no NASH,Diet,baseline,40,female,11/15/2013,liver biopsy
+GSM2203317,liver biopsy 67,patient 67,no NASH,BS,follow-up,25,female,11/15/2013,liver biopsy
+GSM2203318,liver biopsy 68,patient 68,NASH,Diet,follow-up,47,female,11/15/2013,liver biopsy
+GSM2203319,liver biopsy 69,patient 69,NASH,Diet,baseline,26,female,11/15/2013,liver biopsy
+GSM2203320,liver biopsy 70,patient 70,no NASH,Diet,baseline,64,female,11/15/2013,liver biopsy
+GSM2203321,liver biopsy 71 (34),patient 71 (34),no NASH,Diet,follow-up,56,female,11/15/2013,liver biopsy
+GSM2203322,liver biopsy 72 (21),patient 72 (21),no NASH,Diet,follow-up,46,male,11/15/2013,liver biopsy
+GSM2203323,liver biopsy 74,patient 74,NASH,Diet,baseline,57,female,11/15/2013,liver biopsy
+GSM2203324,liver biopsy 75 (25),patient 75 (25),NASH,Diet,follow-up,64,male,11/15/2013,liver biopsy
+GSM2203325,liver biopsy 76 (77),patient 76 (77),no NASH,Diet,follow-up,59,male,11/15/2013,liver biopsy
+GSM2203326,liver biopsy 77,patient 77,NASH,Diet,baseline,58,male,11/15/2013,liver biopsy
+GSM2203327,liver biopsy 79 (37),patient 79 (37),NASH,Diet,follow-up,50,male,11/15/2013,liver biopsy
+GSM2203328,liver biopsy 80 (2),patient 80 (2),no NASH,BS,follow-up,38,male,11/15/2013,liver biopsy
+GSM2203329,liver biopsy 81 (22),patient 81 (22),undefined,BS,follow-up,46,male,11/15/2013,liver biopsy
+GSM2203330,liver biopsy 82,patient 82,no NASH,Diet,follow-up,56,male,11/15/2013,liver biopsy
+GSM2203331,liver biopsy 83,patient 83,NASH,Diet,baseline,37,female,11/15/2013,liver biopsy
+GSM2203332,liver biopsy 84,patient 84,NASH,Diet,baseline,35,female,11/15/2013,liver biopsy
+GSM2203333,liver biopsy 85,patient 85,no NASH,Diet,baseline,29,female,11/15/2013,liver biopsy
+GSM2203334,liver biopsy 86 (112),patient 86 (112),no NASH,BS,follow-up,44,female,11/15/2013,liver biopsy
+GSM2203335,liver biopsy 87,patient 87,no NASH,Diet,baseline,68,male,11/15/2013,liver biopsy
+GSM2203336,liver biopsy 88,patient 88,no NASH,BS,follow-up,49,male,11/19/2013,liver biopsy
+GSM2203337,liver biopsy 89 (59),patient 89 (59),undefined,BS,follow-up,60,male,11/19/2013,liver biopsy
+GSM2203338,liver biopsy 90,patient 90,NASH,BS,baseline,29,male,11/19/2013,liver biopsy
+GSM2203339,liver biopsy 91,patient 91,NASH,Diet,baseline,20,male,11/19/2013,liver biopsy
+GSM2203340,liver biopsy 92 (91),patient 92 (91),NASH,Diet,follow-up,21,male,11/19/2013,liver biopsy
+GSM2203341,liver biopsy 93 (137),patient 93 (137),NASH,Diet,follow-up,75,female,11/19/2013,liver biopsy
+GSM2203342,liver biopsy 94,patient 94,NASH,Diet,baseline,58,male,11/19/2013,liver biopsy
+GSM2203343,liver biopsy 95,patient 95,no NASH,Diet,baseline,33,female,11/19/2013,liver biopsy
+GSM2203344,liver biopsy 96 (74),patient 96 (74),NASH,Diet,follow-up,58,female,11/19/2013,liver biopsy
+GSM2203345,liver biopsy 97,patient 97,undefined,Diet,baseline,40,male,11/19/2013,liver biopsy
+GSM2203346,liver biopsy 98,patient 98,NASH,Diet,baseline,50,male,11/19/2013,liver biopsy
+GSM2203347,liver biopsy 99,patient 99,no NASH,BS,baseline,44,female,11/19/2013,liver biopsy
+GSM2203348,liver biopsy 100,patient 100,no NASH,BS,follow-up,28,female,11/19/2013,liver biopsy
+GSM2203349,liver biopsy 101 (121),patient 101 (121),no NASH,BS,follow-up,66,female,11/19/2013,liver biopsy
+GSM2203350,liver biopsy 102,patient 102,NASH,Diet,baseline,37,female,11/19/2013,liver biopsy
+GSM2203351,liver biopsy 103,patient 103,NASH,BS,baseline,26,male,11/19/2013,liver biopsy
+GSM2203352,liver biopsy 104,patient 104,no NASH,BS,baseline,53,female,11/19/2013,liver biopsy
+GSM2203353,liver biopsy 105 (126),patient 105 (126),no NASH,BS,follow-up,40,male,11/19/2013,liver biopsy
+GSM2203354,liver biopsy 106 (83),patient 106 (83),NASH,Diet,follow-up,38,female,11/19/2013,liver biopsy
+GSM2203355,liver biopsy 107,patient 107,undefined,Diet,baseline,50,male,11/19/2013,liver biopsy
+GSM2203356,liver biopsy 108,patient 108,no NASH,BS,baseline,49,female,11/20/2013,liver biopsy
+GSM2203357,liver biopsy 109,patient 109,NASH,BS,baseline,48,male,11/20/2013,liver biopsy
+GSM2203358,liver biopsy 110,patient 110,no NASH,BS,follow-up,36,male,11/20/2013,liver biopsy
+GSM2203359,liver biopsy 111 (108),patient 111 (108),no NASH,BS,follow-up,50,female,11/20/2013,liver biopsy
+GSM2203360,liver biopsy 112,patient 112,no NASH,BS,baseline,43,female,11/20/2013,liver biopsy
+GSM2203361,liver biopsy 113,patient 113,NASH,Diet,baseline,23,male,11/20/2013,liver biopsy
+GSM2203362,liver biopsy 114 (131),patient 114 (131),no NASH,Diet,follow-up,64,female,11/20/2013,liver biopsy
+GSM2203363,liver biopsy 115 (90),patient 115 (90),no NASH,BS,follow-up,31,male,11/20/2013,liver biopsy
+GSM2203364,liver biopsy 116,patient 116,NASH,Diet,baseline,50,female,11/20/2013,liver biopsy
+GSM2203365,liver biopsy 117,patient 117,no NASH,BS,baseline,49,female,11/20/2013,liver biopsy
+GSM2203366,liver biopsy 118 (128),patient 118 (128),NASH,Diet,follow-up,40,female,11/20/2013,liver biopsy
+GSM2203367,liver biopsy 119,patient 119,no NASH,BS,follow-up,65,female,11/20/2013,liver biopsy
+GSM2203368,liver biopsy 121,patient 121,NASH,BS,baseline,64,female,11/20/2013,liver biopsy
+GSM2203369,liver biopsy 123 (99),patient 123 (99),no NASH,BS,follow-up,45,female,11/20/2013,liver biopsy
+GSM2203370,liver biopsy 124,patient 124,undefined,BS,baseline,25,female,11/20/2013,liver biopsy
+GSM2203371,liver biopsy 125 (124),patient 125 (124),no NASH,BS,follow-up,27,female,11/20/2013,liver biopsy
+GSM2203372,liver biopsy 126,patient 126,NASH,BS,baseline,38,male,11/20/2013,liver biopsy
+GSM2203373,liver biopsy 127 (136),patient 127 (136),no NASH,BS,follow-up,50,female,11/20/2013,liver biopsy
+GSM2203374,liver biopsy 128,patient 128,NASH,Diet,baseline,39,female,11/20/2013,liver biopsy
+GSM2203375,liver biopsy 129 (26),patient 129 (26),no NASH,BS,follow-up,58,female,11/20/2013,liver biopsy
+GSM2203376,liver biopsy 131,patient 131,NASH,Diet,baseline,63,female,11/21/2013,liver biopsy
+GSM2203377,liver biopsy 132 (133),patient 132 (133),NASH,Diet,follow-up,25,male,11/21/2013,liver biopsy
+GSM2203378,liver biopsy 133,patient 133,NASH,Diet,baseline,23,male,11/21/2013,liver biopsy
+GSM2203379,liver biopsy 134,patient 134,NASH,BS,baseline,57,male,11/21/2013,liver biopsy
+GSM2203380,liver biopsy 135,patient 135,NASH,BS,baseline,43,male,11/21/2013,liver biopsy
+GSM2203381,liver biopsy 136,patient 136,NASH,BS,baseline,49,female,11/21/2013,liver biopsy
+GSM2203382,liver biopsy 137,patient 137,NASH,Diet,baseline,74,female,11/21/2013,liver biopsy
+GSM2203383,liver biopsy 138,patient 138,NASH,BS,baseline,26,male,01/13/2015,liver biopsy
+GSM2203384,liver biopsy 139,patient 139,no NASH,BS,baseline,21,female,01/13/2015,liver biopsy
+GSM2203385,liver biopsy 140,patient 140,NASH,BS,baseline,41,male,01/13/2015,liver biopsy
+GSM2203386,liver biopsy 141,patient 141,NASH,BS,baseline,21,female,01/13/2015,liver biopsy
+GSM2203387,liver biopsy 142 (160),patient 142 (160),no NASH,BS,follow-up,61,male,01/13/2015,liver biopsy
+GSM2203388,liver biopsy 143,patient 143,NASH,BS,baseline,44,female,01/13/2015,liver biopsy
+GSM2203389,liver biopsy 144 (208),patient 144 (208),no NASH,BS,follow-up,30,female,01/13/2015,liver biopsy
+GSM2203390,liver biopsy 145,patient 145,NASH,BS,baseline,37,male,01/13/2015,liver biopsy
+GSM2203391,liver biopsy 146,patient 146,NASH,BS,baseline,20,female,01/13/2015,liver biopsy
+GSM2203392,liver biopsy 147,patient 147,NASH,Diet,baseline,45,female,01/13/2015,liver biopsy
+GSM2203393,liver biopsy 148,patient 148,NASH,BS,baseline,52,female,01/13/2015,liver biopsy
+GSM2203394,liver biopsy 149,patient 149,NASH,BS,baseline,58,female,01/13/2015,liver biopsy
+GSM2203395,liver biopsy 150,patient 150,NASH,Diet,baseline,51,female,01/13/2015,liver biopsy
+GSM2203396,liver biopsy 151,patient 151,no NASH,BS,baseline,19,female,01/13/2015,liver biopsy
+GSM2203397,liver biopsy 152,patient 152,no NASH,BS,baseline,42,female,01/13/2015,liver biopsy
+GSM2203398,liver biopsy 153,patient 153,NASH,BS,baseline,55,male,01/13/2015,liver biopsy
+GSM2203399,liver biopsy 155,patient 155,NASH,BS,baseline,40,female,01/13/2015,liver biopsy
+GSM2203400,liver biopsy 156,patient 156,no NASH,BS,baseline,26,female,01/13/2015,liver biopsy
+GSM2203401,liver biopsy 157,patient 157,NASH,BS,baseline,29,male,01/13/2015,liver biopsy
+GSM2203402,liver biopsy 158,patient 158,NASH,BS,baseline,33,female,01/16/2015,liver biopsy
+GSM2203403,liver biopsy 159,patient 159,NASH,BS,baseline,18,male,01/16/2015,liver biopsy
+GSM2203404,liver biopsy 160,patient 160,NASH,BS,baseline,59,male,01/16/2015,liver biopsy
+GSM2203405,liver biopsy 161,patient 161,no NASH,BS,baseline,43,female,01/16/2015,liver biopsy
+GSM2203406,liver biopsy 162,patient 162,NASH,BS,baseline,37,female,01/16/2015,liver biopsy
+GSM2203407,liver biopsy 163,patient 163,NASH,Diet,baseline,37,male,01/16/2015,liver biopsy
+GSM2203408,liver biopsy 164,patient 164,NASH,BS,baseline,19,female,01/16/2015,liver biopsy
+GSM2203409,liver biopsy 165 (213),patient 165 (213),NASH,BS,follow-up,30,female,01/16/2015,liver biopsy
+GSM2203410,liver biopsy 166,patient 166,no NASH,BS,baseline,22,female,01/16/2015,liver biopsy
+GSM2203411,liver biopsy 167,patient 167,no NASH,Diet,baseline,34,female,01/16/2015,liver biopsy
+GSM2203412,liver biopsy 168 (220),patient 168 (220),no NASH,BS,follow-up,32,male,01/16/2015,liver biopsy
+GSM2203413,liver biopsy 169 (237),patient 169 (237),NASH,Diet,follow-up,43,female,01/16/2015,liver biopsy
+GSM2203414,liver biopsy 170,patient 170,NASH,Diet,baseline,43,female,01/16/2015,liver biopsy
+GSM2203415,liver biopsy 171 (212),patient 171 (212),no NASH,BS,follow-up,61,female,01/16/2015,liver biopsy
+GSM2203416,liver biopsy 172,patient 172,NASH,BS,baseline,48,male,01/16/2015,liver biopsy
+GSM2203417,liver biopsy 173,patient 173,no NASH,BS,baseline,45,female,01/16/2015,liver biopsy
+GSM2203418,liver biopsy 174,patient 174,no NASH,BS,baseline,39,female,01/16/2015,liver biopsy
+GSM2203419,liver biopsy 175,patient 175,NASH,BS,baseline,50,female,01/16/2015,liver biopsy
+GSM2203420,liver biopsy 176,patient 176,no NASH,Diet,baseline,39,female,01/16/2015,liver biopsy
+GSM2203421,liver biopsy 177,patient 177,no NASH,BS,baseline,42,female,01/16/2015,liver biopsy
+GSM2203422,liver biopsy 178,patient 178,NASH,BS,baseline,49,male,01/20/2015,liver biopsy
+GSM2203423,liver biopsy 179,patient 179,NASH,BS,baseline,41,female,01/20/2015,liver biopsy
+GSM2203424,liver biopsy 180,patient 180,no NASH,BS,follow-up,53,female,01/20/2015,liver biopsy
+GSM2203425,liver biopsy 181,patient 181,no NASH,BS,baseline,35,female,01/20/2015,liver biopsy
+GSM2203426,liver biopsy 182,patient 182,no NASH,Diet,baseline,45,female,01/20/2015,liver biopsy
+GSM2203427,liver biopsy 183,patient 183,NASH,BS,baseline,48,female,01/20/2015,liver biopsy
+GSM2203428,liver biopsy 184,patient 184,NASH,Diet,baseline,46,female,01/20/2015,liver biopsy
+GSM2203429,liver biopsy 185,patient 185,no NASH,Diet,baseline,41,female,01/20/2015,liver biopsy
+GSM2203430,liver biopsy 186,patient 186,NASH,BS,baseline,47,male,01/20/2015,liver biopsy
+GSM2203431,liver biopsy 187,patient 187,NASH,Diet,baseline,22,male,01/20/2015,liver biopsy
+GSM2203432,liver biopsy 188,patient 188,no NASH,BS,baseline,44,male,01/20/2015,liver biopsy
+GSM2203433,liver biopsy 189 (151),patient 189 (151),no NASH,BS,follow-up,20,female,01/20/2015,liver biopsy
+GSM2203434,liver biopsy 190,patient 190,no NASH,Diet,baseline,41,female,01/20/2015,liver biopsy
+GSM2203435,liver biopsy 192,patient 192,NASH,BS,baseline,34,female,01/20/2015,liver biopsy
+GSM2203436,liver biopsy 193 (139),patient 193 (139),no NASH,BS,follow-up,22,female,01/20/2015,liver biopsy
+GSM2203437,liver biopsy 194,patient 194,NASH,Diet,baseline,61,male,01/20/2015,liver biopsy
+GSM2203438,liver biopsy 195,patient 195,NASH,Diet,baseline,54,female,01/20/2015,liver biopsy
+GSM2203439,liver biopsy 196,patient 196,NASH,BS,baseline,63,male,01/20/2015,liver biopsy
+GSM2203440,liver biopsy 197,patient 197,NASH,Diet,baseline,50,female,01/20/2015,liver biopsy
+GSM2203441,liver biopsy 198 (164),patient 198 (164),no NASH,BS,follow-up,20,female,01/20/2015,liver biopsy
+GSM2203442,liver biopsy 199 (156),patient 199 (156),no NASH,BS,follow-up,28,female,01/23/2015,liver biopsy
+GSM2203443,liver biopsy 201,patient 201,no NASH,Diet,baseline,62,female,01/23/2015,liver biopsy
+GSM2203444,liver biopsy 203,patient 203,NASH,Diet,baseline,32,male,01/23/2015,liver biopsy
+GSM2203445,liver biopsy 204,patient 204,NASH,BS,baseline,46,female,01/23/2015,liver biopsy
+GSM2203446,liver biopsy 206,patient 206,NASH,Diet,baseline,58,female,01/23/2015,liver biopsy
+GSM2203447,liver biopsy 207,patient 207,NASH,Diet,baseline,52,male,01/23/2015,liver biopsy
+GSM2203448,liver biopsy 208,patient 208,NASH,BS,baseline,29,female,01/23/2015,liver biopsy
+GSM2203449,liver biopsy 209,patient 209,NASH,BS,baseline,35,male,01/23/2015,liver biopsy
+GSM2203450,liver biopsy 210,patient 210,NASH,Diet,baseline,50,male,01/23/2015,liver biopsy
+GSM2203451,liver biopsy 212,patient 212,NASH,BS,baseline,60,female,01/23/2015,liver biopsy
+GSM2203452,liver biopsy 213,patient 213,NASH,BS,baseline,28,female,01/23/2015,liver biopsy
+GSM2203453,liver biopsy 214,patient 214,NASH,BS,baseline,66,female,01/23/2015,liver biopsy
+GSM2203454,liver biopsy 215,patient 215,NASH,BS,baseline,49,female,01/23/2015,liver biopsy
+GSM2203455,liver biopsy 216,patient 216,no NASH,BS,baseline,46,female,01/23/2015,liver biopsy
+GSM2203456,liver biopsy 217,patient 217,no NASH,BS,follow-up,42,female,01/23/2015,liver biopsy
+GSM2203457,liver biopsy 218,patient 218,NASH,BS,baseline,47,male,01/27/2015,liver biopsy
+GSM2203458,liver biopsy 219,patient 219,NASH,Diet,baseline,26,female,01/27/2015,liver biopsy
+GSM2203459,liver biopsy 220,patient 220,no NASH,BS,baseline,31,male,01/27/2015,liver biopsy
+GSM2203460,liver biopsy 221,patient 221,NASH,Diet,baseline,24,female,01/27/2015,liver biopsy
+GSM2203461,liver biopsy 222,patient 222,no NASH,BS,baseline,34,female,01/27/2015,liver biopsy
+GSM2203462,liver biopsy 223,patient 223,NASH,Diet,baseline,33,male,01/27/2015,liver biopsy
+GSM2203463,liver biopsy 224,patient 224,no NASH,BS,baseline,18,female,01/27/2015,liver biopsy
+GSM2203464,liver biopsy 225,patient 225,no NASH,BS,baseline,63,female,01/27/2015,liver biopsy
+GSM2203465,liver biopsy 226,patient 226,NASH,BS,baseline,34,male,01/27/2015,liver biopsy
+GSM2203466,liver biopsy 227,patient 227,NASH,Diet,baseline,47,female,01/27/2015,liver biopsy
+GSM2203467,liver biopsy 228,patient 228,NASH,Diet,baseline,52,female,01/27/2015,liver biopsy
+GSM2203468,liver biopsy 229,patient 229,no NASH,BS,baseline,39,female,01/27/2015,liver biopsy
+GSM2203469,liver biopsy 230,patient 230,NASH,BS,baseline,44,female,01/27/2015,liver biopsy
+GSM2203470,liver biopsy 231,patient 231,NASH,BS,baseline,32,male,01/27/2015,liver biopsy
+GSM2203471,liver biopsy 232,patient 232,no NASH,BS,baseline,41,female,01/27/2015,liver biopsy
+GSM2203472,liver biopsy 233,patient 233,NASH,BS,baseline,48,male,01/27/2015,liver biopsy
+GSM2203473,liver biopsy 234,patient 234,NASH,BS,baseline,54,female,01/27/2015,liver biopsy
+GSM2203474,liver biopsy 235,patient 235,NASH,BS,baseline,38,female,01/27/2015,liver biopsy
+GSM2203475,liver biopsy 236,patient 236,NASH,BS,baseline,55,male,01/27/2015,liver biopsy
+GSM2203476,liver biopsy 237,patient 237,NASH,Diet,baseline,42,female,01/27/2015,liver biopsy
+GSM2203477,liver biopsy 238,patient 238,NASH,Diet,baseline,52,male,01/30/2015,liver biopsy
+GSM2203478,liver biopsy 239,patient 239,no NASH,BS,follow-up,32,female,01/30/2015,liver biopsy
+GSM2203479,liver biopsy 240,patient 240,NASH,BS,baseline,21,male,01/30/2015,liver biopsy
+GSM2203480,liver biopsy 241,patient 241,NASH,BS,baseline,37,female,01/30/2015,liver biopsy
+GSM2203481,liver biopsy 243,patient 243,no NASH,BS,baseline,36,female,01/30/2015,liver biopsy
+GSM2203482,liver biopsy 244 (230),patient 244 (230),no NASH,BS,follow-up,45,female,01/30/2015,liver biopsy
+GSM2203483,liver biopsy 245,patient 245,NASH,Diet,baseline,58,female,01/30/2015,liver biopsy
+GSM2203484,liver biopsy 247,patient 247,no NASH,BS,baseline,25,female,01/30/2015,liver biopsy

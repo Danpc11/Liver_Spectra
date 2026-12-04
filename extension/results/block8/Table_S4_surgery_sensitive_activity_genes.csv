@@ -1,0 +1,7 @@
+gene set,genes,model,same sign,same sign and P<0.05,median |z|,still robust
+"activity-robust, changed with surgery+DEX",119,"patients only (controls and explant F4 removed), marker-adjusted, pyDESeq2",1.0,116,3.5,68
+"activity-robust, changed with surgery+DEX",119,"marker-adjusted + surgery score, OLS",1.0,117,3.5,47
+"activity-robust, changed with surgery+DEX",119,"reference-based fractions (weighted NNLS), pyDESeq2",1.0,119,3.85,64
+"activity-robust, not changed with surgery+DEX",280,"patients only (controls and explant F4 removed), marker-adjusted, pyDESeq2",1.0,260,3.66,151
+"activity-robust, not changed with surgery+DEX",280,"marker-adjusted + surgery score, OLS",1.0,277,3.73,124
+"activity-robust, not changed with surgery+DEX",280,"reference-based fractions (weighted NNLS), pyDESeq2",1.0,271,3.68,123

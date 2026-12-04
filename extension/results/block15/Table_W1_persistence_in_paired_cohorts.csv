@@ -1,0 +1,11 @@
+cohort,score,rho,random_median,frac_random_ge,P
+"GSE193066 Fujiwara, untreated, interval of years, n=58",A,0.23,0.18,0.38,
+"GSE193066 Fujiwara, untreated, interval of years, n=58",C,0.79,0.18,0.0,
+"GSE175448 cenicriviroc trial, 1 year, n=19",A,0.75,0.35,0.016,0.00025
+"GSE175448 cenicriviroc trial, 1 year, n=19",C,0.62,0.35,0.101,0.005
+"GSE150026 placebo, 12 months, n=10",A,0.78,0.33,0.058,0.0075
+"GSE150026 placebo, 12 months, n=10",C,0.7,0.32,0.103,0.025
+"GSE150026 tesamorelin, 12 months, n=29",A,0.52,0.26,0.065,0.0035
+"GSE150026 tesamorelin, 12 months, n=29",C,0.37,0.26,0.261,0.045
+"GSE150026 both arms, n=39",A,0.61,0.29,0.014,3.9e-05
+"GSE150026 both arms, n=39",C,0.46,0.29,0.135,0.0034

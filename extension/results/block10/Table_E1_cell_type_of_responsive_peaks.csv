@@ -1,0 +1,9 @@
+peak set,peaks,accessible in any cell type (%),hepatocyte only (%),"no hepatocyte, other cell type (%)",Cholangiocytes (%),Hepatocytes (%),Kupffer (%),LSEC (%),Mesenchymal (%),NK-T (%),hepatocyte only: odds ratio vs reference,hepatocyte only: P,"no hepatocyte, other cell type: odds ratio vs reference","no hepatocyte, other cell type: P"
+gained with NAS,250,85.2,28.0,0.4,38.0,84.8,28.4,40.4,44.0,22.0,2.43,4.0297617016576896e-06,0.02,2.7068555591683337e-12
+lost with NAS,250,92.4,15.2,2.0,56.8,90.4,53.2,67.2,69.2,44.4,1.12,0.6579043091263826,0.13,2.003729211384297e-08
+background,500,85.8,13.8,14.0,39.0,71.8,47.0,50.8,53.2,36.4,,,,
+all gained (FDR < 0.05),2553,85.7,23.5,2.0,41.6,83.7,33.6,45.0,47.4,24.9,2.26,6.852497620572203e-57,0.12,7.00520550287819e-105
+all lost (FDR < 0.05),1669,90.6,12.2,7.7,52.3,82.9,51.0,66.4,67.9,41.5,1.02,0.7899083495513981,0.5,6.277793821981358e-17
+all peaks,96143,86.9,11.9,14.5,42.7,72.4,48.1,56.0,58.6,38.1,,,,
+fibrosis gained (top 250),250,90.4,0.0,39.6,32.0,50.8,64.8,58.4,56.4,65.2,0.0,3.375760644230305e-14,3.88,2.7437933407977406e-22
+fibrosis lost (top 250),250,87.2,9.6,0.4,66.4,86.8,62.0,72.8,73.2,53.6,0.78,0.28304293881834763,0.02,1.1611741375262307e-15

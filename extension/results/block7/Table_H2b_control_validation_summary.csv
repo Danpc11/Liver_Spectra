@@ -1,0 +1,4 @@
+control,pairs,patients with higher IEG score in exposed sample,median paired difference (z),Wilcoxon P,IEG genes up at FDR<0.05,genes up FDR<0.05,genes down FDR<0.05
+reperfusion,40,38,1.451,1.8109858501702547e-08,15/15,3144,4076
+surgery_noDEX,12,8,0.837,0.06396484375,4/15,79,53
+surgery_DEX,14,13,1.138,0.0003662109375,9/15,872,805

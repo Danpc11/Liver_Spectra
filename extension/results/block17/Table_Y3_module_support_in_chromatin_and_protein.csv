@@ -1,0 +1,6 @@
+module,genes,direction,H3K27ac promoter,liver protein (Boel),liver protein NASH vs control (Niu)
+M1,56,down,"n 50, concordant 78% (background 59%), P 0.00026","n 42, concordant 62% (background 42%), P 0.00048","n 40, concordant 85% (background 55%), P 4.7e-10"
+M2,101,up,"n 85, concordant 65% (background 41%), P 3.6e-11","n 73, concordant 68% (background 58%), P 0.0037","n 63, concordant 83% (background 45%), P 4.2e-16"
+M3,77,up,"n 60, concordant 68% (background 41%), P 7.2e-09","n 35, concordant 89% (background 58%), P 1.8e-08","n 37, concordant 59% (background 45%), P 0.0054"
+M4,119,down,"n 93, concordant 81% (background 59%), P 1.7e-11","n 38, concordant 53% (background 42%), P 0.057","n 45, concordant 82% (background 55%), P 0.00044"
+unassigned,46,up,"n 24, concordant 67% (background 41%), P 0.051","n 5, concordant 80% (background 58%), P 0.093","n 5, concordant 60% (background 45%), P 0.19"

@@ -1,0 +1,591 @@
+gene_id,symbol,trait_group,source,score,beta,OR,directionOnTrait,directionOnTarget,consequence,method,trait,variant,studyLocusId
+ENSG00000143627,PKLR,ALT,gwas_credible_sets,0.9273931980133057,-0.3188192724529176,,,,,,Alanine aminotransferase levels,1_155183255_G_A,86c855dd69ea5bd8b0b9bead9e2ca55a
+ENSG00000143627,PKLR,ALT,gwas_credible_sets,0.9273931980133057,-0.3539482171506391,,,,,,Alanine aminotransferase levels (UKB data field 30620),1_155183255_G_A,c514ea7737ac11a6165b2bc6830068aa
+ENSG00000143627,PKLR,ALT,gwas_credible_sets,0.061010755598545074,-0.01542,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",1_155177242_G_A,94cec763c28973b8fac6c6f778fc58bd
+ENSG00000187045,TMPRSS6,liver fat,gwas_credible_sets,0.9806126952171326,-0.066,,,,,,Liver fibrosis and steatohepatitis severity (MRI cT1 measure),22_37073551_G_A,424b928157670360ce401ea21f2abe7e
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8836542963981628,-0.01870229683270381,,,,,,Alanine aminotransferase levels,10_112184513_A_G,80bfa7bdf582b9138a41f71f5c20e55a
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8825963735580444,-0.01986166804029571,,,,,,Alanine aminotransferase levels,10_112190660_T_C,3221d8bd0299f084ebcdde0ced62ab8a
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.866591215133667,0.0062,,,,,,Alanine aminotransferase levels,10_112189906_T_C,62a41f108a2b90d9fb600461196893db
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8657952547073364,-0.0274,,,,,,Alanine aminotransferase levels,10_112189906_T_C,bb85b2f0bec83ed856619e4eaefe88f5
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8629260659217834,-0.0061,,,,,,Alanine aminotransferase levels,10_112189906_T_C,b2304021149120abfc80212c4ecb4cf5
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8597361445426941,-0.4263,,,,,,Alanine aminotransferase levels (UKB data field 30620),10_112189906_T_C,98ea8016b04b37683e3f962dced0d014
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8591533303260803,-0.0291,,,,,,Alanine aminotransferase levels,10_112190660_T_C,4d6acd3822d15d73db8d4e39ec18840b
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8567588329315186,-11.5,,,,,,Alanine aminotransferase levels,10_112189906_T_C,c68c60ee3e54fa144350d9795f75cd5c
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8564043045043945,-0.01698573474457755,,,,,,Serum alanine aminotransferase levels,10_112189906_T_C,142c734dd45972ad1116dff068d61103
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8561266660690308,-0.02736058870600065,,,,,,Serum alanine aminotransferase levels,10_112187282_C_T,b6212bf2d6790d1b25df2658f19ab1ba
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8523543477058411,-0.018308454156791578,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",10_112187282_C_T,43643ad6768d7e44a66cbc60f778dd3a
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8510313034057617,-0.02874,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",10_112187282_C_T,7f74535bf088e61461eb9ebac03db653
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8506410121917725,-0.030936,,,,,,Alanine aminotransferase levels (UKB data field 30620),10_112189906_T_C,724a302b1030ad1037427c9ef7cdc475
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8501506447792053,-0.0298,,,,,,Alanine aminotransferase levels,10_112189906_T_C,3aca2c0e6e86564fdd87566e5d8ae70f
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8479413986206055,0.00945,,,,,,Alanine transaminase levels in high alcohol intake,10_112189906_T_C,43657b9a536ecf7a65c3a0dc98489199
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8479018807411194,-0.077,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,10_112187282_C_T,82843bd940b9c5cad5f12810e116c2f2
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.844674289226532,-0.03257,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",10_112177097_C_T,32411fa6e6c3bb9a5a55a1d9683a074b
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8416061401367188,-0.01879872085172254,,,,,,Alanine aminotransferase levels,10_112153464_T_C,5d8316200d8dcdc63fb6561793504924
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8406350612640381,-0.02891,,,,,,Alanine transaminase levels,10_112189906_T_C,f2b803425ff2ad37730047a17a78a2f7
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8397009372711182,-0.072,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,10_112180571_T_C,1589deacf4ccbee778cd7134a0dae1d8
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8396435379981995,,,,,,,Alanine aminotransferase levels,10_112187920_A_G,bf391c4ce25d0cf57b4eb9cdf728fafe
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8359543681144714,-0.0347,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",10_112180571_T_C,dea78ac5246c1971277a2b91ec92e746
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8354476690292358,-0.01815139281013504,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",10_112180571_T_C,4dd26745af7951558ccfef53fee4d82b
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8319936990737915,-0.03043,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",10_112177097_C_T,89be4908bcb2ba210d3cddc9f706cf20
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8291487097740173,-0.018097601858513522,,,,,,Alanine aminotransferase levels (UKB data field 30620),10_112189906_T_C,54142d46fb21ed3fd6125b2320f8b1cc
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.8260979056358337,-0.014934044829221857,,,,,,Alanine aminotransferase levels,10_112184513_A_G,85104d39792f8d9e91f33a3617044220
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.799409031867981,-0.0276,,,,,,Alanine aminotransferase levels,10_112187282_C_T,4f67fb1c6a9c7147e4d4ad3878b0c12b
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.6517387628555298,-0.011663801130927758,,,,,,Alanine aminotransferase levels (UKB data field 30620),10_112231292_C_T,5f4d2e519c5fc6834f0343b7cfe36e2b
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.40549150109291077,-0.014466872920755006,,,,,,Serum alanine aminotransferase levels,10_112225671_T_A,0a7b1264a8983ec6ba6a0353ef549d16
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.35779279470443726,-0.011102431196028216,,,,,,Alanine aminotransferase levels,10_112232239_T_C,b71c8e036c1d13c83af761d5c2aa5ce8
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.3332843482494354,-0.017358432777759975,,,,,,Alanine aminotransferase levels,10_112233558_G_A,a4267dc9f16d1e4a4972f9d5c74ce1d9
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.2297936975955963,-0.015120185577339696,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",10_112252320_A_G,44752526a4d5baec5a637053b6417d0d
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.21871203184127808,-0.0219282,,,,,,Alanine aminotransferase levels,10_112232800_C_T,b738fcb7ad85b287b384b8c494520bd0
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.21799662709236145,-0.01344715757539209,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",10_112260540_A_G,8898582d189842903885aaeb677c78c4
+ENSG00000119927,GPAM,ALT,gwas_credible_sets,0.19199779629707336,-0.02005404813818716,,,,,,Alanine aminotransferase levels,10_112233558_G_A,8800e65b3a0d05e8ef56154ac6728036
+ENSG00000119927,GPAM,MASLD,gwas_credible_sets,0.8916780352592468,-1.0532456646520356,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),10_112177097_C_T,1feb47704febf1495684936a0ff93b8e
+ENSG00000119927,GPAM,liver fat,gwas_credible_sets,0.8721961975097656,0.04561442198283759,,,,,,Liver proton density fat fraction,10_112189906_T_C,d4cb8c9c1e66ff8d1481a7936c0e5d33
+ENSG00000119927,GPAM,liver fat,gwas_credible_sets,0.8472306132316589,-0.031375600848362675,,,,,,Liver proton density fat fraction,10_112190660_T_C,f93884de9ce05fdd9923eb6dc8fd4afb
+ENSG00000119927,GPAM,liver fat,gwas_credible_sets,0.8260632753372192,-0.03823262373170003,,,,,,Percent liver fat,10_112190499_T_TA,dcfa8a98663995c3536c1977180ba43d
+ENSG00000140285,FGF7,ALT,gwas_credible_sets,0.5203306674957275,0.0127,,,,,,Alanine aminotransferase levels,15_49504922_A_G,edd5f1a1e009cdff7b9a67e9a7ab1ac4
+ENSG00000140285,FGF7,ALT,gwas_credible_sets,0.48516759276390076,0.0121,,,,,,Alanine aminotransferase levels,15_49538511_G_A,dd481e6636065f96a964abaf8ee8e44b
+ENSG00000140285,FGF7,ALT,gwas_credible_sets,0.11316531151533127,0.0026,,,,,,Alanine aminotransferase levels,15_49574951_T_C,6470d23b6e507fe952567e4192267057
+ENSG00000140285,FGF7,ALT,gwas_credible_sets,0.10896698385477066,0.0137845,,,,,,Alanine aminotransferase levels (UKB data field 30620),15_49573243_A_ATC,29f8a36ea7f66fcef50b927657daac8c
+ENSG00000072736,NFATC3,MASLD,gwas_credible_sets,0.6038467884063721,-1.3208912258500993,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),16_68092069_G_A,599624539f59235d764e898aad279317
+ENSG00000120889,TNFRSF10B,ALT,gwas_credible_sets,0.9653757214546204,-0.008690324776485124,,,,,,Alanine aminotransferase levels (UKB data field 30620),8_23028330_C_T,d9ec4edf5cba59e2347709b409df13ff
+ENSG00000120889,TNFRSF10B,ALT,gwas_credible_sets,0.9444735050201416,0.01763,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",8_23022221_T_C,48818af339c2852406d013d842e0f3bd
+ENSG00000120889,TNFRSF10B,ALT,gwas_credible_sets,0.9444735050201416,0.01861,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",8_23022221_T_C,c7e2d9c9af31a99afd9b13562b4a4736
+ENSG00000120889,TNFRSF10B,ALT,gwas_credible_sets,0.9440502524375916,0.01038937790979809,,,,,,Alanine aminotransferase levels (UKB data field 30620),8_23022221_T_C,4454b8d1a140c34544811d39f83903dc
+ENSG00000120889,TNFRSF10B,ALT,gwas_credible_sets,0.7746273279190063,-0.010992639543453924,,,,,,Alanine aminotransferase levels,8_23019226_C_T,bb59b06f05f694781aff1cdf807826da
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.3973549375962141,-0.00441182037379941,,protect,LoF,,Burden.pLoF;DM/PA.0.001.ALL,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.34426241391728046,-0.00446484816023265,,protect,LoF,,Burden.pLoF;DM/PA.0.001.EUR,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.3163967374400637,,,,LoF,,SKAT-O.pLoF;DM/PA.0.001.EUR,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.3059978217940381,,,,LoF,,Cauchy.ALL,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.3057372223931838,,,,LoF,,SKAT.pLoF;DM/PA.0.001.EUR,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.2932541866332044,,,,LoF,,SKAT-O.pLoF;DM/PA.0.001.ALL,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.27119378700721786,,,,LoF,,SKAT.pLoF;DM/PA.0.001.ALL,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.26774849381966515,-0.00614755455722636,,protect,LoF,,pLoF,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.26381340495007155,-0.00492337170746731,,protect,LoF,,Burden.pLoF.0.001.ALL,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.26356372020853336,,,,LoF,,SKAT-O.pLoF.0.001.EUR,,,
+ENSG00000120889,TNFRSF10B,ALT,gene_burden,0.25,,,,LoF,,SKAT-O.pLoF.0.001.ALL,,,
+ENSG00000175591,P2RY2,ALT,gwas_credible_sets,0.9685683846473694,-0.010405955952551784,,,,,,Serum alanine aminotransferase levels,11_73234296_C_T,af557cc225e6ad69db44a130fb224c4f
+ENSG00000175591,P2RY2,ALT,gwas_credible_sets,0.9660192728042603,-0.010325741801298378,,,,,,Alanine aminotransferase levels (UKB data field 30620),11_73234296_C_T,87275760d42795407b1e393354d40127
+ENSG00000175591,P2RY2,ALT,gwas_credible_sets,0.9660192728042603,-0.010050364140768049,,,,,,Alanine aminotransferase levels,11_73234296_C_T,a97ae8bac8e6d4668251de186acf0a5e
+ENSG00000175591,P2RY2,ALT,gwas_credible_sets,0.9601832032203674,0.006,,,,,,Alanine aminotransferase levels,11_73234296_C_T,b97095489157cbd795209b842db377b8
+ENSG00000175591,P2RY2,ALT,gwas_credible_sets,0.4131554663181305,84.024,,,,,,Alanine aminotransferase levels (UKB data field 30620),11_73193070_C_T,e049e3ff16c7afb163e83f3d336299b3
+ENSG00000175591,P2RY2,ALT,gwas_credible_sets,0.14251068234443665,-0.008929675253482063,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",11_73168437_A_AT,9791b66a1312ed7289cdd828645fde72
+ENSG00000138085,ATRAID,ALT,gwas_credible_sets,0.07060687243938446,0.01410038076486943,,,,,,Alanine aminotransferase levels,2_27542720_T_C,a988bdfd686b287a7ba1fff61cacc922
+ENSG00000138085,ATRAID,MASLD,gwas_credible_sets,0.6364439129829407,-0.32208349916911316,,,,,,Nonalcoholic fatty liver disease,2_27508073_T_C,1634cbad2c521b91815f55f80debf423
+ENSG00000138085,ATRAID,MASLD,gwas_credible_sets,0.5824326276779175,-0.19,,,,,,Nonalcoholic fatty liver disease,2_27508073_T_C,45656e3c5ee453ee5385ff1cd4da2856
+ENSG00000138085,ATRAID,MASLD,gwas_credible_sets,0.553360641002655,-0.010411957253279255,,,,,,Nonalcoholic fatty liver disease,2_27508073_T_C,ba968ff737279c3599097bce65081e1f
+ENSG00000138085,ATRAID,liver fat,gwas_credible_sets,0.41347843408584595,-0.03343252718960546,,,,,,Liver proton density fat fraction,2_27508073_T_C,a8d072dce9e209484d02de531a2fc964
+ENSG00000138085,ATRAID,liver fat,gwas_credible_sets,0.38158509135246277,0.03877864419046531,,,,,,Liver proton density fat fraction,2_27508073_T_C,fa60cb5b916a2ac7c01851c4ba4ef9ee
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.9492721557617188,0.014231449423539303,,,,,,Alanine aminotransferase levels (UKB data field 30620),11_72786417_C_T,7034ac8c14605fa1034fa419d04aff03
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.9351657629013062,,,,,,,Alanine aminotransferase levels,11_72793096_C_G,3b4fc6174f4f8ac683cb89a1e9b22099
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.9313284158706665,0.013976008273143499,,,,,,Alanine aminotransferase levels,11_72793096_C_G,1d0d2ec1b8b1d83b656cc1dc4c3edaf3
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.9278731346130371,6.9,,,,,,Alanine aminotransferase levels,11_72786417_C_T,d352a76b3a5592ed89016cc99f0d541c
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.7876450419425964,0.01025566658675934,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",11_72797222_C_T,3605df69f9ed27bdbc64bb25f6a0eb98
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.7557777762413025,0.011538463452920677,,,,,,Serum alanine aminotransferase levels,11_72787990_T_C,dae3f6444c58e19d7d6cda5c86a237b5
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.701900064945221,0.0213,,,,,,Alanine aminotransferase levels,11_72809485_C_A,de226d02c3e5ed9b3ccc9ac1a598afa1
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.6474987864494324,0.008084688272843308,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",11_72797222_C_T,d5803c417f87e1a2beeeb967e3d928ff
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.5721561312675476,-0.01622,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",11_72814897_G_T,3c4ccd93da81e3a762f8d87c0f32085e
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.5325633883476257,0.01697,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",11_72797222_C_T,a12ac8d5ab8f71da2ac82ed1d08d9b19
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.5252206325531006,0.01483,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",11_72797222_C_T,a8081d0bac5162227901cbcc7cf2a697
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.5252206325531006,0.0209,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",11_72797222_C_T,384e1792f05cbe38bd9da1ec39108839
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.16969013214111328,-0.0234586,,,,,,Alanine aminotransferase levels (UKB data field 30620),11_72994477_T_C,00741e8fceb01b057d35690e3739787d
+ENSG00000214530,STARD10,ALT,gwas_credible_sets,0.08033345639705658,-0.008929675253482063,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",11_73168437_A_AT,9791b66a1312ed7289cdd828645fde72
+ENSG00000060642,PIGV,ALT,gwas_credible_sets,0.20497187972068787,-1.8325814637483102,,,,,,Alanine aminotransferase (ALT) levels after remission induction therapy in actute lymphoblastic leukemia (ALL),1_26811902_C_T,7cde94c6a1b240deb15b814519057493
+ENSG00000060642,PIGV,MASLD,gwas_credible_sets,0.34067991375923157,0.681293584501764,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),1_26693253_T_C,d83c7d2016a877ebb30d5ae05b0ec8d9
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.9298496842384338,0.01345100133104604,,,,,,Alanine aminotransferase levels,2_169074756_T_TGAACCTTAGAGACTGAAGAA,1cc45aee9475174337c828108f4e19d8
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.8838123679161072,0.0039,,,,,,Alanine aminotransferase levels,2_169077231_G_A,f344473c6e055869c68e37c7679c03ff
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.8744410276412964,0.012609752003066462,,,,,,Alanine aminotransferase levels (UKB data field 30620),2_169077231_G_A,7f131b3e4a8921ca2401e3caff38e415
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.848303496837616,0.0221173,,,,,,Alanine aminotransferase levels (UKB data field 30620),2_169077231_G_A,9dd5b4fe6ba0b86c81d003be017a9939
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.8402419686317444,0.01178136183055668,,,,,,Serum alanine aminotransferase levels,2_169077231_G_A,aa2f691ec747429b65a10fde48adaf5e
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.8191992044448853,0.21955,,,,,,Alanine aminotransferase levels (UKB data field 30620),2_169077231_G_A,39f3d01247a0e720b502419b3fb26c4e
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.7857982516288757,0.007831917200074381,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",2_169046407_A_C,1afca91261d67f1f19d5d99e25936361
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.5524415373802185,0.008835205831425528,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",2_169036909_G_A,478705c93c326494af0ae58f9c61ac61
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.18064743280410767,0.0399,,,,,,Alanine aminotransferase levels,2_169009904_A_T,be493d060c08bbbacb7e2cbaef76b3b7
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.16678249835968018,0.502136,,,,,,Serum glutamic-pyruvic transaminase levels,2_169003206_C_T,cd2fbe723c1918afcd21b5096dfdbf49
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.1663219928741455,0.0415209,,,,,,Alanine aminotransferase levels,2_169004208_A_G,63dd79f8f5d08dbd162fba81c7f26e9e
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.16614148020744324,,,,,,,Alanine aminotransferase levels,2_169009904_A_T,af7984d20af212e5edd8d8da480bcdb3
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.16489285230636597,0.04498,,,,,,Alanine transaminase levels,2_169013785_C_A,ed2db6129dfe8270e2b879c8e682e973
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.16489285230636597,,,,,,,Alanine aminotransferase levels,2_169009904_A_T,faf49ef2acdcab26be78cb274263cd34
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.16489285230636597,-0.0469,,,,,,Alanine aminotransferase levels,2_169013785_C_A,40f8dd1055f80a97149ba691377ffc4e
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.1370335966348648,0.11007784706467359,,,,,,Alanine aminotransferase levels,2_168990693_T_C,dc6afcdfacb8301b345093eb88ec7d5d
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.1261475533246994,-0.02401724106305891,,,,,,Alanine aminotransferase levels,2_169095817_A_C,cbc13e9edb8ddbb72bd590f6fbe844a5
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.11903170496225357,-0.2093318346490394,,,,,,Alanine aminotransferase levels,2_169001554_G_T,5a77867dd82030303b073579ec7d1f7d
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.09676562249660492,0.0469,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",2_169006561_A_G,ea6ade7b8cc97a30542115ab88621ebe
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.08764197677373886,-0.49261488177370794,,,,,,Alanine aminotransferase levels,2_168969675_C_T,a1f27fe94f59cbb485aee3fceb93c08d
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.08584634214639664,0.104,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,2_169028612_C_T,576182ead6e9ab528bfd6718c86535e7
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.08340460062026978,-0.21506212644031442,,,,,,Alanine aminotransferase levels,2_168974657_G_A,02969087b1c730428f48ce2596ce2bf8
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.08319064974784851,10.7,,,,,,Alanine aminotransferase levels,2_168977860_G_A,d308d60c27c887d921a1bce8053325e6
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.08303752541542053,0.010172936586994157,,,,,,Alanine aminotransferase levels,2_168984064_T_G,17703bc9bc3e16a2be7714d34204b75a
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.08095008879899979,0.009789456943327281,,,,,,Alanine aminotransferase levels (UKB data field 30620),2_169029942_G_T,a9ce8d5804fccb621a62e0c1cbd9473d
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.08056802302598953,0.29833747681820477,,,,,,Alanine aminotransferase levels,2_169024106_G_C,eb0091a805a1ce4362d0bcaf31f6270e
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.08056802302598953,0.18163486149166003,,,,,,Alanine aminotransferase levels,2_169024106_G_C,5a976fcb242332522584cb4b6e645b7f
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.08056802302598953,0.07477863360935447,,,,,,Alanine aminotransferase levels,2_169025574_A_G,211497c3704d4d15dd50e67ab0a5475b
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07569589465856552,-0.16660176002553131,,,,,,Alanine aminotransferase levels,2_168982571_G_C,7c301429c90f208ec95e269ea5da54aa
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07569589465856552,-0.1881261862266358,,,,,,Alanine aminotransferase levels,2_168982571_G_C,37f3ef3220f0289649d990af06e90164
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07443521916866302,-0.8819095619549588,,,,,,Alanine aminotransferase levels,2_168973227_C_T,c8c17cacb012f6a4740248216dd7c5bb
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07443521916866302,-0.3513546587888808,,,,,,Alanine aminotransferase levels,2_168973227_C_T,128a7ffb37f2c9e9874e674ff8863f37
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07443521916866302,-1.3690450534343204,,,,,,Alanine aminotransferase levels,2_168973227_C_T,a5f80527ee1b042469e822444ea3d5b8
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07374366372823715,0.012274493384227736,,,,,,Serum alanine aminotransferase levels,2_169033918_C_CAA,3afa8f46bc2e7f1b8fa8227e065a8f3e
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07322610169649124,-0.1960647824504531,,,,,,Alanine aminotransferase levels,2_168977860_G_A,2b4806f583c22cd789b9ea05b64fb5b7
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07322610169649124,-0.16771342743697332,,,,,,Alanine aminotransferase levels,2_168977860_G_A,4cecafe54a46822fbc7d46952a1b48bc
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07247976213693619,0.05679,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",2_168994244_A_G,db9fe5b53473a65ee8951f2bc8903790
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.07131126523017883,0.0109711168735855,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",2_168993331_C_T,e35e45db18de1c754775ba9a66768757
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.06442675739526749,0.01013589044718992,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",2_169033918_C_CAA,339ed79af7ae595f3c34e511074298af
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.059620268642902374,-0.0258190744574225,,,,,,Alanine aminotransferase levels,2_168981290_G_A,37071d38ac7dfadc9a414b9d7a1f0c1a
+ENSG00000073737,DHRS9,ALT,gwas_credible_sets,0.05478791147470474,-0.031990847692468904,,,,,,Alanine aminotransferase levels,2_168982487_A_G,0b43f85ef647827982723ddf8b227947
+ENSG00000091262,ABCC6,ALT,gwas_credible_sets,0.8048815131187439,-0.01483,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",16_16168810_G_A,5e1ca30f9d78b8170c0b2c3465e4fd10
+ENSG00000151388,ADAMTS12,ALT,gwas_credible_sets,0.5066986680030823,23.589,,,,,,Alanine aminotransferase levels (UKB data field 30620),5_33857727_G_A,4e8d471200e2307db1a43215d1f4fe30
+ENSG00000175445,LPL,MASLD,gwas_credible_sets,0.9532149434089661,-0.6354727466557805,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),8_19995428_A_T,0b2c82971153e2ffa730824103c02fe4
+ENSG00000175445,LPL,MASLD,gwas_credible_sets,0.9475824236869812,0.011753,,,,,,Nonalcoholic fatty liver disease (imputed),8_20075352_C_T,8487b9f3334c512a0f7ab13aba885820
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.8737791776657104,0.014247190870697786,,,,,,Alanine aminotransferase levels,6_116003979_C_T,3f1b33dbaab4c64f5a9e7d9ae4b6c22b
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.8735809326171875,0.0161,,,,,,Alanine aminotransferase levels,6_116003979_C_T,04215d835f8203d39ffe9200eaf4725f
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.8707672953605652,6.89,,,,,,Alanine aminotransferase levels,6_116003979_C_T,da3fdf092683849cb95aaf3d91f360d4
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.8476476669311523,0.0216240323239028,,,,,,Serum alanine aminotransferase levels,6_115996281_T_C,9317843d58916487c8506fca5638cf4d
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.817154586315155,0.0151,,,,,,Alanine aminotransferase levels,6_115996281_T_C,e38741f55248baac7b243013ed818278
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.8162900805473328,0.0035,,,,,,Alanine aminotransferase levels,6_116016902_T_C,06aee3fbf83bc2ef3ad383d549cb2fcf
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.814062237739563,0.012246442743086785,,,,,,Alanine aminotransferase levels (UKB data field 30620),6_116016902_T_C,856026fed2d89108544104797b14b446
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.8090620636940002,0.0033,,,,,,Alanine aminotransferase levels,6_116016902_T_C,e19c9f8ca3a3621d0f00ba805c879a58
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.7938106060028076,0.010402558407409036,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",6_116041986_A_G,97109d80f33b8198ad94386e5b2c2162
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.7913951277732849,0.01487,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",6_115994940_C_A,e1552cf8467cd66a0591b81de14a1c52
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.7874433994293213,0.01783,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",6_116029625_G_A,2238a5829f9bc8b0a685f1dc2ff31112
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.7781809568405151,0.01594,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",6_115994940_C_A,f25762d9286e3dacce3e9d6c1b779542
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.6843175292015076,-0.01845,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",6_115992768_G_C,a843134cdacfa7b7762520e02c31ea60
+ENSG00000111816,FRK,ALT,gwas_credible_sets,0.3957796096801758,-0.009180498569529169,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",6_115992768_G_C,44a79b31377f8df54abeb2de6d128cdd
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.8786088824272156,0.21123675829240346,,,,,,Alanine aminotransferase levels,4_87366015_C_T,aa3f49f691f028ae8726a26e93d850f5
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.876488447189331,0.284030803439042,,,,,,Alanine aminotransferase levels,4_87366015_C_T,dfe0bd64bc9ce99a67e56e81832a17e2
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.6219619512557983,-0.36961806706080474,,,,,,Alanine aminotransferase levels,4_87360869_A_C,f51f5eb7bce2f95ac20988d62b459256
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.6219619512557983,-0.27845764271550166,,,,,,Alanine aminotransferase levels,4_87358949_G_A,71d10e94978b31510ddc03a09ccc6c24
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.5638810396194458,-0.1412419405795162,,,,,,Alanine aminotransferase levels,4_87358022_T_C,7f4e590cc91b617009ffa8454ac26a7c
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.49831411242485046,0.4689753591625482,,,,,,Alanine aminotransferase levels,4_87361557_G_A,91464a61496de8f71055442681908145
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.49831411242485046,0.24050143134135307,,,,,,Alanine aminotransferase levels,4_87361557_G_A,626eced244940cd37359da0f40f5a511
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.4931854009628296,0.41733849998402206,,,,,,Alanine aminotransferase levels,4_87370819_C_T,9c6c0023079ace97e8736d0d495450ce
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.46556413173675537,-0.1753848577386786,,,,,,Alanine aminotransferase levels,4_87386561_G_T,c4419911d6a678a43fbaddc032cb6547
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.1186455562710762,0.0313,,,,,,Alanine aminotransferase levels,4_87255885_C_A,0a706d8f977ed8562e862d99979dcb0c
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.10904509574174881,-0.03272,,,,,,Alanine transaminase levels,4_87254878_C_A,115f4138e107b31d63d0ac1b452d35cd
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.1037682518362999,-0.01759322136920351,,,,,,Serum alanine aminotransferase levels,4_87362673_C_T,431ef56e15f8330b7eef5f41d45fb5c6
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.09456997364759445,-0.0400976,,,,,,Alanine aminotransferase levels,4_87275167_G_T,807c1524df5cb93fa3976e36ce71b290
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.08990423381328583,-0.545003,,,,,,Serum glutamic-pyruvic transaminase levels,4_87311035_TG_T,6c16e7a7f1a3495214f17f8119bd34ec
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.07159218192100525,-0.030564563712616316,,,,,,Alanine aminotransferase levels,4_87282676_A_G,8a47e2806742774e805a59c608f583fb
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.07028237730264664,-0.0425,,,,,,Alanine aminotransferase levels,4_87291570_G_A,553b3501f16541a6c6aa737d21c2997d
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.06796986609697342,,,,,,,Alanine aminotransferase levels,4_87309988_G_C,e3f91c31bef9c2e1442df128cc396b99
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.06544925272464752,-0.09,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,4_87262665_T_C,3752d0dae7693d05676ba566f10fbf30
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.0647772029042244,-0.05054,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",4_87262668_T_C,54400e21826bec688bac28b65743d72e
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.0647772029042244,-0.68079,,,,,,Alanine aminotransferase levels (UKB data field 30620),4_87262668_T_C,0364a2c119d7cffebb20082ea2c0bbbb
+ENSG00000198189,HSD17B11,ALT,gwas_credible_sets,0.06317424029111862,-0.013027630526111505,,,,,,Alanine aminotransferase levels,4_87362673_C_T,1d1c915fda1f2af6ccc4d9ebe5fe6655
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.8576893210411072,,,,,,,Alanine aminotransferase levels,9_6665097_A_T,8331ea1b129683ea240f2b70ff044aca
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.854404091835022,-0.015352434789801925,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",9_6668278_G_A,0e3241c3edecc5d68622a82c56106ae3
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.8536587357521057,0.0301,,,,,,Alanine aminotransferase levels,9_6665010_C_T,8c8cc05828e7284e0b16cf598d9fd26c
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.8430881500244141,-0.0309,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",9_6676953_C_T,02b64c9835954f7e72b0cf0a9f7ae04c
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.8236674070358276,-0.010386512835113777,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",9_6668278_G_A,ad0c504ec00d79960b574a2069852825
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.80880206823349,-6.69,,,,,,Alanine aminotransferase levels,9_6665010_C_T,9b6f24f1065f2c7b3b73b33a84308c45
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.807174801826477,-0.0196,,,,,,Alanine aminotransferase levels,9_6665010_C_T,79a88b06de17f6c40fcf60908f82a16a
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.799400806427002,-0.02772,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",9_6682561_C_G,be0c1c520a91cd91fef1a8680cace80f
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.7874315977096558,-0.03084,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",9_6682561_C_G,f215732cf4d5d52c6b3de188dc53bcef
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.7590733766555786,-0.02026,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",9_6682561_C_G,7e7cecb79392c1bd237861dfc57c29eb
+ENSG00000178445,GLDC,ALT,gwas_credible_sets,0.7072669267654419,0.0024,,,,,,Alanine aminotransferase levels,9_6663449_T_C,0faedd78831c8e3c27326423b4429305
+ENSG00000164938,TP53INP1,ALT,gwas_credible_sets,0.6573542952537537,0.0155,,,,,,Alanine aminotransferase levels,8_94933932_G_A,c85ad8e919743d4ffb9543ec06bd5fe5
+ENSG00000164938,TP53INP1,ALT,gwas_credible_sets,0.5905306935310364,0.008627680493924294,,,,,,Alanine aminotransferase levels (UKB data field 30620),8_94933932_G_A,218587862366c7657e9fab83353b4b99
+ENSG00000197548,ATG7,ALT,gwas_credible_sets,0.7324122190475464,-0.4235,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",3_11309518_C_T,cbaf8b4dada6089c5530239852766418
+ENSG00000197548,ATG7,ALT,gwas_credible_sets,0.7324122190475464,-0.4209,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",3_11309518_C_T,946a5a9d5475534a038627f7b79f06d2
+ENSG00000101444,AHCY,ALT,gwas_credible_sets,0.2534882724285126,-0.012277749923095991,,,,,,Alanine aminotransferase levels (UKB data field 30620),20_34327948_A_G,075f1e60e61da520261ff53dbefa7d11
+ENSG00000101444,AHCY,ALT,gwas_credible_sets,0.25093358755111694,-0.011855152731206657,,,,,,Alanine aminotransferase levels,20_34327948_A_G,80aa1e75ac20936166c8c5c0d82ffe8c
+ENSG00000101444,AHCY,ALT,gwas_credible_sets,0.05414891988039017,0.02469,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",20_34466180_A_AT,81501c16beb6de22fde3afa5607762a7
+ENSG00000101444,AHCY,ALT,gwas_credible_sets,0.05248143523931503,0.38340652769724004,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",20_34686780_A_C,44e0f8f747740d5b1c8d50c9f0620a63
+ENSG00000101444,AHCY,ALT,gwas_credible_sets,0.05248143523931503,0.22239575310782012,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",20_34686780_A_C,15280f3e11a87da183cf45b5c0aa7f03
+ENSG00000101444,AHCY,MASLD,gwas_credible_sets,0.4114907681941986,-1.1563425057519643,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),20_34334036_C_T,f3b4a8b82b32fce9872f82db7ce4d5c3
+ENSG00000123700,KCNJ2,ALT,gwas_credible_sets,0.5983346700668335,-0.010836457053487812,,,,,,Alanine aminotransferase levels (UKB data field 30620),17_70458679_C_T,de206222d5d7ff6a2f49d5f1f4b3f8ab
+ENSG00000123700,KCNJ2,ALT,gwas_credible_sets,0.5848013162612915,-0.0027,,,,,,Alanine aminotransferase levels,17_70458679_C_T,9939c7327d4a45618f07a23975560d3c
+ENSG00000123700,KCNJ2,ALT,gwas_credible_sets,0.5848013162612915,,,,,,,Alanine aminotransferase levels,17_70468676_T_A,5fd1b6a2921d0362540ec106094d7d82
+ENSG00000123700,KCNJ2,ALT,gwas_credible_sets,0.5611558556556702,-0.010764697900337994,,,,,,Serum alanine aminotransferase levels,17_70473976_GTA_G,3ff21967cf18a6ffefdec88b04bd1d61
+ENSG00000123700,KCNJ2,ALT,gwas_credible_sets,0.5589312314987183,-0.0119,,,,,,Alanine aminotransferase levels,17_70468676_T_A,349d4e5c9792ba7823eda6232048fe5d
+ENSG00000123700,KCNJ2,ALT,gwas_credible_sets,0.5369430184364319,36.498,,,,,,Alanine aminotransferase levels (UKB data field 30620),17_70447950_G_A,18252c472c5071ace7c3aea5956e3e11
+ENSG00000123700,KCNJ2,ALT,gwas_credible_sets,0.47648948431015015,-0.013107210918031189,,,,,,Serum alanine aminotransferase levels,17_70351197_G_T,6b9143bea29fe54c4416b987585c1490
+ENSG00000123700,KCNJ2,ALT,gwas_credible_sets,0.4754604697227478,-0.008995476500406085,,,,,,Alanine aminotransferase levels,17_70456607_C_A,eabc9cb3bede7c4d4bb1d81faabe00e3
+ENSG00000123700,KCNJ2,ALT,gwas_credible_sets,0.46862196922302246,-0.0117,,,,,,Alanine aminotransferase levels,17_70452588_C_A,00256c55224b7f419a9438340db2eff2
+ENSG00000146729,NIPSNAP2,ALT,gwas_credible_sets,0.4499097168445587,-0.0028,,,,,,Alanine aminotransferase levels,7_56004317_T_C,797a23415f53c0f8ac3df47cd3ea83a6
+ENSG00000146729,NIPSNAP2,ALT,gwas_credible_sets,0.34105828404426575,-0.008904118615414316,,,,,,Alanine aminotransferase levels,7_56031055_T_C,8e23c3d6e344142315de1d8f623e1002
+ENSG00000146729,NIPSNAP2,ALT,gwas_credible_sets,0.27382269501686096,,,,,,,Alanine aminotransferase levels,7_56022948_T_A,5a0cd9b67c392ff3895822c1e15ad198
+ENSG00000146729,NIPSNAP2,ALT,gwas_credible_sets,0.23642998933792114,-0.0155,,,,,,Alanine aminotransferase levels,7_56031055_T_C,90eeaee423e1226f1760a1221d96e024
+ENSG00000196072,BLOC1S2,ALT,gwas_credible_sets,0.5876871347427368,0.009740597364180197,,,,,,Alanine aminotransferase levels (UKB data field 30620),10_100282504_TTGGCTGCTA_T,f048635372c972a44a0ffe48eb3e6d30
+ENSG00000196072,BLOC1S2,ALT,gwas_credible_sets,0.12180522829294205,0.0463,,,,,,Alanine aminotransferase levels,10_100152437_C_T,f55f8ad7c031d6dbd0406a4a8983c2ba
+ENSG00000196072,BLOC1S2,ALT,gwas_credible_sets,0.1064532995223999,-0.05685,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",10_100152307_T_C,d97383720c1a82c4dcc5423dca950a2e
+ENSG00000196072,BLOC1S2,ALT,gwas_credible_sets,0.10502824187278748,-0.05215,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",10_100152437_C_T,6faca8003c5aa20c9f156e9c08848bc1
+ENSG00000196072,BLOC1S2,ALT,gwas_credible_sets,0.10502824187278748,-0.05356,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",10_100152307_T_C,eba569799d2e4f28c8c13d7da915743c
+ENSG00000196072,BLOC1S2,ALT,gwas_credible_sets,0.10334133356809616,-0.0349159271390968,,,,,,Alanine aminotransferase levels,10_100207653_G_A,dd8f0503f9567f5264d6902af469e99b
+ENSG00000196072,BLOC1S2,ALT,gwas_credible_sets,0.09919291734695435,-0.043084053613064915,,,,,,Alanine aminotransferase levels (UKB data field 30620),10_100193948_A_C,fd2358c0b9d4429ecb67bc1e78ffcd36
+ENSG00000196072,BLOC1S2,ALT,gwas_credible_sets,0.06002024561166763,-0.01604047082130502,,,,,,Alanine aminotransferase levels (UKB data field 30620),10_100303385_G_A,9dffd694b459abc4c59430d9f516f00e
+ENSG00000196072,BLOC1S2,ALT,gwas_credible_sets,0.05299483612179756,-0.01583154678163986,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",10_100193948_A_C,633ffd3bbc232f972687118477001454
+ENSG00000064651,SLC12A2,ALT,gwas_credible_sets,0.8757134675979614,0.0121,,,,,,Alanine aminotransferase levels,5_128097216_T_TAGA,7c639714b79de7011621d9972fc4d745
+ENSG00000064651,SLC12A2,ALT,gwas_credible_sets,0.8561975359916687,-0.014,,,,,,Alanine aminotransferase levels,5_128021834_C_T,69977d791ee1d0bc8ddc44b1cfad7772
+ENSG00000064651,SLC12A2,ALT,gwas_credible_sets,0.8487257361412048,,,,,,,Metabolic biomarkers (multivariate analysis),5_128021834_C_T,1ae6bc25f2df23242c08871c0bccfdd9
+ENSG00000064651,SLC12A2,ALT,gwas_credible_sets,0.8047407865524292,0.0032,,,,,,Alanine aminotransferase levels,5_128070567_G_T,717b3f83cf7c8e14859a6540b609f94d
+ENSG00000064651,SLC12A2,ALT,gwas_credible_sets,0.7933355569839478,0.009069065367644886,,,,,,Alanine aminotransferase levels,5_128070567_G_T,e56011f485ea32ffbca429ed4ad6aedb
+ENSG00000064651,SLC12A2,ALT,gwas_credible_sets,0.7602887749671936,0.01689,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",5_128216837_C_T,7e548c573ad483541cd4eea4c907a23c
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9752563238143921,0.5457356023002571,,,,,,Alanine aminotransferase levels,22_43946236_A_G,9ee4c422d14d382d5927b513fd6e05e0
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.965052604675293,0.030826204572299804,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",22_43928850_C_T,1f29646f8017b18d539c85aaf882efc4
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9648861289024353,0.06185830769834944,,,,,,Alanine aminotransferase levels (UKB data field 30620),22_43928975_G_A,52518f3cd1e865213e5a47cc01ad6114
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9634342789649963,0.03319,,,,,,Alanine transaminase levels in high alcohol intake,22_43928975_G_A,96f421bbebdcdb7fbc0194518f5435a7
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9632526636123657,0.1262,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",22_43928847_C_G,a52c0f80c2a26e00a684007847796363
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9632526636123657,0.1357,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",22_43928847_C_G,2a3a85bb9207f7f4b63556ab8a9b5e49
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9626315236091614,,,,,,,Liver enzyme levels (alanine transaminase),22_43928847_C_G,60179f16bfe294608ef3294a94402272
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9622305035591125,0.1463,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",22_43928847_C_G,5deb2b5fe6a35e46b5e20366d4745818
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9597359895706177,0.06396928540230291,,,,,,Serum alanine aminotransferase levels,22_43928850_C_T,8c76a633131901fe771c3de1b4e1da25
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9595522284507751,,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,22_43928847_C_G,e86fb72a0e14ea160cb016d14098c03f
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9585087895393372,,,,,,,Alanine transaminase levels,22_43928847_C_G,59a6bfb151c3b9e874142b590733b895
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9552057981491089,0.03698105372218554,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",22_43928847_C_G,cae65dbdc668781428b59ff4ab8bc0a7
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9522092342376709,,,,,,,Alanine aminotransferase levels,22_43928847_C_G,9671257c64c4913fe2d9e9919b7a99a6
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9513779878616333,0.03509884718271966,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",22_43928847_C_G,6634cdd6f43c0bcc4cd26f38b5ec9026
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9473797678947449,0.0978529,,,,,,Alanine aminotransferase levels (UKB data field 30620),22_43928850_C_T,9cb3e17b0bedbf6969bd97c5b1d9da7d
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9466745257377625,0.213,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,22_43928975_G_A,cc68aecb4010412570d077621c843360
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9459412693977356,0.10343891894821879,,,,,,Alanine aminotransferase levels,22_43928850_C_T,40a465a1595ddd42562a8880190fcf04
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9455572962760925,,,,,,,Alanine aminotransferase levels,22_43928847_C_G,e3d658bb1604a5d8de11990bb98fc21f
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9455011487007141,,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,22_43928847_C_G,3775851d5cbeb7075d5e8af1decb57bb
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9449267387390137,0.0843,,,,,,Alanine aminotransferase levels,22_43928847_C_G,46724ab55c6d3db0a889d1cc4d368162
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9449267387390137,1.6225,,,,,,Alanine aminotransferase levels (UKB data field 30620),22_43928847_C_G,80b20dda4d7cfae6a124dd5b191c88c7
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9440139532089233,,,,,,,Alanine aminotransferase levels,22_43928847_C_G,3866ca7536c6ce07acbe3ee3c8ce2f91
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9440139532089233,,,,,,,Alanine aminotransferase levels,22_43928847_C_G,bf4cb4299dcbcc630cafec87552d5f6a
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9437891840934753,,,,,,,Alanine aminotransferase levels,22_43928850_C_T,2a1b09e56e1f91d5039c9112dd84ecd2
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9422580599784851,0.267,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,22_43928850_C_T,1d7907707291c487b054430e387c4e4e
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9362245798110962,,,,,,,Alanine aminotransferase levels,22_43928847_C_G,b5fe312798475e17670ed977c056ca55
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.9284785985946655,0.07608123227627914,,,,,,Serum alanine aminotransferase levels,22_43928850_C_T,7f0fc26d88d36507cae5ef9256e3f86d
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.8820421695709229,0.03645849573492388,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",22_43932195_A_G,f94eb46a1715c28621c73625a1afa4b8
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.8698214888572693,-0.7036845703997849,,,,,,Alanine aminotransferase levels,22_43942254_T_C,3e9850d367681e26912fb8f52fc4f97b
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.8691166639328003,0.04033079458111825,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",22_43932195_A_G,5c589f22cb590b94e5d71ab3a98a8cdc
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.8581434488296509,0.0238,,,,,,Alanine aminotransferase levels in excessive alcohol consumption,22_43928975_G_A,5a1ffb86a759cda3f72193e9ff9a5baa
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7985285520553589,0.0918813,,,,,,Alanine aminotransferase levels,22_43928975_G_A,cf98cd68abbb955c07078c5fbdac402d
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7983087301254272,0.058699325801372666,,,,,,Alanine aminotransferase levels,22_43928975_G_A,60a183fab397d918597d030dde811126
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7970714569091797,-0.10812304685127175,,,,,,Alanine aminotransferase levels,22_43946445_C_T,4aa6b495c5fd9df49463ec61b5edef4c
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7849932312965393,0.06,,,,,,Liver enzyme levels,22_43936690_G_A,93e070e3793948e05cd426c865f78b93
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.765624463558197,0.7140036392828256,,,,,,Alanine aminotransferase levels,22_43932163_T_C,a916268914c821c4d6b722e2fb10f50e
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.765624463558197,0.5325992650454219,,,,,,Alanine aminotransferase levels,22_43932163_T_C,23a35d3a65fef4e246c9164da40315f4
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.765624463558197,0.30981847222622894,,,,,,Alanine aminotransferase levels,22_43932163_T_C,9837bf642622d548f00406742b4068ec
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7653211951255798,1.11587,,,,,,Serum glutamic-pyruvic transaminase levels,22_43930116_G_A,ed7c14841396acd61ffd842554a98f74
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.764901340007782,-0.14510101764027553,,,,,,Alanine aminotransferase levels,22_43928796_A_G,ac555562a57367fa722e2b86cb593a1d
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7539713978767395,0.06444695327327314,,,,,,Alanine aminotransferase levels,22_43928301_G_A,7185d104709617813db92cf9fad64371
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7539713978767395,0.09002248852936036,,,,,,Alanine aminotransferase levels,22_43928301_G_A,c4e239c5c1efc0f11e1b9eb838656592
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7539713978767395,0.07009602417924425,,,,,,Alanine aminotransferase levels,22_43928301_G_A,cc5463ad5088a4778d8b5c077640a72a
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7518576383590698,0.0606,,,,,,Alanine aminotransferase levels,22_43932163_T_C,91bc06c590342fbff80106576016c9a1
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.7054964900016785,1.48943915679698,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",22_43918737_A_G,0b81ef8ea9aed10085b0cc9000b14b49
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.6842053532600403,-0.017130361789429227,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",22_43948032_A_G,2fbda65863cd4402b840479614e478de
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.6682955026626587,0.06337983592132078,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",22_43931393_A_G,5166f6eed0289ab8605cc7a785bdd44f
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.6650159955024719,0.1144,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",22_43936690_G_A,d97649c655cfefde9d06353376a4388e
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.6105340123176575,0.001,,,,,,Metabolite levels,22_43930116_G_A,9137cbc2f8c2f8f65d3902b2ce8588de
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.5764303803443909,0.1025,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",22_43945024_C_T,63858ff6eaa1744c841fbc21ae1c3fe1
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.573694109916687,0.07177669695943227,,,,,,Alanine aminotransferase levels,22_43929685_C_T,afa40f9c3f8a743ca59119c9fa5b1863
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.5670366883277893,0.05814253162837554,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",22_43929636_G_T,9fbd21423f39918d01c7224725c205af
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.5646501183509827,-0.11913833372187527,,,,,,Alanine aminotransferase levels,22_43946106_T_C,b571053263807493eb23be957f5c1355
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.5443359017372131,-0.34393345583330903,,,,,,Alanine aminotransferase levels,22_43933198_C_T,ef14160f2857b6cd38a7376916db7074
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.5210610032081604,-0.4680754794110753,,,,,,Alanine aminotransferase levels,22_43929636_G_T,31064841bf71f04537030588bf40af47
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.516013503074646,-0.39601829603058225,,,,,,Alanine aminotransferase levels,22_43929868_A_G,76f86faff52f349f0e44f8049d5dd2b9
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.516013503074646,-0.2867018809250301,,,,,,Alanine aminotransferase levels,22_43929868_A_G,710e9c90638b119aa86efc62c2071cf9
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.516013503074646,-0.7864636437002904,,,,,,Alanine aminotransferase levels,22_43929868_A_G,997969d3823c2e8b1f7ff893072125a3
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.511907160282135,0.1163,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",22_43929636_G_T,46a881a21f17c5256ac22d9046bd8b4e
+ENSG00000100344,PNPLA3,ALT,gwas_credible_sets,0.3709341585636139,0.1164,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",22_43928847_C_G,277abca2765729824e1f2a4b83c25520
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9649113416671753,0.01597042084664582,,,,,,Nonalcoholic fatty liver disease,22_43928975_G_A,8e8749eaa2175a32c777ed04ffd72473
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9648861289024353,0.02714323947908565,,,,,,Nonalcoholic fatty liver disease,22_43928975_G_A,39b2cdf69fa4c5701d9c7815e9912b22
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9641518592834473,0.11489186099870939,,,,,,Nonalcoholic fatty liver disease in overweight individuals (25<=BMI<=30),22_43928850_C_T,0854f12247907616e6bf5761afcdaa25
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9641518592834473,0.197463866352366,,,,,,Nonalcoholic fatty liver disease,22_43928975_G_A,8a5a9b84afa98436b46145075c172a70
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9636072516441345,,,,,,,Nonalcoholic fatty liver disease,22_43928847_C_G,959cdd82f01bae1755952b6b644c8845
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.963504433631897,0.11414720933681019,,,,,,Nonalcoholic fatty liver disease in obese individuals (BMI>30),22_43928975_G_A,3895b691de49a3e5866a8b36b3f3361d
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9627156257629395,0.1055519172412386,,,,,,Nonalcoholic fatty liver disease,22_43928847_C_G,9094abe9c9d34efa74053ca4c535050a
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9626707434654236,,,,,,,Nonalcoholic fatty liver disease,22_43928847_C_G,011ba888f5d5338151f8a1623bee65b8
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9626315236091614,,,,,,,Nonalcoholic steatohepatitis,22_43928847_C_G,c50dee0d52733e009041ca05c35e0291
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9607334733009338,,,,,,,Nonalcoholic fatty liver disease,22_43928847_C_G,a58d9f7ffd7b3b89e69c8e0e46581cc3
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.960405170917511,-0.0645405,,,,,,Nonalcoholic fatty liver disease,22_43928850_C_T,3198996f9927378c12a04b82280191bf
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9483202695846558,,,,,,,Other chronic nonalcoholic liver disease (PheCode 571.5),22_43928847_C_G,187ffa4f51ec1c67698fe3c7bfc1c586
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.9227770566940308,,,,,,,Nonalcoholic fatty liver disease,22_43928847_C_G,59b407cea176344ef518f02e539aa2c3
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.8981892466545105,0.16712700841602,,,,,,Nonalcoholic steatohepatitis,22_43945024_C_T,edbcb53dade234ca43bc7dc503dbbce3
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.8030096292495728,0.059907261668285854,,,,,,Nonalcoholic fatty liver disease in lean individuals (BMI <25),22_43928850_C_T,430cd393c6f286246aa0895046598f3b
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.7729150652885437,0.6151856390902335,,,,,,Nonalcoholic fatty liver disease,22_43937814_T_G,83ec7908c621af56817bf8791e176963
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.764901340007782,0.5131245973270888,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),22_43928975_G_A,560161332865dbe9201b98676ecf120b
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.7577886581420898,0.7030975114131134,,,,,,Pediatric non-alcoholic fatty liver disease activity score,22_43937814_T_G,701da5191dc86a3f645e1b733d47008f
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.643666684627533,,,,,,,Metabolic dysfunction-associated fatty liver disease,22_43928847_C_G,822d66e86a29ff87e610533cbc67bbb9
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.6315586566925049,,,,,,,Nonalcoholic fatty liver disease,22_43928847_C_G,0f5a1c477175a71ea23e4e141418bdde
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.4112590253353119,,,,,,,Nonalcoholic fatty liver disease,22_43928847_C_G,c338715c39855e27a4deacf374a972a7
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.40162864327430725,,,,,,,Nonalcoholic fatty liver disease,22_43928847_C_G,830c85008ca0233e19fcc67fd20b40b1
+ENSG00000100344,PNPLA3,MASLD,gwas_credible_sets,0.32692983746528625,,,,,,,Lean metabolic dysfunction-associated steatotic liver disease,22_43930392_T_C,68a740f6722d905f4b5af4ebd807d730
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9636072516441345,,,,,,,Median measurement of hepatic fat,22_43928847_C_G,805cf2caec02db14cb609e2431a2c06b
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9615927338600159,,,,,,,Liver fat content (MRI proton density fat fraction measure),22_43928847_C_G,34eb9d5df699dd97e4c74b7785c2d966
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9614105820655823,,,,,,,Median measurement of hepatic fat,22_43928847_C_G,b9dc59beaf2fd6f3a30841a99abbbdf7
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9614105820655823,,,,,,,Maximum measurement of hepatic fat,22_43928847_C_G,603db16e792b134abad0b623fe10a5b3
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9614105820655823,,,,,,,Maximum measurement of hepatic fat,22_43928847_C_G,cb00188f3264e851eb4dc4269380cc9b
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9607334733009338,,,,,,,Maximum measurement of hepatic fat,22_43928847_C_G,2aabf9d84148b1e9c210b221f2cabb40
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9607334733009338,,,,,,,Median measurement of hepatic fat,22_43928847_C_G,7c21e44bab51999e865fa272d0aba5c9
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9607334733009338,,,,,,,Minimum measurement of hepatic fat,22_43928847_C_G,53e12b28e14be005d00999ea094f1851
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.958871066570282,,,,,,,Minimum measurement of hepatic fat,22_43928847_C_G,b6612b9767405118523bf63c2e6db9ef
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9580985903739929,,,,,,,Minimum measurement of hepatic fat,22_43928847_C_G,1783cfb620781ac822a66c50b1fdf793
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9504482746124268,0.10562529220718483,,,,,,Liver fat,22_43928850_C_T,abd4fb8f2ab4214956ee0b2bd9fe3fb8
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9474345445632935,0.129315152639263,,,,,,Percent liver fat,22_43928847_C_G,e19798729f002bf11214a5f677c5bfb5
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9474345445632935,-0.14989327694478322,,,,,,Liver proton density fat fraction,22_43928847_C_G,a7514751c7351f6464f1bbf671ec606c
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.9459412693977356,0.13012790932716445,,,,,,Liver proton density fat fraction,22_43928850_C_T,c5227515b5af17fd6a5a3ddf64e4cf6c
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.8941490650177002,,,,,,,Liver fibrosis and steatohepatitis severity (MRI cT1 measure),22_43928847_C_G,f1dab965c6ab43bf7e3dd4bbf8314353
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.4942709803581238,,,,,,,Percent liver fat,22_43928847_C_G,6a96941c5cdfec716f1d8f8c447942f1
+ENSG00000100344,PNPLA3,liver fat,gwas_credible_sets,0.32666200399398804,0.024856555700090707,,,,,,Liver fat,22_43974559_A_C,084a09b7d015ab989e480e1da20903ee
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.8183757066726685,0.011618636518551554,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",8_22059711_T_C,be01441f9d8341964658a1effe66f5c0
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.792441189289093,0.023,,,,,,Alanine aminotransferase levels,8_22059711_T_C,d2225867a48a15d7163753d51d3a3eb6
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.7456628680229187,0.010667525108214714,,,,,,Alanine aminotransferase levels (UKB data field 30620),8_22059711_T_C,6c73831ca2e33bf811cb4816389b5e96
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.7318690419197083,0.02459,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",8_22060578_A_C,359af3e11dc31d6892ac978e8cf6b47c
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.7207075953483582,0.010088188808451729,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",8_22067459_A_G,75df440da01434974579d16defbee0e1
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.7070314288139343,0.010503220844360422,,,,,,Alanine aminotransferase levels,8_22060578_A_C,9f2961478e3cbd871066443c67adf8c5
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.6894941329956055,0.02,,,,,,Alanine aminotransferase levels,8_22062541_T_C,6e288d4ca94d6f96525a3b72690d7f3d
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.6885350942611694,-0.0045,,,,,,Alanine aminotransferase levels,8_22080156_T_C,773f51a7bb64c924427e262212de5dae
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.6716238260269165,0.02518,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",8_22060578_A_C,b8e5b7ac3291984b6e6d2f9ded1bc6df
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.6651907563209534,0.017230067049207046,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",8_22060578_A_C,851b98b1689a0b4864cc9a0fc85d1b19
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.6617375612258911,6.98,,,,,,Alanine aminotransferase levels,8_22059711_T_C,2a439728195759ac9aec6f4f175c0351
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.6598073840141296,0.01732704374345369,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",8_22060578_A_C,9157793686c8ed9077d90a254c536851
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.6468377113342285,0.0293,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",8_22067459_A_G,b09f20d530e3e6ef862dd68f7ee115e0
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.6054434776306152,0.014090946960337207,,,,,,Serum alanine aminotransferase levels,8_22060578_A_C,2a15b909e464904bb4213f96fcd54503
+ENSG00000158856,DMTN,ALT,gwas_credible_sets,0.5911427140235901,0.02014,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",8_22060578_A_C,c67baed81a858af4f1d06afe508eb3f0
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.8240719437599182,-0.015988641018378397,,,,,,Serum alanine aminotransferase levels,19_33486490_T_C,34dd9142cf7335d9d7daa481f3a00b92
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.7737465500831604,-0.028501,,,,,,Alanine aminotransferase levels (UKB data field 30620),19_33503511_T_C,5af79a8f193e70d38561dcd99c9f1ebb
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.7660809755325317,-0.02305,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",19_33503511_T_C,551732493dba55a728e4c7c36263d987
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.752991795539856,-0.010153934798614336,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",19_33392134_G_T,989cb9ae8821448d35a6f9dea9b3b6a9
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.7315111756324768,-0.011824092011349461,,,,,,Alanine aminotransferase levels,19_33409351_C_G,a2dc49e7043cb6c91b1228b5ff3ba2db
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.7287439703941345,-0.01706744364684744,,,,,,Serum alanine aminotransferase levels,19_33409351_C_G,f854a6dc3dd43d2c17839083ac376fb0
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.7232990264892578,,,,,,,Alanine aminotransferase levels,19_33409351_C_G,7d4dedd5785b7c770324c09ddc6794c8
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.7078527212142944,-0.0203,,,,,,Alanine aminotransferase levels,19_33396254_A_C,38aedcf0013bfe284f66e9ba42eec9f8
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.7078478932380676,-0.0038,,,,,,Alanine aminotransferase levels,19_33386049_C_T,1a0cb64041216d29c42dc02d9dfd0fc9
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.7030174732208252,-0.28463,,,,,,Alanine aminotransferase levels (UKB data field 30620),19_33418804_T_G,76eb2ff201ccf09c522de4bf29883cf5
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.6939948797225952,-0.010466350015057722,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",19_33503511_T_C,fca78e051a9b080e86b862b2fda0e59d
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.6899837255477905,-0.0187,,,,,,Alanine aminotransferase levels,19_33396254_A_C,7e188a5faeeb993f2612413635a7d15a
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.6781004071235657,,,,,,,Metabolic biomarkers (multivariate analysis),19_33447894_C_T,2b6331354c6282dfbfefd8e165c9f6ab
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.6528434157371521,-0.014116331444887597,,,,,,Alanine aminotransferase levels (UKB data field 30620),19_33396254_A_C,2bf6731cc9462dd8caebf296812c64b8
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.6294913291931152,0.0168,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",19_33400107_A_T,d1f4c97bcb28f377893b0b75b896b4c4
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.6268886923789978,-8.12,,,,,,Alanine aminotransferase levels,19_33398687_A_G,3244951efdcbd6592651797e7a7d5757
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.604193389415741,0.01842,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",19_33400107_A_T,57cee893709ae5bf265538dc84f7853e
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.488262802362442,-0.009157454651036111,,,,,,Alanine aminotransferase levels,19_33392134_G_T,606b741a33f6f51257dcaa80eb0cf0db
+ENSG00000124299,PEPD,ALT,gwas_credible_sets,0.3738131821155548,-0.01451,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",19_33392134_G_T,bf0b43ea6693ad11f20c678db66f189a
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9439066648483276,0.020992054125635894,,,,,,Alanine aminotransferase levels,22_36143756_A_G,3188dec2bfeb4ea92ba6869fde4b66d0
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9318348169326782,0.0421964,,,,,,Alanine aminotransferase levels (UKB data field 30620),22_36156354_T_C,49392f078b0e39b00a114c62020e7c19
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9283232092857361,0.022954265207197327,,,,,,Alanine aminotransferase levels (UKB data field 30620),22_36149089_A_T,58c331acc1acd137578bb4c2b435e247
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9187154769897461,0.066,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,22_36168122_G_A,9b8c7987b00f4f7a3e67cb1b428a5a1a
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9187154769897461,0.069,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,22_36168122_G_A,1a6f00c295b24cb09a978b93d7d00f67
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9161102175712585,0.51159,,,,,,Alanine aminotransferase levels (UKB data field 30620),22_36149089_A_T,9617e550b32cb6b0a5f68533a5858093
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9143361449241638,0.014004902409308925,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",22_36149089_A_T,8eec01dba1e67296f8051e70c9281c30
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9132381081581116,,,,,,,Alanine aminotransferase levels,22_36149089_A_T,67b2f9b412dc4ba3f1e472e4bd1413c8
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9123099446296692,0.0406,,,,,,Alanine aminotransferase levels,22_36149089_A_T,bf504356ea41dd4e3b58d6bf814bd3c8
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9099617600440979,,,,,,,Alanine aminotransferase levels,22_36149089_A_T,6146c86222a474aa644419287ef279f5
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9097982048988342,0.017073287089211565,,,,,,Serum alanine aminotransferase levels,22_36159424_C_G,06088faaf5fc1ebd9fbc4330a8f9786e
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.90901118516922,0.010299500116676973,,,,,,Alanine aminotransferase levels (UKB data field 30620),22_36163251_A_G,28a77805c0cbaf11f144cc5cc4b1cecf
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9065064191818237,0.0312,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",22_36149089_A_T,637d2af6ee704b438386766cde09e783
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9018349647521973,0.028906818193604644,,,,,,Serum alanine aminotransferase levels,22_36159424_C_G,7589efec9127120e6bc04e8ba9cfee62
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.9000250697135925,0.0488,,,,,,Alanine aminotransferase levels,22_36146146_A_C,58d427f551704184ddccc72a7fc524ec
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.8878122568130493,-0.0081,,,,,,Alanine aminotransferase levels,22_36152358_G_A,299a9b8937059e75c2073a0168eb5096
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.8860078454017639,0.02681,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",22_36143756_A_G,d899d23d5f95b92b5be9fb0d76b3928c
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.8823230862617493,0.03086,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",22_36149089_A_T,54df21ce45ed1a2fcd2a7633480370b7
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.8732019066810608,0.02939,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",22_36149089_A_T,c521397381c8e843758abc6947442a53
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.8673146367073059,0.012282697159295919,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",22_36143756_A_G,849be476ce88863ceafe7549a5010e80
+ENSG00000128284,APOL3,ALT,gwas_credible_sets,0.15629743039608002,-0.009205,,,,,,Alanine transaminase levels in high alcohol intake,22_36131919_A_G,65a1dbc5fb28fa8c8c516eafcabdf70d
+ENSG00000109919,MTCH2,ALT,gwas_credible_sets,0.20462407171726227,5.75,,,,,,Alanine aminotransferase levels,11_47912112_G_A,1fe2ee5a4357ca63cdd2c22d5f00073b
+ENSG00000109919,MTCH2,ALT,gwas_credible_sets,0.18693847954273224,0.0283,,,,,,Alanine aminotransferase levels,11_47885096_T_C,ee94279c2f494f9ba8abb990c5ed897f
+ENSG00000109919,MTCH2,ALT,gwas_credible_sets,0.07239825278520584,0.0251,,,,,,Alanine aminotransferase levels,11_47910569_G_A,fdac8c6cb6e479508552a111988c1f40
+ENSG00000109919,MTCH2,ALT,gwas_credible_sets,0.06276127696037292,0.011415897692310715,,,,,,Alanine aminotransferase levels (UKB data field 30620),11_47754209_GAAA_G,b64cab57f12224c8272acda0be650ddf
+ENSG00000109919,MTCH2,ALT,gwas_credible_sets,0.05630182474851608,0.0057,,,,,,Alanine aminotransferase levels,11_47701858_C_T,62fdd728c07d86aabe1beec02e6b08cc
+ENSG00000109919,MTCH2,MASLD,gwas_credible_sets,0.5524426698684692,0.138767014552557,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),11_47629441_C_T,a96319214168028728b9fd5a85515b3d
+ENSG00000150938,CRIM1,ALT,gwas_credible_sets,0.8785048127174377,0.010160856881180687,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",2_36475246_C_T,4e41fc17e7d94b94cd351aed89d8efb1
+ENSG00000150938,CRIM1,ALT,gwas_credible_sets,0.8777626156806946,0.01834,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",2_36478436_A_G,7ea6ce3a1f76ecfbb8e33a27f2b51d09
+ENSG00000150938,CRIM1,ALT,gwas_credible_sets,0.8573231101036072,0.01797,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",2_36475246_C_T,1dad7815e9ad128b801f82b02fa4e447
+ENSG00000150938,CRIM1,ALT,gwas_credible_sets,0.8232787847518921,0.02249,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",2_36475246_C_T,e8a5198e390efee1628fb41e7735fcba
+ENSG00000150938,CRIM1,ALT,gwas_credible_sets,0.8039445877075195,,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,2_36467354_T_A,895048bc3abe878b376704a77e31e4b3
+ENSG00000150938,CRIM1,ALT,gwas_credible_sets,0.2340278923511505,0.0136,,,,,,Alanine aminotransferase levels,2_36534323_AAGG_A,0a7d24a12cb64bedb752fc6ea96552d7
+ENSG00000150938,CRIM1,ALT,gwas_credible_sets,0.07257246226072311,,,,,,,Metabolic biomarkers (multivariate analysis),2_36562023_A_G,b8f1f267466891507f75c70973b256ce
+ENSG00000143341,HMCN1,ALT,gwas_credible_sets,0.6773735880851746,30.344,,,,,,Alanine aminotransferase levels (UKB data field 30620),1_185891562_A_G,024a1e10091fe0d764414e7c6c424ca4
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.9201119542121887,0.103118044148601,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",19_19268740_C_T,bb0acf1c9ba1363f5fe9bb2a77785d86
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.9201119542121887,0.07256476214771289,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",19_19268740_C_T,3f1cb71c992f33e154f39daeb762fff3
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.9186323285102844,0.033295937263578664,,,,,,Alanine aminotransferase levels,19_19268740_C_T,403651f5d58f22496965bfcf869fb9e5
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.9181007742881775,0.0179,,,,,,Alanine aminotransferase levels,19_19268740_C_T,839dafe95bbf3a80a6b169b46549f122
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.9142263531684875,0.1146,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",19_19268740_C_T,7c6bc186136ef7cd7f0833e330a78a66
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8375270366668701,0.222,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,19_19268740_C_T,de6bc28747ea45337769c97f9651a888
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8372647762298584,0.031353823883890186,,,,,,Serum alanine aminotransferase levels,19_19268740_C_T,b9a443408789464334fe381932be2100
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8365110158920288,0.010809754413233414,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",19_19269704_A_G,8f7c281c9c2d74a4185bbfde08145f25
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8301583528518677,17.9,,,,,,Alanine aminotransferase levels,19_19268740_C_T,935e50ebc91a642c338b82c54e312740
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8298277258872986,0.012029377288635493,,,,,,Serum alanine aminotransferase levels,19_19269704_A_G,22c383e9f44ef4dc3dfc856ce80f2841
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8298277258872986,0.021263547452801315,,,,,,Serum alanine aminotransferase levels,19_19269704_A_G,8d9e236695462d13b7da0e04fce2fac2
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8287429213523865,0.01665718564035003,,,,,,Alanine aminotransferase levels (UKB data field 30620),19_19269704_A_G,92d4ef25f0ef3435ce49c92e7f35f322
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.817520022392273,0.033529457706858494,,,,,,Alanine aminotransferase levels (UKB data field 30620),19_19268740_C_T,98df389b8da51891a7b06006dff8840e
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8161047697067261,0.0440005,,,,,,Alanine aminotransferase levels,19_19268740_C_T,f96b7d51410f48187522d34c13bc47e6
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8135736584663391,-0.0496,,,,,,Alanine aminotransferase levels,19_19268740_C_T,944a4091be59ab7a6b889e00e3c4985b
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8100230693817139,0.042178408058312626,,,,,,Serum alanine aminotransferase levels,19_19268740_C_T,5fae32d3252c31eb9b4e2d572683c4aa
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8077353835105896,0.09921,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",19_19268740_C_T,fd44fe87bd4fae87e31a1f1de56afb07
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.8022520542144775,0.209,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,19_19268740_C_T,442a447c74c8e402319201b01d404141
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.7952497601509094,0.1097,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",19_19268740_C_T,bdd5aebff487348b4c2b9b41509c2865
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.7763946652412415,1.2839,,,,,,Alanine aminotransferase levels (UKB data field 30620),19_19268740_C_T,54e85c470c0640975f92651fbc2609b6
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.6991806030273438,0.039130879788397376,,,,,,Alanine aminotransferase levels,19_19268740_C_T,c87915d04443c28fbbe938bcdc3b5e58
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.5865635871887207,-0.12690167360484386,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",19_19275530_A_G,773ecdaffdc68607fbbe4efd2b8c22f1
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.5865635871887207,-0.09523032079483769,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",19_19275530_A_G,27676a91a6e0e04d038a195886872660
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.412600040435791,0.1314,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",19_19283081_A_AG,eb935c3a64d7d3e98c151a44766fd525
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.2765120267868042,,,,,,,Alanine aminotransferase levels,19_19283081_A_AG,96d949303c553d37b4d3f7c85c0571c6
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.27461838722229004,0.01653476593032217,,,,,,Alanine aminotransferase levels,19_19285807_C_T,2e38fa4900c34bb2cb9a6079ee467b60
+ENSG00000213996,TM6SF2,ALT,gene_burden,0.26917544119058956,0.12190847843885422,,risk,LoF,,flexnonsynmtr,,,
+ENSG00000213996,TM6SF2,ALT,gene_burden,0.2544700115262639,0.12207949161529541,,risk,LoF,,flexdmg,,,
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.16639699041843414,0.10006993868084359,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",19_19277262_G_C,facada0691d430b7d3fb057ade890160
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.16639699041843414,0.07634600240847891,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",19_19277262_G_C,a5f7a7814eaeb2bae55ef7fec0141e06
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.08791352063417435,0.0238,,,,,,Alanine transaminase levels in high alcohol intake,19_19296909_T_C,44d27562ec0c908d5f6e1ca19fd7b820
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.07654237747192383,0.0992,,,,,,Alanine aminotransferase levels,19_19259531_TGACA_T,eed32c66143662060c0ab3e2dd564b80
+ENSG00000213996,TM6SF2,ALT,gwas_credible_sets,0.07284576445817947,0.0812666,,,,,,Alanine aminotransferase levels (UKB data field 30620),19_19296909_T_C,d2ff8f3206b735d13d2dc2500282df7c
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.8289555311203003,0.10601258807685787,,,,,,Nonalcoholic fatty liver disease in obese individuals (BMI>30),19_19268740_C_T,94a2ca8d6dbb5b8a11d9ef4665feacdf
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.7156506776809692,0.10978019080343265,,,,,,Nonalcoholic fatty liver disease in overweight individuals (25<=BMI<=30),19_19277691_A_T,70573b5fe4900482915ef5f04cd77d4f
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.24961893260478973,0.39,,,,,,Nonalcoholic fatty liver disease,19_19268740_C_T,3bd5a801b48aa9e9be3b91f581346536
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.16572850942611694,0.2686290794421389,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),19_19277691_A_T,ea3d993c2005225bbc4fdeb324ddebda
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.15454329550266266,0.0491517002394688,,,,,,Nonalcoholic fatty liver disease in overweight individuals (25<=BMI<=30),19_19285807_C_T,593be203cb44f5f4fd3bd2f1eca55f42
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.15328718721866608,0.011141507253148475,,,,,,Nonalcoholic fatty liver disease,19_19347579_A_G,46a26596be77f64c3f4345b5ed8b9fad
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.14590966701507568,0.041266934803794494,,,,,,Nonalcoholic fatty liver disease in lean individuals (BMI <25),19_19285807_C_T,145b09e1856fd553fc1f4c71c3f2f503
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.13281287252902985,0.06698960406397157,,,,,,Nonalcoholic fatty liver disease in lean individuals (BMI <25),19_19346108_C_T,17fd77c53c2db0e4fd7f53da9008c979
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.12512345612049103,0.016738921984873308,,,,,,Nonalcoholic fatty liver disease,19_19349732_G_C,b434862d4ef3284cc8a0fb16ca453483
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.06598575413227081,,,,,,,Nonalcoholic fatty liver disease,19_19349732_G_C,4c1621acfcf405b69fada5cb4a004a75
+ENSG00000213996,TM6SF2,MASLD,gwas_credible_sets,0.061480745673179626,0.009274994794298221,,,,,,Nonalcoholic fatty liver disease,19_19296909_T_C,5f186d47bc142a66077cbdf087cf8756
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.9203444123268127,0.1299972559175585,,,,,,Percent liver fat,19_19268740_C_T,328fe401188402e87112f6dd0267eb7b
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.8298277258872986,-0.05331603161356011,,,,,,Liver proton density fat fraction,19_19269704_A_G,892150447750031c06eb26d0421058df
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.8178989291191101,0.10171845150332894,,,,,,Liver proton density fat fraction,19_19268740_C_T,7dad215ba0b2e18e861900b9368fe847
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.8159810304641724,0.206,,,,,,Liver fat content (MRI proton density fat fraction measure),19_19268740_C_T,0672370b195a1d96acb1d0522da5e528
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.8078812956809998,-0.12491214351745313,,,,,,Liver proton density fat fraction,19_19268740_C_T,a7c0d55db38623d239f87cc4b993427d
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.7583454847335815,0.10996696518061043,,,,,,Liver fat,19_19277691_A_T,0f89ab0866c6eee3e25a798b1ac86b43
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.24241229891777039,0.05964736885715428,,,,,,Percent liver fat,19_19285807_C_T,0d0835e2a552aa4f304e843caaa05739
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.23390823602676392,2.529,,,,,,Maximum measurement of hepatic fat,19_19268740_C_T,b8c0d06d987e27971857239ccc39f805
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.22536371648311615,2.126,,,,,,Maximum measurement of hepatic fat,19_19268740_C_T,a67c25694f6a3c236f13de2616bf0cf7
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.2241116613149643,0.044409955715509236,,,,,,Liver fat,19_19285807_C_T,82f22feb16731b5933e73ffafa434b99
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.21374759078025818,0.04579460464934335,,,,,,Liver proton density fat fraction,19_19285807_C_T,f16417c1e7c3233d1984ad8c6c3e3bf7
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.1769092082977295,1.992,,,,,,Median measurement of hepatic fat,19_19268740_C_T,f25c92cd793926648f78c65dd3faa5f0
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.16975045204162598,1.688,,,,,,Median measurement of hepatic fat,19_19268740_C_T,12f651b98178542f7e7285626d78ba17
+ENSG00000213996,TM6SF2,liver fat,gwas_credible_sets,0.1673601120710373,0.124,,,,,,Liver fibrosis and steatohepatitis severity (MRI cT1 measure),19_19268740_C_T,50700c427cff95348f773088d2975155
+ENSG00000122970,IFT81,ALT,gwas_credible_sets,0.6673974990844727,-0.019702586399719803,,,,,,Alanine aminotransferase levels,12_110144533_C_T,a53f71f1f583743788736c1a6761b846
+ENSG00000122970,IFT81,ALT,gwas_credible_sets,0.5545610189437866,-0.14501504402848325,,,,,,Alanine aminotransferase levels,12_110144533_C_T,79380de7d661a560a5de37c1b4e5eb13
+ENSG00000122970,IFT81,ALT,gwas_credible_sets,0.09400258213281631,-0.021003131938527715,,,,,,Alanine aminotransferase levels,12_110259525_G_A,2828fce9d20dcea0d394bf5a8a6f1ca6
+ENSG00000122970,IFT81,ALT,gwas_credible_sets,0.053086161613464355,-0.0504,,,,,,Alanine aminotransferase levels,12_110259525_G_A,72b5e8b7008c4d273257767d57c28513
+ENSG00000084734,GCKR,ALT,gwas_credible_sets,0.3080628216266632,-0.014619360074672667,,,,,,Alanine aminotransferase levels,2_27509703_A_AT,642a142f9ce915f2578ea53d0845e4a8
+ENSG00000084734,GCKR,MASLD,gwas_credible_sets,0.8576785922050476,-0.32208349916911316,,,,,,Nonalcoholic fatty liver disease,2_27508073_T_C,1634cbad2c521b91815f55f80debf423
+ENSG00000084734,GCKR,MASLD,gwas_credible_sets,0.7393707633018494,-0.19,,,,,,Nonalcoholic fatty liver disease,2_27508073_T_C,45656e3c5ee453ee5385ff1cd4da2856
+ENSG00000084734,GCKR,MASLD,gwas_credible_sets,0.7126138806343079,-0.010411957253279255,,,,,,Nonalcoholic fatty liver disease,2_27508073_T_C,ba968ff737279c3599097bce65081e1f
+ENSG00000084734,GCKR,liver fat,gwas_credible_sets,0.8280292749404907,0.03877864419046531,,,,,,Liver proton density fat fraction,2_27508073_T_C,fa60cb5b916a2ac7c01851c4ba4ef9ee
+ENSG00000084734,GCKR,liver fat,gwas_credible_sets,0.8093000054359436,-0.03343252718960546,,,,,,Liver proton density fat fraction,2_27508073_T_C,a8d072dce9e209484d02de531a2fc964
+ENSG00000101003,GINS1,ALT,gwas_credible_sets,0.4023407995700836,0.010698108121525371,,,,,,Alanine aminotransferase levels,20_25469251_T_G,e74c6edb90882391bfa06e711bc157ae
+ENSG00000101003,GINS1,ALT,gwas_credible_sets,0.274190217256546,-0.0145,,,,,,Alanine aminotransferase levels,20_25419343_G_GA,4da99e593ec45cd58d31238f1b280750
+ENSG00000101003,GINS1,ALT,gwas_credible_sets,0.25909632444381714,-0.0029,,,,,,Alanine aminotransferase levels,20_25362622_G_A,87c8cf32524ce0650c5d37ced40335f5
+ENSG00000101003,GINS1,ALT,gwas_credible_sets,0.18809083104133606,,,,,,,Metabolic biomarkers (multivariate analysis),20_25393146_C_A,b2ef5f1e2da653e5b5f0b96e6020c96f
+ENSG00000101003,GINS1,ALT,gwas_credible_sets,0.16462349891662598,-0.012,,,,,,Alanine aminotransferase levels,20_25393146_C_A,43ce3f64e9fccb53836c99a3af586afe
+ENSG00000101003,GINS1,ALT,gwas_credible_sets,0.11427165567874908,0.0137,,,,,,Alanine aminotransferase levels,20_25469251_T_G,78e6da200f97dcbf82750e2095cff707
+ENSG00000198515,CNGA1,ALT,gwas_credible_sets,0.46548956632614136,0.0219447,,,,,,Alanine aminotransferase levels,4_48016311_C_T,c2f321a8513069da5f29b1c010995e48
+ENSG00000198515,CNGA1,ALT,gwas_credible_sets,0.41717785596847534,0.008889604181633357,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",4_48041919_A_G,d9a1dbc400b420e5d0aab3f12ebecf4c
+ENSG00000198515,CNGA1,ALT,gwas_credible_sets,0.40599802136421204,0.01794,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",4_48041919_A_G,d8163f787b9975b98dd22cdb4badc167
+ENSG00000198515,CNGA1,ALT,gwas_credible_sets,0.342250794172287,0.01787,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",4_48035909_A_G,08c5fce95806d5588e9c8e76d0c86463
+ENSG00000198515,CNGA1,ALT,gwas_credible_sets,0.3236379027366638,0.02166,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",4_48035909_A_G,64fd26ec24d6cd424a0bc2f814fa3146
+ENSG00000198515,CNGA1,ALT,gwas_credible_sets,0.30994921922683716,0.010868709448210088,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",4_48035909_A_G,b4ee2125f0229a94f96d04975a58d819
+ENSG00000198515,CNGA1,ALT,gwas_credible_sets,0.2745637595653534,0.015,,,,,,Alanine aminotransferase levels,4_48032471_T_C,db156f9754e9f9f17a493031c98b9e23
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9529039859771729,0.019527048898526002,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",1_220796686_A_G,d661178aa59dbf4443a1a1bcba259c36
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9517488479614258,0.03989,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",1_220796686_A_G,69972b3bb539e9bfafff56a4200606ec
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9513549208641052,0.0302,,,,,,Alanine aminotransferase levels,1_220796686_A_G,d02d9853a0751126745846c4aefdee3f
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9513549208641052,-0.0065,,,,,,Alanine aminotransferase levels,1_220796686_A_G,a829c6b2cf8beede3a3a5fc63725c9f9
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9509891867637634,0.02338493245922776,,,,,,Alanine aminotransferase levels (UKB data field 30620),1_220796686_A_G,f59fcedf82cd5471f73055a8cc7a6cf5
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9509891867637634,0.031273507246586625,,,,,,Serum alanine aminotransferase levels,1_220796686_A_G,01426803a4d4fc917594270613299d22
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9509891867637634,0.02184596335477266,,,,,,Alanine aminotransferase levels,1_220796686_A_G,6a7afa910ff827f21135f1fd77b49153
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9504249095916748,0.02096264231290447,,,,,,Alanine aminotransferase levels,1_220796686_A_G,f4f8e1b77efaa03d4c8cd8d8902b4fe9
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9504249095916748,0.019863080761449714,,,,,,Serum alanine aminotransferase levels,1_220796686_A_G,bc9af67bb724a8675c3430db4f97d0d0
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9504249095916748,0.018727389486796107,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",1_220796686_A_G,7f82a41b8518f54bbc92c0d0c87a9314
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9458050727844238,0.007,,,,,,Alanine aminotransferase levels,1_220796686_A_G,d828d2d5feda4ee7bd14b09d7b401217
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9196057915687561,0.0296829,,,,,,Alanine aminotransferase levels (UKB data field 30620),1_220797251_T_G,02f4fe27c969ccb60a390b7cbc5d1976
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.917094349861145,0.02861,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",1_220796686_A_G,c39f884180aabb5f50842d676281aed5
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9162649512290955,-0.011,,,,,,Alanine transaminase levels in high alcohol intake,1_220796686_A_G,2a8d342be5263634cd35cd9589cd1d13
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9134571552276611,0.03142,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",1_220796686_A_G,b46d83cf611aec5db77f414660ab56f9
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.913113534450531,0.075,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,1_220796686_A_G,6f3a3482a75abbb54c982e6c33abd79f
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9114486575126648,0.079,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,1_220796686_A_G,503df7498c9ae8aebe5ffbaaf4349b56
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9092470407485962,0.011080621207198257,,,,,,Alanine aminotransferase levels,1_220796686_A_G,64493e4e8c206d8da3d4a6a2b24f5638
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.9038304686546326,11.7,,,,,,Alanine aminotransferase levels,1_220796686_A_G,df6b1ac42a4e4e549a59b6d306b7b9f3
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.8959702253341675,0.03426,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",1_220796686_A_G,742c1c9d62d236249fc0339001f3a401
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.8959702253341675,0.44541,,,,,,Alanine aminotransferase levels (UKB data field 30620),1_220796686_A_G,44eabe192734ee82105b019f9ab74e27
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.8959702253341675,0.0262,,,,,,Alanine aminotransferase levels,1_220796686_A_G,6e1c81bad3a74c5c73bdb949ab2fd616
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.7565577626228333,0.03215614587001763,,,,,,Alanine aminotransferase levels,1_220797157_A_G,730ad7c5b7ebdc47a9de68b27b40b280
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.530491828918457,-0.02084211556885441,,,,,,Alanine aminotransferase levels,1_220786898_C_T,20a67037bf6d5323911969685cf212cf
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.18819980323314667,-0.23668305683541047,,,,,,Alanine aminotransferase levels,1_220764793_G_C,d1a138a7d1de011c9fc3db74a523a857
+ENSG00000186205,MTARC1,ALT,gwas_credible_sets,0.10581716895103455,-0.05947690075866676,,,,,,Alanine aminotransferase levels,1_220730423_G_A,5525f125036445d6a7409de14da61104
+ENSG00000186205,MTARC1,MASLD,gwas_credible_sets,0.8828178644180298,0.009490303838360572,,,,,,Nonalcoholic fatty liver disease,1_220800221_C_T,830653e065c272f8387b40fbae5687dc
+ENSG00000186205,MTARC1,MASLD,gwas_credible_sets,0.7318822145462036,0.12377506511729884,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),1_220797157_A_G,6afb1944f5c19e116aaf7720389c7d04
+ENSG00000186205,MTARC1,liver fat,gwas_credible_sets,0.9174531102180481,0.03195491201200841,,,,,,Percent liver fat,1_220796686_A_G,0d1f553ba54490d0e7ec3ee8ae60c67e
+ENSG00000186205,MTARC1,liver fat,gwas_credible_sets,0.9173426628112793,-0.04459947203782274,,,,,,Liver proton density fat fraction,1_220796686_A_G,da9b77ae7ebf863a74eb676841033a77
+ENSG00000186205,MTARC1,liver fat,gwas_credible_sets,0.6984111666679382,0.02686915981199169,,,,,,Percent liver fat,1_220793942_G_A,d90cb0f568f9869e8ba3bc404d3d9496
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.9551799297332764,-0.02698191299177612,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",4_87310240_T_TA,ecc8e1e8fd56fbc275dad9ad02263f30
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.9208335876464844,-0.015149780726233377,,,,,,Alanine aminotransferase levels (UKB data field 30620),4_87310277_G_A,b08d18c8d4c8cf564316bed23a6d10c4
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.8999128937721252,-0.015151884245409534,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",4_87310277_G_A,aaf4310edfe38a938bdd2faedbdb3ca9
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.8222089409828186,-0.04456,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",4_87310240_T_TA,ebbfc052a10163c88674c45715c6c0d8
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.8044126629829407,-0.04588,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",4_87310240_T_TA,560ce92a6b9f14604b9c5613480fbad5
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.8034278750419617,-0.036,,,,,,Alanine aminotransferase levels,4_87292656_A_G,6b381831e28dc6d068a4a539b279dde8
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.799534022808075,-17.6,,,,,,Alanine aminotransferase levels,4_87292656_A_G,a88a7c1490f96c8f9acd043a61442502
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.7940893769264221,-0.0087,,,,,,Alanine aminotransferase levels,4_87292656_A_G,9c800ded2f0b7c81fc143b90338b8e96
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.7886514663696289,-0.020630694431455023,,,,,,Alanine aminotransferase levels,4_87286499_A_G,8351200711db85304c6f3719c2c67b38
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.782318115234375,-0.0092,,,,,,Alanine aminotransferase levels,4_87291570_G_A,59c70eb516159e2fc13282e5cbef11be
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.7702432870864868,,,,,,,Alanine aminotransferase levels,4_87291707_T_A,88c0a93cb3359b5d61995961c962a28e
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.7247048020362854,-0.01354,,,,,,Alanine transaminase levels in high alcohol intake,4_87310240_T_TA,c475ced79f50b083e9b29208d19c360f
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.7243742942810059,-0.03138192720684929,,,,,,Alanine aminotransferase levels (UKB data field 30620),4_87307987_C_T,1b74d5e9ca8583f31c2a3302d5ca0b8d
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.7174183130264282,-0.05551,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",4_87310240_T_TA,364d09f5cdeb52d2f54177043b64af89
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.715398907661438,-0.05615,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",4_87310240_T_TA,67bd8d2059af8f50b6b7224d50c82d16
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.6908590197563171,-0.081,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,4_87308948_T_G,9fc51f162af2f1bf320f3981b9be5dab
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.688803493976593,-0.0371185,,,,,,Alanine aminotransferase levels (UKB data field 30620),4_87307987_C_T,40927459480c83fe7f38ecbbf53524dd
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.664665937423706,-0.0425,,,,,,Alanine aminotransferase levels,4_87291570_G_A,553b3501f16541a6c6aa737d21c2997d
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.65909343957901,-0.030564563712616316,,,,,,Alanine aminotransferase levels,4_87282676_A_G,8a47e2806742774e805a59c608f583fb
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.658807098865509,-2.6,,,,,,Liver enzyme levels (alanine transaminase),4_87292656_A_G,cb6947905c2e1b75c7aab43832422613
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.6510717868804932,-0.028792473241705467,,,,,,Alanine aminotransferase levels,4_87267362_G_A,4258a385faf0b2b03758cf2c9925c720
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.61285400390625,-0.013027630526111505,,,,,,Alanine aminotransferase levels,4_87362673_C_T,1d1c915fda1f2af6ccc4d9ebe5fe6655
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.6023796796798706,-0.0400976,,,,,,Alanine aminotransferase levels,4_87275167_G_T,807c1524df5cb93fa3976e36ce71b290
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.5870621204376221,-0.02871,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",4_87305079_T_C,be83de1214c724646885bebb21942721
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.5804160237312317,-0.02146447143148912,,,,,,Alanine aminotransferase levels,4_87272294_T_TATA,748c4bea727aa15cb2c55e6645d21953
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.5655285120010376,-0.545003,,,,,,Serum glutamic-pyruvic transaminase levels,4_87311035_TG_T,6c16e7a7f1a3495214f17f8119bd34ec
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.5595535635948181,,,,,,,Alanine aminotransferase levels,4_87309988_G_C,e3f91c31bef9c2e1442df128cc396b99
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.5149645805358887,-0.01759322136920351,,,,,,Serum alanine aminotransferase levels,4_87362673_C_T,431ef56e15f8330b7eef5f41d45fb5c6
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.4649921953678131,-0.037483126736205734,,,,,,Serum alanine aminotransferase levels,4_87291570_G_A,201c7eea314799108001a657de535b61
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.4508316218852997,-0.034448451323316066,,,,,,Serum alanine aminotransferase levels,4_87303345_G_A,7a6c3c46b496b091e0e360d20f566cf6
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.38584059476852417,-0.09,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,4_87262665_T_C,3752d0dae7693d05676ba566f10fbf30
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.3618824779987335,-0.68079,,,,,,Alanine aminotransferase levels (UKB data field 30620),4_87262668_T_C,0364a2c119d7cffebb20082ea2c0bbbb
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.3618824779987335,-0.05054,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",4_87262668_T_C,54400e21826bec688bac28b65743d72e
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.3224816918373108,-0.020261338302559776,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",4_87262668_T_C,6a9c83901252613b846afea1b86b5196
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.181496262550354,-0.03162172053687706,,,,,,Alanine aminotransferase levels,4_87238988_C_T,7e7c5a0c7e370f5b6593ca33528c15d6
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.16820162534713745,-0.1412419405795162,,,,,,Alanine aminotransferase levels,4_87358022_T_C,7f4e590cc91b617009ffa8454ac26a7c
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.15122808516025543,0.24050143134135307,,,,,,Alanine aminotransferase levels,4_87361557_G_A,626eced244940cd37359da0f40f5a511
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.15122808516025543,0.4689753591625482,,,,,,Alanine aminotransferase levels,4_87361557_G_A,91464a61496de8f71055442681908145
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.14012889564037323,-0.36961806706080474,,,,,,Alanine aminotransferase levels,4_87360869_A_C,f51f5eb7bce2f95ac20988d62b459256
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.1400531381368637,-0.27845764271550166,,,,,,Alanine aminotransferase levels,4_87358949_G_A,71d10e94978b31510ddc03a09ccc6c24
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.11374448239803314,0.0313,,,,,,Alanine aminotransferase levels,4_87255885_C_A,0a706d8f977ed8562e862d99979dcb0c
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.11063479632139206,-0.03272,,,,,,Alanine transaminase levels,4_87254878_C_A,115f4138e107b31d63d0ac1b452d35cd
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.08900292217731476,-0.02732812087773091,,,,,,Alanine aminotransferase levels,4_87235787_A_C,b24c9b865470f9e52538c29a8d653726
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.06680166721343994,0.41733849998402206,,,,,,Alanine aminotransferase levels,4_87370819_C_T,9c6c0023079ace97e8736d0d495450ce
+ENSG00000170509,HSD17B13,ALT,gwas_credible_sets,0.0557742640376091,0.284030803439042,,,,,,Alanine aminotransferase levels,4_87366015_C_T,dfe0bd64bc9ce99a67e56e81832a17e2
+ENSG00000170509,HSD17B13,MASLD,gwas_credible_sets,0.5641491413116455,-0.0143923233892752,,,,,,Nonalcoholic fatty liver disease,4_87310713_C_T,d4ed0d5fb1028e0f76ccafe359641be8
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.4117496907711029,-0.0553,,,,,,Alanine aminotransferase levels,8_9327636_T_C,43f2bf18c30131b8dd013c74f2c6fcfc
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.40811896324157715,-0.0346868,,,,,,Alanine aminotransferase levels (UKB data field 30620),8_9327636_T_C,0bdaad97928896e2af3121865e6271a9
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.40404602885246277,-12.2,,,,,,Alanine aminotransferase levels,8_9327636_T_C,062cb502c1342850b564b39e8ea3fe85
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.40404602885246277,0.0093,,,,,,Alanine aminotransferase levels,8_9329732_A_G,b36cfed7bdec25fdac3d979dfe3c4ba2
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3995707035064697,-0.0436,,,,,,Alanine aminotransferase levels,8_9327636_T_C,24abedf3127a5d16227c98a364f82576
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3958670496940613,-0.017370508221442135,,,,,,Alanine aminotransferase levels,8_9329732_A_G,a9d586402bc8118ea66bb0e8ef275f1d
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3958670496940613,-0.019358223719302015,,,,,,Alanine aminotransferase levels (UKB data field 30620),8_9327636_T_C,4d04470dbb485336b389dd482115b6d1
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3933563828468323,-0.0181089325076711,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",8_9326086_A_G,ef55555e199c497e65f0f9d047faf14c
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.39328497648239136,-0.142,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,8_9329732_A_G,ee0eaad18e4a649ce36be0f67c777a8d
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.38885098695755005,-0.07548,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",8_9326086_A_G,dc1c0b8feb72a29817b739e26b44ed53
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3870435357093811,-0.123,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,8_9326086_A_G,95f548e3252e2c4dc6be76ad09895335
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3851829469203949,-0.020238864608975126,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",8_9329732_A_G,92c86c8bfae9fc8d44d1bbb2a7a6c7f8
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3845560848712921,-0.015692822941870226,,,,,,Serum alanine aminotransferase levels,8_9326086_A_G,8828fa5570385b2a5989f3608f95f7e8
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.384538471698761,-0.13,,,,,,Chronic elevation of alanine aminotransferase (cALT) levels,8_9326154_A_G,052347988d6bc58619702dec53eff52d
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3826355040073395,-0.67741,,,,,,Alanine aminotransferase levels (UKB data field 30620),8_9325848_A_G,e02c0f4d1dc92ad21d7cd75d92a9bfa2
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3826355040073395,-0.0474,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",8_9326086_A_G,9b18983671c012105bb20b577cace0fd
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3390099108219147,-0.06222,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",8_9326086_A_G,bf3e7531c0e2a5e9a497d927ef138e8c
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3390099108219147,-0.06003,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",8_9326086_A_G,939d852f8be47d14ad16c6cbd989da27
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.33006006479263306,-0.0096,,,,,,Alanine aminotransferase levels,8_9329732_A_G,fba891474b2c41a5b1a27c3d78a08e96
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.32745394110679626,-0.009784702907473164,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",8_9315699_G_A,00fc8c87427ce6ee4ffd8835a07ea7e0
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.32745394110679626,-0.011967451135986679,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",8_9315848_G_A,39d51a735ef4d82e779420ac03310458
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.32595598697662354,-0.05888,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",8_9326086_A_G,d156fc4249c18bc7ef659a4b76d641d1
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3201320767402649,-0.025111245017353574,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",8_9326086_A_G,bf3dc78929a05fa3b5100c9a33fd7fcc
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.3201320767402649,-0.01879882953978635,,,,,,"Alanine transaminase (ALT, minimum, inv-norm transformed)",8_9327181_T_C,c24f5346d01569833b362cebc47c7164
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.30260658264160156,-0.020371971393450265,,,,,,Serum alanine aminotransferase levels,8_9326154_A_G,fc0e8ab9fec4434ca8298c68ea92eb95
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.1251996010541916,0.01227329396842957,,,,,,Alanine aminotransferase levels,8_9374151_A_G,ef4825267352d721d6b021bdd58fd247
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.10394840687513351,0.0188718,,,,,,Alanine aminotransferase levels (UKB data field 30620),8_8788736_T_C,c53dc2e0500c0c8d494ddfc9de702e8c
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.06424695998430252,0.014649093614682474,,,,,,Alanine aminotransferase levels,8_8804171_C_G,a73e300f43a9d0ce37e0ebdd07fa64f9
+ENSG00000173281,PPP1R3B,ALT,gwas_credible_sets,0.05933021008968353,0.015061524635601673,,,,,,Alanine aminotransferase levels (UKB data field 30620),8_8803028_C_A,682867a32d7f7b2aab5ec9e17755ba69
+ENSG00000173281,PPP1R3B,MASLD,gwas_credible_sets,0.3637878894805908,-1.218601912454068,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),8_9334913_A_G,fbf4dfe23cc5a40806d776463ec4da93
+ENSG00000173281,PPP1R3B,MASLD,gwas_credible_sets,0.29010817408561707,-0.3494614864916674,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),8_9326154_A_G,6b46e6e132d8396e9659664fe54ca1fd
+ENSG00000167910,CYP7A1,ALT,gwas_credible_sets,0.15410210192203522,-0.0094,,,,,,Alanine aminotransferase levels,8_58292758_C_A,07f3575b71372b2aa44a07dc401c4f15
+ENSG00000171105,INSR,ALT,gwas_credible_sets,0.7194179892539978,0.0201,,,,,,Alanine aminotransferase levels,19_7145951_T_C,a560db508ec2d26844ff16ea9418447f
+ENSG00000171105,INSR,ALT,gwas_credible_sets,0.6809179782867432,0.0169,,,,,,Alanine aminotransferase levels,19_7138817_G_T,3ac8a232edb6616329f89af7eb7d1735
+ENSG00000171105,INSR,ALT,gwas_credible_sets,0.6174479722976685,0.009424804071422821,,,,,,Alanine aminotransferase levels,19_7223837_T_G,23ce0d50e41feb5441312472bd1b193d
+ENSG00000171105,INSR,ALT,gwas_credible_sets,0.6045798063278198,0.01578,,,,,,"Alanine transaminase (ALT, maximum, inv-norm transformed)",19_7223774_C_T,7c57865ff40f639861af3ecf4196be36
+ENSG00000171105,INSR,ALT,gwas_credible_sets,0.6045798063278198,0.0163,,,,,,"Alanine transaminase (ALT, mean, inv-norm transformed)",19_7223774_C_T,7239a28bf8f41cc130efe14b10c13770
+ENSG00000171105,INSR,ALT,gwas_credible_sets,0.5919592380523682,0.009124255039519805,,,,,,Alanine aminotransferase levels (UKB data field 30620),19_7223774_C_T,fb330f70a88a7cbaca54e69964d6086b
+ENSG00000171105,INSR,ALT,gwas_credible_sets,0.4668627083301544,0.02011959773030717,,,,,,Alanine aminotransferase levels,19_7134002_C_T,6f327ab6454291d04ed340ba60535645
+ENSG00000171105,INSR,MASLD,gwas_credible_sets,0.7631389498710632,0.02269178742340206,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),19_7222821_T_C,35d63c2587054d8969a949c860aefacb
+ENSG00000171105,INSR,MASLD,gwas_credible_sets,0.4296824634075165,-0.017578511377844663,,,,,,Metabolic dysfunction-associated steatotic liver disease (MTAG),19_7293108_T_C,5f64e528bce552385c00388d0b1156b0
+ENSG00000186951,PPARA,ALT,gwas_credible_sets,0.2266726791858673,-0.0228,,,,,,Alanine aminotransferase levels,22_46088037_G_A,c82243de8ef3c2d959f4d3fe05afa6c9

@@ -1,0 +1,3 @@
+gene set,genes,rho surgical-cohort z vs percutaneous-cohort z,P,same sign in surgical cohorts,same sign in percutaneous cohorts,longitudinal: genes,longitudinal: share tracking dNAS in the axis direction,longitudinal: median signed z,longitudinal: Wilcoxon P
+"activity-robust, changed with surgery+DEX",113,0.688,4.09001959955728e-17,1.0,1.0,116,0.828,0.63,2.7112141975146463e-12
+"activity-robust, not changed with surgery+DEX",259,0.701,1.1325867275817964e-39,0.985,1.0,271,0.716,0.57,1.4315786746238214e-17

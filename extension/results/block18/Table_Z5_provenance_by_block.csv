@@ -1,0 +1,15 @@
+block,content,code,status
+block1-4,"Meta-analysis, replication, two axes (Tables R, D)","scripts 19, 20, 21",scripted
+block6,"Tesamorelin, longitudinal per gene, genetics, colocalisation (Tables F)",inline cells,not scripted
+block7,"Deconvolution, controls, serum proteomics (Tables G, H, P)","scripts 22, 23, 24",scripted
+block8,"Sample type, sensitivity with pyDESeq2 (Tables S)",script 25,scripted
+block9,"H3K27ac, regulons, ENCODE binding (Tables C)","scripts 26, 27",scripted
+block10,"Cell type of peaks, motifs, evolution model (Tables E, M)","scripts 28, 29","scripted; script 29 re-run today, identical"
+block11,Diet and bariatric cohort GSE83452 (Tables B),inline cells,not scripted
+block12,"Liver and plasma proteomes, CollecTRI (Tables Q1-Q7); De Nardo (Q8-Q10)",script 30; De Nardo inline,partly scripted
+block13,"Open questions: dilution, NAS components, sex (Tables O)",inline cells,not scripted
+block14,"Tests of the evolution model (Tables V, figure)",inline cells,not scripted
+block15,"Paired cohorts, latent two-indicator model (Tables W)",inline cells,not scripted
+block16,Activity modules (Tables X),inline cells,not scripted
+block17,"Length-adjusted axis (Y1, Y2); module support and scores (Y3-Y11)",script 31; rest inline,"partly scripted; script 31 re-run today, identical"
+block18,Audit (Tables Z),inline cells,not scripted

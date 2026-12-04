@@ -1,0 +1,6 @@
+gene set,proteins in atlas,highest in hHEP (%),highest in hLSEC (%),highest in hKC (%),highest in hHSC (%),hepatocyte-highest: odds ratio vs other axis genes,P,median log10 hepatocyte / max other
+activity up,139,49.6,12.2,21.6,16.5,3.39,5.871791730432434e-12,-0.0
+activity down,117,39.3,22.2,17.9,20.5,2.2,8.489242752815718e-05,-0.27
+composition up,617,9.6,25.8,24.8,39.9,0.33,4.807705561925669e-19,-0.84
+composition down,720,62.8,14.3,14.6,8.3,7.08,2.217064432154947e-128,0.19
+all genes on the axes,8339,23.0,30.5,24.4,22.2,,,-0.35

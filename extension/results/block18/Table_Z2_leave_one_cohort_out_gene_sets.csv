@@ -1,0 +1,9 @@
+claim (gene sets from the other 7 cohorts),meta-analysis over held-out cohorts
+H_nas,0.29 (P 2.2e-21; 8/8 same sign)
+I_nas,0.28 (P 7e-08; 8/8 same sign)
+Aall_nas,0.25 (P 6e-10; 8/8 same sign)
+C_stage,0.42 (P 1.2e-33; 8/8 same sign)
+H_stage,-0.10 (P 0.075; 5/8 same sign)
+I_stage,0.16 (P 0.00039; 8/8 same sign)
+H_adv,-0.31 (P 0.023; 7/8 same sign)
+H_adv_adjC,-0.27 (P 0.033; 5/8 same sign)

@@ -1,0 +1,21 @@
+level,outcome,predictor,standardised beta,SE,t,P,R2 of model,n
+transcriptome,dC,A0,-0.033,0.152,-0.21,0.8307372491297327,0.049,58
+transcriptome,dC,C0,-0.218,0.151,-1.44,0.1564076005337773,0.049,58
+transcriptome,dC,dt_years,0.1,0.134,0.75,0.4586156097429836,0.049,58
+transcriptome,dA,A0,-0.548,0.133,-4.12,0.0001322141373695675,0.272,58
+transcriptome,dA,C0,-0.079,0.133,-0.6,0.5518243240805402,0.272,58
+transcriptome,dA,dt_years,0.166,0.118,1.41,0.1650737337434633,0.272,58
+histology,dstage,NAS0,0.142,0.097,1.47,0.14748002680231143,0.504,58
+histology,dstage,stage0,-0.711,0.097,-7.29,1.3877665961538418e-09,0.504,58
+histology,dstage,dt_years,0.011,0.097,0.11,0.9093145861587658,0.504,58
+histology,dNAS,NAS0,-0.798,0.082,-9.7,1.9547458698959576e-13,0.64,58
+histology,dNAS,stage0,0.026,0.083,0.32,0.7529319880198152,0.64,58
+histology,dNAS,dt_years,0.1,0.082,1.22,0.22798325472482153,0.64,58
+transcriptome -> histology,dstage,A0,-0.068,0.154,-0.44,0.6586664185405945,0.025,58
+transcriptome -> histology,dstage,C0,0.064,0.153,0.42,0.6768657284829948,0.025,58
+transcriptome -> histology,dstage,dt_years,0.112,0.136,0.82,0.41306727879724386,0.025,58
+coupling of changes,dC,dA,-0.045,0.133,-0.34,0.7359688319106412,0.002,58
+coupling of changes,dstage,dNAS,0.068,0.133,0.51,0.6126548319457938,0.005,58
+coupling of changes,dC,dNAS,0.206,0.131,1.57,0.1217220450227729,0.042,58
+coupling of changes,dA,dNAS,0.261,0.129,2.02,0.047680140725595725,0.068,58
+coupling of changes,dC,dstage,0.029,0.134,0.22,0.8289699521889828,0.001,58

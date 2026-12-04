@@ -1,0 +1,25 @@
+control signature,axis set,genes in set,also changed same direction in control,share,expected share,hypergeometric P
+reperfusion,U_fib robust up,995,358,0.36,0.246,6.025705909219463e-17
+reperfusion,U_fib robust down,958,454,0.474,0.32,2.868973845401061e-25
+reperfusion,A_fib robust up,16,3,0.188,0.246,0.7940652048254595
+reperfusion,A_fib robust down,20,7,0.35,0.32,0.46739273478615356
+reperfusion,U_nas robust up,171,51,0.298,0.246,0.06983577626752657
+reperfusion,U_nas robust down,265,79,0.298,0.32,0.7935821665724326
+reperfusion,A_nas robust up,196,41,0.209,0.246,0.9056634333728134
+reperfusion,A_nas robust down,186,54,0.29,0.32,0.8259155339358976
+surgery_noDEX,U_fib robust up,1057,2,0.002,0.006,0.9898573521305241
+surgery_noDEX,U_fib robust down,959,0,0.0,0.004,1.0
+surgery_noDEX,A_fib robust up,17,0,0.0,0.006,1.0
+surgery_noDEX,A_fib robust down,21,0,0.0,0.004,1.0
+surgery_noDEX,U_nas robust up,182,1,0.005,0.006,0.6700290990904423
+surgery_noDEX,U_nas robust down,265,0,0.0,0.004,1.0
+surgery_noDEX,A_nas robust up,203,3,0.015,0.006,0.12396965496408101
+surgery_noDEX,A_nas robust down,185,0,0.0,0.004,1.0
+surgery_DEX,U_fib robust up,1057,74,0.07,0.067,0.3441500738578109
+surgery_DEX,U_fib robust down,960,58,0.06,0.062,0.5816017313375318
+surgery_DEX,A_fib robust up,17,0,0.0,0.067,1.0
+surgery_DEX,A_fib robust down,21,1,0.048,0.062,0.7369164450342645
+surgery_DEX,U_nas robust up,181,3,0.017,0.067,0.9996572664394643
+surgery_DEX,U_nas robust down,265,2,0.008,0.062,0.9999992344276666
+surgery_DEX,A_nas robust up,202,4,0.02,0.067,0.9994951295606496
+surgery_DEX,A_nas robust down,186,1,0.005,0.062,0.9999932408468637

@@ -1,0 +1,67 @@
+# Extension: composition and activity programmes in the human MASLD liver
+
+This folder holds the analyses added after v1.0.0 of the repository. It does not modify any file of the main pipeline
+(`scripts/01`–`18`, `Makefile`, `results/`). Everything here uses public data only.
+
+## What is in each folder
+
+| Folder | Content |
+|---|---|
+| `scripts/` | Steps 19–35 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b and 31–35) |
+| `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
+| `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
+| `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
+| `results/blockN/` | Tables and figures as produced during the analysis, by block |
+| `results/rerun/` | Outputs of steps 21b and 31–35 re-run from the scripts in this folder on 2026-12-04 |
+
+## How to run
+
+```bash
+conda env create -f extension/environment.yml && conda activate liver-spectra-ext
+bash extension/fetch_inputs.sh /path/to/inputs            # GEO supplementary files, about 1.9 GB
+bash extension/run_extension.sh /path/to/inputs /path/to/out
+```
+
+`run_extension.sh` starts from `intermediate/two_axes_per_cohort.pkl`. To rebuild that file run step 21 (pyDESeq2, slow on a laptop):
+`python extension/scripts/21_fibrosis_vs_activity.py <repo_root> <inputs>/geo extension/metadata/geo_series.pkl <outdir>`.
+Steps 19–30 take their arguments from the command line; each script states its usage in the first lines.
+
+## Status of each block
+
+| Block | Content | Code | Status |
+|---|---|---|---|
+| 1–4 | Robust meta-analysis, replication cohorts, two-axis models | 19, 20, 21, **21b** | scripted; 21b re-run |
+| 5 | Target tiers and tractability | `asrun/block5_*` | as-run code only |
+| 6 | Tesamorelin, longitudinal per gene, genetic direction, colocalisation | `asrun/block6_*` | as-run code only |
+| 7 | Reference deconvolution, controls, serum proteomics | 22, 23, 24 | scripted |
+| 8 | Sample type, sensitivity with pyDESeq2 | 25 | scripted |
+| 9 | H3K27ac, regulons, ENCODE binding | 26, 27 | scripted |
+| 10 | Cell type of peaks, motifs; first evolution model | 28, 29 | scripted; 29 is superseded by 34 |
+| 11 | Diet and bariatric cohort GSE83452, per gene | `asrun/block11_*` | as-run code only; the paired score analysis is in 34 |
+| 12 | Liver and plasma proteomes, CollecTRI; De Nardo 2025 | 30; `asrun/block12_*` | scripted except De Nardo |
+| 13 | Dilution, NAS components, sex and age | **33**; male-like score in `asrun/block13_*` | scripted except the male-like score |
+| 14–15 | Tests of the model, paired cohorts, measurement model | **34** | scripted, re-run |
+| 16–17 | Activity modules, length-adjusted axis, scores | **31, 32, 33** | scripted, re-run |
+| 18 | Audit | **35** | scripted, re-run |
+
+Re-run check: steps 31–35 reproduce the tables of the analysis (modules identical; `Table_Y1`, `Table_Y5` identical;
+measurement model 0.96 [0.51, 1.34] against 0.96 [0.51, 1.37], the difference is the bootstrap seed).
+
+## Numbers that changed with the single meta-analysis function
+
+The meta-analysis was implemented three times with small differences. With `ext_common.dl_meta` the headline counts are:
+unadjusted fibrosis 2,076 (table of block 4: 2,077), unadjusted NAS 460 (461), adjusted fibrosis 39 (40), adjusted NAS 399 (399).
+Use `results/rerun/b21/Table_D2_two_axes_summary.csv` from now on.
+
+## Known limits (see also `results/rerun/b35`)
+
+1. "Composition" means cell-type programmes: markers and deconvolution in bulk tissue cannot separate cell number from cell state.
+2. Modules and the hepatocyte contrast H = M2 − M1 were defined after looking at the data; results that rest on them are exploratory.
+   They hold when genes are selected in seven cohorts and tested in the eighth (`Table_Z2`).
+3. The length-adjusted axis (step 32) and all scores use OLS on log2 expression. The primary pyDESeq2 model with the gene-length
+   covariate, and without marker genes among the tested genes, has not been run.
+4. Five cohorts enter the meta-analysis with pyDESeq2 and three with OLS (no raw counts).
+5. The measurement model has one cohort of 58 untreated pairs; the activity side is not identified (intervals from −0.8 to 0.9,
+   reliabilities above 1 in `Table_W4` are artefacts of that).
+6. Patients shared between cohorts were not checked. The genetic-direction table of block 6 needs gene-by-gene review.
+7. Blocks 5, 6, 11 and part of 12 and 13 are not scripts. Their code in `asrun/` uses scratch paths and service clients of the session.

@@ -1,0 +1,5 @@
+model,effect,FDR<0.05 up,FDR<0.05 down,robust up,robust down,median I2 (FDR<0.05)
+M1,trend,370,462,291,318,0.0
+M1,step,29,23,21,21,0.0
+M2,trend,410,679,283,440,0.0
+M2,step,13,10,10,9,0.0

@@ -1,0 +1,7 @@
+script,table,identical_on_rerun,max_abs_diff
+29,Table_M1_scores_per_sample_8_cohorts.csv,True,0.0
+29,Table_M2_scores_by_stage_per_cohort.csv,True,
+29,Table_M3_stage_trajectory_shape.csv,True,0.0
+29,Table_M4_longitudinal_pairs.csv,True,0.0
+29,Table_M5_longitudinal_model.csv,True,0.0
+31,Table_Y1 (columns written by the script),True,0.0

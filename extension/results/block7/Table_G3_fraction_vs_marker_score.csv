@@ -1,0 +1,19 @@
+method,population,marker score,median rho across cohorts,min,max,cohorts rho>0.5
+NNLS,Hepatocyte,Hepatocito,0.498,-0.121,0.926,4
+NNLS,Cholangiocyte,Colangiocito,0.097,0.014,0.459,0
+NNLS,HSC,HSC,0.558,0.31,0.89,4
+NNLS,Endothelial,Endotelio,0.187,-0.176,0.676,2
+NNLS,Macrophage,Macrofago,0.238,-0.331,0.651,1
+NNLS,T_NK,Linfocito,-0.22,-0.36,-0.101,0
+nuSVR,Hepatocyte,Hepatocito,0.615,0.18,0.844,5
+nuSVR,Cholangiocyte,Colangiocito,0.693,0.566,0.837,8
+nuSVR,HSC,HSC,0.762,0.568,0.814,8
+nuSVR,Endothelial,Endotelio,0.432,0.266,0.722,3
+nuSVR,Macrophage,Macrofago,0.835,0.621,0.915,8
+nuSVR,T_NK,Linfocito,0.194,0.039,0.703,1
+wNNLS,Hepatocyte,Hepatocito,0.784,0.548,0.942,8
+wNNLS,Cholangiocyte,Colangiocito,0.825,0.345,0.906,7
+wNNLS,HSC,HSC,0.892,0.774,0.956,8
+wNNLS,Endothelial,Endotelio,0.519,0.113,0.785,4
+wNNLS,Macrophage,Macrofago,0.868,0.097,0.956,5
+wNNLS,T_NK,Linfocito,0.601,0.35,0.9,5

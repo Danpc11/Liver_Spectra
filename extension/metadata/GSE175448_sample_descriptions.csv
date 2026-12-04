@@ -1,0 +1,39 @@
+title,gsm,description,fibrosis_improvement
+TBRT2203_15,GSM5333674,002-008_drugA_Baseline,NA: pre-treatment
+TBRT2203_38,GSM5333675,002-008_drugA_Year_1,improved
+TBRT2203_26,GSM5333676,114-002_placeboC_Baseline,NA: pre-treatment
+TBRT2203_37,GSM5333677,114-002_placeboC_Year_1,improved
+TBRT2203_17,GSM5333678,114-027_placeboB_Baseline,NA: pre-treatment
+TBRT2203_29,GSM5333679,114-027_placeboB_Year_1,not_improved
+TBRT2203_03,GSM5333680,114-039_placeboC_Baseline,NA: pre-treatment
+TBRT2203_10,GSM5333681,114-039_placeboC_Year_1,improved
+TBRT2203_12,GSM5333682,114-040_drugA_Baseline,NA: pre-treatment
+TBRT2203_35,GSM5333683,114-040_drugA_Year_1,not_improved
+TBRT2203_14,GSM5333684,114-063_drugA_Baseline,NA: pre-treatment
+TBRT2203_19,GSM5333685,114-063_drugA_Year_1,not_improved
+TBRT2203_02,GSM5333686,114-064_placeboB_Baseline,NA: pre-treatment
+TBRT2203_30,GSM5333687,114-064_placeboB_Year_1,not_improved
+TBRT2203_32,GSM5333688,114-067_placeboC_Baseline,NA: pre-treatment
+TBRT2203_33,GSM5333689,114-067_placeboC_Year_1,not_improved
+TBRT2203_28,GSM5333690,114-068_placeboB_Baseline,NA: pre-treatment
+TBRT2203_06,GSM5333691,114-068_placeboB_Year_1,not_improved
+TBRT2203_36,GSM5333692,114-072_drugA_Baseline,NA: pre-treatment
+TBRT2203_21,GSM5333693,114-072_drugA_Year_1,not_improved
+TBRT2203_20,GSM5333694,114-075_drugA_Baseline,NA: pre-treatment
+TBRT2203_01,GSM5333695,114-075_drugA_Year_1,not_improved
+TBRT2203_31,GSM5333696,135-003_placeboB_Baseline,NA: pre-treatment
+TBRT2203_23,GSM5333697,135-003_placeboB_Year_1,not_improved
+TBRT2203_18,GSM5333698,135-004_drugA_Baseline,NA: pre-treatment
+TBRT2203_22,GSM5333699,135-004_drugA_Year_1,not_improved
+TBRT2203_34,GSM5333700,135-005_drugA_Baseline,NA: pre-treatment
+TBRT2203_13,GSM5333701,135-005_drugA_Year_1,improved
+TBRT2203_27,GSM5333702,135-011_placeboC_Baseline,NA: pre-treatment
+TBRT2203_11,GSM5333703,135-011_placeboC_Year_1,not_improved
+TBRT2203_04,GSM5333704,135-014_placeboB_Baseline,NA: pre-treatment
+TBRT2203_05,GSM5333705,135-014_placeboB_Year_1,not_improved
+TBRT2203_24,GSM5333706,135-015_drugA_Baseline,NA: pre-treatment
+TBRT2203_40,GSM5333707,135-015_drugA_Year_1,improved
+TBRT2203_16,GSM5333708,135-020_drugA_Baseline,NA: pre-treatment
+TBRT2203_39,GSM5333709,135-020_drugA_Year_1,improved
+TBRT2203_07,GSM5333710,135-021_placeboB_Baseline,NA: pre-treatment
+TBRT2203_09,GSM5333711,135-021_placeboB_Year_1,improved

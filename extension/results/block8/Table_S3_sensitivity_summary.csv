@@ -1,0 +1,11 @@
+model,axis,robust genes,rho z vs primary,primary-robust genes still robust,primary-robust: same sign,primary-robust: same sign and P<0.05,primary-robust: median |z|
+"primary: marker-adjusted, pyDESeq2 (step 21)",fib,39,,,,,
+"reference-based fractions (weighted NNLS), pyDESeq2",fib,104,0.824,25.0,1.0,39.0,4.38
+"patients only (controls and explant F4 removed), marker-adjusted, pyDESeq2",fib,54,0.851,34.0,1.0,39.0,4.45
+"marker-adjusted + surgery score, OLS",fib,39,0.974,31.0,1.0,39.0,4.48
+"marker-adjusted, OLS (reference for S)",fib,38,0.99,33.0,1.0,39.0,4.45
+"primary: marker-adjusted, pyDESeq2 (step 21)",nas,399,,,,,
+"reference-based fractions (weighted NNLS), pyDESeq2",nas,297,0.925,187.0,1.0,390.0,3.74
+"patients only (controls and explant F4 removed), marker-adjusted, pyDESeq2",nas,342,0.868,219.0,1.0,376.0,3.57
+"marker-adjusted + surgery score, OLS",nas,199,0.93,171.0,1.0,394.0,3.65
+"marker-adjusted, OLS (reference for S)",nas,387,0.994,338.0,1.0,399.0,3.96

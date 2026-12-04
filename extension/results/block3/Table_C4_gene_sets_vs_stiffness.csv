@@ -1,0 +1,11 @@
+system,set,n,median z in set,median z others,frac z>0,padj<0.05 up,padj<0.05 down,rank-sum P
+LX-2 (2 vs 40 kPa),F4 step up (6),5,-0.57,0.14,0.2,0,0,0.22
+LX-2 (2 vs 40 kPa),trend up (71),40,0.25,0.14,0.65,2,2,0.39
+LX-2 (2 vs 40 kPa),trend down (89),61,0.05,0.14,0.54,0,2,0.47
+LX-2 (2 vs 40 kPa),classic YAP/TAZ set,15,2.28,0.14,0.93,4,0,1e-07
+LX-2 (2 vs 40 kPa),TEAD1 regulon,120,0.26,0.14,0.59,1,1,0.16
+primary HSC (1 vs 25 kPa),F4 step up (6),6,-1.66,-0.05,0.33,0,3,0.21
+primary HSC (1 vs 25 kPa),trend up (71),55,-0.29,-0.05,0.49,20,18,0.86
+primary HSC (1 vs 25 kPa),trend down (89),64,-1.73,-0.04,0.3,11,29,0.001
+primary HSC (1 vs 25 kPa),classic YAP/TAZ set,14,2.63,-0.05,1.0,8,0,2.4e-05
+primary HSC (1 vs 25 kPa),TEAD1 regulon,117,0.81,-0.05,0.55,38,33,0.18

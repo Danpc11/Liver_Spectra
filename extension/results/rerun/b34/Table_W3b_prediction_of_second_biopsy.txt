@@ -1,0 +1,3 @@
+stage at biopsy 2 ~ stage, composition, I and H at biopsy 1 (standardised): S0 -0.03 (P 0.83); C0 0.46 (P 0.0072); I0 0.16 (P 0.39); H0 -0.03 (P 0.84) | R2 0.32
+rho(composition 1, stage 2) - rho(stage 1, stage 2) = 0.30, bootstrap 95% interval -0.04 to 0.60
+change in composition, histological progression (n 15) vs regression (n 15): Mann-Whitney P 0.74

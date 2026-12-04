@@ -1,0 +1,13 @@
+control signature,axis set,genes in set,changed in the opposite direction in control,share,expected share,hypergeometric P
+surgery_DEX,A_nas robust up,202,64,0.317,0.062,3.574729616046293e-29
+surgery_DEX,A_nas robust down,186,50,0.269,0.067,4.714051222326674e-18
+surgery_DEX,U_nas robust up,181,50,0.276,0.062,4.372418357199108e-20
+surgery_DEX,U_nas robust down,265,72,0.272,0.067,7.687350088549213e-26
+surgery_noDEX,A_nas robust up,203,3,0.015,0.004,0.04882684754805753
+surgery_noDEX,A_nas robust down,185,3,0.016,0.006,0.1009448330505174
+surgery_noDEX,U_nas robust up,182,5,0.027,0.004,0.0008199484259603977
+surgery_noDEX,U_nas robust down,265,2,0.008,0.006,0.47707922692697274
+reperfusion,A_nas robust up,196,79,0.403,0.32,0.007914060034644347
+reperfusion,A_nas robust down,186,54,0.29,0.246,0.09613422820082307
+reperfusion,U_nas robust up,171,45,0.263,0.32,0.9548347655812542
+reperfusion,U_nas robust down,265,55,0.208,0.246,0.9424560333515395

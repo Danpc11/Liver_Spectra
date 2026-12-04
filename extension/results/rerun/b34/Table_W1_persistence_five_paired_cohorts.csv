@@ -1,0 +1,6 @@
+cohort,pairs,random sets: median (97.5th percentile),"activity, all robust genes",activity without M4,hepatocyte programme (M2 - M1),inflammatory-matrix (M3),long-gene module (M4),composition
+GSE193066 untreated,58,0.19 (0.45),0.23 (P 0.089),0.37 (P 0.0043),0.40 (P 0.0017),0.52 (P 3.3e-05),0.16 (P 0.22),0.79 (P 1.3e-13)
+GSE175448 cenicriviroc trial,19,0.33 (0.69),0.75 (P 0.00025),0.78 (P 7.1e-05),0.76 (P 0.00015),0.71 (P 0.00062),0.62 (P 0.0044),0.62 (P 0.005)
+GSE150026 tesamorelin trial,39,0.27 (0.57),0.61 (P 3.9e-05),0.69 (P 1.3e-06),0.66 (P 4e-06),0.58 (P 0.00011),0.31 (P 0.058),0.46 (P 0.0034)
+GSE83452 diet,32,0.30 (0.54),0.41 (P 0.019),0.47 (P 0.0065),0.41 (P 0.02),0.47 (P 0.0071),0.36 (P 0.041),0.29 (P 0.1)
+GSE83452 bariatric surgery,28,0.25 (0.60),-0.18 (P 0.37),-0.16 (P 0.4),-0.21 (P 0.28),0.03 (P 0.9),0.16 (P 0.42),0.53 (P 0.0037)

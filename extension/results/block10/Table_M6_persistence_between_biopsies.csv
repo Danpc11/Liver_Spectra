@@ -1,0 +1,5 @@
+variable,pairs,"Spearman rho, first vs second biopsy",P,median change,Wilcoxon P for change
+activity score,58,0.225,0.0893782669990471,-0.51,2.095913685486412e-05
+composition score,58,0.792,1.357931234423064e-13,-0.39,9.08711202761767e-05
+histological NAS,58,0.222,0.09457538481846647,-1.0,1.2994889732048946e-05
+histological stage,58,0.186,0.16135650153698078,0.0,0.741746792899128

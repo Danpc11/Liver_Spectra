@@ -1,0 +1,21 @@
+reference set (Open Targets),n,axis,hits,frac,background,OR,P
+"genetic: MASLD/MASH/liver fat, score>=0.3",128,A_nas,16,0.12,0.082,1.6,0.059
+"genetic: MASLD/MASH/liver fat, score>=0.3",128,A_fib,1,0.01,0.007,1.0,0.62
+"genetic: MASLD/MASH/liver fat, score>=0.3",128,U_nas,17,0.13,0.091,1.5,0.074
+"genetic: MASLD/MASH/liver fat, score>=0.3",128,U_fib,43,0.34,0.243,1.6,0.012
+"genetic: ALT, score>=0.5",420,A_nas,47,0.11,0.081,1.4,0.018
+"genetic: ALT, score>=0.5",420,A_fib,4,0.01,0.007,1.3,0.38
+"genetic: ALT, score>=0.5",420,U_nas,50,0.12,0.09,1.4,0.031
+"genetic: ALT, score>=0.5",420,U_fib,144,0.34,0.241,1.6,2.3e-06
+"genetic: cirrhosis or fibrosis measurement, score>=0.3",112,A_nas,11,0.1,0.082,1.2,0.31
+"genetic: cirrhosis or fibrosis measurement, score>=0.3",112,A_fib,0,0.0,0.008,0.0,1.0
+"genetic: cirrhosis or fibrosis measurement, score>=0.3",112,U_nas,10,0.09,0.091,1.0,0.58
+"genetic: cirrhosis or fibrosis measurement, score>=0.3",112,U_fib,46,0.41,0.242,2.2,6.8e-05
+clinical: drug targets phase 2+ in MASLD/MASH,122,A_nas,12,0.1,0.082,1.2,0.3
+clinical: drug targets phase 2+ in MASLD/MASH,122,A_fib,1,0.01,0.007,1.1,0.6
+clinical: drug targets phase 2+ in MASLD/MASH,122,U_nas,15,0.12,0.091,1.4,0.15
+clinical: drug targets phase 2+ in MASLD/MASH,122,U_fib,62,0.51,0.241,3.2,2.3e-10
+clinical: drug targets phase 2+ in cirrhosis,154,A_nas,12,0.08,0.082,0.9,0.62
+clinical: drug targets phase 2+ in cirrhosis,154,A_fib,1,0.01,0.007,0.9,0.69
+clinical: drug targets phase 2+ in cirrhosis,154,U_nas,18,0.12,0.091,1.3,0.17
+clinical: drug targets phase 2+ in cirrhosis,154,U_fib,74,0.48,0.241,2.9,1.3e-10

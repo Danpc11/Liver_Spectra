@@ -1,0 +1,7 @@
+score,n,rho NAS,rho stage,F3-4 at equal NAS,F3-4 adj. composition
+"activity, all robust genes",87,0.55 (P 4.7e-08),0.07 (P 0.53),-0.48 (P 0.036),-0.12 (P 0.63)
+activity without M4,87,0.60 (P 1e-09),0.17 (P 0.12),-0.14 (P 0.54),-0.29 (P 0.25)
+hepatocyte programme (M2 - M1),87,0.53 (P 1e-07),0.08 (P 0.43),-0.35 (P 0.13),-0.33 (P 0.22)
+inflammatory-matrix (M3),87,0.66 (P 3.1e-12),0.38 (P 0.00026),0.25 (P 0.23),-0.10 (P 0.66)
+long-gene module (M4),87,-0.35 (P 0.00084),0.01 (P 0.95),0.44 (P 0.079),-0.21 (P 0.4)
+composition,87,0.40 (P 0.00013),0.60 (P 1e-09),1.14 (P 1.7e-06),

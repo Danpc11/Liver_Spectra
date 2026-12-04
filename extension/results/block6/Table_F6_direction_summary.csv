@@ -1,0 +1,35 @@
+symbol,trait_group,qtl_type,coloc,tissues,pos,neg,liver coloc,liver pos,liver neg,A_nas_z,A_fib_z,higher expression -> trait,expression in disease,reading
+APOL3,ALT,eqtl,82,14,19,29,0,0,0,3.5,1.9,mixed,up (activity),unclear
+ATRAID,MASLD,pqtl,3,1,0,3,0,0,0,-4.8,0.3,lowers,down (activity),causal-concordant: restore/activate
+ATRAID,liver fat,pqtl,1,1,0,1,0,0,0,-4.8,0.3,lowers,down (activity),causal-concordant: restore/activate
+BLOC1S2,ALT,eqtl,15,5,2,4,0,0,0,3.7,0.2,mixed,up (activity),unclear
+CNGA1,ALT,eqtl,13,3,3,4,0,0,0,-2.9,-0.6,mixed,down (activity),unclear
+CRIM1,ALT,eqtl,18,3,16,0,0,0,0,-3.4,0.8,raises,down (activity),compensatory: down but harmful when high
+DHRS9,ALT,eqtl,7,1,6,0,0,0,0,4.4,0.0,raises,up (activity),causal-concordant: inhibit
+DMTN,ALT,eqtl,69,12,1,61,6,0,4,3.5,0.9,lowers,up (activity),compensatory: up but protective
+FGF7,ALT,eqtl,34,12,21,8,0,0,0,-5.8,-1.2,raises,down (activity),compensatory: down but harmful when high
+FGF7,ALT,pqtl,2,1,0,2,0,0,0,-5.8,-1.2,lowers,down (activity),causal-concordant: restore/activate
+FRK,ALT,eqtl,12,3,4,4,0,0,0,4.3,-2.8,mixed,up (activity),unclear
+GCKR,MASLD,eqtl,2,1,0,0,0,0,0,3.2,-0.8,mixed,up (activity),unclear
+GINS1,ALT,eqtl,1,1,1,0,0,0,0,3.1,-0.5,raises,up (activity),causal-concordant: inhibit
+GLDC,ALT,eqtl,7,2,3,2,3,1,1,4.0,-2.9,mixed,up (activity),unclear
+GPAM,ALT,eqtl,11,7,5,6,0,0,0,5.9,-2.5,mixed,up (activity),unclear
+GPAM,MASLD,eqtl,4,4,3,1,0,0,0,5.9,-2.5,raises,up (activity),causal-concordant: inhibit
+GPAM,liver fat,eqtl,6,6,3,3,0,0,0,5.9,-2.5,mixed,up (activity),unclear
+HSD17B11,ALT,eqtl,38,13,30,8,0,0,0,-4.2,0.4,raises,down (activity),compensatory: down but harmful when high
+HSD17B13,ALT,eqtl,67,29,0,66,0,0,0,2.7,0.0,lowers,up (activity),compensatory: up but protective
+INSR,MASLD,eqtl,4,2,2,2,0,0,0,-3.5,1.3,mixed,down (activity),unclear
+LPL,MASLD,eqtl,8,4,7,0,0,0,0,4.4,-3.6,raises,up (activity),causal-concordant: inhibit
+MTCH2,ALT,eqtl,7,2,0,5,0,0,0,3.4,1.8,lowers,up (activity),compensatory: up but protective
+MTCH2,MASLD,eqtl,4,4,0,4,0,0,0,3.4,1.8,lowers,up (activity),compensatory: up but protective
+NIPSNAP2,ALT,eqtl,11,3,3,0,0,0,0,-3.8,-1.1,raises,down (activity),compensatory: down but harmful when high
+PEPD,ALT,eqtl,8,3,1,7,0,0,0,3.5,-1.6,lowers,up (activity),compensatory: up but protective
+PIGV,ALT,eqtl,54,37,46,3,0,0,0,-4.6,1.0,raises,down (activity),compensatory: down but harmful when high
+PIGV,MASLD,eqtl,30,23,1,29,0,0,0,-4.6,1.0,lowers,down (activity),causal-concordant: restore/activate
+PKLR,ALT,pqtl,3,1,2,0,0,0,0,6.0,-0.8,raises,up (activity),causal-concordant: inhibit
+PNPLA3,ALT,eqtl,1,1,1,0,0,0,0,3.5,-1.0,raises,up (activity),causal-concordant: inhibit
+SLC12A2,ALT,eqtl,56,4,34,0,4,3,0,-3.5,0.3,raises,down (activity),compensatory: down but harmful when high
+STARD10,ALT,eqtl,239,37,130,24,4,3,0,4.6,0.3,raises,up (activity),causal-concordant: inhibit
+TNFRSF10B,ALT,eqtl,9,2,6,3,0,0,0,-0.4,5.0,mixed,up (fibrosis),unclear
+TNFRSF10B,ALT,pqtl,3,1,3,0,0,0,0,-0.4,5.0,raises,up (fibrosis),causal-concordant: inhibit
+TP53INP1,ALT,eqtl,62,28,49,10,0,0,0,4.0,-1.9,raises,up (activity),causal-concordant: inhibit

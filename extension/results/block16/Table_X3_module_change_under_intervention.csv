@@ -1,0 +1,22 @@
+cohort,score,n,median_change_SD,wilcoxon_P,frac_down,resolved_n,persist_n,resolved_median,persist_median,MW_P
+GSE83452 diet,M1,32,-0.22,0.51,0.56,6.0,16.0,0.33,-0.3,0.23
+GSE83452 diet,M2,32,-0.59,0.021,0.66,6.0,16.0,-0.27,-0.69,0.8
+GSE83452 diet,M3,32,-0.71,0.00021,0.81,6.0,16.0,-0.67,-0.48,0.8
+GSE83452 diet,M4,32,-0.02,0.79,0.56,6.0,16.0,-0.02,-0.48,0.59
+GSE83452 diet,Cc,32,0.08,0.66,0.47,6.0,16.0,-0.27,0.16,0.45
+GSE83452 diet,clock,32,-0.2,0.75,0.56,6.0,16.0,0.05,-0.2,0.75
+GSE83452 diet,A,32,-0.41,0.014,0.69,6.0,16.0,-0.35,0.01,0.49
+GSE83452 bariatric,M1,28,1.15,4.2e-05,0.14,,,,,
+GSE83452 bariatric,M2,28,-0.68,0.0089,0.71,,,,,
+GSE83452 bariatric,M3,28,-1.44,1.1e-05,0.86,,,,,
+GSE83452 bariatric,M4,28,0.49,0.0095,0.29,,,,,
+GSE83452 bariatric,Cc,28,-0.75,0.00047,0.82,,,,,
+GSE83452 bariatric,clock,28,0.34,0.15,0.29,,,,,
+GSE83452 bariatric,A,28,-1.79,1.5e-05,0.86,,,,,
+Tesamorelin vs placebo,M1,39,-0.01,,,,,,0.21,0.43
+Tesamorelin vs placebo,M2,39,0.5,,,,,,-0.22,0.39
+Tesamorelin vs placebo,M3,39,0.13,,,,,,-0.28,0.064
+Tesamorelin vs placebo,M4,39,0.16,,,,,,-0.5,0.53
+Tesamorelin vs placebo,Cc,39,0.11,,,,,,-0.21,0.55
+Tesamorelin vs placebo,clock,39,0.18,,,,,,0.56,0.39
+Tesamorelin vs placebo,A,39,-0.0,,,,,,-0.35,0.47

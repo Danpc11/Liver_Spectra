@@ -1,0 +1,11 @@
+{
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "scipy": "1.18.1",
+ "statsmodels": "0.15.0",
+ "pydeseq2": "0.5.4",
+ "scikit-learn": "1.9.1",
+ "matplotlib": "3.11.2",
+ "pyannotables": "0.5"
+}

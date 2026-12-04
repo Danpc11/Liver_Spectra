@@ -1,0 +1,7 @@
+score,term on stage,cohorts,meta beta (SD per stage or stage^2),z,P,cohorts with negative sign
+activity score,linear,8,0.064,1.16,0.24473577147571313,2
+activity score,quadratic,8,-0.123,-2.54,0.011188631152340797,5
+composition score,linear,8,0.465,8.42,3.821471385265437e-17,0
+composition score,quadratic,8,0.075,3.11,0.0018602251399586663,1
+histological NAS,linear,8,0.407,6.04,1.573612386886445e-09,0
+histological NAS,quadratic,8,-0.101,-1.94,0.051973808279819705,5
