@@ -1,0 +1,9 @@
+De Nardo measurement,trend no pathology < MASL < MASH against,shared proteins,Spearman rho,P,same sign (%)
+non-depleted plasma,"ATLAS plasma, NAS at equal stage (t)",190,0.299,2.7843929094304548e-05,59.5
+non-depleted plasma,"ATLAS plasma, stage at equal NAS (t)",190,0.176,0.014924122618861866,55.8
+non-depleted plasma,"liver RNA, activity axis (z)",99,0.403,3.574763510581028e-05,54.5
+non-depleted plasma,"liver RNA, composition axis (z)",99,0.238,0.01786796435183927,47.5
+enriched plasma,"ATLAS plasma, NAS at equal stage (t)",137,-0.087,0.3134832246897894,55.5
+enriched plasma,"ATLAS plasma, stage at equal NAS (t)",137,0.133,0.12021523567994526,44.5
+enriched plasma,"liver RNA, activity axis (z)",208,0.028,0.692502455265265,51.0
+enriched plasma,"liver RNA, composition axis (z)",208,-0.06,0.3929338425928334,48.6

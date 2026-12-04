@@ -1,0 +1,5 @@
+serum change with semaglutide,axis,proteins tested in liver,median z,z > 0,sign test P,"against all other genes, Mann-Whitney P",robust on the axis
+higher,activity,9,-1.82,1,0.0390625,0.001404315621448629,3
+higher,composition,9,-1.38,1,0.0390625,0.01883046269314947,1
+lower,activity,48,1.59,37,0.0002222449626216872,6.101710588470948e-08,5
+lower,composition,48,-1.88,7,6.240408438884516e-07,4.902193991744317e-08,15

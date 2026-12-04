@@ -1,0 +1,7 @@
+claim,folds with the score defined,pooled beta (SD of the score per unit),95% CI,P,folds with the pooled sign
+H ~ NAS,6,0.127,0.058 to 0.197,0.000328,6/6
+I ~ NAS,6,0.152,0.045 to 0.259,0.00546,6/6
+A ~ NAS,8,0.248,0.167 to 0.329,2.02e-09,8/8
+C ~ stage,8,0.43,0.355 to 0.504,2.2e-29,8/8
+H ~ stage,6,0.02,-0.137 to 0.177,0.804,3/6
+I ~ stage,6,0.163,-0.036 to 0.363,0.109,5/6

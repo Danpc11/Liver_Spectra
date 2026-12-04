@@ -1,0 +1,14 @@
+protein,ATLAS t,ATLAS FDR,non-depleted plasma t,non-depleted plasma P,enriched plasma t,enriched plasma P,measured in De Nardo,same direction in every measurement,"replicated (same direction, P < 0.05 in at least one)"
+VTN,4.27,0.0047,3.31,0.0011616841573541153,1.96,0.05181910787574927,True,True,True
+ADIPOQ,-4.34,0.0047,,,,,False,,False
+CTSD,4.38,0.0047,,,,,False,,False
+AFM,3.75,0.0122,4.02,8.957774334966485e-05,3.98,0.00010582063185292422,True,True,True
+ALDOB,3.86,0.0122,,,,,False,,False
+F9,3.78,0.0122,2.19,0.029720770482369072,,,True,True,True
+PON3,-3.78,0.0122,-0.26,0.7944962957879481,,,True,True,False
+GSN,-3.89,0.0122,-0.15,0.8815170005511911,-0.09,0.9264275458290044,True,True,False
+APOF,-3.71,0.0126,-5.76,4.1724075065726346e-08,-2.77,0.006277917533792998,True,True,True
+MASP2,3.67,0.0132,,,,,False,,False
+GPX3,-3.39,0.0308,0.97,0.33577672468452474,,,True,False,False
+SERPINF1,3.37,0.0308,2.45,0.01523646825135017,0.81,0.41891802137609657,True,True,True
+OAF,3.25,0.0414,,,,,False,,False

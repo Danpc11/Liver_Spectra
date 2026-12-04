@@ -2,9 +2,10 @@
 
 ATLAS gives, per patient, Kleiner stage and NAS at up to three visits (V1 initial percutaneous biopsy, V2 biopsy at bariatric
 surgery, V3 follow-up biopsy), FIB-4, a liver proteome at V1 (58 patients) and a plasma proteome at V1 and V3. No liver RNA.
-    (1) Repeated staging in both cohorts: agreement, weighted kappa, rank correlation, within-patient error of one staging
-        (SD of the change / sqrt 2, which assumes no true change), and the share of patients with stage >= 1 who "improve" by
-        one stage or more without an effective treatment.
+    (1) Repeated staging in both cohorts: agreement, weighted kappa, rank correlation, SD of the change, and the share of patients
+        with stage >= 1 whose stage is lower at the later biopsy. SD of the change / sqrt 2 equals the error of one staging only
+        if the disease does not change between biopsies and the two errors are independent with equal variance; with years
+        between biopsies (and surgery in 11 patients of ATLAS) it is an upper bound of that error, not an estimate.
     (2) Does a molecular score of the first biopsy predict the later stage better than the first stage does?
         GSE193066: transcriptomic composition score. ATLAS: composition score of the liver proteome (Table_Q2 of step 30).
     (3) Two-indicator, two-occasion measurement model in ATLAS with a plasma-proteome fibrosis score as second indicator.
@@ -49,7 +50,7 @@ def staging(lab, s0, s1, years, note):
     s0, s1 = np.asarray(s0, float), np.asarray(s1, float); n = len(s0); d = s1 - s0; pos = s0 >= 1; ci = boot(lambda i: stats.spearmanr(s0[i], s1[i])[0], n); cik = boot(lambda i: kappa_w(s0[i], s1[i]), n)
     return {'pairs': lab, 'n': n, 'years between biopsies: mean (range)': years, 'stage at first biopsy': ', '.join(f'F{int(k)}: {v}' for k, v in pd.Series(s0).value_counts().sort_index().items()), 'same stage (%)': round(100 * (d == 0).mean()),
             'weighted kappa (95% CI)': '%.2f (%.2f to %.2f)' % (kappa_w(s0, s1), *cik), 'Spearman rho (95% CI)': '%.2f (%.2f to %.2f)' % (stats.spearmanr(s0, s1)[0], *ci), 'SD of the change (stages)': round(d.std(ddof=1), 2),
-            'error of one staging (stages)': round(d.std(ddof=1) / np.sqrt(2), 2), 'improved >= 1 stage among F1 or more (%)': '%d (%d/%d)' % (round(100 * (d[pos] <= -1).mean()), (d[pos] <= -1).sum(), pos.sum()),
+            'SD of the change / sqrt 2 (stages)': round(d.std(ddof=1) / np.sqrt(2), 2), 'improved >= 1 stage among F1 or more (%)': '%d (%d/%d)' % (round(100 * (d[pos] <= -1).mean()), (d[pos] <= -1).sum(), pos.sum()),
             'worsened >= 1 stage (%)': '%d (%d/%d)' % (round(100 * (d >= 1).mean()), (d >= 1).sum(), n), 'note': note}
 
 
@@ -83,7 +84,8 @@ for lam in (100, 1000, 10000):
         pr = lambda a, b: stats.pearsonr(a[i], b[i])[0]; s2 = pr(x0, y1) * pr(y0, x1) / (pr(x0, y0) * pr(x1, y1)); st = np.sqrt(s2); return st, pr(x0, x1) / st, pr(y0, y1) / st
     est = model(np.arange(len(x0))); bt = np.array([b for b in (model(rng.integers(0, len(x0), len(x0))) for _ in range(2000)) if np.all(np.isfinite(b))]); ci = lambda j: '%.2f (%.2f to %.2f)' % (est[j], *np.percentile(bt[:, j], [2.5, 97.5]))
     V3.append({'ridge penalty': lam, 'training patients': len(tr), 'pairs': len(x0), 'plasma score vs stage, first biopsy': sp(x0, y0), 'plasma score vs stage, follow-up': sp(x1, y1), 'plasma score, first vs follow-up': sp(x0, x1), 'stage, first vs follow-up': sp(y0, y1),
-               'stability of fibrosis burden': ci(0), 'reliability of the plasma score': ci(1), 'reliability of stage': ci(2), 'resamples with a defined model (%)': round(100 * len(bt) / 2000)})
+               'stability of fibrosis burden': ci(0), 'reliability of the plasma score': ci(1), 'reliability of stage': ci(2), 'resamples with a defined model (%)': round(100 * len(bt) / 2000), 'resamples with stability and both reliabilities between 0 and 1 (%)': round(100 * np.mean(np.all((bt >= 0) & (bt <= 1), axis=1)) * len(bt) / 2000),
+               'point estimate admissible (all three between 0 and 1)': bool(all(0 <= e_ <= 1 for e_ in est))})
     w.loc[a13.index, f'plasma_score_V1_lambda{lam}'] = x0; w.loc[a13.index, f'plasma_score_V3_lambda{lam}'] = x1
 V3 = pd.DataFrame(V3); V3.to_csv(f'{OUT}/Table_V3_ATLAS_plasma_measurement_model.csv', index=False); print(V3.T.to_string(), flush=True)
 w[w.fib_V1.notna() & (w.fib_V2.notna() | w.fib_V3.notna())].round(4).to_csv(f'{OUT}/Table_V4_ATLAS_per_patient.csv')

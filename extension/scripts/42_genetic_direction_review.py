@@ -14,6 +14,9 @@ The block-6 table read that sign directly. This script adds the checks that deci
     burden                     loss-of-function burden evidence, which gives the direction of the gene's activity directly;
     known genetics             for the genes with established functional genetics, the published direction (table KNOWN below);
                                a disagreement with the eQTL reading is reported, never overwritten.
+The reading is a statement of direction for the trait of the credible set (ALT, MASLD or liver fat). A colocalisation supports
+the hypothesis that expression mediates the association; it is not evidence that inhibiting or restoring the gene changes
+fibrosis or any clinical outcome.
 Verdict per gene and trait: 'supported' (liver colocalisation or burden evidence, consistent, no coding variant),
 'suggestive' (consistent, no coding variant, no liver tissue), 'not interpretable' (coding or splice variant in the set),
 'inconsistent' (signs disagree across tissues, QTL types or traits). Unanimous burden evidence decides the direction when present.
@@ -99,8 +102,10 @@ S['expression in disease'] = np.where(S.A_nas_z.abs() >= S.A_fib_z.abs(), np.whe
 
 
 def reading(h, e):
-    if h == 'raises': return 'causal-concordant: inhibit' if 'up' in e else 'compensatory: down but harmful when high'
-    if h == 'lowers': return 'compensatory: up but protective' if 'up' in e else 'causal-concordant: restore/activate'
+    # A shared variant supports the hypothesis that expression mediates the association with the trait (ALT, MASLD or liver fat).
+    # It does not show that changing the gene changes fibrosis; the labels describe direction only.
+    if h == 'raises': return 'concordant: up in disease, and higher expression goes with a higher trait' if 'up' in e else 'discordant: down in disease, but higher expression goes with a higher trait'
+    if h == 'lowers': return 'discordant: up in disease, but higher expression goes with a lower trait' if 'up' in e else 'concordant: down in disease, and higher expression goes with a lower trait'
     return 'unclear'
 
 

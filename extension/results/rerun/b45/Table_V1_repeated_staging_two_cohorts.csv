@@ -1,4 +1,4 @@
-pairs,n,years between biopsies: mean (range),stage at first biopsy,same stage (%),weighted kappa (95% CI),Spearman rho (95% CI),SD of the change (stages),error of one staging (stages),improved >= 1 stage among F1 or more (%),worsened >= 1 stage (%),note
+pairs,n,years between biopsies: mean (range),stage at first biopsy,same stage (%),weighted kappa (95% CI),Spearman rho (95% CI),SD of the change (stages),SD of the change / sqrt 2 (stages),improved >= 1 stage among F1 or more (%),worsened >= 1 stage (%),note
 "GSE193066, untreated",58,not deposited,"F1: 12, F2: 23, F3: 23",48,0.18 (-0.09 to 0.43),0.19 (-0.09 to 0.45),0.92,0.65,26 (15/58),26 (15/58),FFPE; stage as deposited
 "ATLAS, initial to follow-up biopsy, all",41,2.8 (2.0 to 5.0),"F0: 16, F1: 20, F2: 4, F3: 1",59,0.61 (0.31 to 0.78),0.56 (0.31 to 0.75),0.63,0.44,20 (5/25),29 (12/41),11 had bariatric surgery in between
 "ATLAS, initial to follow-up biopsy, no surgery",30,2.6 (2.0 to 4.0),"F0: 11, F1: 16, F2: 2, F3: 1",57,0.62 (0.27 to 0.80),0.58 (0.28 to 0.79),0.6,0.42,11 (2/19),37 (11/30),mean change of BMI -1.3

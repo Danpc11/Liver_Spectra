@@ -7,7 +7,7 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–47 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19–49 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
@@ -93,15 +93,16 @@ the panels use all 39 pairs and are unchanged. The as-run block 6 already used t
   Diet lowers the inflammatory-matrix module (89 % of M3 genes down) and leaves the secreted-protein module unchanged; surgery
   lowers M3 (93 % down) and restores M1 (86 % up).
 - Tesamorelin against placebo: no gene with FDR < 0.05 and no reversal of the activity genes (rho +0.12).
-- Untreated pairs: the change per point of NAS follows the modules estimated without that cohort (M3 80 %, M1 87 % of genes in
-  the expected direction); no single gene reaches FDR < 0.05.
+- Untreated pairs: the change per point of NAS follows the modules (M3 80 %, M1 87 % of genes in the expected direction); no
+  single gene reaches FDR < 0.05. The axes were re-estimated without that cohort; the modules were not (they come from step 31
+  with all cohorts), so this is not an out-of-sample test of the modules.
 
 **Step 42, genetic direction reviewed gene by gene** (`results/rerun/b42/Table_F7`). 34 gene-trait rows, 27 genes.
 - Not interpretable (coding or splice variant of the same gene in the credible set): HSD17B13 (rs72613567, posterior 0.90),
   PNPLA3 (K434E), GCKR (P446L), FRK (G122R), GPAM for liver fat (I43V). For HSD17B13 the eQTL sign ("higher expression lowers ALT",
   66 of 66 colocalisations) is the opposite of the established genetics; the rule removes it.
 - Inconsistent signs across tissues, QTL types or traits: APOL3, BLOC1S2, CNGA1, FGF7, GLDC, GPAM, HSD17B11, INSR, PIGV.
-- Supported (liver colocalisation or loss-of-function burden): STARD10 and TNFRSF10B (up in disease, higher activity raises ALT),
+- Supported (liver colocalisation or loss-of-function burden; direction for ALT, not an indication to intervene): STARD10 and TNFRSF10B (up in disease, higher activity raises ALT),
   DMTN and TM6SF2 (up in disease, protective), SLC12A2 (down in disease, harmful when high).
 - Suggestive (consistent, no liver tissue): DHRS9, GINS1, LPL, PKLR, TP53INP1, ATRAID, CRIM1, NIPSNAP2, MTCH2, PEPD.
 `--fetch` downloads the three input tables again from the public Open Targets API.
@@ -129,11 +130,14 @@ Steps 21b, 31, 32, 34, 35 and 40 were re-run on it (`results/primary/bNN`).
 | NAS, not adjusted | 460 | 579 | 181 | 0 |
 | NAS, composition-adjusted (activity) | 399 | 440 | 134 | 0 |
 
-- The composition result holds under every criterion: 96 % of the stage-associated genes lose the association after adjustment
-  for cell-type programmes, and 391 composition genes pass the strictest meta-analysis.
+- The stage association is attenuated by the composition scores: for the 1,567 genes the adjusted effect is a median of 27 % of
+  the unadjusted one (step 48). The fall from 1,567 to 61 robust genes is a change of classification, not the size of that
+  attenuation: 49 of the 61 were in the first list, 12 enter after adjustment, and 96 of the 1,567 still have FDR < 0.05.
+  391 composition genes pass the strictest meta-analysis.
 - The activity axis is a set-level result. No single activity gene passes modified Hartung-Knapp; the sets replicate when genes
-  are selected in seven cohorts and tested in the eighth (A ~ NAS 0.25, I ~ NAS 0.28, H ~ NAS 0.17, C ~ stage 0.43, all 8/8;
-  permutations give 0 to 1 robust genes against 387).
+  are selected in seven cohorts and tested in the eighth (A ~ NAS 0.25 and C ~ stage 0.43, 8/8). For the module scores the
+  figures of step 35 (I ~ NAS 0.28, H ~ NAS 0.17) used modules built with all eight cohorts; with modules also built without the
+  held-out cohort they are 0.15 and 0.13 in the six folds where four modules form (step 48).
 - Modules re-derived on the primary model: the inflammatory-matrix module (47 of 69 genes shared with the earlier M3) and the
   long-gene module (77 of 123) are stable. The other two are not: the new first cluster is a ribosomal-protein module (47 genes,
   all down) and the second mixes 109 up and 37 down genes, among them 28 of the earlier secreted-protein module. **The module
@@ -151,17 +155,21 @@ first biopsy and plasma proteomes at the first and follow-up visits.
 |---|---|---|---|---|
 | same stage | 48 % | 59 % | 57 % | 70 % |
 | weighted kappa | 0.18 (-0.09 to 0.43) | 0.61 (0.31 to 0.78) | 0.62 (0.27 to 0.80) | 0.61 (0.29 to 0.82) |
-| error of one staging (stages) | 0.65 | 0.44 | 0.42 | 0.51 |
+| SD of the change / sqrt 2 (stages; upper bound of staging error) | 0.65 | 0.44 | 0.42 | 0.51 |
 | improved by one stage or more, among F1 or more | 26 % (15/58) | 20 % (5/25) | 11 % (2/19) | 11 % (2/19) |
 
 - **The low reliability of stage in GSE193066 (0.19) does not generalise.** In ATLAS repeated staging agrees much better, and
-  the plasma measurement model gives a reliability of stage of 0.74 to 1.01 depending on the penalty of the plasma score (`Table_V3`).
+  the plasma measurement model gives a reliability of stage of 0.74 to 1.01 depending on the penalty of the plasma score
+  (`Table_V3`). That model is weakly identified: only 18 %, 54 % and 61 % of bootstrap resamples give a stability and two
+  reliabilities between 0 and 1.
 - **The advantage of the molecular score over the first stage does not replicate.** In GSE193066 the composition score of the
   first biopsy predicts the later stage better than the first stage (0.49 against 0.19; difference 0.30, -0.02 to 0.60). In ATLAS
   the composition score of the liver proteome predicts it worse than the first stage (0.56 against 0.80 to the biopsy at surgery,
   difference -0.25, -0.54 to -0.01; 0.24 against 0.59 to follow-up, difference -0.36, -0.74 to -0.05).
-- What both cohorts share: one staging carries an error of 0.4 to 0.65 stages, and 11 to 26 % of patients with fibrosis improve
-  by one stage or more without an effective treatment.
+- What both cohorts share: the stage differs between two biopsies of the same patient by an SD of 0.6 to 0.9 stages, and 11 to
+  26 % of patients with fibrosis have a lower stage at the later biopsy without an effective treatment. How much of this is
+  staging error and how much true change cannot be separated: SD / sqrt 2 (0.42 to 0.65 stages) is an upper bound of the error
+  of one staging, valid as an estimate only without true change.
 - The two cohorts differ in tissue (FFPE against fresh), molecular layer (RNA against protein), range of stage (F1 to F3 against
   mostly F0 to F2) and reading of the biopsies; the comparison cannot separate these.
 
@@ -178,7 +186,8 @@ first biopsy and plasma proteomes at the first and follow-up visits.
 - Candidates on the activity axis, ranked by independent lines of support (stable to leaving out any cohort, reversed by surgery
   or diet, genetics, druggable, serum change with semaglutide): 28 genes with three or more. Four lines: APOF, CDNF, SERPINC1
   (down in disease, restored by surgery, rise with semaglutide) and TP53I3 (up, reversed by surgery and diet, falls with
-  semaglutide). Three lines with a causal-concordant genetic reading: PKLR, LPL (inhibit) and ATRAID (restore).
+  semaglutide). Three lines with a concordant genetic direction for ALT, MASLD or liver fat: PKLR, LPL and ATRAID. A colocalisation is a
+  hypothesis of mediation for that trait, not evidence that changing the gene improves fibrosis.
 
 **Step 47, the two axes at protein level** (`results/rerun/b47`). Same design as step 44 on the liver proteomes of ATLAS
 (58 biopsies) and of Niu et al. 2022 (15 controls, 20 NASH, 10 cirrhosis) and on the plasma proteome of ATLAS (136 samples);
@@ -201,6 +210,33 @@ marker proteins are fitted and not tested.
 - Candidates of step 46 with protein support: TP53I3 rises with NAS in the liver proteome (FDR 0.04) and APOF falls with NAS in
   plasma (FDR 0.013). Eleven activity genes pass FDR < 0.05 in the liver proteome in the RNA direction (CAPG, FBXO2, FOLR2, GPD1,
   HDAC6, HSD17B11, LAMP2, SHTN1, TP53I3, TYMP, YWHAH).
+
+## Second external review (ext-v0.9.0)
+
+1. **Table S5k of the main pipeline.** The fix of ext-v0.5.0 dropped observed neighbourhoods with no gene in a domain and kept
+   random windows in that situation. `scripts/05_composition_distance_tads.py` now applies the same condition to both. The
+   review computed 53.9 % observed against 53.7 % expected (P 0.51): **there is no enrichment of neighbourhoods within one TAD.**
+   Step 05 needs the intermediate `K_tad.pkl` and was not re-run here; `audit_numbers.py` now checks observed / chance = 1.
+2. **Modules in held-out validation** (`rerun/b48/Table_RV1`, `RV2`). With modules built without the held-out cohort, four modules
+   form in 6 of 8 folds; H ~ NAS 0.127 (0.058 to 0.197) and I ~ NAS 0.152 (0.045 to 0.259), both 6/6. A ~ NAS 0.248 and
+   C ~ stage 0.430 do not use modules (8/8). Steps 37 and 41 still take the modules of all cohorts; see the note under step 41.
+3. **Null under the design of the primary model** (`Table_RV3`). Linear model with the long-gene index, markers not tested,
+   permutation of residuals of the model without NAS: 444 robust genes observed, median 0 and maximum 1 in 30 permutations.
+   `Table_Z3` of step 35 tests the model of step 21. The pyDESeq2 fits of step 44 have no permutation null of their own.
+4. **ATLAS.** Wording corrected above: the SD of the change is not an estimate of staging error, and the plasma model is weakly
+   identified. The advantage of the transcriptomic score in GSE193066 has an interval of -0.02 to 0.60, and ATLAS compares a
+   proteomic score: the two comparisons are not the same test.
+5. **Attenuation** (`Table_RV4`). Fibrosis stage: adjusted / unadjusted effect 0.27 (bootstrap over genes 0.26 to 0.28; 0.22 to
+   0.29 leaving one cohort out), 16 % of genes keep more than half of the effect, 11 % change sign. NAS: 0.79 (0.77 to 0.80),
+   92 % keep more than half. Marker scores do not separate cell number from cell state.
+6. **Genetics.** The readings of step 42 are now statements of direction for the trait of the credible set
+   ("concordant" / "discordant"), without "inhibit" or "restore".
+
+**Step 49, a second plasma proteome** (De Nardo et al. 2025, 160 patients, trend no pathology < MASL < MASH; `rerun/b49`).
+Of the 13 plasma proteins that follow NAS in ATLAS, 8 are measured; 7 go in the same direction and 5 replicate with P < 0.05
+(APOF, AFM, VTN, F9, SERPINF1). Over 190 shared proteins the non-depleted measurement agrees with ATLAS (rho 0.30, P 3e-5); the
+enriched measurement does not (rho -0.09). No further liver-tissue proteome could be added: the PRIDE file server is not
+reachable from the analysis machine, and the candidates need their processed tables supplied by hand.
 
 ## Known limits (see also `results/rerun/b35`)
 

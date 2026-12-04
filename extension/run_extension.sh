@@ -31,3 +31,5 @@ python $S/35_audit.py $B $P $OUT/primary/b31/activity_modules.pkl $OUT/primary/b
 [ -n "${ATLAS:-}" ] && python $S/45_second_paired_cohort_ATLAS.py $ATLAS $HERE/results/block12/Table_Q2_liver_proteome_Boel_scores_per_patient.csv $OUT/primary/b34/Table_W6_untreated_pairs_per_patient.csv $OUT/b45
 python $S/46_targets_and_drugs_primary_model.py $OUT/primary/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/primary/b40/Table_R5_per_gene_stability.csv.gz $OUT/primary/b31/Table_X1_activity_modules_genes.csv $HERE/results/block5/Table_E0_open_targets_drugs_targets.csv $HERE/results/block5/Table_E3_targets_tiered.csv $OUT/b41/Table_B1_GSE83452_per_gene.csv.gz $OUT/b42/Table_F7_genetic_direction_review.csv $HERE/results/block7/Table_P4_semaglutide_proteins_on_axes.csv $OUT/b46
 [ -n "${ATLAS:-}" ] && python $S/47_two_axes_in_proteomes.py $ATLAS $ROOT $OUT/primary/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47
+python $S/48_review_checks_primary_model.py $B $P $OUT/b48 30
+[ -n "${ATLAS:-}" ] && python $S/49_plasma_replication_DeNardo.py $ATLAS $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/primary/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b49

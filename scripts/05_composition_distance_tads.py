@@ -112,7 +112,11 @@ for nmin in (3, 4, 5):
         for _, r in sub.iterrows():
             arr = byc_tad.get(r.chr)
             if arr is None or len(arr) <= r.n_genes: continue
-            st_ = rng_k.integers(0, len(arr) - r.n_genes); w_ = arr[st_:st_ + r.n_genes]; tot += 1; hits += within_one(list(w_))
+            for _try in range(200):          # same condition as the observed neighbourhoods: at least one gene assigned to a domain
+                st_ = rng_k.integers(0, len(arr) - r.n_genes); w_ = arr[st_:st_ + r.n_genes]
+                if any(in_tad(t) for t in w_): break
+            else: continue
+            tot += 1; hits += within_one(list(w_))
         perm.append(hits / max(tot, 1))
     perm = np.array(perm)
     rows_k.append({'min_genes': nmin, 'n_neighbourhoods': len(sub), 'observed_within_one_TAD': sub.within.mean(), 'chance_mean': perm.mean(), 'chance_sd': perm.std(),
