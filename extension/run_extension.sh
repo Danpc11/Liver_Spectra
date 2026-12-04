@@ -48,3 +48,10 @@ python $S/50_permutation_null_pydeseq2.py $B $P $OUT/b50 ${NPERM:-30}
 python $S/52_reversibility_model.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE83452_series_matrix.txt.gz $OUT/b52 500
 [ -n "${HALLMARK:-}" ] && python $S/53_pathways_regulons_networks.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $HALLMARK $COLLECTRI $OUT/b53
 python $S/54_integrated_targets.py $Q/b46/Table_T6_activity_candidates_ranked.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/b49/Table_PL1_DeNardo_plasma_per_protein.csv $OUT/b54
+
+# ext-v0.12.0: methylome with advanced fibrosis (needs METH=GSE180474_MatrixProcessed.csv.gz, MANIFEST=EPIC.hg38.manifest.tsv.gz, PEAKS=GSE296875_peaks_celltype.bed.gz)
+if [ -n "${METH:-}" ]; then
+  python scripts/55_composition_in_methylome.py "$METH" metadata/GSE180474_samples.csv "$MANIFEST" "$PEAKS" results/primary/b21/Table_D1_two_axes_meta_per_gene.csv intermediate/meth_cache results/rerun/b55
+  python scripts/55b_methylome_random_score_control.py metadata/GSE180474_samples.csv "$MANIFEST" "$PEAKS" intermediate/meth_cache results/rerun/b55
+  python scripts/55c_methylome_figure.py metadata/GSE180474_samples.csv "$MANIFEST" "$PEAKS" intermediate/meth_cache results/rerun/b55
+fi

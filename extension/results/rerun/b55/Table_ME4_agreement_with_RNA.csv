@@ -1,0 +1,4 @@
+promoter methylation,RNA axis (primary model),genes with promoter CpGs,Spearman rho,P,robust RNA genes with promoter CpGs,"opposite direction, as expected (%)",sign test P
+"promoter advanced fibrosis, not adjusted","fibrosis, not adjusted (composition)",12443,-0.213,5.306076760915223e-128,1473,67.5,4.732520717655978e-42
+"promoter advanced fibrosis, adjusted","fibrosis, not adjusted (composition)",12443,0.112,3.1366572272733657e-36,1473,38.9,1.4776345326099677e-17
+"promoter advanced fibrosis, adjusted","fibrosis, composition-adjusted",12443,-0.017,0.05314088503909996,56,46.4,0.6888797607233395

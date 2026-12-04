@@ -345,3 +345,25 @@ H3K27ac and 11 % in plasma. A count of layers ranks hypotheses; it is not eviden
     pipeline; it is the largest source of variation of the log spectra between samples. Composition explains the stage effect on
     the offset and on the exponent of most chromosomes (11 to 4); chromosome 5 keeps its effect under every model.
 11. Block 5 and part of blocks 12 and 13 are not scripts. Their code in `asrun/` uses scratch paths and service clients of the session.
+
+## ext-v0.12.0: DNA methylation with advanced fibrosis (step 55)
+
+Cohort: GSE180474, 341 liver samples of 325 individuals on the EPIC array, no fibrosis (210 individuals) against stage 3, 3-4 or 4 (115).
+The series has no NAS, so only the fibrosis contrast is repeated. Input: `GSE180474_MatrixProcessed.csv.gz` from the series
+supplementary files, hg38 probe coordinates from github.com/zhou-lab/InfiniumAnnotationV1 (`Anno/EPIC/EPIC.hg38.manifest.tsv.gz`).
+
+- `55_composition_in_methylome.py`: model without and with six cell-type methylation scores (CpGs inside regions accessible in exactly
+  one cell type of GSE296875). CpGs with FDR < 0.05 for advanced fibrosis: 368,255 of 589,562 without the scores, 10,516 with them.
+  Median ratio adjusted / unadjusted effect 0.006. Promoter methylation follows the RNA fibrosis effect with the expected opposite sign
+  (rho -0.21; 67.5 % of 1,473 robust RNA genes).
+- `55b_methylome_random_score_control.py`: six scores from random CpGs leave a ratio of 0.67 (0.48 to 0.94 in 20 draws); the first
+  principal component of the other CpGs leaves 0.02. The cell-type scores explain 70 % of the fibrosis variance.
+- `55c_methylome_figure.py`: `Fig_methylome_composition.png` and the scores per individual.
+
+Limit of this step: the cell-type scores coincide with the main axis of variation of the methylome, and the design compares extreme
+groups. The data show that the fibrosis signal lies on one axis that maps to cell-type-specific regulatory regions; they do not
+separate a change in cell proportions from a change inside the cells along that same axis.
+
+Search for advanced stages (2026-12-04): GEO has no bulk chromatin cohort of patient liver with stage 4 (GSE267119 ends at F2-3;
+GSE281367 and GSE298719 are single-nucleus with few donors). Liver proteomes with cirrhosis: Niu 2022 (PXD027722, already in step 47).
+Other methylation series with advanced fibrosis for a later replication: GSE31803 and GSE49542 (450K), GSE48325.
