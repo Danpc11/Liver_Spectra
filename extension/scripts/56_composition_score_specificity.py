@@ -14,7 +14,8 @@ by itself show that the scores measure cell proportions: in H3K27ac the first pr
 attribution to composition rests on the marker definition and needs an independent measurement of cell proportions.
 
 Usage: python 56_composition_score_specificity.py <repo_root> <geo_dir> <geo_series.pkl> <primary Table_D1> <outdir> [GSE267119 counts] [h3k27ac_meta.pkl] [GSE296875 bed]
-Also: the attenuation in RNA with the patients restricted to stages up to F2 and to F0-F1 (gene set fixed), per cohort.
+Also: the attenuation in RNA by range of fibrosis (gene set fixed), per cohort: early ranges with and without the controls
+without NAFLD, and the late range F2 to F4. A cohort enters a range with 30 patients or more and two stages or more.
 Output: Table_SC1_specificity_RNA_per_cohort.csv, Table_SC2_specificity_summary.csv, Table_SC3_RNA_attenuation_by_fibrosis_range_per_cohort.csv, Table_SC4_RNA_attenuation_by_fibrosis_range.csv
 """
 import os, sys, gzip, warnings
@@ -52,7 +53,7 @@ for acc in COHORTS:
     o = run(L.loc[T].values.T, Z.loc[T].values.T, base, md[list(MARKERS)].values, sizes, md.fib.values.astype(float), md.nas.values.astype(float), sel_f, sel_n)
     for k, v in o.items(): rows.append({'layer': 'RNA', 'cohort': acc, 'n': len(md), 'scores in the model': k, 'stage effect left (median ratio)': round(v[0], 3), 'NAS effect left (median ratio)': round(v[1], 3)})
     fibv, nasv, Yall, Sreal = md.fib.values.astype(float), md.nas.values.astype(float), L.loc[T].values.T, md[list(MARKERS)].values
-    for lab_, kp in [('all stages', fibv <= 9), ('up to F2', fibv <= 3), ('up to F1', fibv <= 2)]:   # range of fibrosis (fib = stage + 1, 0 = control without NAFLD); gene set fixed (robust in the primary model), no random draw
+    for lab_, kp in [('all stages, with controls', fibv <= 9), ('controls to F2', fibv <= 3), ('controls to F1', fibv <= 2), ('F0 to F4, no controls', fibv >= 1), ('F0 to F2, no controls', (fibv >= 1) & (fibv <= 3)), ('F0 to F1, no controls', (fibv >= 1) & (fibv <= 2)), ('F2 to F4', fibv >= 3)]:   # range of fibrosis (fib = stage + 1, 0 = control without NAFLD); gene set fixed (robust in the primary model), no random draw
         if kp.sum() < 30 or len(np.unique(fibv[kp])) < 2: continue
         uf, un = effects(Yall[kp], base[kp], None, fibv[kp], nasv[kp]); af, an = effects(Yall[kp], base[kp], Sreal[kp], fibv[kp], nasv[kp])
         rng_rows.append({'cohort': acc, 'patients': lab_, 'n': int(kp.sum()), 'stage effect left (median ratio)': round(float(np.median(af[sel_f] / uf[sel_f])), 3), 'NAS effect left (median ratio)': round(float(np.median(an[sel_n] / un[sel_n])), 3)})

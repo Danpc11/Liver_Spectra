@@ -1,0 +1,811 @@
+cohort,score,quantity,estimate,se,n
+GSE130970,Hepatocyte,F1 minus F0,-0.2567,0.1758,49
+GSE130970,Hepatocyte,F2 minus F0,-0.1509,0.2511,30
+GSE130970,Hepatocyte,F3 minus F0,-0.281,0.5458,35
+GSE130970,Hepatocyte,"slope per stage, early, F0 to F2",-0.1136,0.1117,58
+GSE130970,Hepatocyte,"slope per stage, early, F0 to F2, at equal NAS",0.0208,0.1142,58
+GSE130970,Hepatocyte,"slope per stage, late, F2 to F4",-0.3749,0.5125,25
+GSE130970,Hepatocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.295,0.5335,25
+GSE130970,Stellate cell,F1 minus F0,-0.1879,0.225,49
+GSE130970,Stellate cell,F2 minus F0,0.1312,0.2803,30
+GSE130970,Stellate cell,F3 minus F0,0.9532,0.3754,35
+GSE130970,Stellate cell,"slope per stage, early, F0 to F2",0.0122,0.1466,58
+GSE130970,Stellate cell,"slope per stage, early, F0 to F2, at equal NAS",0.0718,0.1601,58
+GSE130970,Stellate cell,"slope per stage, late, F2 to F4",0.8798,0.347,25
+GSE130970,Stellate cell,"slope per stage, late, F2 to F4, at equal NAS",0.7887,0.3548,25
+GSE130970,Cholangiocyte,F1 minus F0,-0.018,0.2352,49
+GSE130970,Cholangiocyte,F2 minus F0,0.4886,0.3007,30
+GSE130970,Cholangiocyte,F3 minus F0,0.999,0.3599,35
+GSE130970,Cholangiocyte,"slope per stage, early, F0 to F2",0.1891,0.1483,58
+GSE130970,Cholangiocyte,"slope per stage, early, F0 to F2, at equal NAS",0.2068,0.1631,58
+GSE130970,Cholangiocyte,"slope per stage, late, F2 to F4",0.7973,0.334,25
+GSE130970,Cholangiocyte,"slope per stage, late, F2 to F4, at equal NAS",0.8119,0.3507,25
+GSE130970,Macrophage,F1 minus F0,-0.1177,0.2895,49
+GSE130970,Macrophage,F2 minus F0,0.4477,0.3182,30
+GSE130970,Macrophage,F3 minus F0,0.2627,0.4118,35
+GSE130970,Macrophage,"slope per stage, early, F0 to F2",0.1519,0.1773,58
+GSE130970,Macrophage,"slope per stage, early, F0 to F2, at equal NAS",0.0975,0.1943,58
+GSE130970,Macrophage,"slope per stage, late, F2 to F4",0.1437,0.3475,25
+GSE130970,Macrophage,"slope per stage, late, F2 to F4, at equal NAS",0.0123,0.3444,25
+GSE130970,Lymphocyte,F1 minus F0,0.0335,0.2534,49
+GSE130970,Lymphocyte,F2 minus F0,0.8105,0.3669,30
+GSE130970,Lymphocyte,F3 minus F0,0.6111,0.3462,35
+GSE130970,Lymphocyte,"slope per stage, early, F0 to F2",0.327,0.1747,58
+GSE130970,Lymphocyte,"slope per stage, early, F0 to F2, at equal NAS",0.2109,0.1882,58
+GSE130970,Lymphocyte,"slope per stage, late, F2 to F4",0.1781,0.3502,25
+GSE130970,Lymphocyte,"slope per stage, late, F2 to F4, at equal NAS",0.2043,0.3672,25
+GSE130970,Endothelium,F1 minus F0,-0.562,0.2784,49
+GSE130970,Endothelium,F2 minus F0,-0.4585,0.2972,30
+GSE130970,Endothelium,F3 minus F0,-0.3418,0.4082,35
+GSE130970,Endothelium,"slope per stage, early, F0 to F2",-0.2993,0.177,58
+GSE130970,Endothelium,"slope per stage, early, F0 to F2, at equal NAS",-0.2716,0.1946,58
+GSE130970,Endothelium,"slope per stage, late, F2 to F4",0.0703,0.3497,25
+GSE130970,Endothelium,"slope per stage, late, F2 to F4, at equal NAS",-0.0041,0.361,25
+GSE130970,Immediate-early genes,F1 minus F0,0.051,0.2182,49
+GSE130970,Immediate-early genes,F2 minus F0,0.4698,0.2979,30
+GSE130970,Immediate-early genes,F3 minus F0,1.1522,0.45,35
+GSE130970,Immediate-early genes,"slope per stage, early, F0 to F2",0.1962,0.1351,58
+GSE130970,Immediate-early genes,"slope per stage, early, F0 to F2, at equal NAS",0.1441,0.1477,58
+GSE130970,Immediate-early genes,"slope per stage, late, F2 to F4",0.4456,0.4096,25
+GSE130970,Immediate-early genes,"slope per stage, late, F2 to F4, at equal NAS",0.2537,0.3922,25
+GSE130970,Inflammatory response,F1 minus F0,0.1217,0.2392,49
+GSE130970,Inflammatory response,F2 minus F0,0.511,0.3105,30
+GSE130970,Inflammatory response,F3 minus F0,0.7775,0.3748,35
+GSE130970,Inflammatory response,"slope per stage, early, F0 to F2",0.2273,0.1599,58
+GSE130970,Inflammatory response,"slope per stage, early, F0 to F2, at equal NAS",0.1749,0.1751,58
+GSE130970,Inflammatory response,"slope per stage, late, F2 to F4",0.5597,0.3624,25
+GSE130970,Inflammatory response,"slope per stage, late, F2 to F4, at equal NAS",0.4038,0.3526,25
+GSE130970,TNFA signalling via NFKB,F1 minus F0,0.2008,0.1995,49
+GSE130970,TNFA signalling via NFKB,F2 minus F0,0.5302,0.3308,30
+GSE130970,TNFA signalling via NFKB,F3 minus F0,1.1519,0.4226,35
+GSE130970,TNFA signalling via NFKB,"slope per stage, early, F0 to F2",0.2516,0.1361,58
+GSE130970,TNFA signalling via NFKB,"slope per stage, early, F0 to F2, at equal NAS",0.2012,0.1488,58
+GSE130970,TNFA signalling via NFKB,"slope per stage, late, F2 to F4",0.6162,0.4074,25
+GSE130970,TNFA signalling via NFKB,"slope per stage, late, F2 to F4, at equal NAS",0.4147,0.3855,25
+GSE130970,Interferon gamma response,F1 minus F0,0.3644,0.2706,49
+GSE130970,Interferon gamma response,F2 minus F0,0.4903,0.3273,30
+GSE130970,Interferon gamma response,F3 minus F0,0.567,0.2816,35
+GSE130970,Interferon gamma response,"slope per stage, early, F0 to F2",0.2703,0.1806,58
+GSE130970,Interferon gamma response,"slope per stage, early, F0 to F2, at equal NAS",0.1813,0.1964,58
+GSE130970,Interferon gamma response,"slope per stage, late, F2 to F4",0.5233,0.3158,25
+GSE130970,Interferon gamma response,"slope per stage, late, F2 to F4, at equal NAS",0.4216,0.3183,25
+GSE130970,Epithelial-mesenchymal transition,F1 minus F0,-0.0283,0.1946,49
+GSE130970,Epithelial-mesenchymal transition,F2 minus F0,0.1729,0.2891,30
+GSE130970,Epithelial-mesenchymal transition,F3 minus F0,0.9639,0.4063,35
+GSE130970,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2",0.0623,0.1297,58
+GSE130970,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2, at equal NAS",0.0602,0.1427,58
+GSE130970,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4",1.0105,0.3881,25
+GSE130970,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4, at equal NAS",0.8653,0.3851,25
+GSE130970,Fatty acid metabolism,F1 minus F0,-0.0273,0.2135,49
+GSE130970,Fatty acid metabolism,F2 minus F0,-0.3064,0.2386,30
+GSE130970,Fatty acid metabolism,F3 minus F0,-0.2525,0.5065,35
+GSE130970,Fatty acid metabolism,"slope per stage, early, F0 to F2",-0.1267,0.1323,58
+GSE130970,Fatty acid metabolism,"slope per stage, early, F0 to F2, at equal NAS",-0.1726,0.1448,58
+GSE130970,Fatty acid metabolism,"slope per stage, late, F2 to F4",-0.2245,0.4703,25
+GSE130970,Fatty acid metabolism,"slope per stage, late, F2 to F4, at equal NAS",-0.262,0.493,25
+GSE130970,Cholesterol homeostasis,F1 minus F0,0.3891,0.277,49
+GSE130970,Cholesterol homeostasis,F2 minus F0,-0.2332,0.3731,30
+GSE130970,Cholesterol homeostasis,F3 minus F0,0.4836,0.3823,35
+GSE130970,Cholesterol homeostasis,"slope per stage, early, F0 to F2",-0.0101,0.1846,58
+GSE130970,Cholesterol homeostasis,"slope per stage, early, F0 to F2, at equal NAS",-0.0842,0.2017,58
+GSE130970,Cholesterol homeostasis,"slope per stage, late, F2 to F4",0.2312,0.368,25
+GSE130970,Cholesterol homeostasis,"slope per stage, late, F2 to F4, at equal NAS",0.1485,0.379,25
+GSE130970,Activity score,F1 minus F0,0.9021,0.2614,49
+GSE130970,Activity score,F2 minus F0,0.0627,0.4263,30
+GSE130970,Activity score,F3 minus F0,-0.0135,0.3316,35
+GSE130970,Activity score,"slope per stage, early, F0 to F2",0.2147,0.1899,58
+GSE130970,Activity score,"slope per stage, early, F0 to F2, at equal NAS",-0.1662,0.1647,58
+GSE130970,Activity score,"slope per stage, late, F2 to F4",-0.0802,0.333,25
+GSE130970,Activity score,"slope per stage, late, F2 to F4, at equal NAS",-0.2288,0.3218,25
+GSE130970,NAS (points),F1 minus F0,1.4524,0.357,49
+GSE130970,NAS (points),F2 minus F0,1.2698,0.4641,30
+GSE130970,NAS (points),F3 minus F0,2.1667,0.3634,35
+GSE130970,NAS (points),"slope per stage, early, F0 to F2",0.807,0.2477,58
+GSE130970,NAS (points),"slope per stage, late, F2 to F4",0.4204,0.3696,25
+GSE135251,Hepatocyte,F1 minus F0,-0.2265,0.1633,85
+GSE135251,Hepatocyte,F2 minus F0,-0.695,0.1683,91
+GSE135251,Hepatocyte,F3 minus F0,-0.8697,0.1826,92
+GSE135251,Hepatocyte,F4 minus F0,-1.4008,0.3949,52
+GSE135251,Hepatocyte,"slope per stage, early, F0 to F2",-0.3544,0.0857,138
+GSE135251,Hepatocyte,"slope per stage, early, F0 to F2, at equal NAS",-0.2218,0.1025,138
+GSE135251,Hepatocyte,"slope per stage, late, F2 to F4",-0.296,0.1389,121
+GSE135251,Hepatocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.3034,0.1319,121
+GSE135251,Stellate cell,F1 minus F0,0.0737,0.1649,85
+GSE135251,Stellate cell,F2 minus F0,0.422,0.1853,91
+GSE135251,Stellate cell,F3 minus F0,0.7067,0.1792,92
+GSE135251,Stellate cell,F4 minus F0,1.3219,0.3716,52
+GSE135251,Stellate cell,"slope per stage, early, F0 to F2",0.2188,0.0924,138
+GSE135251,Stellate cell,"slope per stage, early, F0 to F2, at equal NAS",0.0414,0.1095,138
+GSE135251,Stellate cell,"slope per stage, late, F2 to F4",0.3971,0.1414,121
+GSE135251,Stellate cell,"slope per stage, late, F2 to F4, at equal NAS",0.404,0.1357,121
+GSE135251,Cholangiocyte,F1 minus F0,0.3023,0.1649,85
+GSE135251,Cholangiocyte,F2 minus F0,0.6586,0.1643,91
+GSE135251,Cholangiocyte,F3 minus F0,1.3123,0.1814,92
+GSE135251,Cholangiocyte,F4 minus F0,2.1746,0.3141,52
+GSE135251,Cholangiocyte,"slope per stage, early, F0 to F2",0.3309,0.0762,138
+GSE135251,Cholangiocyte,"slope per stage, early, F0 to F2, at equal NAS",0.2832,0.0926,138
+GSE135251,Cholangiocyte,"slope per stage, late, F2 to F4",0.7246,0.1134,121
+GSE135251,Cholangiocyte,"slope per stage, late, F2 to F4, at equal NAS",0.7281,0.1119,121
+GSE135251,Macrophage,F1 minus F0,0.1945,0.2374,85
+GSE135251,Macrophage,F2 minus F0,0.2891,0.2332,91
+GSE135251,Macrophage,F3 minus F0,-0.0439,0.2405,92
+GSE135251,Macrophage,F4 minus F0,-0.3078,0.3062,52
+GSE135251,Macrophage,"slope per stage, early, F0 to F2",0.1417,0.1054,138
+GSE135251,Macrophage,"slope per stage, early, F0 to F2, at equal NAS",0.0743,0.1281,138
+GSE135251,Macrophage,"slope per stage, late, F2 to F4",-0.3095,0.1283,121
+GSE135251,Macrophage,"slope per stage, late, F2 to F4, at equal NAS",-0.3068,0.1278,121
+GSE135251,Lymphocyte,F1 minus F0,0.1756,0.2016,85
+GSE135251,Lymphocyte,F2 minus F0,0.3249,0.206,91
+GSE135251,Lymphocyte,F3 minus F0,0.4422,0.2276,92
+GSE135251,Lymphocyte,F4 minus F0,0.2539,0.3525,52
+GSE135251,Lymphocyte,"slope per stage, early, F0 to F2",0.1617,0.0955,138
+GSE135251,Lymphocyte,"slope per stage, early, F0 to F2, at equal NAS",-0.003,0.1137,138
+GSE135251,Lymphocyte,"slope per stage, late, F2 to F4",0.0133,0.1433,121
+GSE135251,Lymphocyte,"slope per stage, late, F2 to F4, at equal NAS",0.0171,0.1421,121
+GSE135251,Endothelium,F1 minus F0,0.0363,0.2339,85
+GSE135251,Endothelium,F2 minus F0,0.0721,0.2232,91
+GSE135251,Endothelium,F3 minus F0,-0.2732,0.2272,92
+GSE135251,Endothelium,F4 minus F0,-0.038,0.3045,52
+GSE135251,Endothelium,"slope per stage, early, F0 to F2",0.0361,0.1066,138
+GSE135251,Endothelium,"slope per stage, early, F0 to F2, at equal NAS",0.0426,0.13,138
+GSE135251,Endothelium,"slope per stage, late, F2 to F4",-0.1479,0.1304,121
+GSE135251,Endothelium,"slope per stage, late, F2 to F4, at equal NAS",-0.1483,0.1309,121
+GSE135251,Immediate-early genes,F1 minus F0,0.0991,0.1947,85
+GSE135251,Immediate-early genes,F2 minus F0,0.632,0.2183,91
+GSE135251,Immediate-early genes,F3 minus F0,0.8306,0.1964,92
+GSE135251,Immediate-early genes,F4 minus F0,0.9651,0.3172,52
+GSE135251,Immediate-early genes,"slope per stage, early, F0 to F2",0.3284,0.1022,138
+GSE135251,Immediate-early genes,"slope per stage, early, F0 to F2, at equal NAS",0.2253,0.1237,138
+GSE135251,Immediate-early genes,"slope per stage, late, F2 to F4",0.1768,0.1334,121
+GSE135251,Immediate-early genes,"slope per stage, late, F2 to F4, at equal NAS",0.1812,0.1313,121
+GSE135251,Inflammatory response,F1 minus F0,0.244,0.2237,85
+GSE135251,Inflammatory response,F2 minus F0,0.3865,0.2255,91
+GSE135251,Inflammatory response,F3 minus F0,0.3356,0.2222,92
+GSE135251,Inflammatory response,F4 minus F0,0.185,0.3426,52
+GSE135251,Inflammatory response,"slope per stage, early, F0 to F2",0.1904,0.1058,138
+GSE135251,Inflammatory response,"slope per stage, early, F0 to F2, at equal NAS",0.0289,0.1266,138
+GSE135251,Inflammatory response,"slope per stage, late, F2 to F4",-0.0848,0.1345,121
+GSE135251,Inflammatory response,"slope per stage, late, F2 to F4, at equal NAS",-0.0793,0.1308,121
+GSE135251,TNFA signalling via NFKB,F1 minus F0,0.3353,0.1836,85
+GSE135251,TNFA signalling via NFKB,F2 minus F0,0.642,0.204,91
+GSE135251,TNFA signalling via NFKB,F3 minus F0,0.9508,0.1878,92
+GSE135251,TNFA signalling via NFKB,F4 minus F0,1.1009,0.3344,52
+GSE135251,TNFA signalling via NFKB,"slope per stage, early, F0 to F2",0.3202,0.0983,138
+GSE135251,TNFA signalling via NFKB,"slope per stage, early, F0 to F2, at equal NAS",0.1118,0.1156,138
+GSE135251,TNFA signalling via NFKB,"slope per stage, late, F2 to F4",0.2548,0.1363,121
+GSE135251,TNFA signalling via NFKB,"slope per stage, late, F2 to F4, at equal NAS",0.263,0.1274,121
+GSE135251,Interferon gamma response,F1 minus F0,0.1129,0.2201,85
+GSE135251,Interferon gamma response,F2 minus F0,0.3099,0.2215,91
+GSE135251,Interferon gamma response,F3 minus F0,0.1637,0.2329,92
+GSE135251,Interferon gamma response,F4 minus F0,0.2459,0.3156,52
+GSE135251,Interferon gamma response,"slope per stage, early, F0 to F2",0.1573,0.1023,138
+GSE135251,Interferon gamma response,"slope per stage, early, F0 to F2, at equal NAS",0.122,0.1246,138
+GSE135251,Interferon gamma response,"slope per stage, late, F2 to F4",-0.0685,0.1375,121
+GSE135251,Interferon gamma response,"slope per stage, late, F2 to F4, at equal NAS",-0.0655,0.1369,121
+GSE135251,Epithelial-mesenchymal transition,F1 minus F0,0.2366,0.188,85
+GSE135251,Epithelial-mesenchymal transition,F2 minus F0,0.4909,0.205,91
+GSE135251,Epithelial-mesenchymal transition,F3 minus F0,0.9217,0.1973,92
+GSE135251,Epithelial-mesenchymal transition,F4 minus F0,1.4309,0.3189,52
+GSE135251,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2",0.2459,0.0956,138
+GSE135251,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2, at equal NAS",0.0346,0.1121,138
+GSE135251,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4",0.4575,0.1313,121
+GSE135251,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4, at equal NAS",0.4646,0.1243,121
+GSE135251,Fatty acid metabolism,F1 minus F0,-0.0802,0.1789,85
+GSE135251,Fatty acid metabolism,F2 minus F0,-0.3933,0.184,91
+GSE135251,Fatty acid metabolism,F3 minus F0,-0.5899,0.1977,92
+GSE135251,Fatty acid metabolism,F4 minus F0,-1.5153,0.3488,52
+GSE135251,Fatty acid metabolism,"slope per stage, early, F0 to F2",-0.2033,0.0897,138
+GSE135251,Fatty acid metabolism,"slope per stage, early, F0 to F2, at equal NAS",-0.2265,0.1093,138
+GSE135251,Fatty acid metabolism,"slope per stage, late, F2 to F4",-0.4445,0.1378,121
+GSE135251,Fatty acid metabolism,"slope per stage, late, F2 to F4, at equal NAS",-0.4455,0.1382,121
+GSE135251,Cholesterol homeostasis,F1 minus F0,0.1005,0.2078,85
+GSE135251,Cholesterol homeostasis,F2 minus F0,0.3996,0.208,91
+GSE135251,Cholesterol homeostasis,F3 minus F0,0.358,0.2169,92
+GSE135251,Cholesterol homeostasis,F4 minus F0,-0.1324,0.327,52
+GSE135251,Cholesterol homeostasis,"slope per stage, early, F0 to F2",0.2055,0.1004,138
+GSE135251,Cholesterol homeostasis,"slope per stage, early, F0 to F2, at equal NAS",0.0834,0.121,138
+GSE135251,Cholesterol homeostasis,"slope per stage, late, F2 to F4",-0.1943,0.1391,121
+GSE135251,Cholesterol homeostasis,"slope per stage, late, F2 to F4, at equal NAS",-0.1896,0.1368,121
+GSE135251,Activity score,F1 minus F0,0.602,0.201,85
+GSE135251,Activity score,F2 minus F0,0.9042,0.197,91
+GSE135251,Activity score,F3 minus F0,0.5261,0.1873,92
+GSE135251,Activity score,F4 minus F0,-0.2946,0.4071,52
+GSE135251,Activity score,"slope per stage, early, F0 to F2",0.4435,0.0977,138
+GSE135251,Activity score,"slope per stage, early, F0 to F2, at equal NAS",0.1381,0.1098,138
+GSE135251,Activity score,"slope per stage, late, F2 to F4",-0.5286,0.1293,121
+GSE135251,Activity score,"slope per stage, late, F2 to F4, at equal NAS",-0.5193,0.1168,121
+GSE135251,NAS (points),F1 minus F0,1.1254,0.3273,85
+GSE135251,NAS (points),F2 minus F0,2.4181,0.2765,91
+GSE135251,NAS (points),F3 minus F0,2.692,0.285,92
+GSE135251,NAS (points),F4 minus F0,2.0677,0.6036,52
+GSE135251,NAS (points),"slope per stage, early, F0 to F2",1.2138,0.1509,138
+GSE135251,NAS (points),"slope per stage, late, F2 to F4",-0.0316,0.1928,121
+GSE162694,Hepatocyte,F1 minus F0,-0.1347,0.2178,51
+GSE162694,Hepatocyte,F2 minus F0,-0.6971,0.2326,52
+GSE162694,Hepatocyte,F3 minus F0,-1.3269,0.2405,31
+GSE162694,Hepatocyte,F4 minus F0,-1.8931,1.1051,30
+GSE162694,Hepatocyte,"slope per stage, early, F0 to F2",-0.3486,0.1125,77
+GSE162694,Hepatocyte,"slope per stage, early, F0 to F2, at equal NAS",-0.2094,0.1417,77
+GSE162694,Hepatocyte,"slope per stage, late, F2 to F4",-0.6042,0.252,35
+GSE162694,Hepatocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.5947,0.2654,35
+GSE162694,Stellate cell,F1 minus F0,-0.2507,0.2634,51
+GSE162694,Stellate cell,F2 minus F0,0.3554,0.2477,52
+GSE162694,Stellate cell,F3 minus F0,1.1969,0.3972,31
+GSE162694,Stellate cell,F4 minus F0,1.4507,0.8481,30
+GSE162694,Stellate cell,"slope per stage, early, F0 to F2",0.1777,0.1238,77
+GSE162694,Stellate cell,"slope per stage, early, F0 to F2, at equal NAS",0.0299,0.1561,77
+GSE162694,Stellate cell,"slope per stage, late, F2 to F4",0.6048,0.2108,35
+GSE162694,Stellate cell,"slope per stage, late, F2 to F4, at equal NAS",0.5598,0.2201,35
+GSE162694,Cholangiocyte,F1 minus F0,-0.158,0.263,51
+GSE162694,Cholangiocyte,F2 minus F0,0.3806,0.269,52
+GSE162694,Cholangiocyte,F3 minus F0,0.249,0.4808,31
+GSE162694,Cholangiocyte,F4 minus F0,1.7545,0.7322,30
+GSE162694,Cholangiocyte,"slope per stage, early, F0 to F2",0.1903,0.1269,77
+GSE162694,Cholangiocyte,"slope per stage, early, F0 to F2, at equal NAS",0.003,0.1587,77
+GSE162694,Cholangiocyte,"slope per stage, late, F2 to F4",0.5279,0.2331,35
+GSE162694,Cholangiocyte,"slope per stage, late, F2 to F4, at equal NAS",0.4907,0.2443,35
+GSE162694,Macrophage,F1 minus F0,0.3311,0.2759,51
+GSE162694,Macrophage,F2 minus F0,0.5972,0.2482,52
+GSE162694,Macrophage,F3 minus F0,0.3249,0.4121,31
+GSE162694,Macrophage,F4 minus F0,0.4473,1.0326,30
+GSE162694,Macrophage,"slope per stage, early, F0 to F2",0.2986,0.1293,77
+GSE162694,Macrophage,"slope per stage, early, F0 to F2, at equal NAS",0.2964,0.1656,77
+GSE162694,Macrophage,"slope per stage, late, F2 to F4",-0.1133,0.2488,35
+GSE162694,Macrophage,"slope per stage, late, F2 to F4, at equal NAS",-0.1875,0.2575,35
+GSE162694,Lymphocyte,F1 minus F0,0.3707,0.2577,51
+GSE162694,Lymphocyte,F2 minus F0,0.7647,0.2578,52
+GSE162694,Lymphocyte,F3 minus F0,0.87,0.2377,31
+GSE162694,Lymphocyte,F4 minus F0,1.3499,0.745,30
+GSE162694,Lymphocyte,"slope per stage, early, F0 to F2",0.3823,0.1301,77
+GSE162694,Lymphocyte,"slope per stage, early, F0 to F2, at equal NAS",0.2888,0.1657,77
+GSE162694,Lymphocyte,"slope per stage, late, F2 to F4",0.2562,0.244,35
+GSE162694,Lymphocyte,"slope per stage, late, F2 to F4, at equal NAS",0.24,0.2568,35
+GSE162694,Endothelium,F1 minus F0,0.0364,0.2888,51
+GSE162694,Endothelium,F2 minus F0,0.3267,0.2637,52
+GSE162694,Endothelium,F3 minus F0,0.0364,0.3209,31
+GSE162694,Endothelium,F4 minus F0,-0.1504,0.9411,30
+GSE162694,Endothelium,"slope per stage, early, F0 to F2",0.1634,0.1358,77
+GSE162694,Endothelium,"slope per stage, early, F0 to F2, at equal NAS",0.2217,0.1735,77
+GSE162694,Endothelium,"slope per stage, late, F2 to F4",-0.2486,0.2411,35
+GSE162694,Endothelium,"slope per stage, late, F2 to F4, at equal NAS",-0.3111,0.2507,35
+GSE162694,Immediate-early genes,F1 minus F0,-0.0382,0.2467,51
+GSE162694,Immediate-early genes,F2 minus F0,-0.0248,0.2541,52
+GSE162694,Immediate-early genes,F3 minus F0,0.3724,0.5772,31
+GSE162694,Immediate-early genes,F4 minus F0,1.562,0.9943,30
+GSE162694,Immediate-early genes,"slope per stage, early, F0 to F2",-0.0124,0.1215,77
+GSE162694,Immediate-early genes,"slope per stage, early, F0 to F2, at equal NAS",0.0301,0.1554,77
+GSE162694,Immediate-early genes,"slope per stage, late, F2 to F4",0.7164,0.2644,35
+GSE162694,Immediate-early genes,"slope per stage, late, F2 to F4, at equal NAS",0.6406,0.2741,35
+GSE162694,Inflammatory response,F1 minus F0,0.3469,0.2193,51
+GSE162694,Inflammatory response,F2 minus F0,0.6063,0.222,52
+GSE162694,Inflammatory response,F3 minus F0,0.5181,0.4224,31
+GSE162694,Inflammatory response,F4 minus F0,1.5446,1.3254,30
+GSE162694,Inflammatory response,"slope per stage, early, F0 to F2",0.3032,0.1136,77
+GSE162694,Inflammatory response,"slope per stage, early, F0 to F2, at equal NAS",0.2828,0.1454,77
+GSE162694,Inflammatory response,"slope per stage, late, F2 to F4",0.3608,0.2928,35
+GSE162694,Inflammatory response,"slope per stage, late, F2 to F4, at equal NAS",0.2221,0.2946,35
+GSE162694,TNFA signalling via NFKB,F1 minus F0,0.2096,0.1874,51
+GSE162694,TNFA signalling via NFKB,F2 minus F0,0.3664,0.206,52
+GSE162694,TNFA signalling via NFKB,F3 minus F0,0.7162,0.6401,31
+GSE162694,TNFA signalling via NFKB,F4 minus F0,1.7621,1.477,30
+GSE162694,TNFA signalling via NFKB,"slope per stage, early, F0 to F2",0.1832,0.1001,77
+GSE162694,TNFA signalling via NFKB,"slope per stage, early, F0 to F2, at equal NAS",0.1321,0.1278,77
+GSE162694,TNFA signalling via NFKB,"slope per stage, late, F2 to F4",0.6302,0.3107,35
+GSE162694,TNFA signalling via NFKB,"slope per stage, late, F2 to F4, at equal NAS",0.518,0.3188,35
+GSE162694,Interferon gamma response,F1 minus F0,0.3083,0.2401,51
+GSE162694,Interferon gamma response,F2 minus F0,0.6674,0.2761,52
+GSE162694,Interferon gamma response,F3 minus F0,0.2568,0.3652,31
+GSE162694,Interferon gamma response,F4 minus F0,1.0259,0.9115,30
+GSE162694,Interferon gamma response,"slope per stage, early, F0 to F2",0.3337,0.1297,77
+GSE162694,Interferon gamma response,"slope per stage, early, F0 to F2, at equal NAS",0.3478,0.1661,77
+GSE162694,Interferon gamma response,"slope per stage, late, F2 to F4",0.0646,0.282,35
+GSE162694,Interferon gamma response,"slope per stage, late, F2 to F4, at equal NAS",-0.0298,0.2905,35
+GSE162694,Epithelial-mesenchymal transition,F1 minus F0,-0.1629,0.2275,51
+GSE162694,Epithelial-mesenchymal transition,F2 minus F0,0.3557,0.2153,52
+GSE162694,Epithelial-mesenchymal transition,F3 minus F0,1.0084,0.554,31
+GSE162694,Epithelial-mesenchymal transition,F4 minus F0,1.9376,1.0907,30
+GSE162694,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2",0.1778,0.1099,77
+GSE162694,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2, at equal NAS",0.0851,0.1397,77
+GSE162694,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4",0.7641,0.2463,35
+GSE162694,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4, at equal NAS",0.64,0.2461,35
+GSE162694,Fatty acid metabolism,F1 minus F0,-0.183,0.2061,51
+GSE162694,Fatty acid metabolism,F2 minus F0,-0.528,0.2813,52
+GSE162694,Fatty acid metabolism,F3 minus F0,-1.001,0.2383,31
+GSE162694,Fatty acid metabolism,F4 minus F0,-1.206,1.0066,30
+GSE162694,Fatty acid metabolism,"slope per stage, early, F0 to F2",-0.264,0.127,77
+GSE162694,Fatty acid metabolism,"slope per stage, early, F0 to F2, at equal NAS",-0.2234,0.1624,77
+GSE162694,Fatty acid metabolism,"slope per stage, late, F2 to F4",-0.365,0.302,35
+GSE162694,Fatty acid metabolism,"slope per stage, late, F2 to F4, at equal NAS",-0.3394,0.3178,35
+GSE162694,Cholesterol homeostasis,F1 minus F0,-0.183,0.2544,51
+GSE162694,Cholesterol homeostasis,F2 minus F0,-0.01,0.2695,52
+GSE162694,Cholesterol homeostasis,F3 minus F0,0.1163,0.2102,31
+GSE162694,Cholesterol homeostasis,F4 minus F0,0.5539,1.0006,30
+GSE162694,Cholesterol homeostasis,"slope per stage, early, F0 to F2",-0.005,0.1353,77
+GSE162694,Cholesterol homeostasis,"slope per stage, early, F0 to F2, at equal NAS",0.0045,0.1732,77
+GSE162694,Cholesterol homeostasis,"slope per stage, late, F2 to F4",0.2517,0.2836,35
+GSE162694,Cholesterol homeostasis,"slope per stage, late, F2 to F4, at equal NAS",0.3413,0.2929,35
+GSE162694,Activity score,F1 minus F0,0.4723,0.2249,51
+GSE162694,Activity score,F2 minus F0,0.8957,0.2606,52
+GSE162694,Activity score,F3 minus F0,1.072,0.3795,31
+GSE162694,Activity score,F4 minus F0,-0.4469,0.6923,30
+GSE162694,Activity score,"slope per stage, early, F0 to F2",0.4479,0.1256,77
+GSE162694,Activity score,"slope per stage, early, F0 to F2, at equal NAS",0.304,0.1585,77
+GSE162694,Activity score,"slope per stage, late, F2 to F4",-0.5066,0.2758,35
+GSE162694,Activity score,"slope per stage, late, F2 to F4, at equal NAS",-0.3167,0.262,35
+GSE162694,NAS (points),F1 minus F0,1.42,0.4264,51
+GSE162694,NAS (points),F2 minus F0,2.8462,0.393,52
+GSE162694,NAS (points),F3 minus F0,3.3,0.6367,31
+GSE162694,NAS (points),F4 minus F0,1.0,1.284,30
+GSE162694,NAS (points),"slope per stage, early, F0 to F2",1.4231,0.2089,77
+GSE162694,NAS (points),"slope per stage, late, F2 to F4",-0.6555,0.4122,35
+GSE174478,Hepatocyte,F1 minus F0,-0.9365,0.2913,36
+GSE174478,Hepatocyte,F2 minus F0,-0.8393,0.3066,30
+GSE174478,Hepatocyte,F3 minus F0,-0.9616,0.3089,31
+GSE174478,Hepatocyte,F4 minus F0,-1.5214,0.6271,18
+GSE174478,Hepatocyte,"slope per stage, early, F0 to F2",-0.2612,0.1536,59
+GSE174478,Hepatocyte,"slope per stage, early, F0 to F2, at equal NAS",-0.0988,0.1589,59
+GSE174478,Hepatocyte,"slope per stage, late, F2 to F4",-0.3066,0.1935,58
+GSE174478,Hepatocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.4257,0.1921,58
+GSE174478,Stellate cell,F1 minus F0,1.1491,0.2313,36
+GSE174478,Stellate cell,F2 minus F0,1.0992,0.2381,30
+GSE174478,Stellate cell,F3 minus F0,1.8292,0.2387,31
+GSE174478,Stellate cell,F4 minus F0,1.4385,0.5114,18
+GSE174478,Stellate cell,"slope per stage, early, F0 to F2",0.3658,0.1598,59
+GSE174478,Stellate cell,"slope per stage, early, F0 to F2, at equal NAS",0.2162,0.1676,59
+GSE174478,Stellate cell,"slope per stage, late, F2 to F4",0.2579,0.18,58
+GSE174478,Stellate cell,"slope per stage, late, F2 to F4, at equal NAS",0.3515,0.1814,58
+GSE174478,Cholangiocyte,F1 minus F0,1.0428,0.302,36
+GSE174478,Cholangiocyte,F2 minus F0,1.1565,0.3106,30
+GSE174478,Cholangiocyte,F3 minus F0,2.0102,0.2968,31
+GSE174478,Cholangiocyte,F4 minus F0,1.8773,0.4444,18
+GSE174478,Cholangiocyte,"slope per stage, early, F0 to F2",0.4359,0.1651,59
+GSE174478,Cholangiocyte,"slope per stage, early, F0 to F2, at equal NAS",0.3618,0.1793,59
+GSE174478,Cholangiocyte,"slope per stage, late, F2 to F4",0.4381,0.1579,58
+GSE174478,Cholangiocyte,"slope per stage, late, F2 to F4, at equal NAS",0.4989,0.1617,58
+GSE174478,Macrophage,F1 minus F0,-0.0752,0.6488,36
+GSE174478,Macrophage,F2 minus F0,0.4346,0.6457,30
+GSE174478,Macrophage,F3 minus F0,0.0275,0.6511,31
+GSE174478,Macrophage,F4 minus F0,-0.2811,0.6532,18
+GSE174478,Macrophage,"slope per stage, early, F0 to F2",0.307,0.2072,59
+GSE174478,Macrophage,"slope per stage, early, F0 to F2, at equal NAS",0.3317,0.227,59
+GSE174478,Macrophage,"slope per stage, late, F2 to F4",-0.3656,0.1551,58
+GSE174478,Macrophage,"slope per stage, late, F2 to F4, at equal NAS",-0.2838,0.1561,58
+GSE174478,Lymphocyte,F1 minus F0,0.4951,0.3612,36
+GSE174478,Lymphocyte,F2 minus F0,0.6371,0.384,30
+GSE174478,Lymphocyte,F3 minus F0,0.8449,0.3719,31
+GSE174478,Lymphocyte,F4 minus F0,0.4931,0.536,18
+GSE174478,Lymphocyte,"slope per stage, early, F0 to F2",0.2645,0.1836,59
+GSE174478,Lymphocyte,"slope per stage, early, F0 to F2, at equal NAS",0.2716,0.2012,59
+GSE174478,Lymphocyte,"slope per stage, late, F2 to F4",-0.0279,0.1891,58
+GSE174478,Lymphocyte,"slope per stage, late, F2 to F4, at equal NAS",0.1041,0.1849,58
+GSE174478,Endothelium,F1 minus F0,0.1167,0.418,36
+GSE174478,Endothelium,F2 minus F0,-0.1357,0.4365,30
+GSE174478,Endothelium,F3 minus F0,-0.0258,0.4005,31
+GSE174478,Endothelium,F4 minus F0,-0.2018,0.538,18
+GSE174478,Endothelium,"slope per stage, early, F0 to F2",-0.1244,0.2075,59
+GSE174478,Endothelium,"slope per stage, early, F0 to F2, at equal NAS",-0.0496,0.2261,59
+GSE174478,Endothelium,"slope per stage, late, F2 to F4",-0.0105,0.1784,58
+GSE174478,Endothelium,"slope per stage, late, F2 to F4, at equal NAS",0.0718,0.1812,58
+GSE174478,Immediate-early genes,F1 minus F0,0.4544,0.3396,36
+GSE174478,Immediate-early genes,F2 minus F0,0.5764,0.3337,30
+GSE174478,Immediate-early genes,F3 minus F0,0.7572,0.4261,31
+GSE174478,Immediate-early genes,F4 minus F0,0.808,0.4265,18
+GSE174478,Immediate-early genes,"slope per stage, early, F0 to F2",0.2373,0.1454,59
+GSE174478,Immediate-early genes,"slope per stage, early, F0 to F2, at equal NAS",0.1823,0.1582,59
+GSE174478,Immediate-early genes,"slope per stage, late, F2 to F4",0.126,0.1953,58
+GSE174478,Immediate-early genes,"slope per stage, late, F2 to F4, at equal NAS",0.1315,0.2039,58
+GSE174478,Inflammatory response,F1 minus F0,0.341,0.5022,36
+GSE174478,Inflammatory response,F2 minus F0,0.5902,0.4917,30
+GSE174478,Inflammatory response,F3 minus F0,0.5732,0.5084,31
+GSE174478,Inflammatory response,F4 minus F0,0.3365,0.6329,18
+GSE174478,Inflammatory response,"slope per stage, early, F0 to F2",0.2811,0.1816,59
+GSE174478,Inflammatory response,"slope per stage, early, F0 to F2, at equal NAS",0.2382,0.1986,59
+GSE174478,Inflammatory response,"slope per stage, late, F2 to F4",-0.1095,0.1749,58
+GSE174478,Inflammatory response,"slope per stage, late, F2 to F4, at equal NAS",0.0163,0.1702,58
+GSE174478,TNFA signalling via NFKB,F1 minus F0,0.5956,0.4792,36
+GSE174478,TNFA signalling via NFKB,F2 minus F0,0.8426,0.4667,30
+GSE174478,TNFA signalling via NFKB,F3 minus F0,0.8532,0.4887,31
+GSE174478,TNFA signalling via NFKB,F4 minus F0,0.7836,0.5814,18
+GSE174478,TNFA signalling via NFKB,"slope per stage, early, F0 to F2",0.3679,0.182,59
+GSE174478,TNFA signalling via NFKB,"slope per stage, early, F0 to F2, at equal NAS",0.2657,0.1965,59
+GSE174478,TNFA signalling via NFKB,"slope per stage, late, F2 to F4",-0.0232,0.1712,58
+GSE174478,TNFA signalling via NFKB,"slope per stage, late, F2 to F4, at equal NAS",0.0691,0.172,58
+GSE174478,Interferon gamma response,F1 minus F0,0.0982,0.529,36
+GSE174478,Interferon gamma response,F2 minus F0,0.3432,0.518,30
+GSE174478,Interferon gamma response,F3 minus F0,0.1834,0.5288,31
+GSE174478,Interferon gamma response,F4 minus F0,-0.0521,0.5712,18
+GSE174478,Interferon gamma response,"slope per stage, early, F0 to F2",0.1941,0.2009,59
+GSE174478,Interferon gamma response,"slope per stage, early, F0 to F2, at equal NAS",0.1549,0.2198,59
+GSE174478,Interferon gamma response,"slope per stage, late, F2 to F4",-0.1917,0.1645,58
+GSE174478,Interferon gamma response,"slope per stage, late, F2 to F4, at equal NAS",-0.0631,0.1578,58
+GSE174478,Epithelial-mesenchymal transition,F1 minus F0,1.0714,0.2315,36
+GSE174478,Epithelial-mesenchymal transition,F2 minus F0,1.1417,0.2165,30
+GSE174478,Epithelial-mesenchymal transition,F3 minus F0,1.9379,0.2234,31
+GSE174478,Epithelial-mesenchymal transition,F4 minus F0,1.3689,0.4547,18
+GSE174478,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2",0.4174,0.1625,59
+GSE174478,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2, at equal NAS",0.3087,0.1742,59
+GSE174478,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4",0.2212,0.1703,58
+GSE174478,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4, at equal NAS",0.3251,0.1692,58
+GSE174478,Fatty acid metabolism,F1 minus F0,-0.7604,0.3792,36
+GSE174478,Fatty acid metabolism,F2 minus F0,-0.6313,0.4029,30
+GSE174478,Fatty acid metabolism,F3 minus F0,-0.6567,0.392,31
+GSE174478,Fatty acid metabolism,F4 minus F0,-1.5227,0.6157,18
+GSE174478,Fatty acid metabolism,"slope per stage, early, F0 to F2",-0.1793,0.1676,59
+GSE174478,Fatty acid metabolism,"slope per stage, early, F0 to F2, at equal NAS",-0.1149,0.1824,59
+GSE174478,Fatty acid metabolism,"slope per stage, late, F2 to F4",-0.3795,0.1908,58
+GSE174478,Fatty acid metabolism,"slope per stage, late, F2 to F4, at equal NAS",-0.4047,0.1988,58
+GSE174478,Cholesterol homeostasis,F1 minus F0,0.2588,0.3641,36
+GSE174478,Cholesterol homeostasis,F2 minus F0,0.2678,0.3689,30
+GSE174478,Cholesterol homeostasis,F3 minus F0,0.4544,0.3841,31
+GSE174478,Cholesterol homeostasis,F4 minus F0,-0.1857,0.503,18
+GSE174478,Cholesterol homeostasis,"slope per stage, early, F0 to F2",0.0956,0.1801,59
+GSE174478,Cholesterol homeostasis,"slope per stage, early, F0 to F2, at equal NAS",-0.0955,0.1864,59
+GSE174478,Cholesterol homeostasis,"slope per stage, late, F2 to F4",-0.1616,0.1876,58
+GSE174478,Cholesterol homeostasis,"slope per stage, late, F2 to F4, at equal NAS",-0.0311,0.1834,58
+GSE174478,Activity score,F1 minus F0,0.6282,0.3842,36
+GSE174478,Activity score,F2 minus F0,0.8888,0.3698,30
+GSE174478,Activity score,F3 minus F0,0.3406,0.3722,31
+GSE174478,Activity score,F4 minus F0,-0.3587,0.4914,18
+GSE174478,Activity score,"slope per stage, early, F0 to F2",0.3881,0.1831,59
+GSE174478,Activity score,"slope per stage, early, F0 to F2, at equal NAS",0.0752,0.1699,59
+GSE174478,Activity score,"slope per stage, late, F2 to F4",-0.6119,0.1574,58
+GSE174478,Activity score,"slope per stage, late, F2 to F4, at equal NAS",-0.4279,0.1329,58
+GSE174478,NAS (points),F1 minus F0,1.6601,0.6117,36
+GSE174478,NAS (points),F2 minus F0,2.0559,0.5976,30
+GSE174478,NAS (points),F3 minus F0,1.8512,0.5927,31
+GSE174478,NAS (points),F4 minus F0,1.1429,0.7365,18
+GSE174478,NAS (points),"slope per stage, early, F0 to F2",0.8342,0.26,59
+GSE174478,NAS (points),"slope per stage, late, F2 to F4",-0.4168,0.2097,58
+GSE281797,Hepatocyte,F1 minus F0,-0.2022,0.2194,68
+GSE281797,Hepatocyte,F2 minus F0,-0.3545,0.2552,62
+GSE281797,Hepatocyte,F3 minus F0,-1.313,0.6302,48
+GSE281797,Hepatocyte,"slope per stage, early, F0 to F2",-0.1801,0.1219,88
+GSE281797,Hepatocyte,"slope per stage, early, F0 to F2, at equal NAS",-0.1977,0.1398,88
+GSE281797,Hepatocyte,"slope per stage, late, F2 to F4",-0.9584,0.4943,26
+GSE281797,Hepatocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.7865,0.5148,26
+GSE281797,Stellate cell,F1 minus F0,-0.1049,0.2173,68
+GSE281797,Stellate cell,F2 minus F0,0.0199,0.3104,62
+GSE281797,Stellate cell,F3 minus F0,0.1967,0.4876,48
+GSE281797,Stellate cell,"slope per stage, early, F0 to F2",-0.0033,0.1334,88
+GSE281797,Stellate cell,"slope per stage, early, F0 to F2, at equal NAS",0.118,0.1505,88
+GSE281797,Stellate cell,"slope per stage, late, F2 to F4",0.1768,0.5421,26
+GSE281797,Stellate cell,"slope per stage, late, F2 to F4, at equal NAS",0.14,0.5793,26
+GSE281797,Cholangiocyte,F1 minus F0,-0.0091,0.2543,68
+GSE281797,Cholangiocyte,F2 minus F0,0.3375,0.2817,62
+GSE281797,Cholangiocyte,F3 minus F0,0.3787,0.3877,48
+GSE281797,Cholangiocyte,"slope per stage, early, F0 to F2",0.1483,0.1341,88
+GSE281797,Cholangiocyte,"slope per stage, early, F0 to F2, at equal NAS",0.231,0.1527,88
+GSE281797,Cholangiocyte,"slope per stage, late, F2 to F4",0.0413,0.4845,26
+GSE281797,Cholangiocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.0356,0.5155,26
+GSE281797,Macrophage,F1 minus F0,0.2362,0.2439,68
+GSE281797,Macrophage,F2 minus F0,0.0875,0.2751,62
+GSE281797,Macrophage,F3 minus F0,0.2115,0.5101,48
+GSE281797,Macrophage,"slope per stage, early, F0 to F2",0.0659,0.1327,88
+GSE281797,Macrophage,"slope per stage, early, F0 to F2, at equal NAS",-0.0807,0.1486,88
+GSE281797,Macrophage,"slope per stage, late, F2 to F4",0.124,0.486,26
+GSE281797,Macrophage,"slope per stage, late, F2 to F4, at equal NAS",0.1007,0.5196,26
+GSE281797,Lymphocyte,F1 minus F0,0.3412,0.2262,68
+GSE281797,Lymphocyte,F2 minus F0,0.5349,0.2651,62
+GSE281797,Lymphocyte,F3 minus F0,0.542,0.6644,48
+GSE281797,Lymphocyte,"slope per stage, early, F0 to F2",0.2759,0.1247,88
+GSE281797,Lymphocyte,"slope per stage, early, F0 to F2, at equal NAS",0.399,0.1403,88
+GSE281797,Lymphocyte,"slope per stage, late, F2 to F4",0.0071,0.5271,26
+GSE281797,Lymphocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.0502,0.5624,26
+GSE281797,Endothelium,F1 minus F0,-0.1721,0.2418,68
+GSE281797,Endothelium,F2 minus F0,-0.2282,0.2987,62
+GSE281797,Endothelium,F3 minus F0,-0.8401,0.3339,48
+GSE281797,Endothelium,"slope per stage, early, F0 to F2",-0.1208,0.1333,88
+GSE281797,Endothelium,"slope per stage, early, F0 to F2, at equal NAS",-0.1477,0.1528,88
+GSE281797,Endothelium,"slope per stage, late, F2 to F4",-0.6119,0.509,26
+GSE281797,Endothelium,"slope per stage, late, F2 to F4, at equal NAS",-0.5488,0.5427,26
+GSE281797,Immediate-early genes,F1 minus F0,-0.1773,0.2262,68
+GSE281797,Immediate-early genes,F2 minus F0,-0.4641,0.2924,62
+GSE281797,Immediate-early genes,F3 minus F0,-0.7675,0.2257,48
+GSE281797,Immediate-early genes,"slope per stage, early, F0 to F2",-0.2258,0.1341,88
+GSE281797,Immediate-early genes,"slope per stage, early, F0 to F2, at equal NAS",-0.0566,0.1491,88
+GSE281797,Immediate-early genes,"slope per stage, late, F2 to F4",-0.3033,0.4373,26
+GSE281797,Immediate-early genes,"slope per stage, late, F2 to F4, at equal NAS",-0.1432,0.4541,26
+GSE281797,Inflammatory response,F1 minus F0,0.5156,0.2299,68
+GSE281797,Inflammatory response,F2 minus F0,0.5023,0.2775,62
+GSE281797,Inflammatory response,F3 minus F0,0.7148,0.3723,48
+GSE281797,Inflammatory response,"slope per stage, early, F0 to F2",0.2816,0.1315,88
+GSE281797,Inflammatory response,"slope per stage, early, F0 to F2, at equal NAS",0.4274,0.1473,88
+GSE281797,Inflammatory response,"slope per stage, late, F2 to F4",0.2125,0.4459,26
+GSE281797,Inflammatory response,"slope per stage, late, F2 to F4, at equal NAS",0.3562,0.4662,26
+GSE281797,TNFA signalling via NFKB,F1 minus F0,0.4601,0.2313,68
+GSE281797,TNFA signalling via NFKB,F2 minus F0,0.3817,0.2756,62
+GSE281797,TNFA signalling via NFKB,F3 minus F0,0.5082,0.3863,48
+GSE281797,TNFA signalling via NFKB,"slope per stage, early, F0 to F2",0.2218,0.1332,88
+GSE281797,TNFA signalling via NFKB,"slope per stage, early, F0 to F2, at equal NAS",0.4148,0.1465,88
+GSE281797,TNFA signalling via NFKB,"slope per stage, late, F2 to F4",0.1264,0.4324,26
+GSE281797,TNFA signalling via NFKB,"slope per stage, late, F2 to F4, at equal NAS",0.3402,0.4374,26
+GSE281797,Interferon gamma response,F1 minus F0,0.2843,0.2524,68
+GSE281797,Interferon gamma response,F2 minus F0,0.3736,0.2518,62
+GSE281797,Interferon gamma response,F3 minus F0,-0.2439,0.3486,48
+GSE281797,Interferon gamma response,"slope per stage, early, F0 to F2",0.198,0.1339,88
+GSE281797,Interferon gamma response,"slope per stage, early, F0 to F2, at equal NAS",0.2667,0.1528,88
+GSE281797,Interferon gamma response,"slope per stage, late, F2 to F4",-0.6175,0.3684,26
+GSE281797,Interferon gamma response,"slope per stage, late, F2 to F4, at equal NAS",-0.535,0.3897,26
+GSE281797,Epithelial-mesenchymal transition,F1 minus F0,0.1559,0.2158,68
+GSE281797,Epithelial-mesenchymal transition,F2 minus F0,0.356,0.307,62
+GSE281797,Epithelial-mesenchymal transition,F3 minus F0,0.7864,0.3589,48
+GSE281797,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2",0.1755,0.1329,88
+GSE281797,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2, at equal NAS",0.3577,0.1468,88
+GSE281797,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4",0.4304,0.5026,26
+GSE281797,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4, at equal NAS",0.4352,0.5376,26
+GSE281797,Fatty acid metabolism,F1 minus F0,-0.3054,0.2305,68
+GSE281797,Fatty acid metabolism,F2 minus F0,-0.4356,0.2506,62
+GSE281797,Fatty acid metabolism,F3 minus F0,-1.2052,0.5479,48
+GSE281797,Fatty acid metabolism,"slope per stage, early, F0 to F2",-0.2279,0.1251,88
+GSE281797,Fatty acid metabolism,"slope per stage, early, F0 to F2, at equal NAS",-0.2734,0.1431,88
+GSE281797,Fatty acid metabolism,"slope per stage, late, F2 to F4",-0.7696,0.4505,26
+GSE281797,Fatty acid metabolism,"slope per stage, late, F2 to F4, at equal NAS",-0.6091,0.4685,26
+GSE281797,Cholesterol homeostasis,F1 minus F0,-0.1731,0.2248,68
+GSE281797,Cholesterol homeostasis,F2 minus F0,-0.2262,0.2553,62
+GSE281797,Cholesterol homeostasis,F3 minus F0,0.2285,0.7067,48
+GSE281797,Cholesterol homeostasis,"slope per stage, early, F0 to F2",-0.12,0.1262,88
+GSE281797,Cholesterol homeostasis,"slope per stage, early, F0 to F2, at equal NAS",-0.1296,0.1448,88
+GSE281797,Cholesterol homeostasis,"slope per stage, late, F2 to F4",0.4546,0.5029,26
+GSE281797,Cholesterol homeostasis,"slope per stage, late, F2 to F4, at equal NAS",0.7669,0.4912,26
+GSE281797,Activity score,F1 minus F0,0.0566,0.2396,68
+GSE281797,Activity score,F2 minus F0,0.2695,0.266,62
+GSE281797,Activity score,F3 minus F0,-0.0552,0.5793,48
+GSE281797,Activity score,"slope per stage, early, F0 to F2",0.1258,0.1305,88
+GSE281797,Activity score,"slope per stage, early, F0 to F2, at equal NAS",-0.1798,0.1329,88
+GSE281797,Activity score,"slope per stage, late, F2 to F4",-0.3248,0.4848,26
+GSE281797,Activity score,"slope per stage, late, F2 to F4, at equal NAS",-0.285,0.5178,26
+GSE281797,NAS (points),F1 minus F0,0.9469,0.3776,68
+GSE281797,NAS (points),F2 minus F0,1.8738,0.3152,62
+GSE281797,NAS (points),F3 minus F0,2.6905,0.7035,48
+GSE281797,NAS (points),"slope per stage, early, F0 to F2",0.9381,0.1845,88
+GSE281797,NAS (points),"slope per stage, late, F2 to F4",0.8167,0.5365,26
+GSE193066,Hepatocyte,F1 minus F0,-1.1375,0.3254,43
+GSE193066,Hepatocyte,F2 minus F0,-1.5412,0.3268,43
+GSE193066,Hepatocyte,F3 minus F0,-1.8239,0.3366,32
+GSE193066,Hepatocyte,"slope per stage, early, F0 to F2",-0.6008,0.1667,80
+GSE193066,Hepatocyte,"slope per stage, early, F0 to F2, at equal NAS",-0.5363,0.1608,80
+GSE193066,Hepatocyte,"slope per stage, late, F2 to F4",-0.2828,0.2362,63
+GSE193066,Hepatocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.2599,0.2385,63
+GSE193066,Stellate cell,F1 minus F0,-0.0457,0.1993,43
+GSE193066,Stellate cell,F2 minus F0,0.4689,0.1948,43
+GSE193066,Stellate cell,F3 minus F0,0.9051,0.2564,32
+GSE193066,Stellate cell,"slope per stage, early, F0 to F2",0.3641,0.1568,80
+GSE193066,Stellate cell,"slope per stage, early, F0 to F2, at equal NAS",0.3564,0.1592,80
+GSE193066,Stellate cell,"slope per stage, late, F2 to F4",0.4362,0.2525,63
+GSE193066,Stellate cell,"slope per stage, late, F2 to F4, at equal NAS",0.3922,0.2515,63
+GSE193066,Cholangiocyte,F1 minus F0,0.1327,0.191,43
+GSE193066,Cholangiocyte,F2 minus F0,0.5595,0.1953,43
+GSE193066,Cholangiocyte,F3 minus F0,1.1854,0.2679,32
+GSE193066,Cholangiocyte,"slope per stage, early, F0 to F2",0.3478,0.1463,80
+GSE193066,Cholangiocyte,"slope per stage, early, F0 to F2, at equal NAS",0.3389,0.1485,80
+GSE193066,Cholangiocyte,"slope per stage, late, F2 to F4",0.6259,0.2567,63
+GSE193066,Cholangiocyte,"slope per stage, late, F2 to F4, at equal NAS",0.6359,0.2603,63
+GSE193066,Macrophage,F1 minus F0,-0.3868,0.3597,43
+GSE193066,Macrophage,F2 minus F0,-0.258,0.3434,43
+GSE193066,Macrophage,F3 minus F0,-0.0192,0.3695,32
+GSE193066,Macrophage,"slope per stage, early, F0 to F2",-0.0097,0.1787,80
+GSE193066,Macrophage,"slope per stage, early, F0 to F2, at equal NAS",-0.0232,0.1812,80
+GSE193066,Macrophage,"slope per stage, late, F2 to F4",0.2388,0.2438,63
+GSE193066,Macrophage,"slope per stage, late, F2 to F4, at equal NAS",0.1927,0.2421,63
+GSE193066,Lymphocyte,F1 minus F0,-0.1759,0.2995,43
+GSE193066,Lymphocyte,F2 minus F0,0.1422,0.2813,43
+GSE193066,Lymphocyte,F3 minus F0,0.4509,0.3779,32
+GSE193066,Lymphocyte,"slope per stage, early, F0 to F2",0.1854,0.1441,80
+GSE193066,Lymphocyte,"slope per stage, early, F0 to F2, at equal NAS",0.1587,0.1447,80
+GSE193066,Lymphocyte,"slope per stage, late, F2 to F4",0.3087,0.2664,63
+GSE193066,Lymphocyte,"slope per stage, late, F2 to F4, at equal NAS",0.2635,0.2658,63
+GSE193066,Endothelium,F1 minus F0,-0.1089,0.2842,43
+GSE193066,Endothelium,F2 minus F0,-0.3954,0.2645,43
+GSE193066,Endothelium,F3 minus F0,-0.7381,0.2857,32
+GSE193066,Endothelium,"slope per stage, early, F0 to F2",-0.2388,0.1773,80
+GSE193066,Endothelium,"slope per stage, early, F0 to F2, at equal NAS",-0.2533,0.1798,80
+GSE193066,Endothelium,"slope per stage, late, F2 to F4",-0.3427,0.2369,63
+GSE193066,Endothelium,"slope per stage, late, F2 to F4, at equal NAS",-0.3745,0.2379,63
+GSE193066,Immediate-early genes,F1 minus F0,0.7815,0.233,43
+GSE193066,Immediate-early genes,F2 minus F0,1.2766,0.2546,43
+GSE193066,Immediate-early genes,F3 minus F0,1.4763,0.2698,32
+GSE193066,Immediate-early genes,"slope per stage, early, F0 to F2",0.5721,0.1643,80
+GSE193066,Immediate-early genes,"slope per stage, early, F0 to F2, at equal NAS",0.571,0.167,80
+GSE193066,Immediate-early genes,"slope per stage, late, F2 to F4",0.1997,0.2604,63
+GSE193066,Immediate-early genes,"slope per stage, late, F2 to F4, at equal NAS",0.1342,0.2541,63
+GSE193066,Inflammatory response,F1 minus F0,0.2829,0.1902,43
+GSE193066,Inflammatory response,F2 minus F0,0.6115,0.1735,43
+GSE193066,Inflammatory response,F3 minus F0,1.1315,0.2469,32
+GSE193066,Inflammatory response,"slope per stage, early, F0 to F2",0.3163,0.1566,80
+GSE193066,Inflammatory response,"slope per stage, early, F0 to F2, at equal NAS",0.2952,0.1582,80
+GSE193066,Inflammatory response,"slope per stage, late, F2 to F4",0.52,0.2494,63
+GSE193066,Inflammatory response,"slope per stage, late, F2 to F4, at equal NAS",0.4704,0.247,63
+GSE193066,TNFA signalling via NFKB,F1 minus F0,0.5144,0.1834,43
+GSE193066,TNFA signalling via NFKB,F2 minus F0,0.8933,0.1744,43
+GSE193066,TNFA signalling via NFKB,F3 minus F0,1.1602,0.2931,32
+GSE193066,TNFA signalling via NFKB,"slope per stage, early, F0 to F2",0.4153,0.1409,80
+GSE193066,TNFA signalling via NFKB,"slope per stage, early, F0 to F2, at equal NAS",0.4141,0.1432,80
+GSE193066,TNFA signalling via NFKB,"slope per stage, late, F2 to F4",0.2669,0.2706,63
+GSE193066,TNFA signalling via NFKB,"slope per stage, late, F2 to F4, at equal NAS",0.2142,0.2683,63
+GSE193066,Interferon gamma response,F1 minus F0,-0.1426,0.2586,43
+GSE193066,Interferon gamma response,F2 minus F0,-0.0266,0.2125,43
+GSE193066,Interferon gamma response,F3 minus F0,0.3552,0.3033,32
+GSE193066,Interferon gamma response,"slope per stage, early, F0 to F2",0.0465,0.1612,80
+GSE193066,Interferon gamma response,"slope per stage, early, F0 to F2, at equal NAS",0.0295,0.1632,80
+GSE193066,Interferon gamma response,"slope per stage, late, F2 to F4",0.3818,0.2425,63
+GSE193066,Interferon gamma response,"slope per stage, late, F2 to F4, at equal NAS",0.3415,0.242,63
+GSE193066,Epithelial-mesenchymal transition,F1 minus F0,-0.2807,0.2206,43
+GSE193066,Epithelial-mesenchymal transition,F2 minus F0,0.2821,0.2277,43
+GSE193066,Epithelial-mesenchymal transition,F3 minus F0,0.6294,0.2781,32
+GSE193066,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2",0.3362,0.16,80
+GSE193066,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2, at equal NAS",0.3306,0.1625,80
+GSE193066,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4",0.3472,0.2608,63
+GSE193066,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4, at equal NAS",0.2908,0.2572,63
+GSE193066,Fatty acid metabolism,F1 minus F0,-1.7344,0.3558,43
+GSE193066,Fatty acid metabolism,F2 minus F0,-1.8224,0.3454,43
+GSE193066,Fatty acid metabolism,F3 minus F0,-2.0278,0.3625,32
+GSE193066,Fatty acid metabolism,"slope per stage, early, F0 to F2",-0.5303,0.1738,80
+GSE193066,Fatty acid metabolism,"slope per stage, early, F0 to F2, at equal NAS",-0.4809,0.1718,80
+GSE193066,Fatty acid metabolism,"slope per stage, late, F2 to F4",-0.2054,0.2224,63
+GSE193066,Fatty acid metabolism,"slope per stage, late, F2 to F4, at equal NAS",-0.1955,0.2255,63
+GSE193066,Cholesterol homeostasis,F1 minus F0,-1.8818,0.4603,43
+GSE193066,Cholesterol homeostasis,F2 minus F0,-1.5315,0.4622,43
+GSE193066,Cholesterol homeostasis,F3 minus F0,-1.6923,0.4495,32
+GSE193066,Cholesterol homeostasis,"slope per stage, early, F0 to F2",-0.2494,0.1957,80
+GSE193066,Cholesterol homeostasis,"slope per stage, early, F0 to F2, at equal NAS",-0.2316,0.1983,80
+GSE193066,Cholesterol homeostasis,"slope per stage, late, F2 to F4",-0.1608,0.2239,63
+GSE193066,Cholesterol homeostasis,"slope per stage, late, F2 to F4, at equal NAS",-0.1686,0.2271,63
+GSE193066,Activity score,F1 minus F0,-0.5743,0.4543,43
+GSE193066,Activity score,F2 minus F0,-0.2443,0.4588,43
+GSE193066,Activity score,F3 minus F0,-0.303,0.4556,32
+GSE193066,Activity score,"slope per stage, early, F0 to F2",0.0871,0.1888,80
+GSE193066,Activity score,"slope per stage, early, F0 to F2, at equal NAS",-0.0369,0.1621,80
+GSE193066,Activity score,"slope per stage, late, F2 to F4",-0.0588,0.2544,63
+GSE193066,Activity score,"slope per stage, late, F2 to F4, at equal NAS",-0.1697,0.2268,63
+GSE193066,NAS (points),F1 minus F0,0.0315,0.7797,43
+GSE193066,NAS (points),F2 minus F0,0.4369,0.783,43
+GSE193066,NAS (points),F3 minus F0,0.8205,0.8418,32
+GSE193066,NAS (points),"slope per stage, early, F0 to F2",0.305,0.2482,80
+GSE193066,NAS (points),"slope per stage, late, F2 to F4",0.3836,0.4211,63
+GSE192959,Hepatocyte,"slope per stage, late, F2 to F4",-0.8107,0.2052,46
+GSE192959,Hepatocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.7535,0.2327,46
+GSE192959,Stellate cell,"slope per stage, late, F2 to F4",0.7883,0.2063,46
+GSE192959,Stellate cell,"slope per stage, late, F2 to F4, at equal NAS",0.7079,0.2333,46
+GSE192959,Cholangiocyte,"slope per stage, late, F2 to F4",0.482,0.2188,46
+GSE192959,Cholangiocyte,"slope per stage, late, F2 to F4, at equal NAS",0.4252,0.2482,46
+GSE192959,Macrophage,"slope per stage, late, F2 to F4",0.033,0.2416,46
+GSE192959,Macrophage,"slope per stage, late, F2 to F4, at equal NAS",0.108,0.2737,46
+GSE192959,Lymphocyte,"slope per stage, late, F2 to F4",0.613,0.228,46
+GSE192959,Lymphocyte,"slope per stage, late, F2 to F4, at equal NAS",0.6122,0.2594,46
+GSE192959,Endothelium,"slope per stage, late, F2 to F4",-0.2751,0.2408,46
+GSE192959,Endothelium,"slope per stage, late, F2 to F4, at equal NAS",-0.4442,0.2682,46
+GSE192959,Immediate-early genes,"slope per stage, late, F2 to F4",0.2294,0.2445,46
+GSE192959,Immediate-early genes,"slope per stage, late, F2 to F4, at equal NAS",0.2621,0.278,46
+GSE192959,Inflammatory response,"slope per stage, late, F2 to F4",0.4633,0.2315,46
+GSE192959,Inflammatory response,"slope per stage, late, F2 to F4, at equal NAS",0.5421,0.2621,46
+GSE192959,TNFA signalling via NFKB,"slope per stage, late, F2 to F4",0.1789,0.2455,46
+GSE192959,TNFA signalling via NFKB,"slope per stage, late, F2 to F4, at equal NAS",0.1692,0.2793,46
+GSE192959,Interferon gamma response,"slope per stage, late, F2 to F4",0.2942,0.2402,46
+GSE192959,Interferon gamma response,"slope per stage, late, F2 to F4, at equal NAS",0.3453,0.2727,46
+GSE192959,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4",0.4774,0.2246,46
+GSE192959,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4, at equal NAS",0.3532,0.2522,46
+GSE192959,Fatty acid metabolism,"slope per stage, late, F2 to F4",-0.8795,0.1981,46
+GSE192959,Fatty acid metabolism,"slope per stage, late, F2 to F4, at equal NAS",-0.8254,0.2247,46
+GSE192959,Cholesterol homeostasis,"slope per stage, late, F2 to F4",-0.7978,0.2113,46
+GSE192959,Cholesterol homeostasis,"slope per stage, late, F2 to F4, at equal NAS",-0.684,0.2375,46
+GSE192959,Activity score,"slope per stage, late, F2 to F4",-0.3446,0.2312,46
+GSE192959,Activity score,"slope per stage, late, F2 to F4, at equal NAS",-0.7018,0.2347,46
+GSE192959,NAS (points),"slope per stage, late, F2 to F4",1.0398,0.3043,46
+GSE193080,Hepatocyte,F1 minus F0,-0.6558,0.3244,25
+GSE193080,Hepatocyte,F2 minus F0,-0.7638,0.3482,15
+GSE193080,Hepatocyte,F3 minus F0,-0.5948,0.368,19
+GSE193080,Hepatocyte,F4 minus F0,-1.2858,0.3865,15
+GSE193080,Hepatocyte,"slope per stage, early, F0 to F2",-0.3271,0.2453,35
+GSE193080,Hepatocyte,"slope per stage, early, F0 to F2, at equal NAS",-0.3572,0.2498,35
+GSE193080,Hepatocyte,"slope per stage, late, F2 to F4",-0.261,0.2234,34
+GSE193080,Hepatocyte,"slope per stage, late, F2 to F4, at equal NAS",-0.2833,0.232,34
+GSE193080,Stellate cell,F1 minus F0,0.7574,0.514,25
+GSE193080,Stellate cell,F2 minus F0,0.7745,0.5391,15
+GSE193080,Stellate cell,F3 minus F0,0.9466,0.5552,19
+GSE193080,Stellate cell,F4 minus F0,1.7261,0.5382,15
+GSE193080,Stellate cell,"slope per stage, early, F0 to F2",0.3132,0.2373,35
+GSE193080,Stellate cell,"slope per stage, early, F0 to F2, at equal NAS",0.2845,0.2417,35
+GSE193080,Stellate cell,"slope per stage, late, F2 to F4",0.4758,0.2083,34
+GSE193080,Stellate cell,"slope per stage, late, F2 to F4, at equal NAS",0.46,0.2167,34
+GSE193080,Cholangiocyte,F1 minus F0,0.5823,0.3757,25
+GSE193080,Cholangiocyte,F2 minus F0,0.6825,0.3565,15
+GSE193080,Cholangiocyte,F3 minus F0,1.5217,0.4227,19
+GSE193080,Cholangiocyte,F4 minus F0,2.0057,0.3975,15
+GSE193080,Cholangiocyte,"slope per stage, early, F0 to F2",0.293,0.1922,35
+GSE193080,Cholangiocyte,"slope per stage, early, F0 to F2, at equal NAS",0.2299,0.1839,35
+GSE193080,Cholangiocyte,"slope per stage, late, F2 to F4",0.6616,0.1755,34
+GSE193080,Cholangiocyte,"slope per stage, late, F2 to F4, at equal NAS",0.6283,0.1809,34
+GSE193080,Macrophage,F1 minus F0,1.0135,0.4236,25
+GSE193080,Macrophage,F2 minus F0,0.8196,0.4656,15
+GSE193080,Macrophage,F3 minus F0,0.6426,0.4111,19
+GSE193080,Macrophage,F4 minus F0,0.2035,0.585,15
+GSE193080,Macrophage,"slope per stage, early, F0 to F2",0.289,0.2496,35
+GSE193080,Macrophage,"slope per stage, early, F0 to F2, at equal NAS",0.3367,0.2507,35
+GSE193080,Macrophage,"slope per stage, late, F2 to F4",-0.308,0.2234,34
+GSE193080,Macrophage,"slope per stage, late, F2 to F4, at equal NAS",-0.2525,0.2284,34
+GSE193080,Lymphocyte,F1 minus F0,0.6969,0.4664,25
+GSE193080,Lymphocyte,F2 minus F0,0.9725,0.4929,15
+GSE193080,Lymphocyte,F3 minus F0,1.2659,0.4675,19
+GSE193080,Lymphocyte,F4 minus F0,2.0819,0.4881,15
+GSE193080,Lymphocyte,"slope per stage, early, F0 to F2",0.4441,0.2333,35
+GSE193080,Lymphocyte,"slope per stage, early, F0 to F2, at equal NAS",0.4421,0.2398,35
+GSE193080,Lymphocyte,"slope per stage, late, F2 to F4",0.5547,0.1764,34
+GSE193080,Lymphocyte,"slope per stage, late, F2 to F4, at equal NAS",0.6156,0.1771,34
+GSE193080,Endothelium,F1 minus F0,0.5159,0.4262,25
+GSE193080,Endothelium,F2 minus F0,0.3495,0.5567,15
+GSE193080,Endothelium,F3 minus F0,-0.1427,0.4757,19
+GSE193080,Endothelium,F4 minus F0,0.4061,0.5322,15
+GSE193080,Endothelium,"slope per stage, early, F0 to F2",0.1065,0.2498,35
+GSE193080,Endothelium,"slope per stage, early, F0 to F2, at equal NAS",0.1023,0.2567,35
+GSE193080,Endothelium,"slope per stage, late, F2 to F4",0.0283,0.2554,34
+GSE193080,Endothelium,"slope per stage, late, F2 to F4, at equal NAS",0.0081,0.2656,34
+GSE193080,Immediate-early genes,F1 minus F0,-0.3806,0.5484,25
+GSE193080,Immediate-early genes,F2 minus F0,-0.5825,0.5537,15
+GSE193080,Immediate-early genes,F3 minus F0,-1.1259,0.5495,19
+GSE193080,Immediate-early genes,F4 minus F0,-0.5206,0.5994,15
+GSE193080,Immediate-early genes,"slope per stage, early, F0 to F2",-0.2734,0.2568,35
+GSE193080,Immediate-early genes,"slope per stage, early, F0 to F2, at equal NAS",-0.3023,0.2619,35
+GSE193080,Immediate-early genes,"slope per stage, late, F2 to F4",0.0309,0.2108,34
+GSE193080,Immediate-early genes,"slope per stage, late, F2 to F4, at equal NAS",-0.0208,0.2156,34
+GSE193080,Inflammatory response,F1 minus F0,0.9667,0.408,25
+GSE193080,Inflammatory response,F2 minus F0,0.4094,0.524,15
+GSE193080,Inflammatory response,F3 minus F0,0.8541,0.4035,19
+GSE193080,Inflammatory response,F4 minus F0,0.9305,0.4782,15
+GSE193080,Inflammatory response,"slope per stage, early, F0 to F2",0.0523,0.2887,35
+GSE193080,Inflammatory response,"slope per stage, early, F0 to F2, at equal NAS",0.1143,0.2881,35
+GSE193080,Inflammatory response,"slope per stage, late, F2 to F4",0.2606,0.2246,34
+GSE193080,Inflammatory response,"slope per stage, late, F2 to F4, at equal NAS",0.2879,0.233,34
+GSE193080,TNFA signalling via NFKB,F1 minus F0,0.5148,0.5832,25
+GSE193080,TNFA signalling via NFKB,F2 minus F0,-0.0896,0.5816,15
+GSE193080,TNFA signalling via NFKB,F3 minus F0,-0.1354,0.5865,19
+GSE193080,TNFA signalling via NFKB,F4 minus F0,0.1048,0.5859,15
+GSE193080,TNFA signalling via NFKB,"slope per stage, early, F0 to F2",-0.1567,0.2829,35
+GSE193080,TNFA signalling via NFKB,"slope per stage, early, F0 to F2, at equal NAS",-0.116,0.2871,35
+GSE193080,TNFA signalling via NFKB,"slope per stage, late, F2 to F4",0.0972,0.1936,34
+GSE193080,TNFA signalling via NFKB,"slope per stage, late, F2 to F4, at equal NAS",0.0675,0.2003,34
+GSE193080,Interferon gamma response,F1 minus F0,1.0051,0.3284,25
+GSE193080,Interferon gamma response,F2 minus F0,0.7702,0.4561,15
+GSE193080,Interferon gamma response,F3 minus F0,1.3128,0.3346,19
+GSE193080,Interferon gamma response,F4 minus F0,1.3176,0.36,15
+GSE193080,Interferon gamma response,"slope per stage, early, F0 to F2",0.2611,0.2795,35
+GSE193080,Interferon gamma response,"slope per stage, early, F0 to F2, at equal NAS",0.3134,0.281,35
+GSE193080,Interferon gamma response,"slope per stage, late, F2 to F4",0.2737,0.2182,34
+GSE193080,Interferon gamma response,"slope per stage, late, F2 to F4, at equal NAS",0.3359,0.2217,34
+GSE193080,Epithelial-mesenchymal transition,F1 minus F0,1.2449,0.3504,25
+GSE193080,Epithelial-mesenchymal transition,F2 minus F0,1.0436,0.3671,15
+GSE193080,Epithelial-mesenchymal transition,F3 minus F0,1.4246,0.3868,19
+GSE193080,Epithelial-mesenchymal transition,F4 minus F0,1.7746,0.3509,15
+GSE193080,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2",0.3772,0.2585,35
+GSE193080,Epithelial-mesenchymal transition,"slope per stage, early, F0 to F2, at equal NAS",0.3599,0.2649,35
+GSE193080,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4",0.3655,0.1981,34
+GSE193080,Epithelial-mesenchymal transition,"slope per stage, late, F2 to F4, at equal NAS",0.3482,0.2059,34
+GSE193080,Fatty acid metabolism,F1 minus F0,-0.5862,0.2664,25
+GSE193080,Fatty acid metabolism,F2 minus F0,-0.528,0.255,15
+GSE193080,Fatty acid metabolism,F3 minus F0,-0.5215,0.3245,19
+GSE193080,Fatty acid metabolism,F4 minus F0,-1.0692,0.3909,15
+GSE193080,Fatty acid metabolism,"slope per stage, early, F0 to F2",-0.1995,0.236,35
+GSE193080,Fatty acid metabolism,"slope per stage, early, F0 to F2, at equal NAS",-0.2326,0.2396,35
+GSE193080,Fatty acid metabolism,"slope per stage, late, F2 to F4",-0.2706,0.2286,34
+GSE193080,Fatty acid metabolism,"slope per stage, late, F2 to F4, at equal NAS",-0.3274,0.2337,34
+GSE193080,Cholesterol homeostasis,F1 minus F0,-0.652,0.494,25
+GSE193080,Cholesterol homeostasis,F2 minus F0,-0.8578,0.4864,15
+GSE193080,Cholesterol homeostasis,F3 minus F0,-0.7792,0.544,19
+GSE193080,Cholesterol homeostasis,F4 minus F0,-1.086,0.5276,15
+GSE193080,Cholesterol homeostasis,"slope per stage, early, F0 to F2",-0.3843,0.2423,35
+GSE193080,Cholesterol homeostasis,"slope per stage, early, F0 to F2, at equal NAS",-0.3952,0.2487,35
+GSE193080,Cholesterol homeostasis,"slope per stage, late, F2 to F4",-0.1141,0.2191,34
+GSE193080,Cholesterol homeostasis,"slope per stage, late, F2 to F4, at equal NAS",-0.1336,0.2277,34
+GSE193080,Activity score,F1 minus F0,-0.4946,0.5345,25
+GSE193080,Activity score,F2 minus F0,-0.1031,0.6083,15
+GSE193080,Activity score,F3 minus F0,-0.2738,0.5855,19
+GSE193080,Activity score,F4 minus F0,-0.3497,0.6584,15
+GSE193080,Activity score,"slope per stage, early, F0 to F2",0.037,0.2391,35
+GSE193080,Activity score,"slope per stage, early, F0 to F2, at equal NAS",-0.0829,0.204,35
+GSE193080,Activity score,"slope per stage, late, F2 to F4",-0.1233,0.2531,34
+GSE193080,Activity score,"slope per stage, late, F2 to F4, at equal NAS",-0.3059,0.2183,34
+GSE193080,NAS (points),F1 minus F0,0.1,0.5826,25
+GSE193080,NAS (points),F2 minus F0,0.6,0.7149,15
+GSE193080,NAS (points),F3 minus F0,0.4857,0.6485,19
+GSE193080,NAS (points),F4 minus F0,1.6,0.8028,15
+GSE193080,NAS (points),"slope per stage, early, F0 to F2",0.34,0.3779,35
+GSE193080,NAS (points),"slope per stage, late, F2 to F4",0.5,0.3888,34

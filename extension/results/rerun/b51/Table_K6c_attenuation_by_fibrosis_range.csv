@@ -1,7 +1,7 @@
 patients,n,contrast,peaks with P < 0.01 in this subset,expected by chance,"effect left, peaks selected in the subset","effect left, peaks selected in the whole cohort",FDR < 0.05 without adjustment
-all stages,99,fibrosis stage,16545,696,0.23,0.23,17991
-all stages,99,NAS,5870,696,0.91,0.91,2990
-up to F2,95,fibrosis stage,9871,696,0.35,0.29,6949
-up to F2,95,NAS,5634,696,0.87,0.9,2543
-F0 and F1,86,fibrosis stage,1033,696,0.74,0.37,0
-F0 and F1,86,NAS,5076,696,0.86,0.87,1996
+all stages,99,fibrosis stage,16473,696,0.23,0.23,17894
+all stages,99,NAS,5837,696,0.91,0.91,2944
+up to F2,95,fibrosis stage,9801,696,0.35,0.29,6834
+up to F2,95,NAS,5587,696,0.87,0.9,2508
+F0 and F1,86,fibrosis stage,1011,696,0.74,0.37,0
+F0 and F1,86,NAS,5040,696,0.86,0.87,1959

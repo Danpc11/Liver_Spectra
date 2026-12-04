@@ -1,6 +1,6 @@
 # Changelog
 
-## Extension (`extension/`, tags ext-v0.1.0 to ext-v0.16.0) — 2026-12-04
+## Extension (`extension/`, tags ext-v0.1.0 to ext-v0.17.0) — 2026-12-04
 Analyses with public data added after v1.0.0. They do not change the tables of the main pipeline except where stated.
 * ext-v0.1.0 to 0.5.0: robust meta-analysis of eight cohorts, composition and activity axes, paired cohorts, measurement model,
   audit, sample size, reduced panels, positional spectra against composition and gene length (steps 19-40).
@@ -20,6 +20,8 @@ Analyses with public data added after v1.0.0. They do not change the tables of t
 * ext-v0.16.0: fifth external review. Three nulls and their diagnostics in step 50; attenuation by range of fibrosis in steps 51
   and 56 (the composition result holds for advanced fibrosis; about half of the stage effect remains up to F2); two references for
   the reversal fraction in step 52; launcher conditions; label of step 36.
+* ext-v0.17.0: sixth external review (cross-fitted strata null in step 50; ranges of fibrosis with and without controls in step 56;
+  one variance model in step 51; intervals of both ratios in step 52) and step 57, stage-resolved trajectories.
 * Main pipeline: `scripts/05_composition_distance_tads.py` and `scripts/audit_numbers.py` corrected twice for Table S5k
   (neighbourhoods within one TAD). **Table S5k has to be regenerated** (`make analysis && make audit`); the expected result is no
   enrichment (observed / chance = 1).

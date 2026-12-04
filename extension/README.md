@@ -7,7 +7,7 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–56 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19–57 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
@@ -55,6 +55,7 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 27 | Checks of the second review; permutation null of the primary model | **48, 50** | scripted, run (50: 10 permutations of each of three nulls) |
 | 28 | H3K27ac, reversibility, pathways, regulons and networks, integrated targets | **51, 52, 53, 54** | scripted, run |
 | 29 | DNA methylation with advanced fibrosis; specificity of the composition scores | **55, 55b, 55c, 56** | scripted, run |
+| 30 | Stage-resolved trajectories of composition, inflammation and activity | **57** | scripted, run |
 
 Re-run check: steps 31–35 reproduce the tables of the analysis (modules identical; `Table_Y1`, `Table_Y5` identical;
 measurement model 0.96 [0.51, 1.34] against 0.96 [0.51, 1.37], the difference is the bootstrap seed).
@@ -295,17 +296,17 @@ in patients without a second biopsy, so it shares no sample with the change.
 
 | programme | gap NASH - no NASH | surgery, NASH resolved (n 14) | diet, NASH resolved (n 6) | diet, NASH persists (n 16) |
 |---|---|---|---|---|
-| activity, NAS points | 1.17 (0.28 to 1.94) | -3.68 (-4.73 to -2.90) | -0.64 (-1.23 to -0.15) | -0.32 (-1.36 to 0.78) |
-| module M3, NAS points | 1.37 (0.35 to 2.40) | -6.53 (-7.81 to -5.19) | -1.48 (-2.70 to -0.29) | -1.06 (-2.64 to 0.62) |
-| module M2, NAS points | 1.36 (0.19 to 2.34) | -3.95 (-5.12 to -2.86) | -0.39 (-1.33 to 0.84) | -0.70 (-2.08 to 0.75) |
-| composition, fibrosis stages | 0.36 (0.02 to 0.74) | -0.29 (-0.54 to -0.10) | -0.06 (-0.36 to 0.59) | 0.13 (-0.16 to 0.41) |
+| activity, NAS points | 1.17 (0.36 to 1.94) | -3.68 (-4.73 to -2.91) | -0.64 (-1.31 to -0.12) | -0.32 (-1.31 to 0.85) |
+| module M3, NAS points | 1.37 (0.19 to 2.48) | -6.53 (-7.68 to -5.22) | -1.48 (-2.46 to -0.34) | -1.06 (-2.68 to 0.61) |
+| module M2, NAS points | 1.36 (0.19 to 2.40) | -3.95 (-5.15 to -2.99) | -0.39 (-1.38 to 0.95) | -0.70 (-2.06 to 0.88) |
+| composition, fibrosis stages | 0.36 (0.03 to 0.75) | -0.29 (-0.54 to -0.09) | -0.06 (-0.36 to 0.59) | 0.13 (-0.14 to 0.40) |
 
 - The activity programme is reversible within a year and the size of the reversal follows the outcome: several NAS points after
   surgery, under one point after diet with resolution, none measurable when NASH persists.
 - Composition moves by a third of a stage after surgery and not at all with diet. Expressed as a fraction of the baseline gap this
   is 0.82 or 2.18 depending on the reference used for the gap (`Table_RM1`): the fraction is not a quantity to quote.
 - The ratio change / gap (reversal fraction) is in `Table_RM1`; the gap in this obese cohort is small and its interval wide, so
-  the ratios are unstable (after surgery 3.15, interval 1.74 to 14.34: beyond the level of obese patients without NASH and
+  the ratios are unstable (after surgery 3.15, interval 1.81 to 10.31: beyond the level of obese patients without NASH and
   outside the range of an exponential relaxation). No half-time is reported: in no group do R and its interval lie within 0 to 1.
   The data show a fall between biopsies, not how long it takes. The changes in units are the robust quantity. Microarray compression makes them lower bounds.
 
@@ -515,11 +516,66 @@ Six points, all reproduced and corrected.
    In H3K27ac up to F1 only 1,033 peaks pass P < 0.01 against 696 expected by chance and none passes FDR 0.05, so the
    re-selected set is mostly chance findings; the fixed set gives 0.37. In RNA, with the gene set fixed, more than half of the
    stage effect remains when the patients are restricted to F0-F2, and the contrast with NAS narrows (0.55 against 0.72).
-   **Consequence for the claim: composition accounts for most of the transcriptomic and chromatin signature of advanced fibrosis
-   (F3-F4); in early fibrosis about half of the stage effect is not removed by the scores.**
+   Consequence for the claim, as first written: "composition accounts for the signature of advanced fibrosis (F3-F4)". That
+   wording went beyond the comparison and is replaced in the sixth review below.
 3. **Launcher.** Optional variables are initialised empty; step 53 also requires COLLECTRI; step 55 also requires MANIFEST and CHROM.
 4. **Step 52, denominator.** `Table_RM1` now gives the reversal fraction with two references (independent patients; the group's
    own baseline against patients without NASH). For composition after surgery they give 0.82 and 2.18. The fraction is not quoted;
    the change between biopsies in histological units and the 119 reversed genes are.
 5. **Step 36, label.** "No true change" is now "no treatment": the latent burden drifts between biopsies also without treatment
    (SD 0.42 latent SD with stability 0.91).
+
+## Sixth external review and stage-resolved trajectories (ext-v0.17.0, 2026-12-04; review of main at 43dc421)
+
+1. **Step 50, strata null.** With leave-one-out predictions ranked together, a patient's NAS still reached the patient's own
+   stratum through the predictions of the others. The strata now come from two-fold cross-fitting (each half of the cohort is
+   predicted from a fit on the other half; thirds within half and stage), so a stratum never depends on the patient's own NAS.
+   Ten draws: median 3 robust genes, maximum 44 (observed 440); genes with FDR < 0.05, maximum 257 (observed 1,274). It keeps
+   4.7 to 19.5 % of the covariate relation by cohort (observed 11.5 to 21.9 %; within-stage null 3.4 to 19.4 %). It is a
+   sensitivity analysis on the clinical scale and an approximate null, like the other two. Across the three nulls the largest
+   count in any draw is 44, a tenth of the observed.
+2. **Steps 51 and 56, range of fibrosis.** The sentence about F3-F4 is withdrawn: H3K27ac has 4 biopsies at F3 and none at F4,
+   and the early RNA subsets included 45 controls without NAFLD. `Table_SC4` now gives each range with and without controls and
+   the late range on its own (stage effect left after adjustment, median over cohorts; NAS in brackets):
+
+   | patients | cohorts | stage effect left | NAS effect left |
+   |---|---|---|---|
+   | F0 to F4, no controls | 8 | 0.27 (0.15 to 0.53) | 0.80 |
+   | F0 to F2, no controls | 7 | 0.55 (0.27 to 0.81) | 0.73 |
+   | F0 to F1, no controls | 6 | 0.47 (0.32 to 0.89) | 0.76 |
+   | F2 to F4 | 6 | 0.36 (0.25 to 0.54) | 0.79 |
+
+   The attenuation depends on the range studied: it is largest over the whole range, and within either half a third to a half
+   of the stage effect is left. In every range the scores remove more of the stage effect than of the NAS effect.
+3. **Step 51, two counts.** `Table_K6c` estimated the variance moderation on the tested peaks only and `Table_K1c` on all peaks.
+   Both now use all peaks: 17,894 in both tables; the ratios are unchanged.
+4. **Step 52, intervals.** Each ratio is now followed by its own interval, and the gap of the group itself has one (pairs and
+   reference patients resampled together). For composition after surgery that gap is 0.14 (-0.33 to 0.61), which is why the
+   ratio of 2.18 has an interval from -13 to 18. Intervals now come from 4,000 resamples (they moved in the second decimal
+   between runs of 500; diet with resolution has 6 pairs: activity -0.64, -1.31 to -0.12).
+
+**Step 57, stage-resolved trajectories** (`rerun/b57`, `Fig_stage_trajectories.png`). Estimates by stage with their intervals,
+without a significance filter; eight cohorts, patients with NAFLD. Slopes per stage, pooled (SD of the score; NAS in points):
+
+| score | F0 to F2 | F2 to F4 |
+|---|---|---|
+| hepatocyte markers | -0.30 (-0.40 to -0.19) | -0.42 (-0.58 to -0.26) |
+| stellate cell markers | +0.19 (0.08 to 0.29) | +0.48 (0.34 to 0.63) |
+| cholangiocyte markers | +0.28 (0.19 to 0.37) | +0.60 (0.47 to 0.74) |
+| macrophage markers | +0.16 (0.05 to 0.28) | -0.18 (-0.34 to -0.02) |
+| lymphocyte markers | +0.26 (0.16 to 0.36) | +0.25 (0.05 to 0.44) |
+| endothelium markers | -0.05 (-0.17 to 0.08) | -0.15 (-0.30 to 0.00) |
+| inflammatory response | +0.25 (0.15 to 0.36) | +0.20 (-0.01 to 0.41) |
+| TNFA signalling via NFKB | +0.27 (0.17 to 0.36) | +0.20 (0.05 to 0.35) |
+| interferon gamma response | +0.20 (0.09 to 0.31) | +0.08 (-0.13 to 0.29) |
+| epithelial-mesenchymal transition | +0.23 (0.13 to 0.32) | +0.44 (0.29 to 0.59) |
+| fatty acid metabolism | -0.23 (-0.33 to -0.13) | -0.45 (-0.61 to -0.29) |
+| activity score | +0.29 (0.16 to 0.43) | -0.42 (-0.57 to -0.27) |
+| NAS | +0.89 (0.60 to 1.18) | +0.22 (-0.19 to 0.63) |
+
+Reading. Composition changes from the first stage and progressively (hepatocyte markers fall, cholangiocyte, lymphocyte and
+stellate markers rise), and the stromal and ductular change doubles its pace from F2 on, with the epithelial-mesenchymal
+programme. The inflammatory programmes and NAS rise early and flatten after F2-F3; macrophage markers and the activity score
+turn down in the late segment. At equal NAS the early slopes of composition and inflammation remain (`Table_ST2`), and the
+activity score no longer rises with stage (+0.02), as expected of a score defined by NAS. The activity score is built from
+genes selected in these cohorts, so its trajectory is descriptive.

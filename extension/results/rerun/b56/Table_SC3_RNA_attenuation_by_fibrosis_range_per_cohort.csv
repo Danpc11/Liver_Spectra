@@ -1,22 +1,49 @@
 cohort,patients,n,stage effect left (median ratio),NAS effect left (median ratio)
-GSE130970,all stages,78,0.291,0.899
-GSE130970,up to F2,62,0.743,0.729
-GSE130970,up to F1,53,0.912,0.763
-GSE135251,all stages,216,0.515,0.714
-GSE135251,up to F2,148,0.924,0.695
-GSE135251,up to F1,95,1.019,0.919
-GSE162694,all stages,117,0.251,0.882
-GSE162694,up to F2,108,0.644,0.568
-GSE162694,up to F1,82,0.632,0.502
-GSE174478,all stages,94,0.269,0.738
-GSE174478,up to F2,59,0.477,0.73
-GSE174478,up to F1,36,0.32,0.876
-GSE281797,all stages,94,0.274,0.795
-GSE281797,up to F2,88,0.27,0.724
-GSE281797,up to F1,68,0.421,0.707
-GSE193066,all stages,106,0.386,0.795
-GSE193066,up to F2,80,0.509,0.658
-GSE193066,up to F1,43,0.524,0.489
-GSE192959,all stages,48,0.229,0.845
-GSE193080,all stages,59,0.147,0.603
-GSE193080,up to F2,35,0.545,0.744
+GSE130970,"all stages, with controls",78,0.291,0.899
+GSE130970,controls to F2,62,0.743,0.729
+GSE130970,controls to F1,53,0.912,0.763
+GSE130970,"F0 to F4, no controls",74,0.359,0.935
+GSE130970,"F0 to F2, no controls",58,0.811,0.729
+GSE130970,"F0 to F1, no controls",49,0.892,0.808
+GSE135251,"all stages, with controls",216,0.515,0.714
+GSE135251,controls to F2,148,0.924,0.695
+GSE135251,controls to F1,95,1.019,0.919
+GSE135251,"F0 to F4, no controls",206,0.527,0.699
+GSE135251,"F0 to F2, no controls",138,0.779,0.768
+GSE135251,"F0 to F1, no controls",85,0.554,0.933
+GSE135251,F2 to F4,121,0.536,0.593
+GSE162694,"all stages, with controls",117,0.251,0.882
+GSE162694,controls to F2,108,0.644,0.568
+GSE162694,controls to F1,82,0.632,0.502
+GSE162694,"F0 to F4, no controls",86,0.239,0.861
+GSE162694,"F0 to F2, no controls",77,0.786,0.608
+GSE162694,"F0 to F1, no controls",51,0.409,0.535
+GSE162694,F2 to F4,35,0.29,1.009
+GSE174478,"all stages, with controls",94,0.269,0.738
+GSE174478,controls to F2,59,0.477,0.73
+GSE174478,controls to F1,36,0.32,0.876
+GSE174478,"F0 to F4, no controls",94,0.269,0.738
+GSE174478,"F0 to F2, no controls",59,0.477,0.73
+GSE174478,"F0 to F1, no controls",36,0.32,0.876
+GSE174478,F2 to F4,58,0.341,0.682
+GSE281797,"all stages, with controls",94,0.274,0.795
+GSE281797,controls to F2,88,0.27,0.724
+GSE281797,controls to F1,68,0.421,0.707
+GSE281797,"F0 to F4, no controls",94,0.274,0.795
+GSE281797,"F0 to F2, no controls",88,0.27,0.724
+GSE281797,"F0 to F1, no controls",68,0.421,0.707
+GSE193066,"all stages, with controls",106,0.386,0.795
+GSE193066,controls to F2,80,0.509,0.658
+GSE193066,controls to F1,43,0.524,0.489
+GSE193066,"F0 to F4, no controls",106,0.386,0.795
+GSE193066,"F0 to F2, no controls",80,0.509,0.658
+GSE193066,"F0 to F1, no controls",43,0.524,0.489
+GSE193066,F2 to F4,63,0.498,0.964
+GSE192959,"all stages, with controls",48,0.229,0.845
+GSE192959,"F0 to F4, no controls",48,0.229,0.845
+GSE192959,F2 to F4,46,0.247,0.889
+GSE193080,"all stages, with controls",59,0.147,0.603
+GSE193080,controls to F2,35,0.545,0.744
+GSE193080,"F0 to F4, no controls",59,0.147,0.603
+GSE193080,"F0 to F2, no controls",35,0.545,0.744
+GSE193080,F2 to F4,34,0.373,0.615

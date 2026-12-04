@@ -76,12 +76,12 @@ for k, lab in [('fib', 'fibrosis stage'), ('nas', 'NAS')]:
 K1 = pd.DataFrame(rows); K1.to_csv(f'{OUT}/Table_K1c_counts.csv', index=False); K2 = pd.DataFrame(att); K2.to_csv(f'{OUT}/Table_K2c_attenuation.csv', index=False); pd.set_option('display.width', 250, 'display.max_colwidth', 70); print(K1.to_string(index=False)); print(K2.T.to_string(), flush=True)
 
 # ---------- attenuation by range of fibrosis ----------
-# The cohort is 71 F0, 15 F1, 9 F2, 4 F3. The models are refitted in the patients up to F2 and up to F1. Two peak sets: those
+# The cohort is 71 F0, 15 F1, 9 F2, 4 F3 and no F4: this table says how the attenuation changes with the range, not what happens in F3-F4. The models are refitted in the patients up to F2 and up to F1. Two peak sets: those
 # selected in the subset itself (P < 0.01 without adjustment; in a subset with little signal many of them are chance findings,
 # and a chance finding is not attenuated by any covariate) and those selected in the whole cohort (fixed set).
 rr = []; full = {k: fU[k].loc[tested].index[fU[k].loc[tested].P < 0.01] for k in ('fib', 'nas')}
 for lab_, keep_ in [('all stages', fib.values <= 9), ('up to F2', fib.values <= 2), ('F0 and F1', fib.values <= 1)]:
-    Ls = L.loc[tested, np.array(cols)[keep_]]; u_ = moderated(Ls, base[keep_], ['fib', 'nas']); a_ = moderated(Ls, dA[keep_], ['fib', 'nas'])
+    Ls = L.loc[:, np.array(cols)[keep_]]; u_ = moderated(Ls, base[keep_], ['fib', 'nas']); a_ = moderated(Ls, dA[keep_], ['fib', 'nas']); u_ = {k: v.loc[tested] for k, v in u_.items()}; a_ = {k: v.loc[tested] for k, v in a_.items()}   # variance moderation on all peaks, as in Table_K1c; marker peaks are fitted and not tested
     for k, lab in [('fib', 'fibrosis stage'), ('nas', 'NAS')]:
         g_ = u_[k].index[u_[k].P < 0.01]; rr.append({'patients': lab_, 'n': int(keep_.sum()), 'contrast': lab, 'peaks with P < 0.01 in this subset': len(g_), 'expected by chance': round(0.01 * len(tested)), 'effect left, peaks selected in the subset': round(float((a_[k].beta[g_] / u_[k].beta[g_]).median()), 2),
                    'effect left, peaks selected in the whole cohort': round(float((a_[k].beta[full[k]] / u_[k].beta[full[k]]).median()), 2), 'FDR < 0.05 without adjustment': int((bh(u_[k].P.values) < 0.05).sum())})

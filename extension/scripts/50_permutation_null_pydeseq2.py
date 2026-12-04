@@ -14,15 +14,16 @@ Two nulls (argument 8):
                left of its relation with expression. The simulated NAS is not on the clinical scale (values outside 0 to 8,
                not integer) and the residuals are treated as exchangeable across stages, which they are not.
     strata     observed NAS values are permuted among patients of the same cohort, the same stage and the same third of the NAS
-               predicted from the other covariates (leave-one-out prediction from one fit per cohort; thirds taken within
-               stage; one stratum when the stage has fewer than nine patients).
+               predicted from the other covariates (two-fold cross-fitting; thirds within half of the cohort and stage; groups
+               of fewer than nine patients are permuted within stage). A patient's stratum never depends on that patient's NAS.
+               It is still an approximate null: the strata are coarse and keep the covariate relation only in part.
                Values stay on the scale and within their stage; the relation with the covariates is kept in part.
 No permutation null is exact for the adjusted model. Table_RV7 (argument 8 = diagnose; no refit) states for each null what it
 keeps: the share of the variation of NAS within stage explained by the other covariates, and the share of simulated values
 outside the scale.
 
 Usage: python 50_permutation_null_pydeseq2.py <repo_root> <geo_dir> <geo_series.pkl> <primary_per_cohort.pkl> <outdir> [n_permutations=30] [n_cpus] [null=stage|residual|strata|diagnose]
-Output: perm/perm_NNN.pkl and Table_RV5_permutation_null_pydeseq2.csv (stage); perm_residual/ and Table_RV6_permutation_null_covariate_preserving.csv (residual); perm_strata_loo/ and Table_RV8_permutation_null_strata.csv (strata); Table_RV7_null_diagnostics.csv (diagnose)
+Output: perm/perm_NNN.pkl and Table_RV5_permutation_null_pydeseq2.csv (stage); perm_residual/ and Table_RV6_permutation_null_covariate_preserving.csv (residual); perm_strata_xfit/ and Table_RV8_permutation_null_strata.csv (strata); Table_RV7_null_diagnostics.csv (diagnose)
 """
 import os, sys, pickle
 os.environ['LS_ROOT'], os.environ['LS_GEO'], os.environ['LS_SERIES'] = sys.argv[1:4]
@@ -32,7 +33,7 @@ from scipy import special
 import pyannotables as pa
 from ext_common import COHORTS, NAMES, MARKERS, IEG, load, to_ids, zmat, dl_meta
 
-PER = pickle.load(open(sys.argv[4], 'rb')); OUT = sys.argv[5]; NPERM = int(sys.argv[6]) if len(sys.argv) > 6 else 30; NCPU = int(sys.argv[7]) if len(sys.argv) > 7 else min(16, os.cpu_count() or 1); NULL = sys.argv[8] if len(sys.argv) > 8 else 'stage'; assert NULL in ('stage', 'residual', 'strata', 'diagnose'); PD = {'stage': 'perm', 'residual': 'perm_residual', 'strata': 'perm_strata_loo', 'diagnose': 'perm_diag'}[NULL]; TAB = {'stage': 'Table_RV5_permutation_null_pydeseq2.csv', 'residual': 'Table_RV6_permutation_null_covariate_preserving.csv', 'strata': 'Table_RV8_permutation_null_strata.csv', 'diagnose': 'unused.csv'}[NULL]; os.makedirs(f'{OUT}/{PD}', exist_ok=True)
+PER = pickle.load(open(sys.argv[4], 'rb')); OUT = sys.argv[5]; NPERM = int(sys.argv[6]) if len(sys.argv) > 6 else 30; NCPU = int(sys.argv[7]) if len(sys.argv) > 7 else min(16, os.cpu_count() or 1); NULL = sys.argv[8] if len(sys.argv) > 8 else 'stage'; assert NULL in ('stage', 'residual', 'strata', 'diagnose'); PD = {'stage': 'perm', 'residual': 'perm_residual', 'strata': 'perm_strata_xfit', 'diagnose': 'perm_diag'}[NULL]; TAB = {'stage': 'Table_RV5_permutation_null_pydeseq2.csv', 'residual': 'Table_RV6_permutation_null_covariate_preserving.csv', 'strata': 'Table_RV8_permutation_null_strata.csv', 'diagnose': 'unused.csv'}[NULL]; os.makedirs(f'{OUT}/{PD}', exist_ok=True)
 T = pa.tables()['homo_sapiens-GRCh38-ensembl100']; T = T[~T.index.duplicated()]; GLEN = (T['End'] - T['Start']).astype(float)
 names_all = NAMES.astype(str); NOT_TESTED = set(names_all.index[np.any([names_all.str.match(p).values for p in MARKERS.values()], axis=0) | names_all.isin(IEG).values])
 
@@ -89,15 +90,20 @@ def draw(md, terms, null, rng):
     elif null == 'residual':
         Dc = pd.get_dummies(md[[t for t in terms if t != 'nas']], drop_first=True).astype(float); Dc.insert(0, 'const', 1.0); fitted = Dc.values @ np.linalg.lstsq(Dc.values, nas, rcond=None)[0]; res = nas - fitted; nas = fitted + res[rng.permutation(len(res))]
     else:
-        # NAS predicted from the other covariates, one fit per cohort, leave-one-out (through the hat matrix): the prediction for a
-        # patient does not use that patient's NAS. A fit within each stage, or without leaving the patient out, puts the patient's
-        # own NAS into the strata and leaves true signal in the permuted labels (a first version did: 31 to 48 robust genes per draw).
-        Dc = cov_design(md, terms, True); orig = nas.copy(); H = Dc @ np.linalg.pinv(Dc.T @ Dc) @ Dc.T; h = np.clip(np.diag(H), 0, 0.99); pred = (H @ orig - h * orig) / (1 - h)
+        # NAS predicted from the other covariates by two-fold cross-fitting: the cohort is split once in two halves (fixed seed),
+        # each half is predicted from a fit on the other half, and thirds are taken within half and stage. The stratum of a patient
+        # then depends on the NAS of the other half only, never on the patient's own NAS, directly or through the ranks.
+        # (Leave-one-out predictions ranked together do not have this property: the predictions of the others use the patient's NAS.)
+        Dc = cov_design(md, terms, True); orig = nas.copy(); half = np.random.default_rng(len(md) * 7919).permutation(len(md)) % 2; pred = np.empty(len(md))
+        for h_ in (0, 1): pred[half == h_] = Dc[half == h_] @ np.linalg.lstsq(Dc[half != h_], orig[half != h_], rcond=None)[0]
         for s_ in np.unique(fib):
-            k = np.where(fib == s_)[0]
-            if len(k) < 9: nas[k] = orig[rng.permutation(k)]; continue
-            third = np.argsort(np.argsort(pred[k])) * 3 // len(k)
-            for t_ in range(3): kk = k[third == t_]; nas[kk] = orig[rng.permutation(kk)]
+            for h_ in (0, 1):
+                k = np.where((fib == s_) & (half == h_))[0]
+                if len(k) < 9: continue
+                third = np.argsort(np.argsort(pred[k])) * 3 // len(k)
+                for t_ in range(3): kk = k[third == t_]; nas[kk] = orig[rng.permutation(kk)]
+            small = np.concatenate([np.where((fib == s_) & (half == h_))[0] for h_ in (0, 1) if ((fib == s_) & (half == h_)).sum() < 9] or [np.array([], int)])
+            if len(small): nas[small] = orig[rng.permutation(small)]
     return nas
 
 
