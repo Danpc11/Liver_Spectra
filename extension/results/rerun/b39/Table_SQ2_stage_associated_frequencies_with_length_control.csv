@@ -1,0 +1,9 @@
+spectra,model,"frequencies with stage effect, FDR < 0.05",of
+log spectra,stage only,5547,10007
+log spectra,+ LGI,5717,10007
+log spectra,+ C,2418,10007
+log spectra,+ LGI + C,2960,10007
+deviation (z) spectra,stage only,0,10007
+deviation (z) spectra,+ LGI,0,10007
+deviation (z) spectra,+ C,0,10007
+deviation (z) spectra,+ LGI + C,0,10007
