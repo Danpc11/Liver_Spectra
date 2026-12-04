@@ -7,12 +7,12 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–39 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19–40 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
 | `results/blockN/` | Tables and figures as produced during the analysis, by block |
-| `results/rerun/` | Outputs of steps 21b and 31–39 re-run from the scripts in this folder on 2026-12-04 |
+| `results/rerun/` | Outputs of steps 21b and 31–40 re-run from the scripts in this folder on 2026-12-04 |
 
 ## How to run
 
@@ -47,6 +47,7 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 20 | Reduced gene panels (20 genes per score) | **37** | scripted, re-run |
 | 21 | Positional spectra of the main pipeline against composition and activity programmes | **38** | scripted, re-run |
 | 22 | Spectral results of the main pipeline with control for the long-gene axis and composition | **39** | scripted, re-run |
+| 23 | Sensitivity of the robust label (leave-one-cohort-out, Hartung-Knapp) | **40** | scripted, re-run |
 
 Re-run check: steps 31–35 reproduce the tables of the analysis (modules identical; `Table_Y1`, `Table_Y5` identical;
 measurement model 0.96 [0.51, 1.34] against 0.96 [0.51, 1.37], the difference is the bootstrap seed).
@@ -56,6 +57,25 @@ measurement model 0.96 [0.51, 1.34] against 0.96 [0.51, 1.37], the difference is
 The meta-analysis was implemented three times with small differences. With `ext_common.dl_meta` the headline counts are:
 unadjusted fibrosis 2,076 (table of block 4: 2,077), unadjusted NAS 460 (461), adjusted fibrosis 39 (40), adjusted NAS 399 (399).
 Use `results/rerun/b21/Table_D2_two_axes_summary.csv` from now on.
+
+
+## After external review (ext-v0.5.0)
+
+- **The robust label depends on the estimator of uncertainty** (step 40). Of 399 activity genes and 39 adjusted fibrosis genes, 118 and 4
+  keep the label in all eight leave-one-cohort-out rounds, and none passes FDR < 0.05 with the modified Hartung-Knapp test (with k = 8
+  the smallest attainable FDR is 0.25). The sign is the same in all eight rounds for 386 and 38. Gene lists are therefore sets of
+  consistent direction, not lists of individually significant genes; conclusions rest on set-level replication (held-out cohorts,
+  external cohort, chromatin, protein, permutation null). Scores from the 118-gene core agree with the full set (rho 0.92 to 0.97).
+- **Step 37** no longer lets the held-out cohort enter the expression filter or the module definition. The composition panel keeps
+  rho 0.26 to 0.68 with stage in 8 of 8 held-out cohorts; only 7 of its 20 genes are in all eight fold panels, so the test validates the
+  procedure. Activity panels are unstable across folds and the inflammatory-matrix panel has 3 to 20 genes whatever its nominal size.
+  Scores need a fixed reference: `Table_P4` shows that half a cohort as reference reproduces the score (rho 0.998).
+- **Step 36** now varies how much of the treatment effect the score registers and uses the reliability of the 20-gene panel:
+  from 28 per arm (full score, full response) to 110 (half response) and 174 (panel, half response), against 63 for the binary endpoint.
+- **Step 34**: undefined bootstrap resamples are excluded from the denominator and their share is reported (`Table_W4`).
+- **Step 19**: the docstring lists the files the script writes (R0, R1).
+- **Main pipeline, `scripts/05`**: neighbourhoods "within one TAD" counted the label -1 (outside every domain) as a domain. The
+  function is fixed; step 05 has to be re-run and the audit value (now a placeholder, 0.34) set from the new table.
 
 ## Known limits (see also `results/rerun/b35`)
 

@@ -7,7 +7,8 @@ Per-cohort Wald log2 fold changes and standard errors of `orden` (trend per stag
 are combined by DerSimonian-Laird random effects. Leave-one-cohort-out (LOCO) and sign consistency are reported.
 
 Usage: python 19_robust_meta.py <repo_root> <outdir>     (needs results/intermediate from step 01)
-Outputs: Table_R1_meta_per_gene.csv, Table_R2_robust_sets_summary.csv, Table_R3_core_genes_per_cohort.csv
+Outputs: Table_R1_meta_per_gene.csv, Table_R0_models.csv
+(Table_R2 and Table_R3 in results/block1 were derived from Table_R1 in the recorded session; see asrun/session_record.ipynb.)
 """
 import os, sys, numpy as np, pandas as pd
 from scipy import stats

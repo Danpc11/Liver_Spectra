@@ -8,9 +8,11 @@ The error of staging is calibrated in two ways:
     B  to placebo-controlled trials (share of placebo patients who improve >= 1 stage; default 0.18)
 Endpoints: >= 1-stage improvement (two proportions), change in stage and change in composition score (ANCOVA on the baseline reading).
 n per arm for 80% power, two-sided alpha 0.05, from one large simulated trial per scenario.
+The numbers are projections conditional on the model: Table_T3 varies the reliability of the score, the share of the treatment effect
+that the score registers, and uses the reliability of the 20-gene panel of step 37.
 
-Usage: python 36_endpoint_sample_size.py <Table_W6_untreated_pairs_per_patient.csv> <outdir> [placebo_rate=0.18]
-Output: Table_T1_sample_size_by_endpoint.csv, Table_T2_model_check_untreated_pairs.csv, Table_T3_sensitivity_composition_reliability.csv
+Usage: python 36_endpoint_sample_size.py <Table_W6_untreated_pairs_per_patient.csv> <outdir> [placebo_rate=0.18] [panel_persistence=0.68]
+Output: Table_T1_sample_size_by_endpoint.csv, Table_T2_model_check_untreated_pairs.csv, Table_T3_sensitivity_score_reliability_and_responsiveness.csv
 """
 import os, sys, numpy as np, pandas as pd
 from scipy import stats, optimize
@@ -20,10 +22,11 @@ STAB = 0.96; pp = pd.concat([F.S0, F.S1]).value_counts(normalize=True).sort_inde
 OBS_R = stats.spearmanr(F.S0, F.S1)[0]; REL_C = stats.spearmanr(F.C0, F.C1)[0] / STAB; za, zb = stats.norm.ppf(0.975), stats.norm.ppf(0.8)
 
 
-def sim(rel_s, rel_c, delta, N=400000, enrol=(2, 3), seed=1):
-    r = np.random.default_rng(seed); F0 = r.standard_normal(N); arm = r.integers(0, 2, N); F1 = STAB * F0 + np.sqrt(1 - STAB ** 2) * r.standard_normal(N) - delta * arm
+def sim(rel_s, rel_c, delta, N=400000, enrol=(2, 3), seed=1, resp=1.0):
+    """resp: share of the true treatment effect that the composition score registers (1 = moves as true fibrosis does)."""
+    r = np.random.default_rng(seed); F0 = r.standard_normal(N); arm = r.integers(0, 2, N); base1 = STAB * F0 + np.sqrt(1 - STAB ** 2) * r.standard_normal(N); F1 = base1 - delta * arm
     obs = lambda v, rel: np.sqrt(rel) * v + np.sqrt(1 - rel) * r.standard_normal(N)
-    s0 = LEV[np.digitize(obs(F0, rel_s), THR)]; s1 = LEV[np.digitize(obs(F1, rel_s), THR)]; c0 = obs(F0, rel_c); c1 = obs(F1, rel_c); k = np.isin(s0, enrol)
+    s0 = LEV[np.digitize(obs(F0, rel_s), THR)]; s1 = LEV[np.digitize(obs(F1, rel_s), THR)]; c0 = obs(F0, rel_c); c1 = obs(base1 - resp * delta * arm, rel_c); k = np.isin(s0, enrol)
     return dict(s0=s0[k], s1=s1[k], c0=c0[k], c1=c1[k], arm=arm[k])
 
 
@@ -60,8 +63,11 @@ for lab, rs in CAL.items():
 chk.append({'calibration': 'observed in the %d untreated pairs' % len(F), 'ordinal test-retest': round(OBS_R, 2), 'all patients, no true change: improved (%)': round(100 * (F.S1 < F.S0).mean()), 'worsened (%)': round(100 * (F.S1 > F.S0).mean()),
             'improved from F1 / F2 / F3 (%)': ' / '.join('%d of %d' % ((F.S1[F.S0 == s] < s).sum(), (F.S0 == s).sum()) for s in (1, 2, 3))})
 T1 = pd.DataFrame(rows); T1.to_csv(f'{OUT}/Table_T1_sample_size_by_endpoint.csv', index=False); T2 = pd.DataFrame(chk); T2.to_csv(f'{OUT}/Table_T2_model_check_untreated_pairs.csv', index=False)
-rsB = list(CAL.values())[1]; rows = []
-for rc in [0.55, 0.70, round(REL_C, 2), 0.95]:
-    p0, p1, nb, ns, nc = n_per_arm(sim(rsB, rc, 0.5)); rows.append({'reliability of the composition score': rc, 'n per arm: >=1-stage improvement': int(np.ceil(nb)), 'n per arm: composition score': int(np.ceil(nc)), 'fold saving': round(nb / nc, 1)})
-T3 = pd.DataFrame(rows); T3.to_csv(f'{OUT}/Table_T3_sensitivity_composition_reliability.csv', index=False)
+rsB = list(CAL.values())[1]; rows = []; PANEL = float(sys.argv[4]) if len(sys.argv) > 4 else 0.68   # persistence of the 20-gene composition panel in the untreated pairs (step 37)
+for lab, rc, resp in [('full score, reliability at the lower bound', 0.55, 1.0), ('full score', 0.70, 1.0), ('full score, point estimate', round(REL_C, 2), 1.0), ('full score', 0.95, 1.0),
+                      ('full score, point estimate, score registers half of the effect', round(REL_C, 2), 0.5), ('20-gene panel (persistence %.2f)' % PANEL, round(PANEL / STAB, 2), 1.0),
+                      ('20-gene panel, score registers half of the effect', round(PANEL / STAB, 2), 0.5)]:
+    p0, p1, nb, ns, nc = n_per_arm(sim(rsB, rc, 0.5, resp=resp))
+    rows.append({'scenario (calibration B, true effect 0.5 SD)': lab, 'reliability of the composition score': rc, 'share of the effect registered by the score': resp, 'n per arm: >=1-stage improvement': int(np.ceil(nb)), 'n per arm: composition score': int(np.ceil(nc)), 'fold saving': round(nb / nc, 1)})
+T3 = pd.DataFrame(rows); T3.to_csv(f'{OUT}/Table_T3_sensitivity_score_reliability_and_responsiveness.csv', index=False)
 pd.set_option('display.width', 250, 'display.max_colwidth', 60); print(T2.T.to_string()); print(T1.to_string()); print(T3.to_string()); print('DONE')

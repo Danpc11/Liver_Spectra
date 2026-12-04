@@ -1,0 +1,17 @@
+axis,cohort,genes: full / core,rho core vs full score,rho with nas: full,rho with nas: core,rho with stage: full,rho with stage: core
+activity (composition-adjusted NAS),GSE130970,399 / 118,0.969,0.58,0.5,,
+activity (composition-adjusted NAS),GSE135251,399 / 118,0.962,0.44,0.46,,
+activity (composition-adjusted NAS),GSE162694,399 / 118,0.965,0.43,0.46,,
+activity (composition-adjusted NAS),GSE174478,399 / 118,0.961,0.57,0.53,,
+activity (composition-adjusted NAS),GSE281797,399 / 118,0.952,0.41,0.44,,
+activity (composition-adjusted NAS),GSE193066,399 / 118,0.949,0.53,0.51,,
+activity (composition-adjusted NAS),GSE192959,399 / 118,0.92,0.25,0.2,,
+activity (composition-adjusted NAS),GSE193080,399 / 118,0.918,0.49,0.5,,
+"fibrosis, unadjusted (composition)",GSE130970,2076 / 1161,0.992,,,0.4,0.45
+"fibrosis, unadjusted (composition)",GSE135251,2076 / 1161,0.995,,,0.58,0.59
+"fibrosis, unadjusted (composition)",GSE162694,2076 / 1161,0.997,,,0.48,0.5
+"fibrosis, unadjusted (composition)",GSE174478,2076 / 1161,0.996,,,0.42,0.45
+"fibrosis, unadjusted (composition)",GSE281797,2076 / 1161,0.998,,,0.38,0.37
+"fibrosis, unadjusted (composition)",GSE193066,2076 / 1161,0.992,,,0.57,0.58
+"fibrosis, unadjusted (composition)",GSE192959,2076 / 1161,0.999,,,0.7,0.7
+"fibrosis, unadjusted (composition)",GSE193080,2076 / 1161,0.997,,,0.53,0.53

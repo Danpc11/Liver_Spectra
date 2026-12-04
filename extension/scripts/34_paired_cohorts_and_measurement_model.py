@@ -95,7 +95,8 @@ for k in KS:
     W3.append({'score': SCORE_NAMES[k], 'rho with NAS, biopsy 1 / 2': '%.2f / %.2f' % (stats.spearmanr(F[k + '0'], F.N0)[0], stats.spearmanr(F[k + '1'], F.N1)[0]), 'rho with stage, biopsy 1 / 2': '%.2f / %.2f' % (stats.spearmanr(F[k + '0'], F.S0)[0], stats.spearmanr(F[k + '1'], F.S1)[0]),
                'persistence': sp(F[k + '0'], F[k + '1']), 'change vs change in NAS': sp(dk, F.N1 - F.N0), 'change vs change in stage': sp(dk, F.S1 - F.S0), 'biopsy 1 score vs stage at biopsy 2': sp(F[k + '0'], F.S1), 'biopsy 1 score vs NAS at biopsy 2': sp(F[k + '0'], F.N1)})
     W4.append({'latent state': 'fibrosis burden' if k == 'C' else 'activity', 'transcriptomic indicator': SCORE_NAMES[k], 'histological indicator': 'stage' if k == 'C' else 'NAS', 'stability between biopsies': ci(0), 'reliability of the score': ci(1), 'reliability of histology': ci(2),
-               'bootstrap share with stability < 0.5': round(float(np.nanmean(bt[:, 0] < 0.5)), 3)})
+               'bootstrap resamples where the model is undefined (%)': round(100 * float(np.isnan(bt[:, 0]).mean()), 1),
+               'share of defined resamples with stability < 0.5': round(float((bt[~np.isnan(bt[:, 0]), 0] < 0.5).mean()), 3)})
 W3.append({'score': 'histological NAS', 'persistence': sp(F.N0, F.N1)}); W3.append({'score': 'histological stage', 'persistence': sp(F.S0, F.S1), 'biopsy 1 score vs stage at biopsy 2': sp(F.S0, F.S1)})
 W3 = pd.DataFrame(W3); W3.to_csv(f'{OUT}/Table_W3_untreated_pairs_by_score.csv', index=False); W4 = pd.DataFrame(W4); W4.to_csv(f'{OUT}/Table_W4_two_indicator_measurement_model.csv', index=False); print(W3.T.to_string()); print(W4.T.to_string(), flush=True)
 Fz = F.apply(zc); r = smf.ols('S1 ~ S0 + C0 + I0 + H0', Fz).fit(); bd = [stats.spearmanr(g.C0, g.S1)[0] - stats.spearmanr(g.S0, g.S1)[0] for g in (F.iloc[rng.integers(0, len(F), len(F))] for _ in range(5000))]

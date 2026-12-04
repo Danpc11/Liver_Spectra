@@ -97,11 +97,12 @@ print('done')
 Vk = pd.read_csv(tab('Table_S5c_contiguous_DE_neighbourhoods.csv'))
 Kt2 = pd.read_pickle(inter('K_tad.pkl')).sort_values(['chr', 'grid_index']); Kt2['gene_name'] = Kt2.gene_name.astype(str)
 tad_of = dict(zip(Kt2.gene_name, Kt2.tad)); byc_tad = {c: g.tad.values for c, g in Kt2.groupby('chr')}
-def within_one(tads): tads = [t for t in tads]; return all(pd.notna(t) for t in tads) and len(set(tads)) == 1
+def in_tad(t): return pd.notna(t) and t >= 0          # tad = -1 marks a gene outside every domain: it is not a domain
+def within_one(tads): tads = [t for t in tads]; return all(in_tad(t) for t in tads) and len(set(tads)) == 1
 obs_rows = []
 for _, v in Vk.iterrows():
     gs_ = str(v.genes).split(','); tt = [tad_of.get(g, np.nan) for g in gs_]
-    if all(pd.isna(t) for t in tt): continue
+    if not any(in_tad(t) for t in tt): continue
     obs_rows.append({'chr': str(v.chr), 'n_genes': len(gs_), 'within': within_one(tt)})
 OB = pd.DataFrame(obs_rows); rng_k = np.random.default_rng(0); rows_k = []
 for nmin in (3, 4, 5):

@@ -4,15 +4,17 @@ Aim: panels small enough for a targeted assay on trial biopsies (FFPE). Genes ar
 (composition: unadjusted fibrosis model; I: composition-adjusted NAS model within module M3; H: within M2 and M1) among genes
 expressed in every cohort and above the median expression of each. A panel of size k takes the top k/2 up and k/2 down genes
 (composition, H) or the top k up genes (I).
-(1) Leave-one-cohort-out: genes are ranked in seven cohorts and the panel is scored in the eighth; agreement with the full score
-    and with histology, for k = 6, 10, 20, 30, 50.
+(1) Leave-one-cohort-out: ranking, expression filter and activity modules use seven cohorts and the panel is scored in the eighth;
+    agreement with the full score and with histology, for k = 6, 10, 20, 30, 50. The number of genes actually in a panel is reported:
+    the inflammatory-matrix panel has fewer candidates than its nominal size. This validates the selection procedure, not one gene list.
 (2) Final panels of size K (default 20) ranked in all eight cohorts.
 (3) Paired cohorts (panels ranked without GSE193066 for that cohort): persistence, prediction of stage at the second biopsy,
     change against change in NAS, in fresh and FFPE material.
 
 Usage: python 37_reduced_panel.py <repo_root> <geo_dir> <geo_series.pkl> <two_axes_per_cohort.pkl> <activity_modules.pkl> <metadata_dir>
               <GSE150026_normalizedReadCounts.txt.gz> <outdir> [K=20]
-Output: Table_P1_panel_size_leave_one_cohort_out.csv, Table_P2_final_panels.csv, Table_P3_panels_in_paired_cohorts.csv
+(2b) Scores need a reference: half of each cohort gives gene-wise mean and SD and the other half is scored sample by sample.
+Output: Table_P1 ... Table_P4
 """
 import os, sys, pickle
 os.environ['LS_ROOT'], os.environ['LS_GEO'], os.environ['LS_SERIES'] = sys.argv[1:4]
@@ -23,18 +25,31 @@ from ext_common import COHORTS, NAMES, GEO, REC, to_ids, lognorm, size_factor_lo
 
 PER = pickle.load(open(sys.argv[4], 'rb')); MOD = pickle.load(open(sys.argv[5], 'rb'))['MOD']; META, TESA, OUT = sys.argv[6:9]; K = int(sys.argv[9]) if len(sys.argv) > 9 else 20; os.makedirs(OUT, exist_ok=True)
 DATA = {acc: lognorm(acc) for acc in COHORTS}
-# genes measurable everywhere and not weakly expressed in any cohort
-ok = None
-for acc, (L, m) in DATA.items():
-    g = set(L.index[L.mean(1) >= L.mean(1).median()]); ok = g if ok is None else ok & g
-print('genes expressed above the cohort median in all 8 cohorts:', len(ok), flush=True)
+from scipy.cluster.hierarchy import linkage, fcluster
 
 
-def rank(cohorts):
-    """Full gene sets as in steps 33 and 34 (not filtered) and the z used to rank candidates (genes that pass the expression filter)."""
-    a = dl_meta(PER, 'A_nas', cohorts); f = dl_meta(PER, 'U_fib', cohorts)
-    full = {'C': (list(f.index[f.robust & (f.z > 0)]), list(f.index[f.robust & (f.z < 0)])), 'I': (list(MOD[3]), None), 'H': (list(MOD[2]), list(MOD[1]))}
-    cand = {'C': f.z[f.robust & f.index.isin(ok)], 'I': a.z[a.robust & a.index.isin(ok) & a.index.isin(MOD[3])], 'H': a.z[a.robust & a.index.isin(ok) & (a.index.isin(MOD[2]) | a.index.isin(MOD[1]))]}
+def expressed(cohorts):
+    """Genes above the median expression of every cohort in the list (the filter never sees the held-out cohort)."""
+    ok = None
+    for acc in cohorts:
+        L = DATA[acc][0]; g = set(L.index[L.mean(1) >= L.mean(1).median()]); ok = g if ok is None else ok & g
+    return ok
+
+
+def modules_from(cohorts, a):
+    """Ward clustering (4 clusters) of the robust activity genes on their mean correlation in the given cohorts; labels as in step 31."""
+    up = set(a.index[a.robust & (a.z > 0)]); genes = [g for g in a.index[a.robust] if all(g in DATA[c][0].index for c in cohorts)]
+    R = sum(np.corrcoef(DATA[c][0].loc[genes].values) for c in cohorts) / len(cohorts); cl = pd.Series(fcluster(linkage(R, method='ward'), 4, 'maxclust'), index=genes)
+    fu = cl.groupby(cl).apply(lambda v: np.mean([g in up for g in v.index])); sz = cl.value_counts(); dn = sorted([c for c in sz.index if fu[c] < .5], key=lambda c: sz[c]); upc = sorted([c for c in sz.index if fu[c] >= .5], key=lambda c: -sz[c])
+    if len(dn) < 2 or len(upc) < 2: return None
+    return {1: list(cl.index[cl == dn[0]]), 2: list(cl.index[cl == upc[0]]), 3: list(cl.index[cl == upc[1]]), 4: list(cl.index[cl == dn[1]])}
+
+
+def rank(cohorts, mod=None):
+    """Full gene sets and candidate genes ranked by meta z, using only the cohorts given. mod: modules to use (default: step 31)."""
+    a = dl_meta(PER, 'A_nas', cohorts); f = dl_meta(PER, 'U_fib', cohorts); ok = expressed(cohorts); mod = mod or MOD
+    full = {'C': (list(f.index[f.robust & (f.z > 0)]), list(f.index[f.robust & (f.z < 0)])), 'I': (list(mod[3]), None), 'H': (list(mod[2]), list(mod[1]))}
+    cand = {'C': f.z[f.robust & f.index.isin(ok)], 'I': a.z[a.robust & a.index.isin(ok) & a.index.isin(mod[3])], 'H': a.z[a.robust & a.index.isin(ok) & (a.index.isin(mod[2]) | a.index.isin(mod[1]))]}
     return full, cand
 
 
@@ -44,32 +59,41 @@ def panel(full, z, name, k):
 
 
 HIST = {'C': 'stage', 'I': 'nas', 'H': 'nas'}; LAB = {'C': 'composition', 'I': 'inflammatory-matrix (M3)', 'H': 'hepatocyte programme (M2 - M1)'}
-# ---------- (1) leave-one-cohort-out ----------
-rows = []
+# ---------- (1) leave-one-cohort-out: ranking, expression filter and modules use the seven training cohorts only ----------
+rows, fold_panels = [], {n: [] for n in 'CIH'}
 for test in COHORTS:
-    full, z = rank([c for c in COHORTS if c != test]); L, m = DATA[test]; Z = zmat(L); d = pd.DataFrame({'stage': m.fib.values - 1, 'nas': m.nas.values}, index=L.columns); keep = d.stage >= 0
+    tr = [c for c in COHORTS if c != test]; mod = modules_from(tr, dl_meta(PER, 'A_nas', tr)) or MOD; full, z = rank(tr, mod); L, m = DATA[test]; Z = zmat(L); d = pd.DataFrame({'stage': m.fib.values - 1, 'nas': m.nas.values}, index=L.columns); keep = d.stage >= 0
     for name in 'CIH':
-        fs = set_score(Z, *full[name])
+        fs = set_score(Z, *full[name]); fold_panels[name].append(set(sum([x for x in panel(full, z, name, K) if x], [])))
         for k in [6, 10, 20, 30, 50]:
-            ps = set_score(Z, *panel(full, z, name, k)); r = stats.spearmanr(ps[keep], d.loc[keep, HIST[name]])[0]; n = keep.sum()
-            rows.append({'score': name, 'k': k, 'cohort': test, 'rho_full': stats.spearmanr(ps, fs)[0], 'z_hist': np.arctanh(r), 'se': 1 / np.sqrt(n - 3), 'z_hist_full': np.arctanh(stats.spearmanr(fs[keep], d.loc[keep, HIST[name]])[0])})
+            pn = panel(full, z, name, k); eff = len([g for g in pn[0] + (pn[1] or []) if g in Z.index]); ps = set_score(Z, *pn); r = stats.spearmanr(ps[keep], d.loc[keep, HIST[name]])[0]; n = keep.sum()
+            rows.append({'score': name, 'k': k, 'eff': eff, 'cohort': test, 'rho_full': stats.spearmanr(ps, fs)[0], 'rho_hist': r, 'z_hist': np.arctanh(r), 'se': 1 / np.sqrt(n - 3), 'z_hist_full': np.arctanh(stats.spearmanr(fs[keep], d.loc[keep, HIST[name]])[0])})
 R = pd.DataFrame(rows); out = []
 for (name, k), g in R.groupby(['score', 'k']):
     b, s, p = dl_scalar(g.z_hist, g.se); bf, _, _ = dl_scalar(g.z_hist_full, g.se)
-    out.append({'score': LAB[name], 'panel size': k, 'rho with the full score, median over held-out cohorts (min)': '%.2f (%.2f)' % (g.rho_full.median(), g.rho_full.min()),
-                'rho with histology (%s), pooled' % HIST[name]: '%.2f (P %.2g)' % (np.tanh(b), p), 'full score, pooled': '%.2f' % np.tanh(bf), 'cohorts with positive rho': '%d/%d' % ((g.z_hist > 0).sum(), len(g))})
-P1 = pd.DataFrame(out); P1['_o'] = P1.score.map({v: i for i, v in enumerate(LAB.values())}); P1 = P1.sort_values(['_o', 'panel size']).drop(columns='_o'); P1.to_csv(f'{OUT}/Table_P1_panel_size_leave_one_cohort_out.csv', index=False)
+    out.append({'score': LAB[name], 'nominal panel size': k, 'genes actually in the panel (range over folds)': '%d-%d' % (g.eff.min(), g.eff.max()), 'rho with the full score, median (min)': '%.2f (%.2f)' % (g.rho_full.median(), g.rho_full.min()), 'histology': HIST[name],
+                'rho with histology, pooled': '%.2f (P %.2g)' % (np.tanh(b), p), 'rho with histology, range over held-out cohorts': '%.2f to %.2f' % (g.rho_hist.min(), g.rho_hist.max()), 'full score, pooled': '%.2f' % np.tanh(bf), 'cohorts with positive rho': '%d/%d' % ((g.z_hist > 0).sum(), len(g))})
+P1 = pd.DataFrame(out); P1['_o'] = P1.score.map({v: i for i, v in enumerate(LAB.values())}); P1 = P1.sort_values(['_o', 'nominal panel size']).drop(columns='_o'); P1.to_csv(f'{OUT}/Table_P1_panel_size_leave_one_cohort_out.csv', index=False)
 pd.set_option('display.width', 250, 'display.max_colwidth', 60); print(P1.to_string(index=False), flush=True)
 
 # ---------- (2) final panels ----------
 full8, z8 = rank(COHORTS); rows = []
 for name in 'CIH':
     up, dn = panel(full8, z8, name, K)
-    for g in up: rows.append({'panel': LAB[name], 'gene': NAMES.get(g, g), 'gene_id': g, 'direction': 'up', 'meta z': round(z8[name][g], 2)})
-    for g in (dn or []): rows.append({'panel': LAB[name], 'gene': NAMES.get(g, g), 'gene_id': g, 'direction': 'down', 'meta z': round(z8[name][g], 2)})
+    for g in up: rows.append({'panel': LAB[name], 'gene': NAMES.get(g, g), 'gene_id': g, 'direction': 'up', 'meta z': round(z8[name][g], 2), 'folds (of 8) whose panel contains the gene': sum(g in fp for fp in fold_panels[name])})
+    for g in (dn or []): rows.append({'panel': LAB[name], 'gene': NAMES.get(g, g), 'gene_id': g, 'direction': 'down', 'meta z': round(z8[name][g], 2), 'folds (of 8) whose panel contains the gene': sum(g in fp for fp in fold_panels[name])})
 P2 = pd.DataFrame(rows); P2.to_csv(f'{OUT}/Table_P2_final_panels.csv', index=False)
 for nm, g in P2.groupby('panel', sort=False): print(nm, '| up:', ', '.join(g.gene[g.direction == 'up']), '| down:', ', '.join(g.gene[g.direction == 'down']), flush=True)
-print('distinct genes in the three panels:', P2.gene_id.nunique())
+print('distinct genes in the three panels:', P2.gene_id.nunique(), '| genes of each final panel present in all 8 fold panels:', P2[P2['folds (of 8) whose panel contains the gene'] == 8].groupby('panel').size().to_dict())
+
+# ---------- (2b) scoring against a fixed reference: half of each cohort gives gene-wise mean and SD, the other half is scored sample by sample ----------
+rows = []; rng = np.random.default_rng(11)
+for acc in COHORTS:
+    L, m = DATA[acc]; cols = rng.permutation(L.columns); ref, new = cols[:len(cols) // 2], cols[len(cols) // 2:]; mu, sd = L[ref].mean(1), L[ref].std(1).replace(0, 1); Zf = L[new].sub(mu, axis=0).div(sd, axis=0); Za = zmat(L)[new]; st = pd.Series(m.fib.values - 1, index=L.columns)[new]
+    for name in 'CIH':
+        pn = panel(full8, z8, name, K); a_, b_ = set_score(Zf, *pn), set_score(Za, *pn); rows.append({'cohort': acc, 'panel': LAB[name], 'samples scored': len(new), 'rho, fixed reference vs standardised with all samples': round(stats.spearmanr(a_, b_)[0], 3),
+                                                                                                    'rho with %s, fixed reference' % HIST[name]: round(stats.spearmanr(a_[st >= 0], (st if name == 'C' else pd.Series(m.nas.values, index=L.columns)[new])[st >= 0])[0], 2)})
+pd.DataFrame(rows).to_csv(f'{OUT}/Table_P4_scoring_against_a_fixed_reference.csv', index=False); print(pd.DataFrame(rows).groupby('panel')['rho, fixed reference vs standardised with all samples'].agg(['median', 'min']).round(3).to_string())
 
 # ---------- (3) paired cohorts ----------
 sp = lambda a, b: '%.2f (P %.2g)' % stats.spearmanr(a, b); rows = []
