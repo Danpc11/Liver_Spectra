@@ -1,0 +1,11 @@
+data set,n,contrast,proteins tested,FDR < 0.05,up,down,nominal P < 0.01
+"liver, ATLAS",58,"fibrosis stage, not adjusted",5422,87,86,1,191
+"liver, ATLAS",58,"NAS, not adjusted",5422,132,75,57,430
+"liver, ATLAS",58,"fibrosis stage, composition-adjusted",5422,0,0,0,42
+"liver, ATLAS",58,"NAS, composition-adjusted",5422,102,79,23,386
+"liver, Niu",35,"NASH vs control, not adjusted",5448,75,44,31,295
+"liver, Niu",35,"NASH vs control, composition-adjusted",5448,39,26,13,223
+"liver, Niu",30,"cirrhosis vs NASH, not adjusted",5448,2650,1816,834,2310
+"liver, Niu",30,"cirrhosis vs NASH, composition-adjusted",5448,98,26,72,357
+"plasma, ATLAS",136,fibrosis stage (NAS in the model),367,1,1,0,11
+"plasma, ATLAS",136,NAS (stage in the model),367,13,8,5,23

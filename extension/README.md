@@ -7,7 +7,7 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–45 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19–47 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
@@ -135,8 +135,10 @@ Steps 21b, 31, 32, 34, 35 and 40 were re-run on it (`results/primary/bNN`).
   are selected in seven cohorts and tested in the eighth (A ~ NAS 0.25, I ~ NAS 0.28, H ~ NAS 0.17, C ~ stage 0.43, all 8/8;
   permutations give 0 to 1 robust genes against 387).
 - Modules re-derived on the primary model: the inflammatory-matrix module (47 of 69 genes shared with the earlier M3) and the
-  long-gene module (77 of 123) are stable. The split between M1 and M2 is not (28 genes of the earlier M1 move), so the hepatocyte
-  contrast H = M2 - M1 depends on the model and stays exploratory.
+  long-gene module (77 of 123) are stable. The other two are not: the new first cluster is a ribosomal-protein module (47 genes,
+  all down) and the second mixes 109 up and 37 down genes, among them 28 of the earlier secreted-protein module. **The module
+  names in `results/primary/b31` are those of step 21 and do not describe the new clusters 1 and 2**; step 31 has to name
+  modules from their content, and the hepatocyte contrast H = M2 - M1 stays exploratory.
 - Paired cohorts with the new sets: composition persistence 0.76, 0.65, 0.55, 0.43 and 0.51; measurement model in GSE193066:
   stability 0.91 [0.51, 1.23], reliability of the composition score 0.84 [0.59, 1.25], of stage 0.20 [-0.09, 0.51].
 
@@ -163,13 +165,51 @@ first biopsy and plasma proteomes at the first and follow-up visits.
 - The two cohorts differ in tissue (FFPE against fresh), molecular layer (RNA against protein), range of stage (F1 to F3 against
   mostly F0 to F2) and reading of the biopsies; the comparison cannot separate these.
 
+**Step 46, targets and drugs on the primary model** (`results/rerun/b46`).
+- Of 156 targets of drugs in phase 2 or later for MASLD/MASH, 116 are tested in bulk liver; 40 are not (GLP1R, GIPR, CNR1, LOXL2,
+  SLC10A2 among them: low expression in liver, or marker genes). 19 % of the tested targets are composition genes against 11.9 %
+  of all genes (odds ratio 1.75, P 0.029); 4.3 % are activity genes against 3.3 % (P 0.44). Targets of phase 3 or approved drugs
+  show no enrichment on either axis.
+- Most late-stage targets are on neither axis (FXR, PPARA/D/G, GCGR, KLB, FGFR4, ACACA, MAP3K5, SLC5A2): their expression does not
+  change with stage or NAS. THRB, the target of resmetirom, is a composition gene (falls with stage, z -5.7), so an agonist acts
+  against the disease direction. Activity genes with a drug in MASLD/MASH: DPP4, DGAT1, CCR5 (up) and GHR, ATP1B2.
+- Semaglutide has no target in the liver, but its serum footprint follows the activity axis: 37 of 48 proteins that fall in serum
+  with semaglutide are higher in liver with NAS (P 2e-4, robust activity genes 5), and 8 of 9 that rise are lower with NAS.
+- Candidates on the activity axis, ranked by independent lines of support (stable to leaving out any cohort, reversed by surgery
+  or diet, genetics, druggable, serum change with semaglutide): 28 genes with three or more. Four lines: APOF, CDNF, SERPINC1
+  (down in disease, restored by surgery, rise with semaglutide) and TP53I3 (up, reversed by surgery and diet, falls with
+  semaglutide). Three lines with a causal-concordant genetic reading: PKLR, LPL (inhibit) and ATRAID (restore).
+
+**Step 47, the two axes at protein level** (`results/rerun/b47`). Same design as step 44 on the liver proteomes of ATLAS
+(58 biopsies) and of Niu et al. 2022 (15 controls, 20 NASH, 10 cirrhosis) and on the plasma proteome of ATLAS (136 samples);
+marker proteins are fitted and not tested.
+
+| liver proteins | not adjusted | composition-adjusted |
+|---|---|---|
+| ATLAS, fibrosis stage, FDR < 0.05 (P < 0.01) | 87 (191) | 0 (42) |
+| ATLAS, NAS, FDR < 0.05 (P < 0.01) | 132 (430) | 102 (386) |
+| Niu, cirrhosis vs NASH, FDR < 0.05 | 2,650 | 98 |
+| Niu, NASH vs control, FDR < 0.05 | 75 | 39 |
+
+- The result of the transcriptome holds in protein, in two cohorts: the association with fibrosis disappears when the
+  composition scores enter the model (ATLAS 87 to 0; Niu 2,650 to 98, a loss of 96 %), and the association with activity stays
+  (132 to 102; 75 to 39).
+- Direction agrees with the RNA axes of the primary model: 67 % of 601 composition genes (ATLAS) and 78 % of 640 (Niu) change in
+  the same direction as protein; 71 % of 216 activity genes (ATLAS) and 74 % of 207 (Niu). Sign tests from 1e-10 to 1e-49.
+- Plasma: 13 proteins follow NAS at equal stage (CTSD, VTN, ALDOB, F9, AFM up; ADIPOQ, GSN, PON3, APOF, GPX3 down) and one follows
+  stage at equal NAS (C7). The plasma change of a protein does not follow its change in liver (rho 0.07, 228 proteins).
+- Candidates of step 46 with protein support: TP53I3 rises with NAS in the liver proteome (FDR 0.04) and APOF falls with NAS in
+  plasma (FDR 0.013). Eleven activity genes pass FDR < 0.05 in the liver proteome in the RNA direction (CAPG, FBXO2, FOLR2, GPD1,
+  HDAC6, HSD17B11, LAMP2, SHTN1, TP53I3, TYMP, YWHAH).
+
 ## Known limits (see also `results/rerun/b35`)
 
 1. "Composition" means cell-type programmes: markers and deconvolution in bulk tissue cannot separate cell number from cell state.
 2. Modules and the hepatocyte contrast H = M2 − M1 were defined after looking at the data; results that rest on them are exploratory.
    They hold when genes are selected in seven cohorts and tested in the eighth (`Table_Z2`).
 3. The primary model (step 44) is the source of the headline numbers. Steps 33 and 36 to 43 still use the gene sets of step 21
-   and have to be re-run on `results/primary` before the manuscript quotes them.
+   and have to be re-run on `results/primary` before the manuscript quotes them. Step 46 mixes the primary model with tables of steps 41 and 42
+   and of blocks 5 and 7, which predate it.
 4. Five cohorts enter the meta-analysis with pyDESeq2 and three with OLS (no raw counts).
 5. The measurement model with liver RNA has one cohort of 58 untreated pairs, and its two clinical conclusions do not replicate
    in ATLAS (step 45); the activity side is not identified (intervals from −0.8 to 0.9,

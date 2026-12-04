@@ -1,0 +1,3 @@
+liver tissue score,patients with liver and plasma,plasma proteins tested,FDR < 0.05,strongest plasma proteins (rho)
+liver composition (stellate minus hepatocyte markers),41,367,6,IGLV2-23 (0.64); IGHV3-72 (0.58); IGHV3-7 (0.57); CTSD (0.58); IGKV3D-11 (0.53); ALDOB (0.54); IGHV3-73 (0.47); IGKV2-24 (0.47); SEMA4B (0.49); IGHV3-49 (0.47); IGKV1-8 (0.46); PIGR (0.46)
+liver activity (RNA activity set at protein level),41,367,0,MROH1 (0.41); LDHB (-0.40); IGKV1-17 (-0.38); CD163 (0.37); COL6A3 (-0.38); AFM (0.36); AZGP1 (-0.35); MST1 (0.34); F9 (0.34); KNG1 (0.33); IGLC2 (-0.33); TF (0.32)

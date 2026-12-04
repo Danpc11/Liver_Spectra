@@ -1,0 +1,12 @@
+data set,protein contrast,RNA axis (primary model),proteins with RNA estimate,"Spearman rho (protein t, RNA z)",P,robust RNA genes detected as protein,same direction (%),sign test P
+"liver, ATLAS",not adjusted: fibrosis stage,"fibrosis, not adjusted (composition)",5100,0.272,4.849215890117501e-87,601,67.1,4.331856793620883e-17
+"liver, ATLAS",composition-adjusted: fibrosis stage,"fibrosis, composition-adjusted",5100,-0.027,0.0521914363029614,13,46.2,1.0
+"liver, ATLAS",not adjusted: NAS,"NAS, not adjusted",5100,0.251,6.926071410962375e-74,272,68.8,5.784849361864624e-10
+"liver, ATLAS",composition-adjusted: NAS,"NAS, composition-adjusted (activity)",5100,0.196,2.1558244356016693e-45,216,71.3,3.231317588397222e-10
+"liver, Niu",not adjusted: NASH vs control,"NAS, not adjusted",5058,0.193,1.8510930678710555e-43,271,73.1,1.686682136492098e-14
+"liver, Niu",composition-adjusted: NASH vs control,"NAS, composition-adjusted (activity)",5058,0.214,1.7066194945057811e-53,207,73.9,3.721981194263051e-12
+"liver, Niu",not adjusted: NASH vs control,"NAS, composition-adjusted (activity)",5058,0.245,3.5818796944884127e-70,207,77.8,3.75277206962125e-16
+"liver, Niu",not adjusted: cirrhosis vs NASH,"fibrosis, not adjusted (composition)",5058,0.451,5.570421156558214e-252,640,78.3,6.63400863915578e-49
+"liver, Niu",composition-adjusted: cirrhosis vs NASH,"fibrosis, composition-adjusted",5058,0.042,0.0025523516973690805,20,80.0,0.01181793212890625
+"plasma, ATLAS",fibrosis stage,"fibrosis, not adjusted (composition)",198,0.427,3.5033926222341833e-10,43,79.1,0.00017015517460094998
+"plasma, ATLAS",NAS,"NAS, composition-adjusted (activity)",198,0.35,4.268220897347648e-07,21,71.4,0.0783538818359375

@@ -1,0 +1,19 @@
+data set,composition score,marker proteins,rho with stage,rho with NAS,contrast,difference between groups (SD),Mann-Whitney P
+"liver, ATLAS",hepatocyte,128,-0.13 (P 0.31),-0.03 (P 0.83),,,
+"liver, ATLAS",stellate,31,0.63 (P 1.2e-07),0.44 (P 0.00052),,,
+"liver, ATLAS",cholangiocyte,8,0.71 (P 5.2e-10),0.73 (P 5.6e-11),,,
+"liver, ATLAS",macrophage,25,0.04 (P 0.76),0.16 (P 0.22),,,
+"liver, ATLAS",lymphocyte,12,0.31 (P 0.018),0.34 (P 0.0091),,,
+"liver, ATLAS",endothelium,20,-0.05 (P 0.74),-0.12 (P 0.37),,,
+"liver, Niu",hepatocyte,125,,,NASH vs control,-0.31,0.12114151600411802
+"liver, Niu",stellate,43,,,NASH vs control,-0.25,0.6527104405758399
+"liver, Niu",cholangiocyte,12,,,NASH vs control,0.52,0.010772291908133374
+"liver, Niu",macrophage,28,,,NASH vs control,-0.59,0.10595025287189191
+"liver, Niu",lymphocyte,18,,,NASH vs control,0.11,0.9071242059901555
+"liver, Niu",endothelium,17,,,NASH vs control,-0.47,0.1993753192590444
+"liver, Niu",hepatocyte,125,,,cirrhosis vs NASH,-1.39,0.0010470735392238673
+"liver, Niu",stellate,43,,,cirrhosis vs NASH,1.81,1.4680914439898874e-05
+"liver, Niu",cholangiocyte,12,,,cirrhosis vs NASH,1.82,1.791337804134921e-05
+"liver, Niu",macrophage,28,,,cirrhosis vs NASH,1.05,0.012930831930744157
+"liver, Niu",lymphocyte,18,,,cirrhosis vs NASH,1.66,8.234349452417148e-05
+"liver, Niu",endothelium,17,,,cirrhosis vs NASH,0.82,0.20990277239126998
