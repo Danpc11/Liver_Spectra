@@ -56,7 +56,7 @@ def d_fit(idx):
 
 def c_fit(sub):
     dY = (G[sub.g1.values].values - G[sub.g0.values].values).T; b0, b1 = md.batch[sub.g0.values].values, md.batch[sub.g1.values].values; des = pd.DataFrame({'const': 1.0, **{lv: (b1 == lv).astype(float) - (b0 == lv).astype(float) for lv in LV[1:]}}); des = des.loc[:, [c for c in des.columns if c == 'const' or des[c].std() > 0]]
-    X = des.values; XtXi = np.linalg.pinv(X.T @ X); B = XtXi @ X.T @ dY; df = max(len(sub) - np.linalg.matrix_rank(X), 1); return B[0], np.sqrt(((dY - X @ B) ** 2).sum(0) / df * XtXi[0, 0])
+    X = des.values; XtXi = np.linalg.pinv(X.T @ X); B = XtXi @ X.T @ dY; df = max(len(sub) - np.linalg.matrix_rank(X), 1); return B[0], np.sqrt(((dY - X @ B) ** 2).sum(0) / df * XtXi[0, 0]), df
 
 
 gi = pd.Series(np.arange(len(G)), index=G.index); act = D1.A_nas_robust.astype(bool); comp = D1.U_fib_robust.astype(bool)
@@ -94,8 +94,8 @@ print(RM1[['gene set', 'unit', 'gap NASH minus no NASH at baseline (units)', 'ga
 
 # ---------- per gene ----------
 RG = pd.DataFrame({'gene_name': NAMES.reindex(G.index), 'd: NASH minus no NASH (independent patients)': d0, 'd se': se0}, index=G.index)
-for k in GROUPS:
-    c, se = C0[k]; t = c / se; p = 2 * stats.t.sf(np.abs(t), max(len(GROUPS[k]) - 1, 1)); RG[f'{k} | change'] = c; RG[f'{k} | t'] = t; RG[f'{k} | FDR'] = ec.bh(p)
+for k in GROUPS:   # P from the residual degrees of freedom of the paired fit (pairs minus intercept and batch-change terms)
+    c, se, dfk = C0[k]; t = c / se; p = 2 * stats.t.sf(np.abs(t), dfk); RG[f'{k} | change'] = c; RG[f'{k} | t'] = t; RG[f'{k} | FDR'] = ec.bh(p)
 ax_ = D1.A_nas_z.reindex(G.index); RG['activity gene'] = act.reindex(G.index).fillna(False).values; RG['activity z (primary model)'] = ax_.values
 for k in GROUPS: RG[f'{k} | reverses the activity direction (FDR < 0.05)'] = (RG[f'{k} | FDR'] < 0.05) & (np.sign(RG[f'{k} | change']) == -np.sign(ax_.values))
 RG.round(5).to_csv(f'{OUT}/Table_RM3_reversal_per_gene.csv.gz'); a = RG[RG['activity gene']]; print('activity genes on the array', len(a), '| reversed (FDR < 0.05):', {k: int(a[f'{k} | reverses the activity direction (FDR < 0.05)'].sum()) for k in GROUPS}, flush=True)

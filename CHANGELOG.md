@@ -1,6 +1,6 @@
 # Changelog
 
-## Extension (`extension/`, tags ext-v0.1.0 to ext-v0.13.0) — 2026-12-04
+## Extension (`extension/`, tags ext-v0.1.0 to ext-v0.14.0) — 2026-12-04
 Analyses with public data added after v1.0.0. They do not change the tables of the main pipeline except where stated.
 * ext-v0.1.0 to 0.5.0: robust meta-analysis of eight cohorts, composition and activity axes, paired cohorts, measurement model,
   audit, sample size, reduced panels, positional spectra against composition and gene length (steps 19-40).
@@ -12,6 +12,9 @@ Analyses with public data added after v1.0.0. They do not change the tables of t
 * ext-v0.13.0: repository review. Step 35 builds the modules without the held-out cohort; step 36 takes the stability of the
   primary model and a calibration to ATLAS; rule names of the modules in all tables; specificity control of the composition
   scores (56).
+* ext-v0.14.0: third external review. Step 36 with the panel persistence of the primary model (0.62) and the interval of the
+  ATLAS calibration; step 55 with detection P, probe mask and array effect; step 56 with disjoint feature halves and a narrower
+  reading; degrees of freedom of steps 52 and 53; path of step 46 in the launcher.
 * Main pipeline: `scripts/05_composition_distance_tads.py` and `scripts/audit_numbers.py` corrected twice for Table S5k
   (neighbourhoods within one TAD). **Table S5k has to be regenerated** (`make analysis && make audit`); the expected result is no
   enrichment (observed / chance = 1).

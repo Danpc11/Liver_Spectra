@@ -1,2 +1,2 @@
-samples,sex from X-chromosome probes agrees with the series record (%),chip ids of the record that map to one array barcode (%)
-341,99.7,100.0
+samples in the series,sex from X-chromosome probes agrees with the series record (%),chip ids of the record that map to one array barcode (%),values with detection P > 0.05 (% of all),samples with more than 1 % of such values (removed),autosomal CpG probes,after the general probe mask,without any value failing detection,after removing the least variable quarter,individuals,advanced fibrosis,arrays (fixed effects)
+341,99.7,100.0,0.068,0,843181,800243,784193,588145,325,115,44

@@ -2,8 +2,9 @@
 
 The cohort compares livers without fibrosis (217) with advanced fibrosis (stage 3, 3-4 or 4; 124). It has no NAS, so only the
 fibrosis contrast of the two-axis design can be repeated:
-    U   M-value of a CpG ~ sex + age + BMI + advanced fibrosis
-    A   M-value of a CpG ~ sex + age + BMI + cell-type scores + advanced fibrosis
+    U   M-value of a CpG ~ sex + age + BMI + array + advanced fibrosis
+    A   M-value of a CpG ~ sex + age + BMI + array + cell-type scores + advanced fibrosis
+Quality control and the array effect are in ext_meth.py (detection P, sample filter, probe mask).
 Cell-type scores: mean M-value of the CpGs that lie in regions accessible in exactly one cell type of a liver single-nucleus
 multiome (GSE296875), one score per cell type; these marker CpGs are fitted and not tested. CpG coordinates (hg38) come from the
 Infinium annotation of Zhou et al. (github.com/zhou-lab/InfiniumAnnotationV1).
@@ -22,6 +23,8 @@ import os, sys, gzip, warnings
 import numpy as np, pandas as pd
 from scipy import stats, special
 import pyannotables as pa
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ext_meth import load
 warnings.filterwarnings('ignore')
 
 MAT, SAMP, MANI, BED, D1, CACHE, OUT = sys.argv[1:8]; os.makedirs(OUT, exist_ok=True); os.makedirs(CACHE, exist_ok=True); rng = np.random.default_rng(20261204); G = pd.read_csv(D1, index_col=0)
@@ -39,39 +42,13 @@ def trigamma_inv(x):
     return y
 
 
-# ---------- matrix (cached as float32) ----------
-if not os.path.exists(f'{CACHE}/beta.npy'):
-    with gzip.open(MAT, 'rt') as f: head = f.readline().rstrip('\n').split(',')
-    cols = [c.strip('"') for c in head]; use = [0] + [i for i, c in enumerate(cols) if i > 0 and not c.startswith('Detection')]; ids, blocks = [], []
-    for ch in pd.read_csv(MAT, usecols=use, chunksize=60000, index_col=0, dtype={0: str}): ids += list(ch.index); blocks.append(ch.values.astype(np.float32)); print('read', len(ids), flush=True)
-    np.save(f'{CACHE}/beta.npy', np.vstack(blocks)); pd.Series(ids).to_csv(f'{CACHE}/probes.csv', index=False, header=False); pd.Series([cols[i] for i in use[1:]]).to_csv(f'{CACHE}/columns.csv', index=False, header=False)
-Bm = np.load(f'{CACHE}/beta.npy', mmap_mode='r'); probes = pd.read_csv(f'{CACHE}/probes.csv', header=None)[0].values; columns = pd.read_csv(f'{CACHE}/columns.csv', header=None)[0].values
-man = pd.read_csv(MANI, sep='\t', usecols=['CpG_chrm', 'CpG_beg', 'Probe_ID']).drop_duplicates('Probe_ID').set_index('Probe_ID').reindex(probes); m = pd.read_csv(SAMP); assert len(m) == len(columns)
-
-# ---------- sample order check ----------
-xi = np.where((man.CpG_chrm == 'chrX').values & np.array([p.startswith('cg') for p in probes]))[0]; xb = np.asarray(Bm[xi]); xmid = np.nanmean((xb > 0.25) & (xb < 0.75), axis=0); pred = np.where(xmid > np.median(xmid[m.Sex == 'Female']) / 2 + np.median(xmid[m.Sex == 'Male']) / 2, 'Female', 'Male')
-chip_matrix = pd.Series([c.split('_')[0] for c in columns]); same_blocks = (chip_matrix.groupby(m['chip id'].values).nunique() == 1).mean()
-ME0 = pd.DataFrame([{'samples': len(m), 'sex from X-chromosome probes agrees with the series record (%)': round(100 * (pred == m.Sex.values).mean(), 1), 'chip ids of the record that map to one array barcode (%)': round(100 * same_blocks, 1)}]); ME0.to_csv(f'{OUT}/Table_ME0_sample_check.csv', index=False); print(ME0.T.to_string(), flush=True)
-
-# ---------- probes, individuals ----------
-auto = man.CpG_chrm.isin([f'chr{i}' for i in range(1, 23)]).values & np.array([p.startswith('cg') for p in probes]); idx = np.where(auto)[0]; B = np.asarray(Bm[idx], dtype=np.float32); ok = ~np.isnan(B).any(axis=1); B = B[ok]; idx = idx[ok]
-Mv = np.log2(np.clip(B, 0.005, 0.995) / (1 - np.clip(B, 0.005, 0.995))); del B; sd = Mv.std(axis=1); keep = sd >= np.quantile(sd, 0.25); Mv = Mv[keep]; idx = idx[keep]      # the least variable quarter of the CpGs carries no signal
-ind = m['individual id'].astype(str).values; uniq = pd.unique(ind); W = np.zeros((len(ind), len(uniq)), np.float32)
-for j, u in enumerate(uniq): k = ind == u; W[k, j] = 1 / k.sum()
-Mv = Mv @ W; mi = m.groupby(m['individual id'].astype(str), sort=False).first().loc[uniq]; adv = (mi['disease state'] != 'Grade0').astype(float).values
-PK = man.iloc[idx].copy(); PK.columns = ['chr', 'pos']; PK['pos'] = PK.pos.astype(int); print('individuals', len(uniq), '| advanced fibrosis', int(adv.sum()), '| CpGs', len(PK), flush=True)
-
-# ---------- cell-type marker CpGs ----------
-A = pd.read_csv(BED, sep='\t', header=None, names=['chr', 'start', 'end', 'name', 'types']).dropna(subset=['types']); one = A[~A.types.str.contains(',')]; ct = np.array([''] * len(PK), dtype=object)
-for ch, ii in PK.groupby('chr').indices.items():
-    a = one[one.chr == ch].sort_values('start')
-    if not len(a): continue
-    p = PK.pos.values[ii]; i = np.searchsorted(a.start.values, p, side='right') - 1; okk = (i >= 0) & (a.end.values[np.maximum(i, 0)] >= p); ct[ii[okk]] = a.types.values[i[okk]]
+# ---------- data with quality control (ext_meth.load) ----------
+D = load(SAMP, MANI, BED, CACHE, MAT); Mv, PK, ct, mi, adv, uniq = D['Mv'], D['PK'], D['ct'], D['mi'], D['adv'], D['uniq']; ME0 = pd.DataFrame([D['qc']]); ME0.to_csv(f'{OUT}/Table_ME0_sample_check.csv', index=False); print(ME0.T.to_string(), flush=True)
 PK['cell_type'] = ct; Zs = (Mv - Mv.mean(1, keepdims=True)) / Mv.std(1, keepdims=True); S = pd.DataFrame({c: Zs[ct == c].mean(0) for c in sorted(set(ct) - {''}) if (ct == c).sum() >= 100}); del Zs
 ME5 = pd.DataFrame([{'cell type': c, 'marker CpGs': int((ct == c).sum()), 'difference advanced minus none (SD of the score)': round((S[c][adv == 1].mean() - S[c][adv == 0].mean()) / S[c].std(), 2), 'Mann-Whitney P': stats.mannwhitneyu(S[c][adv == 1], S[c][adv == 0]).pvalue} for c in S]); ME5.to_csv(f'{OUT}/Table_ME5_cell_type_scores.csv', index=False); print(ME5.to_string(index=False), flush=True)
 
 # ---------- models, in blocks ----------
-base = pd.DataFrame({'const': 1.0, 'male': (mi.Sex == 'Male').astype(float).values, 'age': mi.age.astype(float).values, 'bmi': mi.bmi.astype(float).fillna(mi.bmi.astype(float).median()).values}); dU = base.assign(adv=adv); dA = base.copy()
+base = pd.DataFrame(D['base'], columns=['const', 'male', 'age', 'bmi'] + ['array%d' % i for i in range(D['base'].shape[1] - 4)]); dU = base.assign(adv=adv); dA = base.copy()
 for c in S: dA[c] = S[c].values
 dA['adv'] = adv
 

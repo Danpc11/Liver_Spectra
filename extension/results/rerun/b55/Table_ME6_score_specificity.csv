@@ -1,11 +1,11 @@
-scores in the model,median ratio adjusted / unadjusted,CpGs still P < 0.001 (of 31095),fibrosis variance explained by the scores (partial R2)
-six cell-type scores,0.005,870,0.7
-Cholangiocytes score alone,0.761,22371,0.34
-Hepatocytes score alone,0.742,22880,0.395
-Kupffer score alone,0.6,20962,0.311
-LSEC score alone,0.744,24708,0.163
-Mesenchymal score alone,0.599,20095,0.338
-NK-T score alone,0.213,9716,0.53
-six scores from random CpGs (median of 20 draws; range),0.674 (0.483 to 0.935),22699,0.332
-first principal component of other CpGs,0.022,4506,0.592
-first six principal components of other CpGs,-0.002,545,0.694
+scores in the model,median ratio adjusted / unadjusted,CpGs still P < 0.001 (of 33240),fibrosis variance explained by the scores (partial R2)
+six cell-type scores,0.037,562,0.72
+Cholangiocytes score alone,0.789,24148,0.367
+Hepatocytes score alone,0.736,24196,0.413
+Kupffer score alone,0.616,22321,0.347
+LSEC score alone,0.738,26001,0.204
+Mesenchymal score alone,0.624,21548,0.383
+NK-T score alone,0.227,9394,0.571
+six scores from random CpGs (median of 20 draws; range),0.661 (0.385 to 0.871),23219,0.398
+first principal component of other CpGs,0.01,2496,0.645
+first six principal components of other CpGs,0.005,383,0.714

@@ -315,7 +315,7 @@ in patients without a second biopsy, so it shares no sample with the change.
   protein (Niu, t 4.3 and 4.5 for the SREBFs), in promoter H3K27ac (3.4 and 3.5) and with reversal after surgery (-4.2 and -4.0).
 - Co-expression network on composition-adjusted residuals (4,000 genes, 14 modules): N3 (372 genes; cholesterol synthesis and
   cell cycle; SREBF1/2 and E2F regulons; hubs ME1, IDI1, SQLE, FDFT1, HMGCS1, ELOVL6, DHCR7) rises with NAS in 8/8 cohorts and
-  falls after surgery. N4 (185 genes; PLIN1, FNDC5, CES3, ENO3, INHBE, CEBPA) rises with NAS and falls with stage. N7 (117 genes;
+  falls after surgery. N4 (185 genes; PLIN1, FNDC5, CES3, ENO3, INHBE, CEBPA) rises with NAS and falls with stage (6/8 cohorts). N7 (117 genes;
   glucocorticoid and fasting programme: TAT, PPARGC1A, PER1, KLF15, KLF9, TSC22D3; NR3C1 regulon) falls with NAS.
 
 **Step 54, integrated targets** (`rerun/b54/Table_T8`, `Fig_integrated_targets.png`). Eight lines of evidence for the 440 activity
@@ -343,7 +343,8 @@ H3K27ac and 11 % in plasma. A count of layers ranks hypotheses; it is not eviden
    references checked before they are cited.
 7. Step 36 assumes that a drug that lowers true fibrosis moves the composition score in proportion; no trial of an effective
    drug has tested this. The saving in sample size goes from none to about 18-fold depending on the error of staging and on the
-   reliability of the composition score; with the staging agreement of ATLAS it is 3-fold (`primary/b36/Table_T1`, `Table_T3`).
+   reliability of the composition score; with the staging agreement of ATLAS it is 3-fold at the point estimate and 10-fold at the lower limit of that agreement
+   (`primary/b36/Table_T1`, `Table_T3`, `Table_T4`). These are scenarios of the model, not estimates.
 8. Step 37: the 20-gene composition panel holds in held-out cohorts and in FFPE pairs; the reduced inflammatory-matrix and
    hepatocyte panels lose performance in FFPE pairs and are not ready (`Table_P3`).
 9. Step 38: the long-range positional structure of the composition-adjusted fibrosis effect disappears when the long-gene index
@@ -361,11 +362,12 @@ The series has no NAS, so only the fibrosis contrast is repeated. Input: `GSE180
 supplementary files, hg38 probe coordinates from github.com/zhou-lab/InfiniumAnnotationV1 (`Anno/EPIC/EPIC.hg38.manifest.tsv.gz`).
 
 - `55_composition_in_methylome.py`: model without and with six cell-type methylation scores (CpGs inside regions accessible in exactly
-  one cell type of GSE296875). CpGs with FDR < 0.05 for advanced fibrosis: 368,255 of 589,562 without the scores, 10,516 with them.
-  Median ratio adjusted / unadjusted effect 0.006. Promoter methylation follows the RNA fibrosis effect with the expected opposite sign
-  (rho -0.21; 67.5 % of 1,473 robust RNA genes).
-- `55b_methylome_random_score_control.py`: six scores from random CpGs leave a ratio of 0.67 (0.48 to 0.94 in 20 draws); the first
-  principal component of the other CpGs leaves 0.02. The cell-type scores explain 70 % of the fibrosis variance.
+  one cell type of GSE296875). CpGs with FDR < 0.05 for advanced fibrosis: 361,257 of 547,413 without the scores, 4,389 with them
+  (with the quality control and the array effect of ext-v0.14.0; 368,255 and 10,516 of 589,562 before).
+  Median ratio adjusted / unadjusted effect 0.039. Promoter methylation follows the RNA fibrosis effect with the expected opposite sign
+  (rho -0.22; 67.1 % of 1,464 robust RNA genes).
+- `55b_methylome_random_score_control.py`: six scores from random CpGs leave a ratio of 0.66 (0.39 to 0.87 in 20 draws); the first
+  principal component of the other CpGs leaves 0.01. The cell-type scores explain 72 % of the fibrosis variance.
 - `55c_methylome_figure.py`: `Fig_methylome_composition.png` and the scores per individual.
 
 Limit of this step: the cell-type scores coincide with the main axis of variation of the methylome, and the design compares extreme
@@ -402,13 +404,18 @@ the data absorb the main axis of variation.
 
 | scores in the adjusted model | RNA, stage effect left | RNA, NAS effect left | H3K27ac, stage | H3K27ac, NAS |
 |---|---|---|---|---|
-| six composition scores | 0.27 (0.15 to 0.52 over cohorts) | 0.80 (0.60 to 0.90) | 0.23 | 0.91 |
-| six scores from random features | 0.74 (0.58 to 0.86) | 0.85 (0.80 to 0.93) | 0.70 (0.18 to 0.85 over draws) | 0.90 |
-| first six principal components | 0.20 (0.14 to 0.46) | 0.47 (0.23 to 0.80) | 0.15 | 0.36 |
+| six composition scores | 0.28 (0.15 to 0.53 over cohorts) | 0.79 (0.65 to 0.90) | 0.23 | 0.91 |
+| six scores from random features | 0.74 (0.52 to 0.83) | 0.85 (0.77 to 0.89) | 0.73 (0.45 to 0.93 over draws) | 0.92 |
+| first principal component | 0.86 (0.27 to 1.00) | 0.96 (0.65 to 1.00) | 0.25 | 0.99 |
+| first six principal components | 0.21 (0.14 to 0.49) | 0.47 (0.23 to 0.76) | 0.15 | 0.35 |
 
-The composition scores remove the stage effect about as much as six principal components do and, unlike them, leave the NAS effect
-in place; random scores remove little of either. The adjustment is specific to stage in RNA and in chromatin. In the methylome
-(step 55) this second half of the control is not available because the cohort has no NAS.
+(Values of ext-v0.14.0: scores and components are built from one random half of the non-marker features and the attenuation is
+measured in the other half.) The composition scores remove the stage effect and leave the NAS effect in place; random scores
+remove little of either; six principal components remove both. The attenuation is selective for stage in RNA and in chromatin.
+It is not shown to be specific to the marker scores: in H3K27ac the first principal component alone gives the same pattern
+(0.25 and 0.99). That the axis removed is a change in cell proportions follows from how the scores are defined, not from this
+control, and needs an independent measurement of proportions in the same samples (histomorphometry, single-nucleus counts).
+In the methylome (step 55) the NAS half of the control is not available.
 
 **Open, not correctable from the extension**
 - `results/tables/Table_S5k_neighbourhoods_within_one_TAD.csv` of the main pipeline dates from 2026-10-02 and predates the two
@@ -419,3 +426,32 @@ in place; random scores remove little of either. The adjustment is specific to s
   De Nardo 2025; GSE267119; GSE296875; GSE180474; MSigDB Hallmark; CollecTRI). They run only when the variables ATLAS, CHROM,
   HALLMARK, COLLECTRI and METH are set; the README of each step lists the files.
 - Block 5 and parts of blocks 12 and 13 are still as-run code (limit 11).
+
+## Third external review (ext-v0.14.0, 2026-12-04; review of main at 20f5a23)
+
+Six points, all reproduced and corrected.
+
+1. **Step 36, persistence of the 20-gene panel.** The launcher passed 0.68 (model of step 21); with the primary model it is 0.62
+   (`primary/b37/Table_P3`). With 0.62 the panel needs 54 per arm against 60 for the 1-stage endpoint (210 if it registers half of
+   the effect). The default of the script and the launcher are now 0.62.
+2. **Step 36, calibration to ATLAS.** The correlation of 0.58 comes from 30 patients, 3 of them in the range of the simulated
+   trial (F2-F3). `Table_T4` repeats the calibration at the limits of its interval: at 0.28 the histological endpoint needs 314 per
+   arm against 31 for the score; 0.79 cannot be reached by the model (error-free staging gives 0.77 with these cut-points). The
+   3-fold saving is one scenario.
+3. **Step 55, quality control.** Values with detection P > 0.05 are now set to missing before the filter (0.068 % of all values;
+   no sample above 1 %), the general probe mask of Zhou et al. is applied, and the array enters every model as a fixed effect
+   (44 arrays). The loader is `scripts/ext_meth.py`. CpGs tested 547,413 (589,562 before); associated with advanced fibrosis
+   361,257 without the scores and 4,389 with them (368,255 and 10,516 before); median ratio 0.039 (0.006 before); the scores
+   explain 72 % of the fibrosis variance; promoter against RNA rho -0.22, 67.1 % in the opposite direction. The conclusion does
+   not change; every number of step 55 does.
+4. **Step 56, same features on both sides.** Principal components and random scores were built from the features in which the
+   attenuation was measured. They are now built from a disjoint half. The pattern holds (table above). The interpretation is
+   narrowed: selective attenuation, not proof that the scores measure proportions.
+5. **Steps 52 and 53, degrees of freedom and one-sided residualisation.** Step 52 took pairs - 1 degrees of freedom for the paired
+   test although the fit has batch-change terms: activity genes reversed after surgery go from 124 to 119 of 351; the projections
+   in histological units do not use those P values and are unchanged. Step 53 regressed a module score made of residuals on stage
+   and NAS without the covariates; the covariates are now in that model and counted in the degrees of freedom. N3, N4, N7 and N5
+   keep sign and significance with NAS (0.23, 0.21, -0.11, -0.08); N4 against stage is now 6/8 cohorts (8/8 before) and N14 no
+   longer falls with stage. Pathway and regulon tables and the integrated targets (step 54) are identical.
+6. **Launcher.** Step 46 wrote to `b46` and step 54 read `primary/b46`, so a clean run stopped before steps 55 and 56. Step 46 now
+   writes to `primary/b46`.

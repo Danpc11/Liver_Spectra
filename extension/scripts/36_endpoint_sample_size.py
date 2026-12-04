@@ -12,8 +12,10 @@ n per arm for 80% power, two-sided alpha 0.05, from one large simulated trial pe
 The numbers are projections conditional on the model: Table_T3 varies the reliability of the score, the share of the treatment effect
 that the score registers, and uses the reliability of the 20-gene panel of step 37.
 
-Usage: python 36_endpoint_sample_size.py <Table_W6_untreated_pairs_per_patient.csv> <outdir> [placebo_rate=0.18] [panel_persistence=0.68] [atlas_retest=0.58] [stability=0.96; 0.91 with the primary model]
-Output: Table_T1_sample_size_by_endpoint.csv, Table_T2_model_check_untreated_pairs.csv, Table_T3_sensitivity_score_reliability_and_responsiveness.csv
+Usage: python 36_endpoint_sample_size.py <Table_W6_untreated_pairs_per_patient.csv> <outdir> [placebo_rate=0.18] [panel_persistence=0.62, from Table_P3 of step 37 on the same model] [atlas_retest=0.58] [stability=0.96; 0.91 with the primary model]
+Calibration C rests on 30 patients of whom 3 started at F2-F3; Table_T4 repeats it at the limits of the 95 % interval of that
+correlation (optional arguments 7 and 8; 0.28 and 0.79). A limit that the model cannot reach is reported as such.
+Output: Table_T1_sample_size_by_endpoint.csv, Table_T2_model_check_untreated_pairs.csv, Table_T3_sensitivity_score_reliability_and_responsiveness.csv, Table_T4_sensitivity_ATLAS_calibration.csv
 """
 import os, sys, numpy as np, pandas as pd
 from scipy import stats, optimize
@@ -65,11 +67,17 @@ for lab, rs in CAL.items():
 chk.append({'calibration': 'observed in the %d untreated pairs' % len(F), 'ordinal test-retest': round(OBS_R, 2), 'all patients, no true change: improved (%)': round(100 * (F.S1 < F.S0).mean()), 'worsened (%)': round(100 * (F.S1 > F.S0).mean()),
             'improved from F1 / F2 / F3 (%)': ' / '.join('%d of %d' % ((F.S1[F.S0 == s] < s).sum(), (F.S0 == s).sum()) for s in (1, 2, 3))})
 T1 = pd.DataFrame(rows); T1.to_csv(f'{OUT}/Table_T1_sample_size_by_endpoint.csv', index=False); T2 = pd.DataFrame(chk); T2.to_csv(f'{OUT}/Table_T2_model_check_untreated_pairs.csv', index=False)
-rsB = list(CAL.values())[1]; rows = []; PANEL = float(sys.argv[4]) if len(sys.argv) > 4 else 0.68   # persistence of the 20-gene composition panel in the untreated pairs (step 37)
+rsB = list(CAL.values())[1]; rows = []; PANEL = float(sys.argv[4]) if len(sys.argv) > 4 else 0.62   # persistence of the 20-gene composition panel in the untreated pairs (step 37)
 for lab, rc, resp in [('full score, reliability at the lower bound', 0.55, 1.0), ('full score', 0.70, 1.0), ('full score, point estimate', round(REL_C, 2), 1.0), ('full score', 0.95, 1.0),
                       ('full score, point estimate, score registers half of the effect', round(REL_C, 2), 0.5), ('20-gene panel (persistence %.2f)' % PANEL, round(PANEL / STAB, 2), 1.0),
                       ('20-gene panel, score registers half of the effect', round(PANEL / STAB, 2), 0.5)]:
     p0, p1, nb, ns, nc = n_per_arm(sim(rsB, rc, 0.5, resp=resp))
     rows.append({'scenario (calibration B, true effect 0.5 SD)': lab, 'reliability of the composition score': rc, 'share of the effect registered by the score': resp, 'n per arm: >=1-stage improvement': int(np.ceil(nb)), 'n per arm: composition score': int(np.ceil(nc)), 'fold saving': round(nb / nc, 1)})
 T3 = pd.DataFrame(rows); T3.to_csv(f'{OUT}/Table_T3_sensitivity_score_reliability_and_responsiveness.csv', index=False)
-pd.set_option('display.width', 250, 'display.max_colwidth', 60); print(T2.T.to_string()); print(T1.to_string()); print(T3.to_string()); print('DONE')
+LO, HI = (float(sys.argv[7]) if len(sys.argv) > 7 else 0.28), (float(sys.argv[8]) if len(sys.argv) > 8 else 0.79); rows = []; top = retest(0.995)
+for lab, r_ in [('lower limit', LO), ('point estimate', ATLAS_R), ('upper limit', HI)]:
+    if r_ >= top: rows.append({'test-retest of staging in ATLAS': f'{r_} ({lab})', 'latent-scale reliability of staging': 'not attainable: with error-free staging the model gives %.2f' % top}); continue
+    rs = optimize.brentq(lambda x: retest(x) - r_, 0.02, 0.995, xtol=1e-3); p0, p1, nb, ns, nc = n_per_arm(sim(rs, REL_C, 0.5))
+    rows.append({'test-retest of staging in ATLAS': f'{r_} ({lab})', 'latent-scale reliability of staging': round(rs, 2), 'placebo improved >=1 stage (%)': round(100 * p0, 1), 'n per arm: >=1-stage improvement': int(np.ceil(nb)), 'n per arm: composition score': int(np.ceil(nc)), 'fold saving': round(nb / nc, 1)})
+T4 = pd.DataFrame(rows); T4.to_csv(f'{OUT}/Table_T4_sensitivity_ATLAS_calibration.csv', index=False)
+pd.set_option('display.width', 250, 'display.max_colwidth', 60); print(T4.to_string()); print(T2.T.to_string()); print(T1.to_string()); print(T3.to_string()); print('DONE')

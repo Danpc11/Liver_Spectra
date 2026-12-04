@@ -65,10 +65,10 @@ for lab, v in LAYERS.items():
 G2 = pd.DataFrame(T); G2.round(2).to_csv(f'{OUT}/Table_G2_regulon_activity_t.csv'); a = G2['RNA, activity (NAS adj.)']; top = pd.concat([a.nlargest(12), a.nsmallest(8)]).index; print(G2.loc[top].round(1).to_string(), flush=True)
 
 # ---------- (3) co-expression network on composition-adjusted residuals ----------
-Tb = pa.tables()['homo_sapiens-GRCh38-ensembl100']; Tb = Tb[~Tb.index.duplicated()]; GLEN = (Tb['End'] - Tb['Start']).astype(float); RES, MD = {}, {}
+Tb = pa.tables()['homo_sapiens-GRCh38-ensembl100']; Tb = Tb[~Tb.index.duplicated()]; GLEN = (Tb['End'] - Tb['Start']).astype(float); RES, MD, DES = {}, {}, {}
 for acc in ec.COHORTS:
     L, Z, md, cov = ec.design_covariates(acc); g = GLEN.reindex(Z.index).dropna(); md['lgi'] = (Z.loc[g.index[g >= g.quantile(.9)]].mean() - Z.loc[g.index[g <= g.quantile(.1)]].mean()).values
-    Dm = pd.get_dummies(md[cov + list(ec.MARKERS) + ['ieg', 'lgi']], drop_first=True).astype(float); Dm.insert(0, 'const', 1.0); X = Dm.values; Y = L.values.T; Rr = Y - X @ (np.linalg.pinv(X.T @ X) @ X.T @ Y); RES[acc] = pd.DataFrame(Rr.T, index=L.index, columns=L.columns); MD[acc] = md
+    Dm = pd.get_dummies(md[cov + list(ec.MARKERS) + ['ieg', 'lgi']], drop_first=True).astype(float); Dm.insert(0, 'const', 1.0); X = Dm.values; Y = L.values.T; Rr = Y - X @ (np.linalg.pinv(X.T @ X) @ X.T @ Y); RES[acc] = pd.DataFrame(Rr.T, index=L.index, columns=L.columns); MD[acc] = md; DES[acc] = X
 common = sorted(set.intersection(*[set(r.index) for r in RES.values()])); var = sum(RES[c].loc[common].var(axis=1).rank(pct=True) for c in RES) / len(RES); top = var.nlargest(4000).index
 Rm = sum(np.corrcoef(RES[c].loc[top].values).astype(np.float32) for c in RES) / len(RES); iu = np.triu_indices(len(top), 1); cl = pd.Series(fcluster(linkage((1 - Rm[iu]).astype(float), method='average'), 25, 'maxclust'), index=top); big = [c for c, n_ in cl.value_counts().items() if n_ >= 30]
 print('network: genes common', len(common), '| clustered', len(top), '| modules with 30 genes or more', len(big), flush=True); names = ec.NAMES; rows, mg = [], []
@@ -76,8 +76,8 @@ bgn = set(names.reindex(common).dropna()); regs = {tf: set(d.target) & bgn for t
 for j, c in enumerate(sorted(big, key=lambda c: -int((cl == c).sum())), 1):
     genes = cl.index[cl == c]; sym = set(names.reindex(genes).dropna()); est = {'nas': [], 'fib': []}
     for acc in ec.COHORTS:
-        md = MD[acc]; sc = ((RES[acc].loc[genes].T - RES[acc].loc[genes].mean(1)) / RES[acc].loc[genes].std(1)).mean(1); sc = (sc - sc.mean()) / sc.std(); X = np.column_stack([np.ones(len(md)), md.fib.values, md.nas.values]); XtXi = np.linalg.inv(X.T @ X); b = XtXi @ X.T @ sc.values; s2 = ((sc.values - X @ b) ** 2).sum() / (len(md) - 3)
-        est['fib'].append((b[1], np.sqrt(s2 * XtXi[1, 1]))); est['nas'].append((b[2], np.sqrt(s2 * XtXi[2, 2])))
+        md = MD[acc]; sc = ((RES[acc].loc[genes].T - RES[acc].loc[genes].mean(1)) / RES[acc].loc[genes].std(1)).mean(1); sc = (sc - sc.mean()) / sc.std(); X = np.column_stack([DES[acc], md.fib.values, md.nas.values]); XtXi = np.linalg.pinv(X.T @ X); b = XtXi @ X.T @ sc.values; s2 = ((sc.values - X @ b) ** 2).sum() / (len(md) - np.linalg.matrix_rank(X))   # same covariates on both sides: the module score comes from residuals, so stage and NAS are fitted with the covariates in the model
+        est['fib'].append((b[-2], np.sqrt(s2 * XtXi[-2, -2]))); est['nas'].append((b[-1], np.sqrt(s2 * XtXi[-1, -1])))
     bn, sn, pn = ec.dl_scalar(*zip(*est['nas'])); bf, sf, pf = ec.dl_scalar(*zip(*est['fib'])); idx = (cl == c).values; hub = pd.Series(Rm[np.ix_(idx, idx)].mean(1), index=names.reindex(genes).values).sort_values(ascending=False)
     hm = sorted([(s, len(sym & gs), stats.fisher_exact([[len(sym & gs), len(sym) - len(sym & gs)], [len(gs & bgn) - len(sym & gs), len(bgn) - len(sym) - len(gs & bgn) + len(sym & gs)]], alternative='greater')[1]) for s, gs in SETS.items() if len(sym & gs) >= 3], key=lambda x: x[2])[:3]
     tf = sorted([(k, len(sym & v), stats.fisher_exact([[len(sym & v), len(sym) - len(sym & v)], [len(v) - len(sym & v), len(bgn) - len(sym) - len(v) + len(sym & v)]], alternative='greater')[1]) for k, v in regs.items() if len(sym & v) >= 4], key=lambda x: x[2])[:4]

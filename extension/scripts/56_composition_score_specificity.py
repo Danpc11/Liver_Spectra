@@ -7,8 +7,11 @@ scores) and for H3K27ac (GSE267119, sex + stage + NAS), the six composition scor
     PC1-6    the first six principal components of the features that are not markers
 The statistic is that of steps 48 and 51: median ratio adjusted / unadjusted effect over the features associated with stage (or
 with NAS) without adjustment. RNA: genes robust in the primary model, median over cohorts; chromatin: peaks with P < 0.01.
-A specific composition adjustment removes the stage effect and keeps the NAS effect; an adjustment that removes both is not
-specific (it takes out the main axis of variation, whatever it is).
+The non-marker features are split at random into two disjoint halves: random scores and principal components are built from one
+half and the attenuation is measured in the other, so that no feature is on both sides.
+Reading: an adjustment that removes the stage effect and keeps the NAS effect is selective for stage. That selectivity does not
+by itself show that the scores measure cell proportions: in H3K27ac the first principal component alone does the same. The
+attribution to composition rests on the marker definition and needs an independent measurement of cell proportions.
 
 Usage: python 56_composition_score_specificity.py <repo_root> <geo_dir> <geo_series.pkl> <primary Table_D1> <outdir> [GSE267119 counts] [h3k27ac_meta.pkl] [GSE296875 bed]
 Output: Table_SC1_specificity_RNA_per_cohort.csv, Table_SC2_specificity_summary.csv
@@ -32,6 +35,7 @@ def pcs(Zo, k=6):
 
 def run(Y, Zother, base, real, sizes, fib, nas, sel_f, sel_n):
     """Y samples x features (tested), Zother samples x non-marker features (z), real = marker scores; sel_* boolean over tested features."""
+    ix = rng.permutation(Y.shape[1]); hA, hB = ix[:len(ix) // 2], ix[len(ix) // 2:]; Zother = Zother[:, hA]; Y = Y[:, hB]; sel_f = sel_f[hB]; sel_n = sel_n[hB]   # disjoint halves: scores and components from one, attenuation measured in the other
     uf, un = effects(Y, base, None, fib, nas); out = {}
     def rat(S): af, an = effects(Y, base, S, fib, nas); return float(np.median(af[sel_f] / uf[sel_f])), float(np.median(an[sel_n] / un[sel_n]))
     out['six composition scores'] = rat(real); rr = np.array([rat(np.column_stack([Zother[:, rng.choice(Zother.shape[1], n, replace=False)].mean(1) for n in sizes])) for _ in range(NDRAW)])

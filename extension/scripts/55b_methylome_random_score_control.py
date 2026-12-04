@@ -8,26 +8,16 @@ advanced fibrosis with the scores themselves (R2 of fibrosis on the scores).
 Usage: python 55b_methylome_random_score_control.py <samples.csv> <manifest> <bed> <cache_dir> <outdir>
 Output: Table_ME6_score_specificity.csv
 """
-import sys, numpy as np, pandas as pd
+import os, sys, numpy as np, pandas as pd
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ext_meth import load
 from scipy import stats
 SAMP, MANI, BED, CACHE, OUT = sys.argv[1:6]; rng = np.random.default_rng(20261204)
-Bm = np.load(f'{CACHE}/beta.npy', mmap_mode='r'); probes = pd.read_csv(f'{CACHE}/probes.csv', header=None)[0].values; m = pd.read_csv(SAMP)
-man = pd.read_csv(MANI, sep='\t', usecols=['CpG_chrm', 'CpG_beg', 'Probe_ID']).drop_duplicates('Probe_ID').set_index('Probe_ID').reindex(probes)
-auto = man.CpG_chrm.isin([f'chr{i}' for i in range(1, 23)]).values & np.array([p.startswith('cg') for p in probes]); idx = np.where(auto)[0]; B = np.asarray(Bm[idx], dtype=np.float32); ok = ~np.isnan(B).any(axis=1); B = B[ok]; idx = idx[ok]
-Mv = np.log2(np.clip(B, 0.005, 0.995) / (1 - np.clip(B, 0.005, 0.995))); del B; sd = Mv.std(axis=1); keep = sd >= np.quantile(sd, 0.25); Mv = Mv[keep]; idx = idx[keep]
-ind = m['individual id'].astype(str).values; uniq = pd.unique(ind); W = np.zeros((len(ind), len(uniq)), np.float32)
-for j, u in enumerate(uniq): k = ind == u; W[k, j] = 1 / k.sum()
-Mv = Mv @ W; mi = m.groupby(m['individual id'].astype(str), sort=False).first().loc[uniq]; adv = (mi['disease state'] != 'Grade0').astype(float).values
-PK = man.iloc[idx].copy(); PK.columns = ['chr', 'pos']; PK['pos'] = PK.pos.astype(int)
-A = pd.read_csv(BED, sep='\t', header=None, names=['chr', 'start', 'end', 'name', 'types']).dropna(subset=['types']); one = A[~A.types.str.contains(',')]; ct = np.array([''] * len(PK), dtype=object)
-for ch, ii in PK.groupby('chr').indices.items():
-    a = one[one.chr == ch].sort_values('start')
-    if not len(a): continue
-    p = PK.pos.values[ii]; i = np.searchsorted(a.start.values, p, side='right') - 1; okk = (i >= 0) & (a.end.values[np.maximum(i, 0)] >= p); ct[ii[okk]] = a.types.values[i[okk]]
+D = load(SAMP, MANI, BED, CACHE); Mv, PK, ct, mi, adv = D['Mv'], D['PK'], D['ct'], D['mi'], D['adv']
 mu = Mv.mean(1, keepdims=True); sdv = Mv.std(1, keepdims=True); types = [c for c in sorted(set(ct) - {''}) if (ct == c).sum() >= 100]; sizes = [int((ct == c).sum()) for c in types]; T = np.where(ct == '')[0]
 sc = lambda rows: ((Mv[rows] - mu[rows]) / sdv[rows]).mean(0)
 S = np.column_stack([sc(np.where(ct == c)[0]) for c in types])
-base = np.column_stack([np.ones(len(adv)), (mi.Sex == 'Male').astype(float).values, mi.age.astype(float).values, mi.bmi.astype(float).fillna(mi.bmi.astype(float).median()).values])
+base = D['base']
 sub = rng.choice(T, 60000, replace=False)          # the comparison of ratios uses a random 60,000 non-marker CpGs
 Y = Mv[sub].T.astype(float)
 def eff(X):

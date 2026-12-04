@@ -1,7 +1,7 @@
 cell type,marker CpGs,difference advanced minus none (SD of the score),Mann-Whitney P
-Cholangiocytes,1942,-1.2,1.8478116e-25
-Hepatocytes,21496,1.33,1.0089317e-29
-Kupffer,5965,-1.19,2.7650573e-26
-LSEC,3803,-0.84,7.9946027e-13
-Mesenchymal,7059,-1.25,1.1222206e-26
-NK-T,2559,-1.54,5.840968e-39
+Cholangiocytes,1859,-1.2,2.2742677e-25
+Hepatocytes,20342,1.32,1.7456465e-29
+Kupffer,5673,-1.19,2.6227228e-26
+LSEC,3630,-0.85,5.2266015e-13
+Mesenchymal,6788,-1.25,1.0782743e-26
+NK-T,2440,-1.54,6.232219e-39

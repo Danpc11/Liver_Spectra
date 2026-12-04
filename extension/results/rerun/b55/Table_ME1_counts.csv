@@ -1,3 +1,3 @@
 model,CpGs tested,FDR < 0.05,gain of methylation,loss of methylation,P < 0.001
-not adjusted,589562,368255,164072,204183,307035
-cell-type-adjusted,589562,10516,3898,6618,11074
+not adjusted,547413,361257,159410,201847,301943
+cell-type-adjusted,547413,4389,1538,2851,6856

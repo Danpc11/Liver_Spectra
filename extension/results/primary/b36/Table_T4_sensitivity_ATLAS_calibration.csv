@@ -1,0 +1,4 @@
+test-retest of staging in ATLAS,latent-scale reliability of staging,placebo improved >=1 stage (%),n per arm: >=1-stage improvement,n per arm: composition score,fold saving
+0.28 (lower limit),0.37,31.8,314.0,31.0,10.2
+0.58 (point estimate),0.77,22.9,92.0,31.0,3.0
+0.79 (upper limit),not attainable: with error-free staging the model gives 0.77,,,,

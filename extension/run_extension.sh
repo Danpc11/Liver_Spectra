@@ -29,14 +29,14 @@ python $S/40_robust_label_sensitivity.py $B $P $OUT/primary/b40
 python $S/34_paired_cohorts_and_measurement_model.py $B $OUT/primary/b32/activity_v2_sets.pkl $OUT/primary/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $IN/tx/GSE83452_series_matrix.txt.gz $OUT/primary/b34
 python $S/35_audit.py $B $P $OUT/primary/b31/activity_modules.pkl $OUT/primary/b35 30 $IN/tx $IN/ref $HERE/metadata
 [ -n "${ATLAS:-}" ] && python $S/45_second_paired_cohort_ATLAS.py $ATLAS $HERE/results/block12/Table_Q2_liver_proteome_Boel_scores_per_patient.csv $OUT/primary/b34/Table_W6_untreated_pairs_per_patient.csv $OUT/b45
-python $S/46_targets_and_drugs_primary_model.py $OUT/primary/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/primary/b40/Table_R5_per_gene_stability.csv.gz $OUT/primary/b31/Table_X1_activity_modules_genes.csv $HERE/results/block5/Table_E0_open_targets_drugs_targets.csv $HERE/results/block5/Table_E3_targets_tiered.csv $OUT/b41/Table_B1_GSE83452_per_gene.csv.gz $OUT/b42/Table_F7_genetic_direction_review.csv $HERE/results/block7/Table_P4_semaglutide_proteins_on_axes.csv $OUT/b46
+python $S/46_targets_and_drugs_primary_model.py $OUT/primary/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/primary/b40/Table_R5_per_gene_stability.csv.gz $OUT/primary/b31/Table_X1_activity_modules_genes.csv $HERE/results/block5/Table_E0_open_targets_drugs_targets.csv $HERE/results/block5/Table_E3_targets_tiered.csv $OUT/b41/Table_B1_GSE83452_per_gene.csv.gz $OUT/b42/Table_F7_genetic_direction_review.csv $HERE/results/block7/Table_P4_semaglutide_proteins_on_axes.csv $OUT/primary/b46
 [ -n "${ATLAS:-}" ] && python $S/47_two_axes_in_proteomes.py $ATLAS $ROOT $OUT/primary/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47
 python $S/48_review_checks_primary_model.py $B $P $OUT/b48 30
 [ -n "${ATLAS:-}" ] && python $S/49_plasma_replication_DeNardo.py $ATLAS $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/primary/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b49
 # remaining steps on the primary model, and the permutation null with its own fits (slow: one full refit per permutation)
 Q=$OUT/primary
 python $S/33_scores_cross_section.py $B $Q/b32/activity_v2_sets.pkl $Q/b31/activity_modules.pkl $HERE/results/block7/Table_G2_fractions_per_sample.csv $Q/b33 $HERE/results/block9/Table_C2_H3K27ac_per_gene.csv $HERE/results/block12/Table_Q1_liver_proteome_Boel_per_protein.csv $HERE/results/block12/Table_Q4_liver_proteome_Niu_per_protein.csv
-python $S/36_endpoint_sample_size.py $Q/b34/Table_W6_untreated_pairs_per_patient.csv $Q/b36 0.18 0.68 0.58 0.91
+python $S/36_endpoint_sample_size.py $Q/b34/Table_W6_untreated_pairs_per_patient.csv $Q/b36 0.18 0.62 0.58 0.91 0.28 0.79
 python $S/37_reduced_panel.py $B $P $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $Q/b37
 python $S/41_within_patient_changes_per_gene.py $B $P $Q/b31/activity_modules.pkl $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $IN/tx/GSE83452_series_matrix.txt.gz $Q/b41
 python $S/43_shared_patients_check.py $B $HERE/metadata $IN/tx/GSE150026_normalizedReadCounts.txt.gz $Q/b43 $Q/b34/Table_W6_untreated_pairs_per_patient.csv
@@ -49,7 +49,7 @@ python $S/52_reversibility_model.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.cs
 [ -n "${HALLMARK:-}" ] && python $S/53_pathways_regulons_networks.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $HALLMARK $COLLECTRI $OUT/b53
 python $S/54_integrated_targets.py $Q/b46/Table_T6_activity_candidates_ranked.csv $OUT/b47/Table_N2_liver_ATLAS_per_protein.csv $OUT/b47/Table_N3_liver_Niu_per_protein.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b47/Table_N4_plasma_ATLAS_per_protein.csv $OUT/b49/Table_PL1_DeNardo_plasma_per_protein.csv $OUT/b54
 
-# methylome with advanced fibrosis (step 55; METH = GSE180474_MatrixProcessed.csv.gz, MANIFEST = EPIC.hg38.manifest.tsv.gz of zhou-lab/InfiniumAnnotationV1)
+# methylome with advanced fibrosis (step 55; METH = GSE180474_MatrixProcessed.csv.gz, MANIFEST = EPIC.hg38.manifest.tsv.gz of zhou-lab/InfiniumAnnotationV1, with EPIC.hg38.mask.tsv.gz in the same folder)
 if [ -n "${METH:-}" ]; then
   python $S/55_composition_in_methylome.py "$METH" $HERE/metadata/GSE180474_samples.csv "$MANIFEST" $CHROM/GSE296875_peaks_celltype.bed.gz $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/meth_cache $OUT/b55
   python $S/55b_methylome_random_score_control.py $HERE/metadata/GSE180474_samples.csv "$MANIFEST" $CHROM/GSE296875_peaks_celltype.bed.gz $OUT/meth_cache $OUT/b55
