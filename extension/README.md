@@ -7,7 +7,7 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–57 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19–58 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
@@ -627,3 +627,22 @@ genes selected in these cohorts, so its trajectory is descriptive.
   the reversal of macrophage markers is exploratory).
 - Step 50, wording: the largest count of 10 draws per null (44) is not a bound. The figures to quote are those of 100 draws per
   null (median, 95th percentile, maximum, empirical P, mean null count over 440), to be filled from the run on the cluster.
+
+## ext-v0.20.0: main figures and nomenclature (step 58)
+
+`58_main_figures.py` draws the six main figures of the manuscript from the tables of the extension, in the style of the figures
+of the main pipeline (`rerun/b58`, PNG and PDF). Nothing is recomputed except the counts of biopsies per dataset and stage.
+
+| figure | message | panels |
+|---|---|---|
+| 1 | two separable components | NAS by stage; datasets; stage and NAS effect per gene before and after the composition scores; effect left per cohort with controls; by range of stages; robust genes |
+| 2 | two phases along fibrosis stage | composition markers; inflammatory programmes; activity, EMT, fatty acid metabolism; change of slope at F2 with P and q |
+| 3 | the same contrast in other layers | counts by layer; effect left with intervals; liver proteome per protein; agreement with RNA; methylation scores per individual |
+| 4 | what the activity component is | Hallmark sets and regulons across layers; co-expression modules |
+| 5 | what reverts | scores per patient before and after; change in histological units; per gene after surgery |
+| 6 | targets by phase | drug targets on the two components; per target; activity candidates and their evidence; serum proteins with semaglutide |
+
+Nomenclature. The cohorts were recruited and scored under the definitions of NAFLD and NASH (NASH CRN system: NAFLD Activity
+Score, NAS, 0 to 8, sum of steatosis, lobular inflammation and ballooning; fibrosis stage F0 to F4). The manuscript uses MASLD and
+MASH (Rinella et al. 2023), given the near-complete overlap of the two definitions; the cardiometabolic criteria of MASLD and the
+alcohol thresholds of MetALD cannot be checked patient by patient in the public metadata. NAS keeps its name.

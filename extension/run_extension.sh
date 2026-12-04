@@ -64,4 +64,6 @@ fi
 python $S/56_composition_score_specificity.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b56 ${CHROM:+$CHROM/GSE267119_liver_biopsies_h3k27ac_cutrun_cnts.txt.gz $CHROM/h3k27ac_meta.pkl $CHROM/GSE296875_peaks_celltype.bed.gz}
 # stage-resolved trajectories (step 57)
 [ -n "${HALLMARK:-}" ] && python $S/57_stage_resolved_trajectories.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HALLMARK $OUT/b57
+# main figures (step 58); needs the tables of every step above
+[ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && [ -n "${METH:-}" ] && python $S/58_main_figures.py $B $HERE $OUT/b58
 true
