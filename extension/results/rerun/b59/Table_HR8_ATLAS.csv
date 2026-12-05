@@ -1,0 +1,15 @@
+score (protein level),n (F0 to F2),"early slope per stage, protein",95% interval,P,"early slope per stage, RNA (8 cohorts, step 57)",proteins in the score
+Hepatocyte,55,-0.284,-0.69 to 0.12,0.176,-0.296,128.0
+Stellate cell,55,0.859,0.56 to 1.15,5.18e-07,0.189,31.0
+Cholangiocyte,55,0.944,0.65 to 1.23,4.32e-08,0.282,8.0
+Macrophage,55,-0.087,-0.50 to 0.32,0.678,0.164,25.0
+Lymphocyte,55,0.315,-0.07 to 0.70,0.115,0.259,12.0
+Endothelium,55,-0.174,-0.58 to 0.23,0.404,-0.049,20.0
+Inflammatory response,55,-0.054,-0.46 to 0.35,0.796,0.253,40.0
+TNFA signalling via NFKB,55,0.321,-0.08 to 0.72,0.12,0.265,40.0
+Interferon gamma response,55,0.198,-0.21 to 0.61,0.345,0.202,98.0
+Epithelial-mesenchymal transition,55,0.641,0.30 to 0.98,0.000516,0.225,68.0
+Fatty acid metabolism,55,-0.159,-0.57 to 0.25,0.45,-0.231,126.0
+Cholesterol homeostasis,55,0.225,-0.16 to 0.61,0.258,-0.021,50.0
+Activity score,55,0.409,0.02 to 0.80,0.0446,0.294,216.0
+NAS (points),55,1.68,1.04 to 2.32,3.57e-06,0.89,

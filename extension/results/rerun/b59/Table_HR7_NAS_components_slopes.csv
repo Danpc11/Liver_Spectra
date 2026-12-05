@@ -1,0 +1,65 @@
+data set,score,quantity,estimate,se,n,P,95% interval
+GSE130970,Steatosis,"slope per stage, early, F0 to F2",0.184,0.165,58,0.264,-0.14 to 0.51
+GSE130970,Steatosis,"slope per stage, late, F2 onwards",-0.027,0.272,25,0.922,-0.56 to 0.51
+GSE130970,Steatosis,change of slope at F2 (late minus early),-0.468,0.366,74,0.201,-1.18 to 0.25
+GSE130970,Steatosis,"change of slope at F2 (late minus early), with age and sex",-0.48,0.371,74,0.196,-1.21 to 0.25
+GSE130970,Lobular inflammation,"slope per stage, early, F0 to F2",0.117,0.083,58,0.16,-0.05 to 0.28
+GSE130970,Lobular inflammation,"slope per stage, late, F2 onwards",0.248,0.153,25,0.106,-0.05 to 0.55
+GSE130970,Lobular inflammation,change of slope at F2 (late minus early),0.187,0.192,74,0.329,-0.19 to 0.56
+GSE130970,Lobular inflammation,"change of slope at F2 (late minus early), with age and sex",0.19,0.195,74,0.33,-0.19 to 0.57
+GSE130970,Ballooning,"slope per stage, early, F0 to F2",0.506,0.142,58,0.0,0.23 to 0.79
+GSE130970,Ballooning,"slope per stage, late, F2 onwards",0.199,0.237,25,0.4,-0.26 to 0.66
+GSE130970,Ballooning,change of slope at F2 (late minus early),-0.556,0.315,74,0.077,-1.17 to 0.06
+GSE130970,Ballooning,"change of slope at F2 (late minus early), with age and sex",-0.564,0.319,74,0.077,-1.19 to 0.06
+GSE130970,NAS (points),"slope per stage, early, F0 to F2",0.807,0.248,58,0.001,0.32 to 1.29
+GSE130970,NAS (points),"slope per stage, late, F2 onwards",0.42,0.37,25,0.255,-0.30 to 1.14
+GSE130970,NAS (points),change of slope at F2 (late minus early),-0.837,0.541,74,0.122,-1.90 to 0.22
+GSE130970,NAS (points),"change of slope at F2 (late minus early), with age and sex",-0.854,0.55,74,0.121,-1.93 to 0.22
+GSE281797,Steatosis,"slope per stage, early, F0 to F2",0.544,0.106,88,0.0,0.34 to 0.75
+GSE281797,Steatosis,"slope per stage, late, F2 onwards",0.183,0.258,26,0.478,-0.32 to 0.69
+GSE281797,Steatosis,change of slope at F2 (late minus early),-0.38,0.403,94,0.345,-1.17 to 0.41
+GSE281797,Steatosis,"change of slope at F2 (late minus early), with age and sex",-0.369,0.413,94,0.372,-1.18 to 0.44
+GSE281797,Lobular inflammation,"slope per stage, early, F0 to F2",0.372,0.072,88,0.0,0.23 to 0.51
+GSE281797,Lobular inflammation,"slope per stage, late, F2 onwards",0.283,0.333,26,0.395,-0.37 to 0.94
+GSE281797,Lobular inflammation,change of slope at F2 (late minus early),-0.094,0.301,94,0.755,-0.68 to 0.50
+GSE281797,Lobular inflammation,"change of slope at F2 (late minus early), with age and sex",-0.074,0.308,94,0.811,-0.68 to 0.53
+GSE281797,Ballooning,"slope per stage, early, F0 to F2",0.022,0.045,88,0.627,-0.07 to 0.11
+GSE281797,Ballooning,"slope per stage, late, F2 onwards",0.35,0.191,26,0.067,-0.02 to 0.72
+GSE281797,Ballooning,change of slope at F2 (late minus early),0.348,0.184,94,0.059,-0.01 to 0.71
+GSE281797,Ballooning,"change of slope at F2 (late minus early), with age and sex",0.373,0.188,94,0.048,0.00 to 0.74
+GSE281797,NAS (points),"slope per stage, early, F0 to F2",0.938,0.184,88,0.0,0.58 to 1.30
+GSE281797,NAS (points),"slope per stage, late, F2 onwards",0.817,0.537,26,0.128,-0.23 to 1.87
+GSE281797,NAS (points),change of slope at F2 (late minus early),-0.126,0.725,94,0.862,-1.55 to 1.30
+GSE281797,NAS (points),"change of slope at F2 (late minus early), with age and sex",-0.069,0.745,94,0.926,-1.53 to 1.39
+ATLAS (clinical table),Steatosis,"slope per stage, early, F0 to F2",0.549,0.103,144,0.0,0.35 to 0.75
+ATLAS (clinical table),Steatosis,"slope per stage, late, F2 onwards",-0.045,0.245,39,0.853,-0.53 to 0.44
+ATLAS (clinical table),Steatosis,change of slope at F2 (late minus early),-0.715,0.276,154,0.01,-1.26 to -0.17
+ATLAS (clinical table),Steatosis,"change of slope at F2 (late minus early), with age and sex",-0.706,0.278,154,0.011,-1.25 to -0.16
+ATLAS (clinical table),Lobular inflammation,"slope per stage, early, F0 to F2",0.501,0.08,144,0.0,0.35 to 0.66
+ATLAS (clinical table),Lobular inflammation,"slope per stage, late, F2 onwards",-0.159,0.223,39,0.476,-0.60 to 0.28
+ATLAS (clinical table),Lobular inflammation,change of slope at F2 (late minus early),-0.672,0.21,154,0.001,-1.08 to -0.26
+ATLAS (clinical table),Lobular inflammation,"change of slope at F2 (late minus early), with age and sex",-0.641,0.208,154,0.002,-1.05 to -0.23
+ATLAS (clinical table),Ballooning,"slope per stage, early, F0 to F2",0.2,0.056,144,0.0,0.09 to 0.31
+ATLAS (clinical table),Ballooning,"slope per stage, late, F2 onwards",-0.045,0.159,39,0.775,-0.36 to 0.27
+ATLAS (clinical table),Ballooning,change of slope at F2 (late minus early),-0.24,0.146,154,0.1,-0.53 to 0.05
+ATLAS (clinical table),Ballooning,"change of slope at F2 (late minus early), with age and sex",-0.235,0.145,154,0.105,-0.52 to 0.05
+ATLAS (clinical table),NAS (points),"slope per stage, early, F0 to F2",1.25,0.192,144,0.0,0.87 to 1.63
+ATLAS (clinical table),NAS (points),"slope per stage, late, F2 onwards",-0.25,0.494,39,0.613,-1.22 to 0.72
+ATLAS (clinical table),NAS (points),change of slope at F2 (late minus early),-1.626,0.507,154,0.001,-2.62 to -0.63
+ATLAS (clinical table),NAS (points),"change of slope at F2 (late minus early), with age and sex",-1.582,0.507,154,0.002,-2.58 to -0.59
+pooled (3 data sets),Steatosis,"slope per stage, early, F0 to F2",0.462,0.099,290,0.0,0.27 to 0.66
+pooled (3 data sets),Steatosis,"slope per stage, late, F2 onwards",0.036,0.149,90,0.807,-0.26 to 0.33
+pooled (3 data sets),Steatosis,change of slope at F2 (late minus early),-0.569,0.193,322,0.003,-0.95 to -0.19
+pooled (3 data sets),Steatosis,"change of slope at F2 (late minus early), with age and sex",-0.567,0.196,322,0.004,-0.95 to -0.18
+pooled (3 data sets),Lobular inflammation,"slope per stage, early, F0 to F2",0.331,0.109,290,0.002,0.12 to 0.54
+pooled (3 data sets),Lobular inflammation,"slope per stage, late, F2 onwards",0.128,0.138,90,0.354,-0.14 to 0.40
+pooled (3 data sets),Lobular inflammation,change of slope at F2 (late minus early),-0.194,0.285,322,0.495,-0.75 to 0.36
+pooled (3 data sets),Lobular inflammation,"change of slope at F2 (late minus early), with age and sex",-0.179,0.278,322,0.521,-0.72 to 0.37
+pooled (3 data sets),Ballooning,"slope per stage, early, F0 to F2",0.203,0.105,290,0.053,-0.00 to 0.41
+pooled (3 data sets),Ballooning,"slope per stage, late, F2 onwards",0.143,0.126,90,0.257,-0.10 to 0.39
+pooled (3 data sets),Ballooning,change of slope at F2 (late minus early),-0.112,0.248,322,0.651,-0.60 to 0.37
+pooled (3 data sets),Ballooning,"change of slope at F2 (late minus early), with age and sex",-0.105,0.255,322,0.68,-0.61 to 0.40
+pooled (3 data sets),NAS (points),"slope per stage, early, F0 to F2",1.022,0.128,290,0.0,0.77 to 1.27
+pooled (3 data sets),NAS (points),"slope per stage, late, F2 onwards",0.327,0.278,90,0.24,-0.22 to 0.87
+pooled (3 data sets),NAS (points),change of slope at F2 (late minus early),-0.974,0.415,322,0.019,-1.79 to -0.16
+pooled (3 data sets),NAS (points),"change of slope at F2 (late minus early), with age and sex",-0.962,0.412,322,0.02,-1.77 to -0.15

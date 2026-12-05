@@ -1,0 +1,29 @@
+score,model,n,per stage (SD),"P, stage",per NAS point (SD),"P, NAS"
+Hepatocyte,stage and NAS,94,-0.296,0.0196,0.002,0.978
+Hepatocyte,"with age, sex, body-mass index and diabetes",94,-0.281,0.0405,0.001,0.987
+Stellate cell,stage and NAS,94,0.123,0.342,-0.1,0.185
+Stellate cell,"with age, sex, body-mass index and diabetes",94,0.099,0.472,-0.104,0.166
+Cholangiocyte,stage and NAS,94,0.217,0.0937,-0.079,0.292
+Cholangiocyte,"with age, sex, body-mass index and diabetes",94,0.172,0.217,-0.076,0.315
+Macrophage,stage and NAS,94,-0.078,0.539,0.152,0.0418
+Macrophage,"with age, sex, body-mass index and diabetes",94,-0.131,0.343,0.145,0.0542
+Lymphocyte,stage and NAS,94,0.323,0.0117,-0.099,0.176
+Lymphocyte,"with age, sex, body-mass index and diabetes",94,0.242,0.0763,-0.109,0.142
+Endothelium,stage and NAS,94,-0.228,0.0772,0.041,0.581
+Endothelium,"with age, sex, body-mass index and diabetes",94,-0.289,0.0354,0.031,0.674
+Immediate-early genes,stage and NAS,94,-0.091,0.459,-0.163,0.0254
+Immediate-early genes,"with age, sex, body-mass index and diabetes",94,-0.133,0.312,-0.174,0.0165
+Inflammatory response,stage and NAS,94,0.384,0.00246,-0.142,0.0516
+Inflammatory response,"with age, sex, body-mass index and diabetes",94,0.349,0.0108,-0.146,0.0484
+TNFA signalling via NFKB,stage and NAS,94,0.37,0.00332,-0.196,0.00735
+TNFA signalling via NFKB,"with age, sex, body-mass index and diabetes",94,0.342,0.0122,-0.2,0.00724
+Interferon gamma response,stage and NAS,94,0.13,0.318,-0.065,0.393
+Interferon gamma response,"with age, sex, body-mass index and diabetes",94,0.19,0.171,-0.068,0.367
+Epithelial-mesenchymal transition,stage and NAS,94,0.368,0.0037,-0.167,0.0228
+Epithelial-mesenchymal transition,"with age, sex, body-mass index and diabetes",94,0.33,0.0134,-0.165,0.0225
+Fatty acid metabolism,stage and NAS,94,-0.328,0.00981,0.027,0.709
+Fatty acid metabolism,"with age, sex, body-mass index and diabetes",94,-0.313,0.0231,0.026,0.729
+Cholesterol homeostasis,stage and NAS,94,-0.001,0.995,-0.032,0.669
+Cholesterol homeostasis,"with age, sex, body-mass index and diabetes",94,-0.037,0.793,-0.032,0.682
+Activity score,stage and NAS,94,-0.203,0.0901,0.29,6.07e-05
+Activity score,"with age, sex, body-mass index and diabetes",94,-0.146,0.261,0.294,6.46e-05

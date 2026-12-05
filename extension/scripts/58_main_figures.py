@@ -10,7 +10,7 @@ Fig. 3  The same contrast in other layers. A features associated before and afte
 Fig. 4  What the activity component is.   A Hallmark sets across layers; B regulons across layers; C co-expression modules.
 Fig. 5  What reverts.                     A, B activity and composition scores per patient before and after; C change in histological
                                           units; D per gene, change after surgery against the activity effect.
-Fig. 6  Drugs on the two components.      A drug targets on the two components; B drug targets per gene; C the drugs, target by target.
+Fig. 6  Drugs on the two components.      A drug targets on the two components; B drug targets per gene; C a curated list of drugs for MASH (step 60), target by target.
 Fig. 7  Candidates of the activity component. A activity candidates and their lines of evidence; B serum proteins that change with semaglutide.
 Layout: 183 mm wide, at most 247 mm tall; panels are placed in inches (left edges and tops aligned), letters of the left column share
 one x, and finish() prints an audit of text that leaves the page, overlaps other text or enters another panel.
@@ -271,13 +271,17 @@ if 6 in WHICH:
     for _, r in top.iterrows(): o = OFF.get(r.target, (6, 4)); ax.annotate(r.target, (r['composition z'], r['activity z']), xytext=o, textcoords='offset points', fontsize=6, style='italic', ha='left' if o[0] > 0 else 'right', va='center')
     ax.scatter(top['composition z'], top['activity z'], s=14, color='k', lw=0); ax.axhline(0, color='k', lw=0.4); ax.axvline(0, color='k', lw=0.4); ax.set_xlabel('Composition effect of the target (z)'); ax.set_ylabel('Activity effect of the target (z)'); ax.set_title('%d targets; rho = %.2f, %s' % (len(d), rho, pfmt(p)), loc='left', fontsize=7)
     # panel C: the drugs, one row per target that is a robust gene of either component
-    ax = AX(fig, 2.75, 3.65, 2.2, 4.75); P.append((ax, 'C', 2)); dr = T5[~T5['axis in the liver'].isin(['on neither axis', 'not tested (low expression, or a marker gene)'])].copy(); dr['comp'] = dr['axis in the liver'].str.contains('composition'); dr = dr.sort_values(['comp', 'composition z', 'activity z'], ascending=[True, True, True]).reset_index(drop=True)
-    PH = {'APPROVAL': 'approved', 'PHASE_3': 'phase 3', 'PHASE_2': 'phase 2'}; lab = lambda r: '%s  ·  %s%s (%s)' % (r.target, r['drugs (highest stage first)'].split(';')[0].strip().capitalize(), ' and others' if ';' in r['drugs (highest stage first)'] else '', PH.get(r['highest stage'], r['highest stage']))
-    for i, r in dr.iterrows():
-        ax.plot([r['composition z'], r['activity z']], [i, i], color='#c8c8c8', lw=1.0, zorder=1); ax.scatter(r['composition z'], i, s=22, color=VERM, zorder=3, lw=0); ax.scatter(r['activity z'], i, s=22, color=BLUE, zorder=3, lw=0)
-        rel = r['drug action relative to expression in disease']; ax.text(1.03, i, '%s; %s' % (str(r.action).split(';')[0], rel if isinstance(rel, str) else 'not classified'), transform=ax.get_yaxis_transform(), va='center', fontsize=6, color='k' if isinstance(rel, str) and rel.startswith('against') else '#666666')
-    ax.axvline(0, color='k', lw=0.6); ax.axhline(dr.comp.values.argmax() - 0.5, color=GREY, lw=0.6, ls=':'); ax.set_yticks(range(len(dr))); ax.set_yticklabels([lab(r) for _, r in dr.iterrows()], fontsize=6.2); ax.set_ylim(-0.7, len(dr) - 0.3); ax.set_xlabel('Effect of the target gene in the liver (z, 8 cohorts)')
-    ax.scatter([], [], s=22, color=VERM, label='Composition (stage)'); ax.scatter([], [], s=22, color=BLUE, label='Activity (NAS, adjusted)'); ax.legend(ncol=2, loc='lower left', bbox_to_anchor=(-0.6, 1.0), handletextpad=0.2, columnspacing=1.0); finish(fig, 'Fig6_drugs_on_the_two_components', P)
+    ax = AX(fig, 2.6, 3.65, 2.3, 4.75); P.append((ax, 'C', 2)); T9 = pd.read_csv(f'{RR}/b60/Table_T9_curated_drugs_on_components.csv'); ORD = ['approved', 'phase 3', 'phase 2', 'off-label', 'stopped or not approved']; T9['o'] = T9.status.map(ORD.index); T9 = T9.sort_values('o', kind='stable').reset_index(drop=True); n9 = len(T9); cz_, az_ = 'composition z (stage, not adjusted)', 'activity z (NAS, composition-adjusted)'
+    for i, r in T9.iterrows():
+        y_ = n9 - 1 - i
+        if np.isnan(r[cz_]): ax.text(0, y_, 'below the expression filter', ha='center', va='center', fontsize=6, color='#666666', style='italic', bbox=dict(facecolor='white', edgecolor='none', pad=0.6), zorder=4)
+        else:
+            ax.plot([r[cz_], r[az_]], [y_, y_], color='#c8c8c8', lw=1.0, zorder=1)
+            for v, c_, rob in [(r[cz_], VERM, r['robust gene of the composition component']), (r[az_], BLUE, r['robust gene of the activity component'])]: ax.scatter(v, y_, s=22, facecolor=c_ if rob is True or rob == 'True' else 'white', edgecolor=c_, lw=0.9, zorder=3)
+        ax.text(1.03, y_, '%s; %s' % (r.action, r.status), transform=ax.get_yaxis_transform(), va='center', fontsize=6, color='k' if r.status in ('approved', 'phase 3') else '#666666')
+        if i and r.status != T9.status[i - 1]: ax.axhline(y_ + 0.5, color=GREY, lw=0.6, ls=':')
+    ax.axvline(0, color='k', lw=0.6); ax.set_yticks(range(n9)); ax.set_yticklabels(['%s  ·  %s' % (r.drug, r.target) for _, r in T9.iloc[::-1].iterrows()], fontsize=6.2); ax.set_ylim(-0.7, n9 - 0.3); ax.set_xlabel('Effect of the target gene in the liver (z, 8 cohorts)')
+    ax.scatter([], [], s=22, color=VERM, label='Composition (stage)'); ax.scatter([], [], s=22, color=BLUE, label='Activity (NAS, adjusted)'); ax.scatter([], [], s=22, facecolor='white', edgecolor='k', lw=0.9, label='Not a robust gene'); ax.legend(ncol=3, loc='lower left', bbox_to_anchor=(-0.75, 1.0), handletextpad=0.2, columnspacing=1.0); finish(fig, 'Fig6_drugs_on_the_two_components', P)
     fig = plt.figure(figsize=(WIDTH, 4.45)); P = []
     ax = AX(fig, 0.95, 0.6, 3.5, 2.95); P.append((ax, 'A', 1)); top = T8.sort_values(['layers of support', 'A_nas_z'], ascending=[False, False]).head(18).reset_index(drop=True); lay = [('stable', 'RNA, stable to\nleaving a cohort out'), ('protein', 'Liver protein'), ('chromatin', 'Promoter\nH3K27ac'), ('plasma', 'Plasma protein'), ('reversal', 'Reversed by\nsurgery or diet'), ('genetic support', 'Human genetics'), ('druggable', 'Druggable'), ('serum', 'Serum, with\nsemaglutide')]
     for i, r in top.iterrows():

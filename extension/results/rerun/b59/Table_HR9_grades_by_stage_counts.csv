@@ -1,0 +1,115 @@
+data set,component,stage,grade,patients
+GSE130970,Steatosis,F0,0,3
+GSE130970,Steatosis,F0,1,10
+GSE130970,Steatosis,F0,2,5
+GSE130970,Steatosis,F0,3,3
+GSE130970,Steatosis,F1,1,9
+GSE130970,Steatosis,F1,2,12
+GSE130970,Steatosis,F1,3,7
+GSE130970,Steatosis,F2,0,1
+GSE130970,Steatosis,F2,1,3
+GSE130970,Steatosis,F2,2,4
+GSE130970,Steatosis,F2,3,1
+GSE130970,Steatosis,F3,1,5
+GSE130970,Steatosis,F3,2,6
+GSE130970,Steatosis,F3,3,3
+GSE130970,Steatosis,F4,1,2
+GSE130970,Lobular inflammation,F0,0,3
+GSE130970,Lobular inflammation,F0,1,16
+GSE130970,Lobular inflammation,F0,2,2
+GSE130970,Lobular inflammation,F1,0,2
+GSE130970,Lobular inflammation,F1,1,24
+GSE130970,Lobular inflammation,F1,2,2
+GSE130970,Lobular inflammation,F2,1,7
+GSE130970,Lobular inflammation,F2,2,2
+GSE130970,Lobular inflammation,F3,1,10
+GSE130970,Lobular inflammation,F3,2,4
+GSE130970,Lobular inflammation,F4,2,2
+GSE130970,Ballooning,F0,0,15
+GSE130970,Ballooning,F0,1,6
+GSE130970,Ballooning,F1,0,8
+GSE130970,Ballooning,F1,1,8
+GSE130970,Ballooning,F1,2,12
+GSE130970,Ballooning,F2,0,2
+GSE130970,Ballooning,F2,1,4
+GSE130970,Ballooning,F2,2,3
+GSE130970,Ballooning,F3,1,5
+GSE130970,Ballooning,F3,2,9
+GSE130970,Ballooning,F4,0,1
+GSE130970,Ballooning,F4,2,1
+GSE281797,Steatosis,F0,0,24
+GSE281797,Steatosis,F0,1,13
+GSE281797,Steatosis,F0,2,4
+GSE281797,Steatosis,F0,3,1
+GSE281797,Steatosis,F1,0,6
+GSE281797,Steatosis,F1,1,14
+GSE281797,Steatosis,F1,2,2
+GSE281797,Steatosis,F1,3,4
+GSE281797,Steatosis,F2,1,8
+GSE281797,Steatosis,F2,2,11
+GSE281797,Steatosis,F2,3,1
+GSE281797,Steatosis,F3,1,1
+GSE281797,Steatosis,F3,2,5
+GSE281797,Lobular inflammation,F0,0,30
+GSE281797,Lobular inflammation,F0,1,11
+GSE281797,Lobular inflammation,F0,2,1
+GSE281797,Lobular inflammation,F1,0,9
+GSE281797,Lobular inflammation,F1,1,16
+GSE281797,Lobular inflammation,F1,2,1
+GSE281797,Lobular inflammation,F2,0,3
+GSE281797,Lobular inflammation,F2,1,13
+GSE281797,Lobular inflammation,F2,2,4
+GSE281797,Lobular inflammation,F3,0,1
+GSE281797,Lobular inflammation,F3,1,3
+GSE281797,Lobular inflammation,F3,2,1
+GSE281797,Lobular inflammation,F3,3,1
+GSE281797,Ballooning,F0,0,39
+GSE281797,Ballooning,F0,1,2
+GSE281797,Ballooning,F0,2,1
+GSE281797,Ballooning,F1,0,24
+GSE281797,Ballooning,F1,1,2
+GSE281797,Ballooning,F2,0,17
+GSE281797,Ballooning,F2,1,3
+GSE281797,Ballooning,F3,0,3
+GSE281797,Ballooning,F3,1,3
+ATLAS (clinical table),Steatosis,F0,0,21
+ATLAS (clinical table),Steatosis,F0,1,15
+ATLAS (clinical table),Steatosis,F0,2,2
+ATLAS (clinical table),Steatosis,F0,3,1
+ATLAS (clinical table),Steatosis,F1,0,13
+ATLAS (clinical table),Steatosis,F1,1,32
+ATLAS (clinical table),Steatosis,F1,2,22
+ATLAS (clinical table),Steatosis,F1,3,9
+ATLAS (clinical table),Steatosis,F2,0,1
+ATLAS (clinical table),Steatosis,F2,1,14
+ATLAS (clinical table),Steatosis,F2,2,9
+ATLAS (clinical table),Steatosis,F2,3,5
+ATLAS (clinical table),Steatosis,F3,1,2
+ATLAS (clinical table),Steatosis,F3,2,2
+ATLAS (clinical table),Steatosis,F3,3,3
+ATLAS (clinical table),Steatosis,F4,0,2
+ATLAS (clinical table),Steatosis,F4,3,1
+ATLAS (clinical table),Lobular inflammation,F0,0,23
+ATLAS (clinical table),Lobular inflammation,F0,1,16
+ATLAS (clinical table),Lobular inflammation,F1,0,19
+ATLAS (clinical table),Lobular inflammation,F1,1,45
+ATLAS (clinical table),Lobular inflammation,F1,2,12
+ATLAS (clinical table),Lobular inflammation,F2,0,3
+ATLAS (clinical table),Lobular inflammation,F2,1,15
+ATLAS (clinical table),Lobular inflammation,F2,2,7
+ATLAS (clinical table),Lobular inflammation,F2,3,4
+ATLAS (clinical table),Lobular inflammation,F3,1,2
+ATLAS (clinical table),Lobular inflammation,F3,2,5
+ATLAS (clinical table),Lobular inflammation,F4,0,2
+ATLAS (clinical table),Lobular inflammation,F4,2,1
+ATLAS (clinical table),Ballooning,F0,0,36
+ATLAS (clinical table),Ballooning,F0,1,3
+ATLAS (clinical table),Ballooning,F1,0,59
+ATLAS (clinical table),Ballooning,F1,1,16
+ATLAS (clinical table),Ballooning,F1,2,1
+ATLAS (clinical table),Ballooning,F2,0,17
+ATLAS (clinical table),Ballooning,F2,1,10
+ATLAS (clinical table),Ballooning,F2,2,2
+ATLAS (clinical table),Ballooning,F3,0,1
+ATLAS (clinical table),Ballooning,F3,1,6
+ATLAS (clinical table),Ballooning,F4,0,3

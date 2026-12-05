@@ -64,6 +64,13 @@ fi
 python $S/56_composition_score_specificity.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $OUT/b56 ${CHROM:+$CHROM/GSE267119_liver_biopsies_h3k27ac_cutrun_cnts.txt.gz $CHROM/h3k27ac_meta.pkl $CHROM/GSE296875_peaks_celltype.bed.gz}
 # stage-resolved trajectories (step 57)
 [ -n "${HALLMARK:-}" ] && python $S/57_stage_resolved_trajectories.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HALLMARK $OUT/b57
+# robustness of the change of slope at F2, NAS by component, clinical covariates (step 59) and its figure
+if [ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ]; then
+  python $S/59_hinge_robustness_components_covariates.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HALLMARK $ATLAS $OUT/b57/Table_ST2_slopes_early_and_late.csv $OUT/b59
+  python $S/59b_figure_hinge_robustness.py $OUT/b59 $OUT/b59
+fi
+# curated list of drugs for MASH on the two components (step 60)
+python $S/60_curated_drugs_on_components.py $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HERE/metadata/curated_mash_drugs.csv $HERE/results/block5/Table_E0_open_targets_drugs_targets.csv $OUT/b60
 # main figures (step 58); needs the tables of every step above
 [ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && [ -n "${METH:-}" ] && python $S/58_main_figures.py $B $HERE $OUT/b58
 true

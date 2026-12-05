@@ -1,0 +1,31 @@
+score,model,pooled estimate,95% interval,P,cohorts,cohorts with the pooled sign,patients
+Hepatocyte,stage only,-0.095,-0.38 to 0.19,0.512,6,4,513
+Hepatocyte,with age and sex,-0.131,-0.42 to 0.16,0.372,6,4,513
+Stellate cell,stage only,0.271,-0.09 to 0.63,0.143,6,5,513
+Stellate cell,with age and sex,0.268,-0.12 to 0.65,0.17,6,5,513
+Cholangiocyte,stage only,0.253,-0.02 to 0.52,0.0647,6,4,513
+Cholangiocyte,with age and sex,0.188,-0.08 to 0.46,0.172,6,4,513
+Macrophage,stage only,-0.264,-0.61 to 0.08,0.132,6,4,513
+Macrophage,with age and sex,-0.273,-0.65 to 0.11,0.159,6,3,513
+Lymphocyte,stage only,-0.073,-0.36 to 0.21,0.619,6,3,513
+Lymphocyte,with age and sex,-0.122,-0.41 to 0.17,0.406,6,3,513
+Endothelium,stage only,-0.073,-0.37 to 0.23,0.634,6,4,513
+Endothelium,with age and sex,-0.024,-0.33 to 0.28,0.876,6,4,513
+Immediate-early genes,stage only,0.158,-0.22 to 0.54,0.413,6,3,513
+Immediate-early genes,with age and sex,0.128,-0.26 to 0.51,0.514,6,4,513
+Inflammatory response,stage only,0.008,-0.28 to 0.30,0.957,6,4,513
+Inflammatory response,with age and sex,0.016,-0.27 to 0.31,0.915,6,4,513
+TNFA signalling via NFKB,stage only,0.051,-0.26 to 0.36,0.747,6,3,513
+TNFA signalling via NFKB,with age and sex,0.032,-0.32 to 0.38,0.857,6,3,513
+Interferon gamma response,stage only,-0.15,-0.46 to 0.15,0.334,6,4,513
+Interferon gamma response,with age and sex,-0.093,-0.44 to 0.25,0.595,6,4,513
+Epithelial-mesenchymal transition,stage only,0.247,-0.20 to 0.69,0.274,6,4,513
+Epithelial-mesenchymal transition,with age and sex,0.229,-0.24 to 0.70,0.338,6,3,513
+Fatty acid metabolism,stage only,-0.068,-0.36 to 0.23,0.65,6,5,513
+Fatty acid metabolism,with age and sex,-0.102,-0.40 to 0.20,0.506,6,5,513
+Cholesterol homeostasis,stage only,0.123,-0.18 to 0.43,0.425,6,4,513
+Cholesterol homeostasis,with age and sex,0.09,-0.21 to 0.40,0.562,6,4,513
+Activity score,stage only,-0.619,-0.99 to -0.25,0.000994,6,6,513
+Activity score,with age and sex,-0.478,-0.90 to -0.06,0.0262,6,5,513
+NAS (points),stage only,-0.748,-1.52 to 0.02,0.0563,6,4,513
+NAS (points),with age and sex,-0.626,-1.53 to 0.28,0.176,6,4,513

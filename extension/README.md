@@ -659,3 +659,30 @@ Changes: the old Fig. 6 (320 mm tall) is now Fig. 6 (drugs) and Fig. 7 (activity
 obsolete and can be removed (`git rm extension/results/rerun/b58/Fig6_targets.*`). Fig. 1B: layer labels no longer enter panel A.
 Fig. 3A and 3E: shorter labels, n and P inside the bars. Fig. 4A and 4B: vertical column labels, colour bars on their own axes.
 Fig. 5C: legend inside the panel. Fig. 6B: gene labels moved off the axis and off the points.
+
+## ext-v0.22.0: robustness of the change of slope, NAS by component, covariates, curated drugs (steps 59 and 60)
+
+Step 59 (`rerun/b59`, `SuppFig_hinge_robustness`) asks how far the change of slope at F2 of step 57 depends on its choices.
+
+| question | result |
+|---|---|
+| position of the breakpoint (F1, F2, F3; AIC against a straight line in the 3 cohorts that fit the three) | F2 fits best for the activity score (-33.3; F1 -18.3, F3 -15.4), NAS (-23.4; -11.6, -16.0), cholangiocyte and macrophage markers; for the other scores no breakpoint improves on the line |
+| leave one cohort out (7 cohorts) | activity score -0.62 to -0.86, largest P 0.001; NAS -0.68 to -1.04, largest P 0.056; cholangiocyte 0.25 to 0.40, largest P 0.065; macrophage -0.26 to -0.42, largest P 0.13 |
+| age and sex in the model (6 cohorts, 513 patients; GSE135251 reports neither) | activity score -0.62 (P 0.001) to -0.48 (P 0.026); NAS -0.75 (P 0.056) to -0.63 (P 0.18); cholangiocyte 0.25 (P 0.065) to 0.19 (P 0.17) |
+| body-mass index and diabetes (GSE281797 only, n = 94, F0 to F3) | slopes per stage and per NAS point change little (activity score per NAS point 0.29 to 0.29) |
+| the two components with age (linear models, 7 cohorts) | effect left after the composition scores: stage 0.17 without and 0.17 with age; NAS 0.82 and 0.80; z with against without age, rho 0.98 to 0.99 |
+| NAS by component (GSE130970, GSE281797, ATLAS clinical table; 322 patients, 5 at F4) | change of slope at F2: steatosis -0.57 grades per stage (P 0.003; same sign in the three data sets), lobular inflammation -0.19 (P 0.49), ballooning -0.11 (P 0.65); NAS -0.97 points (P 0.019) |
+| ATLAS, independent of the RNA cohorts | NAS in 154 patients with histology: change of slope at F2 -1.63 points (-2.62 to -0.63, P 0.001; 10 patients above F2). Liver proteome (55 patients F0 to F2): early slopes of 13 protein-level scores against the RNA slopes, rho 0.75 (P 0.003) |
+
+Reading. The change of slope of the activity score holds for the position of the breakpoint, for every cohort left out and for age
+and sex. The change of slope of NAS itself is replicated in ATLAS and has the same size without any one cohort, with wider
+intervals. The changes of the cholangiocyte and macrophage markers are suggestive: same sign throughout, P between 0.002 and
+0.17 according to the cohorts and covariates. Among the NAS components, steatosis is the one that stops rising after F2 in the
+three data sets. The liver proteomes of ATLAS have three patients above F2, so the late phase cannot be tested at protein level;
+the early phase agrees with RNA. The components of NAS are public for five patients at F4.
+
+Step 60 (`rerun/b60/Table_T9`) places a curated list of 17 drugs (`metadata/curated_mash_drugs.csv`: approved, phase 3, phase 2,
+off-label, stopped or not approved) on the two components, target by target; it replaces the first-drug-per-target panel in
+Fig. 6C. Of 28 drug-target pairs, 5 have a target below the expression filter of the biopsies (GLP1R, GIPR, LOXL2), 5 a robust gene of
+the composition component (THRB, ACACB, CCR2, CASP1, CASP8) and 1 a robust gene of the activity component (CCR5). The status column
+is curated from the literature and trial registries and has to be checked against the registries before submission.

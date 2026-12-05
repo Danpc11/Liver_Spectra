@@ -1,0 +1,9 @@
+effect,cohorts,genes,"robust genes, without age","robust genes, with age",in both,"Spearman rho of z, with against without age (or the slope, in the last four rows)","robust genes of the primary model with the same sign, with age (%)"
+"stage, not adjusted",7,12791,2140.0,1968.0,1842.0,0.993,100.0
+"stage, composition-adjusted",7,12791,8.0,6.0,5.0,0.987,100.0
+"NAS, not adjusted",7,12791,262.0,213.0,184.0,0.984,100.0
+"NAS, composition-adjusted",7,12791,191.0,156.0,127.0,0.979,100.0
+"effect left after the composition scores, stage (slope of adjusted z on unadjusted z), without age",7,12791,,,,0.174,
+"effect left after the composition scores, NAS (slope of adjusted z on unadjusted z), without age",7,12791,,,,0.816,
+"effect left after the composition scores, stage (slope of adjusted z on unadjusted z), with age",7,12791,,,,0.165,
+"effect left after the composition scores, NAS (slope of adjusted z on unadjusted z), with age",7,12791,,,,0.798,

@@ -1,0 +1,121 @@
+score,left out,pooled estimate,95% interval,P,cohorts,cohorts with the pooled sign
+Hepatocyte,none,-0.052,-0.28 to 0.17,0.648,7,4
+Hepatocyte,GSE130970,-0.043,-0.28 to 0.19,0.72,6,3
+Hepatocyte,GSE135251,-0.095,-0.38 to 0.19,0.512,6,4
+Hepatocyte,GSE162694,-0.004,-0.25 to 0.24,0.977,6,3
+Hepatocyte,GSE174478,-0.058,-0.30 to 0.18,0.636,6,3
+Hepatocyte,GSE281797,-0.012,-0.24 to 0.22,0.921,6,3
+Hepatocyte,GSE193066,-0.109,-0.35 to 0.13,0.371,6,4
+Hepatocyte,GSE193080,-0.058,-0.29 to 0.18,0.626,6,4
+Stellate cell,none,0.253,-0.02 to 0.53,0.0694,7,6
+Stellate cell,GSE130970,0.168,-0.07 to 0.40,0.162,6,5
+Stellate cell,GSE135251,0.271,-0.09 to 0.63,0.143,6,5
+Stellate cell,GSE162694,0.207,-0.10 to 0.52,0.192,6,5
+Stellate cell,GSE174478,0.335,0.09 to 0.58,0.00688,6,6
+Stellate cell,GSE281797,0.258,-0.05 to 0.56,0.0986,6,5
+Stellate cell,GSE193066,0.277,-0.04 to 0.60,0.0899,6,5
+Stellate cell,GSE193080,0.268,-0.05 to 0.58,0.0977,6,5
+Cholangiocyte,none,0.318,0.11 to 0.52,0.0023,7,5
+Cholangiocyte,GSE130970,0.281,0.07 to 0.49,0.00972,6,4
+Cholangiocyte,GSE135251,0.253,-0.02 to 0.52,0.0647,6,4
+Cholangiocyte,GSE162694,0.303,0.09 to 0.52,0.00638,6,4
+Cholangiocyte,GSE174478,0.397,0.18 to 0.62,0.000441,6,5
+Cholangiocyte,GSE281797,0.333,0.12 to 0.54,0.00179,6,5
+Cholangiocyte,GSE193066,0.318,0.10 to 0.54,0.00483,6,4
+Cholangiocyte,GSE193080,0.319,0.10 to 0.54,0.00474,6,4
+Macrophage,none,-0.329,-0.59 to -0.06,0.0146,7,5
+Macrophage,GSE130970,-0.385,-0.64 to -0.13,0.00356,6,5
+Macrophage,GSE135251,-0.264,-0.61 to 0.08,0.132,6,4
+Macrophage,GSE162694,-0.297,-0.62 to 0.03,0.0716,6,4
+Macrophage,GSE174478,-0.269,-0.56 to 0.03,0.0746,6,4
+Macrophage,GSE281797,-0.343,-0.63 to -0.05,0.0214,6,4
+Macrophage,GSE193066,-0.421,-0.67 to -0.17,0.00107,6,5
+Macrophage,GSE193080,-0.282,-0.57 to 0.00,0.0513,6,4
+Lymphocyte,none,-0.105,-0.34 to 0.13,0.376,7,4
+Lymphocyte,GSE130970,-0.12,-0.36 to 0.12,0.331,6,4
+Lymphocyte,GSE135251,-0.073,-0.36 to 0.21,0.619,6,3
+Lymphocyte,GSE162694,-0.102,-0.35 to 0.15,0.427,6,3
+Lymphocyte,GSE174478,-0.062,-0.31 to 0.19,0.628,6,3
+Lymphocyte,GSE281797,-0.093,-0.33 to 0.14,0.442,6,3
+Lymphocyte,GSE193066,-0.137,-0.38 to 0.11,0.272,6,4
+Lymphocyte,GSE193080,-0.136,-0.38 to 0.11,0.279,6,4
+Endothelium,none,-0.103,-0.34 to 0.14,0.401,7,5
+Endothelium,GSE130970,-0.159,-0.41 to 0.09,0.214,6,5
+Endothelium,GSE135251,-0.073,-0.37 to 0.23,0.634,6,4
+Endothelium,GSE162694,-0.054,-0.31 to 0.21,0.684,6,4
+Endothelium,GSE174478,-0.132,-0.39 to 0.13,0.319,6,5
+Endothelium,GSE281797,-0.081,-0.33 to 0.17,0.521,6,4
+Endothelium,GSE193066,-0.101,-0.36 to 0.15,0.44,6,4
+Endothelium,GSE193080,-0.111,-0.36 to 0.14,0.388,6,4
+Immediate-early genes,none,0.09,-0.22 to 0.40,0.567,7,3
+Immediate-early genes,GSE130970,0.062,-0.28 to 0.41,0.725,6,2
+Immediate-early genes,GSE135251,0.158,-0.22 to 0.54,0.413,6,3
+Immediate-early genes,GSE162694,-0.059,-0.31 to 0.19,0.641,6,4
+Immediate-early genes,GSE174478,0.138,-0.22 to 0.50,0.454,6,3
+Immediate-early genes,GSE281797,0.111,-0.23 to 0.45,0.526,6,3
+Immediate-early genes,GSE193066,0.165,-0.16 to 0.49,0.315,6,3
+Immediate-early genes,GSE193080,0.048,-0.29 to 0.38,0.78,6,2
+Inflammatory response,none,-0.097,-0.33 to 0.14,0.42,7,3
+Inflammatory response,GSE130970,-0.147,-0.39 to 0.10,0.243,6,3
+Inflammatory response,GSE135251,0.008,-0.28 to 0.30,0.957,6,4
+Inflammatory response,GSE162694,-0.127,-0.38 to 0.13,0.332,6,3
+Inflammatory response,GSE174478,-0.043,-0.30 to 0.21,0.743,6,2
+Inflammatory response,GSE281797,-0.092,-0.33 to 0.15,0.458,6,2
+Inflammatory response,GSE193066,-0.138,-0.39 to 0.11,0.28,6,3
+Inflammatory response,GSE193080,-0.11,-0.36 to 0.14,0.38,6,3
+TNFA signalling via NFKB,none,0.003,-0.23 to 0.23,0.977,7,3
+TNFA signalling via NFKB,GSE130970,-0.036,-0.28 to 0.20,0.771,6,4
+TNFA signalling via NFKB,GSE135251,0.051,-0.26 to 0.36,0.747,6,3
+TNFA signalling via NFKB,GSE162694,-0.077,-0.32 to 0.17,0.545,6,4
+TNFA signalling via NFKB,GSE174478,0.073,-0.17 to 0.32,0.563,6,3
+TNFA signalling via NFKB,GSE281797,0.023,-0.24 to 0.28,0.86,6,3
+TNFA signalling via NFKB,GSE193066,0.032,-0.23 to 0.30,0.813,6,3
+TNFA signalling via NFKB,GSE193080,-0.009,-0.27 to 0.25,0.947,6,4
+Interferon gamma response,none,-0.171,-0.41 to 0.07,0.159,7,5
+Interferon gamma response,GSE130970,-0.207,-0.46 to 0.04,0.103,6,5
+Interferon gamma response,GSE135251,-0.15,-0.46 to 0.15,0.334,6,4
+Interferon gamma response,GSE162694,-0.155,-0.42 to 0.11,0.257,6,4
+Interferon gamma response,GSE174478,-0.134,-0.39 to 0.12,0.306,6,4
+Interferon gamma response,GSE281797,-0.13,-0.38 to 0.11,0.297,6,4
+Interferon gamma response,GSE193066,-0.237,-0.49 to 0.02,0.0655,6,5
+Interferon gamma response,GSE193080,-0.172,-0.43 to 0.09,0.195,6,4
+Epithelial-mesenchymal transition,none,0.238,-0.10 to 0.57,0.164,7,5
+Epithelial-mesenchymal transition,GSE130970,0.136,-0.16 to 0.43,0.364,6,4
+Epithelial-mesenchymal transition,GSE135251,0.247,-0.20 to 0.69,0.274,6,4
+Epithelial-mesenchymal transition,GSE162694,0.156,-0.20 to 0.52,0.394,6,4
+Epithelial-mesenchymal transition,GSE174478,0.352,0.05 to 0.65,0.0224,6,5
+Epithelial-mesenchymal transition,GSE281797,0.237,-0.14 to 0.61,0.213,6,4
+Epithelial-mesenchymal transition,GSE193066,0.264,-0.13 to 0.65,0.185,6,4
+Epithelial-mesenchymal transition,GSE193080,0.288,-0.08 to 0.66,0.127,6,5
+Fatty acid metabolism,none,-0.156,-0.39 to 0.07,0.184,7,6
+Fatty acid metabolism,GSE130970,-0.154,-0.39 to 0.09,0.207,6,5
+Fatty acid metabolism,GSE135251,-0.068,-0.36 to 0.23,0.65,6,5
+Fatty acid metabolism,GSE162694,-0.164,-0.41 to 0.09,0.199,6,5
+Fatty acid metabolism,GSE174478,-0.147,-0.40 to 0.10,0.249,6,5
+Fatty acid metabolism,GSE281797,-0.136,-0.37 to 0.10,0.262,6,5
+Fatty acid metabolism,GSE193066,-0.236,-0.48 to 0.01,0.0585,6,6
+Fatty acid metabolism,GSE193080,-0.163,-0.40 to 0.08,0.184,6,5
+Cholesterol homeostasis,none,-0.016,-0.31 to 0.28,0.913,7,3
+Cholesterol homeostasis,GSE130970,0.008,-0.33 to 0.35,0.964,6,4
+Cholesterol homeostasis,GSE135251,0.123,-0.18 to 0.43,0.425,6,4
+Cholesterol homeostasis,GSE162694,-0.077,-0.39 to 0.24,0.632,6,3
+Cholesterol homeostasis,GSE174478,0.058,-0.28 to 0.39,0.733,6,4
+Cholesterol homeostasis,GSE281797,-0.075,-0.36 to 0.21,0.613,6,3
+Cholesterol homeostasis,GSE193066,-0.056,-0.38 to 0.26,0.73,6,3
+Cholesterol homeostasis,GSE193080,-0.042,-0.37 to 0.28,0.802,6,3
+Activity score,none,-0.72,-1.04 to -0.40,7.88e-06,7,7
+Activity score,GSE130970,-0.701,-1.06 to -0.34,0.000148,6,6
+Activity score,GSE135251,-0.619,-0.99 to -0.25,0.000994,6,6
+Activity score,GSE162694,-0.65,-1.03 to -0.27,0.000728,6,6
+Activity score,GSE174478,-0.642,-1.01 to -0.27,0.000686,6,6
+Activity score,GSE281797,-0.738,-1.08 to -0.39,2.51e-05,6,6
+Activity score,GSE193066,-0.863,-1.12 to -0.60,9.79e-11,6,6
+Activity score,GSE193080,-0.819,-1.11 to -0.53,4.34e-08,6,6
+NAS (points),none,-0.869,-1.47 to -0.26,0.00491,7,5
+NAS (points),GSE130970,-0.857,-1.56 to -0.15,0.0173,6,4
+NAS (points),GSE135251,-0.748,-1.52 to 0.02,0.0563,6,4
+NAS (points),GSE162694,-0.684,-1.27 to -0.10,0.0226,6,4
+NAS (points),GSE174478,-0.747,-1.47 to -0.02,0.0442,6,4
+NAS (points),GSE281797,-0.953,-1.60 to -0.31,0.00372,6,4
+NAS (points),GSE193066,-1.036,-1.63 to -0.44,0.000683,6,5
+NAS (points),GSE193080,-1.042,-1.62 to -0.46,0.000443,6,5

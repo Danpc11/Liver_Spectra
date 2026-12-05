@@ -1,0 +1,18 @@
+drug,targets,action,status,basis of the status
+Resmetirom,THRB,agonist,approved,FDA accelerated approval for MASH with F2 to F3 fibrosis (March 2024)
+Semaglutide,GLP1R,agonist,approved,FDA approval for MASH with F2 to F3 fibrosis (August 2025)
+Lanifibranor,PPARA;PPARD;PPARG,agonist,phase 3,NATiV3 ongoing; topline results announced for the fourth quarter of 2026 (not checked here)
+Survodutide,GCGR;GLP1R,agonist,phase 3,phase 3 programme ongoing
+Efruxifermin or pegozafermin,KLB;FGFR1,agonist,phase 3,FGF21 analogues; phase 3 programmes ongoing
+Tirzepatide,GIPR;GLP1R,agonist,phase 2,phase 2 completed (SYNERGY-NASH)
+Denifanstat,FASN,inhibitor,phase 2,phase 2b completed; the registered phase 3 trial is listed as withdrawn
+Firsocostat,ACACA;ACACB,inhibitor,phase 2,phase 2 (alone and with cilofexor)
+Aldafermin,FGFR4;KLB,agonist,phase 2,phase 2b completed
+Belapectin,LGALS3,inhibitor,phase 2,phase 2b completed in MASH cirrhosis (NAVIGATE)
+Pioglitazone,PPARG,agonist,off-label,used off-label; no MASH indication
+Obeticholic acid,NR1H4,agonist,stopped or not approved,phase 3 completed (REGENERATE); not approved for MASH
+Elafibranor,PPARA;PPARD,agonist,stopped or not approved,phase 3 terminated (RESOLVE-IT)
+Selonsertib,MAP3K5,inhibitor,stopped or not approved,phase 3 trials did not meet the fibrosis endpoint (STELLAR)
+Cenicriviroc,CCR2;CCR5,antagonist,stopped or not approved,phase 3 terminated (AURORA)
+Emricasan,CASP1;CASP3;CASP8,inhibitor,stopped or not approved,phase 2b trials did not meet their endpoints (ENCORE)
+Simtuzumab,LOXL2,inhibitor (antibody),stopped or not approved,phase 2b trials stopped for lack of efficacy
