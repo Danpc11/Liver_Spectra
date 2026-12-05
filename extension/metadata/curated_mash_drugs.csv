@@ -16,3 +16,10 @@ Selonsertib,MAP3K5,inhibitor,stopped or not approved,phase 3 trials did not meet
 Cenicriviroc,CCR2;CCR5,antagonist,stopped or not approved,phase 3 terminated (AURORA)
 Emricasan,CASP1;CASP3;CASP8,inhibitor,stopped or not approved,phase 2b trials did not meet their endpoints (ENCORE)
 Simtuzumab,LOXL2,inhibitor (antibody),stopped or not approved,phase 2b trials stopped for lack of efficacy
+Lixudebart,CLDN1,inhibitor (antibody),phase 1,phase 1b completed in advanced liver fibrosis or mild cirrhosis (FEGATO-01)
+BMS-986263,SERPINH1,inhibitor (siRNA),stopped or not approved,phase 2 in compensated MASH cirrhosis terminated (NCT04267393)
+Bexotegrast,ITGAV;ITGB6;ITGB1,inhibitor,other indication,phase 2 in primary sclerosing cholangitis (INTEGRIS-PSC) and phase 2b/3 in idiopathic pulmonary fibrosis (BEACON-IPF); no MASH trial
+BI 765423,IL11,inhibitor (antibody),other indication,phase 2a in idiopathic pulmonary fibrosis started in 2026; no MASH trial
+Pamrevlumab,CCN2,inhibitor (antibody),stopped or not approved,discontinued in 2024 after phase 3 trials in idiopathic pulmonary fibrosis and other indications did not meet their endpoints; not developed for MASH
+Belumosudil,ROCK2,inhibitor,other indication,approved for chronic graft-versus-host disease (from memory; not checked here); no MASH trial
+VT3989,TEAD1;TEAD2;TEAD3;TEAD4,inhibitor,other indication,phase 1/2 in mesothelioma and other solid tumours; no MASH trial

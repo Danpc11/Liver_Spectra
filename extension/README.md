@@ -842,3 +842,66 @@ Fig. 1 has an eighth panel beside G, on the same axis: the effect left for stage
 and with fractions estimated from the independent single-nucleus atlas (0.28, 0.83), from `b63/Table_SN6` (linear models, eight
 cohorts). Step 58 therefore needs step 63.
 
+
+## ext-v0.30.0: drugs directed at the fibrotic niche in the curated list; marker genes told apart from undetected genes (steps 60, 62 and Fig. 6)
+
+The curated list (`metadata/curated_mash_drugs.csv`) goes from 17 to 24 drugs and from 28 to 40 drug-target pairs. The seven additions are
+directed at the fibrotic niche: lixudebart (CLDN1; phase 1b in advanced liver fibrosis), BMS-986263 (SERPINH1; phase 2 in compensated MASH
+cirrhosis, terminated), and five drugs tested in other diseases, with the new status `other indication`: bexotegrast (ITGAV, ITGB6, ITGB1;
+primary sclerosing cholangitis and idiopathic pulmonary fibrosis), BI 765423 (IL11; idiopathic pulmonary fibrosis), pamrevlumab (CCN2;
+discontinued), belumosudil (ROCK2; graft-versus-host disease) and VT3989 (TEAD1 to TEAD4; oncology). The status of six of them was read in
+trial registries, company statements or the publication of the trial on 2026-12-05; that of belumosudil is from memory. The whole column
+still has to be checked against the registries before submission.
+
+`metadata/programmes_and_drugs.csv` assigns them to programmes and adds two rows, MRTF and SRF targets and capillarised endothelium.
+Of the four programmes whose slope accelerates after F2, three now have a drug in the list (ductular reaction: bexotegrast; YAP and TEAD
+targets: VT3989; MRTF and SRF targets: belumosudil, which acts upstream, on Rho kinase 2) and one has none (capillarised endothelium). None
+of the three has been tested in MASH. The statement of ext-v0.26.0 that no drug of the list aims at those programmes held for the 17 drugs
+developed for MASH and no longer holds for the list.
+
+Correction. Step 60 labelled every target without an estimate as "below the expression filter". Two of them are expressed and are left out
+of the primary model by design, because they are marker genes of the stellate score: LOXL2 (simtuzumab) and CCN2 (pamrevlumab). Step 60 now
+takes the repo root as an optional fifth argument, reads the marker patterns and writes "marker gene of the cell-type scores, not tested";
+Fig. 6B prints "marker gene, not tested". Both rise with stage in step 62 (`rerun/b62/Table_BP4`): LOXL2 +0.26 SD per stage from F0 to F2,
+CCN2 +0.44 SD per stage after F2. Earlier sections that list LOXL2 among the targets below the expression filter are wrong on that point.
+Not detected: GLP1R, GIPR, ITGB6, IL11.
+
+New targets in the primary model (z over eight cohorts; remodelling, activity): ITGAV 6.98 and 2.05 (robust remodelling gene), TEAD2 3.97
+and -2.38 (robust remodelling gene), TEAD4 3.10 and -0.11, SERPINH1 2.79 and 0.97, ROCK2 -2.83 and -0.51 (robust remodelling gene that
+falls with stage, so the inhibitor does not act against its direction), CLDN1 -2.54 and 6.06 (robust activity gene). Step 62 was run again
+with the new table: the regulon, signature and sign-agreement tables (BP1, BP2, BP3) are identical; BP4, BP5 and BP6 gain the new targets
+and rows. Fig. 6: panel A has 14 programmes, panel B 40 rows in seven status groups.
+
+## ext-v0.31.0: Fig. 6 without the drugs that were stopped; repositioning candidates from the robust genes (step 64)
+
+Fig. 6B shows the 16 drugs of the curated list that are in use or in development (12 for MASH or liver fibrosis and 4 tested in other
+diseases). The 8 that were stopped or not approved (obeticholic acid, elafibranor, selonsertib, cenicriviroc, emricasan, simtuzumab,
+BMS-986263, pamrevlumab) stay in `metadata/curated_mash_drugs.csv` and in `rerun/b60/Table_T9`, and
+`metadata/programmes_and_drugs.csv` lists them in a column of their own (`rerun/b62/Table_BP5`). Panel B now marks the action in the row
+label, (+) agonist and (−) inhibitor or antagonist, and the status once per group.
+
+Step 64 starts from the genes instead of the drugs. `64a` asked the Open Targets Platform (2026-12-05) for the drugs of the 1,946
+robust genes of either component (`rerun/b64/Table_RP0`, 1,946 drug-target rows, 213 targets, 1,433 drugs). A pair is a candidate when
+the drug is approved in some indication, its action has a direction and the action goes against the direction of the gene in disease.
+For the remodelling component only genes that rise count (genes of the niche); a remodelling gene that falls is mostly a hepatocyte gene
+lost with the hepatocyte programme.
+
+| | activity | remodelling |
+|---|---|---|
+| robust genes | 440 | 1,567 |
+| target of an approved drug | 45 | 109 |
+| candidate targets (drug against the direction of the gene) | 20 (17 up, 3 down) | 40 (all up) |
+| approved drugs on them | 81 | 190 |
+| of them, without a trial in MASLD or MASH in Open Targets or the curated list | 77 | 179 |
+| targets that move against the disease direction after bariatric surgery (FDR < 0.05) | 5 (MME, FGR, SERPINC1, ERBB2, TYMP) | 3 |
+
+Activity targets with the largest effect: DPP4 (gliptins), MME (sacubitril, racecadotril), FRK and FGR (dasatinib), GHR (pegvisomant),
+CCR5 (maraviroc). Remodelling: MMP7, EPHA3, calcium channel subunits, ITGAV, the phosphodiesterases PDE1A, PDE3A, PDE4D and PDE7A
+(pentoxifylline, dipyridamole, cilostazol, apremilast), JAK3 (tofacitinib and other JAK inhibitors), SRC, FGFR3 (nintedanib, pazopanib),
+PTGS1 (aspirin and other NSAIDs), SLC5A1 (sotagliflozin). Fig. 6C shows the 20 activity targets and the 20 remodelling targets with the
+largest z; the 18 activity genes with several lines of evidence move to Fig. 6D.
+
+Limits. The list is mechanical: it holds cytotoxic drugs, toxins and pairs in which the gene is a minor target of the drug (abciximab
+and ITGAV, doxycycline and MMP7). The direction of expression is not a causal effect: a gene can rise as a response that protects. Open
+Targets marks a trial in MASLD or MASH only when the indication is annotated; the absence of the mark is not the absence of a trial.
+Nothing is tested in step 64. It is a list of hypotheses.

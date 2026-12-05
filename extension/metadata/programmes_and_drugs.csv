@@ -1,13 +1,15 @@
-programme,kind,drugs acting on it,how
-De novo lipogenesis,signature,Denifanstat (FASN); firsocostat (ACACA and ACACB),inhibit the pathway
-Fatty acid oxidation,signature,Resmetirom (THRB); lanifibranor and elafibranor (PPARA),raise hepatic lipid oxidation through the receptor
-PPARA,regulon,Lanifibranor; elafibranor,agonists
-THRB,regulon,Resmetirom,agonist
-NR1H4,regulon,Obeticholic acid,agonist
-SREBF1,regulon,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: weight loss and insulin sensitivity lower the lipogenic drive
-MLXIPL,regulon,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: lower carbohydrate-driven lipogenesis
-Scar-associated macrophages,signature,Cenicriviroc (CCR2 and CCR5); belapectin (LGALS3),block monocyte recruitment or galectin-3
-Stellate cell activation and matrix,signature,Simtuzumab (LOXL2),block collagen cross-linking
-Stress and senescence,signature,Emricasan (caspases); selonsertib (MAP3K5),block apoptosis or stress kinase signalling
-Ductular reaction,signature,none in the curated list,
-YAP and TEAD targets,signature,none in the curated list,
+programme,kind,drugs acting on it,how,drugs stopped or not approved
+De novo lipogenesis,signature,Denifanstat (FASN); firsocostat (ACACA and ACACB),inhibit the pathway,
+Fatty acid oxidation,signature,Resmetirom (THRB); lanifibranor (PPARA),raise hepatic lipid oxidation through the receptor,Elafibranor (PPARA)
+PPARA,regulon,Lanifibranor,agonists,Elafibranor
+THRB,regulon,Resmetirom,agonist,
+NR1H4,regulon,none in the curated list,agonist,Obeticholic acid
+SREBF1,regulon,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: weight loss and insulin sensitivity lower the lipogenic drive,
+MLXIPL,regulon,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: lower carbohydrate-driven lipogenesis,
+Scar-associated macrophages,signature,Belapectin (LGALS3),blocks galectin-3,Cenicriviroc (CCR2 and CCR5)
+Stellate cell activation and matrix,signature,"Lixudebart (CLDN1); BI 765423 (IL11), tested in IPF",block exposed claudin-1 or IL-11; none in a MASH trial beyond phase 1,Simtuzumab (LOXL2); BMS-986263 (SERPINH1); pamrevlumab (CCN2)
+Stress and senescence,signature,none in the curated list,block apoptosis or stress kinase signalling,Emricasan (caspases); selonsertib (MAP3K5)
+Ductular reaction,signature,"Bexotegrast (ITGB6), tested in PSC and IPF",inhibits the integrins that activate TGF-beta on the ductular epithelium; no MASH trial,
+YAP and TEAD targets,signature,"VT3989 (TEAD), tested in oncology",inhibits TEAD palmitoylation; no trial in liver fibrosis,
+MRTF and SRF targets,signature,"Belumosudil (ROCK2), approved in another disease","inhibits Rho kinase 2, upstream of actin polymerisation and MRTF; no MASH trial",
+Capillarised endothelium,signature,none in the curated list,,

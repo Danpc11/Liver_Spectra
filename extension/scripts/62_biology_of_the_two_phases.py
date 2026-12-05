@@ -122,7 +122,7 @@ BP3 = pd.DataFrame(rows); BP3.to_csv(f'{OUT}/Table_BP3_fixed_and_reversible_by_c
 pr = pd.read_csv(PRG).fillna(''); rows = []
 for _, r in pr.iterrows():
     t = (BP2 if r.kind == 'signature' else BP1); t = t[t.name == r.programme]
-    if not len(t): rows.append({'programme': r.programme, 'kind': r.kind, 'slope detected in': 'not estimated', 'drugs acting on it': r['drugs acting on it'], 'how': r.how}); continue
+    if not len(t): rows.append({'programme': r.programme, 'kind': r.kind, 'slope detected in': 'not estimated', 'drugs acting on it': r['drugs acting on it'], 'drugs stopped or not approved': r.get('drugs stopped or not approved', ''), 'how': r.how}); continue
     t = t.iloc[0]; rows.append({'programme': r.programme, 'kind': r.kind, 'early slope': t['early slope (F0 to F2), SD per stage'], 'early slope | P': t['early slope | P'], 'late slope': t['late slope (F2 on), SD per stage'], 'late slope | P': t['late slope | P'], 'NAS at equal stage': t['NAS at equal stage, SD per point'], 'NAS at equal stage | P': t['NAS at equal stage | P'], 'slope detected in': t['slope detected in'],
-                                'after surgery (mean paired t of the genes, or regulon t)': t['after surgery: mean paired t'] if r.kind == 'signature' else t['regulon activity after surgery (t, step 53)'], 'drugs acting on it': r['drugs acting on it'], 'how': r.how})
+                                'after surgery (mean paired t of the genes, or regulon t)': t['after surgery: mean paired t'] if r.kind == 'signature' else t['regulon activity after surgery (t, step 53)'], 'drugs acting on it': r['drugs acting on it'], 'drugs stopped or not approved': r.get('drugs stopped or not approved', ''), 'how': r.how})
 BP5 = pd.DataFrame(rows); BP5.to_csv(f'{OUT}/Table_BP5_programmes_and_drugs.csv', index=False); print('\nprogrammes and drugs'); print(BP5.drop(columns='how').to_string(index=False)); print('DONE')
