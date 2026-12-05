@@ -686,3 +686,33 @@ off-label, stopped or not approved) on the two components, target by target; it 
 Fig. 6C. Of 28 drug-target pairs, 5 have a target below the expression filter of the biopsies (GLP1R, GIPR, LOXL2), 5 a robust gene of
 the composition component (THRB, ACACB, CCR2, CASP1, CASP8) and 1 a robust gene of the activity component (CCR5). The status column
 is curated from the literature and trial registries and has to be checked against the registries before submission.
+
+## ext-v0.23.0: six main figures
+
+Fig. 7 is now panels D and E of Fig. 6 (`Fig6_drugs_and_candidates`, 183 x 247 mm): the candidates of the activity component as a
+matrix with genes in columns, and the serum proteins that change with semaglutide. `Fig6_drugs_on_the_two_components.*` and
+`Fig7_activity_candidates.*` are obsolete (`git rm`). Step 58 draws six figures.
+
+## ext-v0.24.0: five main figures, supplement and quality figure (step 61)
+
+Main figures (`rerun/b58`): Fig. 1 two components (panel F, range of stages, moved out; robust genes are panel E and the controls
+panel F); Fig. 2 two phases; Fig. 3 other layers (panel A, counts by layer, moved out); Fig. 4 what reverts (was Fig. 5); Fig. 5
+drugs and candidates (was Fig. 6; the semaglutide panel moved out). Obsolete files: `Fig4_activity_programme.*`,
+`Fig5_reversal.*`, `Fig6_drugs_and_candidates.*` (`git rm`).
+
+| supplementary figure | file | content |
+|---|---|---|
+| S1 | `b61/SuppFig_quality` | P values of the meta-analysis; agreement between cohorts; correlation between composition scores; leave one cohort out; heterogeneity; permutation nulls |
+| S2 | `b58/SuppFig_additional_panels` | features associated by layer; effect left by range of stages; serum proteins with semaglutide |
+| S3 | `b59/SuppFig_hinge_robustness` | position of the breakpoint; leave one cohort out; age and sex; protein against RNA; NAS by component |
+| S4 | `b58/SuppFig_activity_programme` | Hallmark sets and regulons across layers; co-expression modules (was Fig. 4) |
+| S5 | `b55/Fig_methylome_composition` | methylome, GSE180474 |
+
+Step 61 draws S1 from tables of steps 40, 44, 50 and 59. What it shows: the P values of the four effects are flat away from zero;
+the per-gene effects agree between cohorts more for stage (median Spearman rho 0.33 over the 28 pairs) than for NAS after the
+composition scores (0.09); the stage effect of GSE130970 does not agree with five of the other cohorts (rho -0.15 to 0.04; 0.46 and 0.17 with the
+other two), with stage and NAS in the same model and 78 patients; the stellate and cholangiocyte scores are correlated (0.63) and both oppose the
+hepatocyte score (-0.52, -0.37); 54 % of the composition genes and 30 % of the activity genes keep the robust label in the eight
+leave-one-cohort-out rounds; median I2 0.43 and 0.29; the permutation panel reads the tables of step 50 (10 draws per null here; it
+redraws with the 100 draws of the cluster run). The sample checks of the methylome are in `b55/Table_ME0_sample_check.csv`.
+

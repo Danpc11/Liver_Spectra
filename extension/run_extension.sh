@@ -73,4 +73,6 @@ fi
 python $S/60_curated_drugs_on_components.py $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HERE/metadata/curated_mash_drugs.csv $HERE/results/block5/Table_E0_open_targets_drugs_targets.csv $OUT/b60
 # main figures (step 58); needs the tables of every step above
 [ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && [ -n "${METH:-}" ] && python $S/58_main_figures.py $B $HERE $OUT/b58
+# quality figure for the supplement (step 61); needs steps 40, 44, 50 and 59
+[ -f $OUT/b59/Table_HR0_scores_and_clinical_per_patient.csv ] && python $S/61_quality_figure.py $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HERE/intermediate/primary_per_cohort.pkl $Q/b40/Table_R5_per_gene_stability.csv.gz $OUT/b50 $OUT/b59/Table_HR0_scores_and_clinical_per_patient.csv $OUT/b61
 true

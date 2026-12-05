@@ -1,0 +1,7 @@
+,Hepatocyte,Stellate cell,Cholangiocyte,Macrophage,Lymphocyte,Endothelium
+Hepatocyte,1.0,-0.525,-0.37,0.021,-0.349,-0.03
+Stellate cell,-0.525,1.0,0.632,0.215,0.506,0.385
+Cholangiocyte,-0.37,0.632,1.0,0.018,0.383,0.128
+Macrophage,0.021,0.215,0.018,1.0,0.441,0.555
+Lymphocyte,-0.349,0.506,0.383,0.441,1.0,0.284
+Endothelium,-0.03,0.385,0.128,0.555,0.284,1.0
