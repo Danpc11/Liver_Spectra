@@ -6,7 +6,7 @@ Output: Fig_methylome_composition.png, Table_ME7_scores_per_individual.csv
 import os, sys, numpy as np, pandas as pd, matplotlib; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from ext_meth import load; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from scipy import stats
 SAMP, MANI, BED, CACHE, OUT = sys.argv[1:6]; rng = np.random.default_rng(1)
-plt.rcParams.update({'font.size': 8, 'axes.titlesize': 8, 'axes.labelsize': 8, 'xtick.labelsize': 7, 'ytick.labelsize': 7, 'legend.fontsize': 7, 'axes.spines.top': False, 'axes.spines.right': False, 'legend.frameon': False, 'savefig.dpi': 400, 'savefig.bbox': 'tight', 'font.family': 'DejaVu Sans'})
+plt.rcParams.update({'font.size': 8, 'axes.titlesize': 8, 'axes.labelsize': 8, 'xtick.labelsize': 7, 'ytick.labelsize': 7, 'legend.fontsize': 7, 'axes.spines.top': False, 'axes.spines.right': False, 'pdf.fonttype': 42, 'legend.frameon': False, 'savefig.dpi': 400, 'savefig.bbox': 'tight', 'font.family': 'DejaVu Sans'})
 # Methods:
 # 1. Beta values of GSE180474 (EPIC array) with detection P <= 0.05 were converted to M-values; masked probes and probes with any failed value were removed, then the least variable quarter.
 # 2. Samples of the same individual were averaged .
@@ -30,4 +30,4 @@ rho, p = stats.spearmanr(x, y); ax.axhline(0, color='k', lw=0.4); ax.axvline(0, 
 ME6 = pd.read_csv(f'{OUT}/Table_ME6_score_specificity.csv'); ax = fig.add_subplot(gb[1]); lab = ME6.iloc[:, 0].str.replace(' score alone', ' alone').str.replace(r' \(median.*', '', regex=True).str.replace('first principal component of other CpGs', 'PC1 of other CpGs').str.replace('first six principal components of other CpGs', 'PC1-6 of other CpGs').values; val = ME6.iloc[:, 1].astype(str).str.split(' ').str[0].astype(float).values; o = np.argsort(val)[::-1]
 ax.barh(range(len(o)), val[o], color=['#a3221c' if 'six cell' in lab[i] else '#8c8c8c' if 'random' in lab[i] or 'PC' in lab[i] else '#e6a23c' for i in o], height=0.65); ax.set_yticks(range(len(o))); ax.set_yticklabels(lab[o]); ax.set_xlabel('Fibrosis effect left after adjustment\n(median ratio adjusted / unadjusted)'); ax.set_xlim(0, 1)
 for j, i in enumerate(o): ax.text(max(val[i], 0) + 0.02, j, f'{val[i]:.2f}', va='center', fontsize=7)
-ax.text(-0.95, 1.2, 'C', transform=ax.transAxes, fontsize=10, fontweight='bold'); fig.savefig(f'{OUT}/Fig_methylome_composition.png'); plt.close(fig); print('DONE')
+ax.text(-0.95, 1.2, 'C', transform=ax.transAxes, fontsize=10, fontweight='bold'); fig.savefig(f'{OUT}/Fig_methylome_composition.png'); fig.savefig(f'{OUT}/Fig_methylome_composition.pdf'); plt.close(fig); print('DONE')
