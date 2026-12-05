@@ -1,0 +1,48 @@
+,group,S,A,F,hepatocyte nuclei,activity genes,composition genes with highest expression in hepatocytes,"composition genes, all detected in hepatocytes"
+P11,biopsy with SAF score,2.0,4.0,3.0,995,0.324,0.236,-0.831
+P12,biopsy with SAF score,2.0,3.0,4.0,569,0.814,0.669,0.001
+P15,biopsy with SAF score,2.0,4.0,3.0,987,1.166,0.673,0.14
+P16,biopsy with SAF score,1.0,4.0,3.0,2165,0.61,-0.228,-0.104
+P19,biopsy with SAF score,1.0,4.0,3.0,1402,-0.895,-0.166,-1.055
+P20,biopsy with SAF score,2.0,3.0,3.0,2864,-0.571,1.485,0.237
+P21,biopsy with SAF score,2.0,3.0,2.0,2892,0.623,1.243,0.855
+P22,biopsy with SAF score,1.0,3.0,4.0,2152,0.475,0.693,0.446
+P3,biopsy with SAF score,2.0,3.0,1.0,1453,0.229,-0.353,-1.047
+P30,biopsy with SAF score,0.0,1.0,0.0,986,-0.844,-1.579,-1.319
+P48,biopsy with SAF score,1.0,2.0,2.0,810,0.431,-0.489,-0.497
+P49,biopsy with SAF score,1.0,3.0,2.0,1802,1.151,0.145,-1.011
+P50,biopsy with SAF score,3.0,3.0,2.0,815,-1.151,0.688,-0.041
+P51,biopsy with SAF score,1.0,1.0,1.0,812,1.032,-0.705,0.04
+P52,biopsy with SAF score,2.0,2.0,1.0,159,0.377,-1.902,0.046
+P53,biopsy with SAF score,2.0,4.0,3.0,111,0.393,-1.46,0.609
+P54,biopsy with SAF score,3.0,3.0,2.0,864,0.702,-0.827,-0.62
+P55,biopsy with SAF score,1.0,1.0,2.0,676,0.762,-1.165,-0.942
+P56,biopsy with SAF score,1.0,1.0,1.0,531,-0.614,-1.232,-0.362
+P57,biopsy with SAF score,2.0,3.0,2.0,494,0.46,1.224,1.557
+P6,biopsy with SAF score,1.0,1.0,1.0,2851,-0.484,-1.009,-1.809
+P60,biopsy with SAF score,1.0,1.0,0.0,915,-0.467,-1.522,-1.174
+P62,biopsy with SAF score,2.0,3.0,3.0,414,1.442,0.888,0.448
+P64,biopsy with SAF score,3.0,3.0,1.0,767,0.877,0.426,-0.655
+P67,biopsy with SAF score,2.0,2.0,3.0,1521,1.504,0.604,0.096
+P68,biopsy with SAF score,1.0,3.0,4.0,545,0.369,0.347,1.496
+P7,biopsy with SAF score,3.0,4.0,2.0,2135,1.611,-0.178,-0.032
+P70,biopsy with SAF score,2.0,3.0,3.0,249,0.451,0.386,0.341
+P71,biopsy with SAF score,2.0,4.0,2.0,138,1.014,0.138,1.961
+P72,biopsy with SAF score,2.0,3.0,3.0,746,0.549,0.185,0.804
+P73,biopsy with SAF score,2.0,3.0,1.0,1148,-0.773,-0.846,-0.724
+P75,biopsy with SAF score,1.0,3.0,4.0,462,0.272,0.323,0.489
+P76,biopsy with SAF score,1.0,3.0,2.0,751,0.745,-0.129,0.079
+P77,biopsy with SAF score,1.0,3.0,2.0,798,0.235,-0.111,-0.582
+P78,biopsy with SAF score,1.0,1.0,0.0,1138,-0.322,-1.295,-1.548
+P8,biopsy with SAF score,2.0,4.0,3.0,2936,0.068,0.048,-0.465
+P83,biopsy with SAF score,2.0,4.0,2.0,222,-0.074,-1.034,0.054
+P84,biopsy with SAF score,1.0,0.0,3.0,310,-0.987,-1.116,-1.282
+P9,biopsy with SAF score,2.0,2.0,1.0,2976,0.549,-0.916,-0.723
+P98,biopsy with SAF score,1.0,1.0,1.0,303,0.102,-0.397,-0.206
+PCL103,end stage (explant),,,4.0,2043,-1.61,1.839,1.869
+PCL104,end stage (explant),,,4.0,1064,-2.122,2.008,3.291
+PCL16,end stage (explant),,,4.0,6035,-2.184,1.54,1.167
+PCL17,end stage (explant),,,4.0,4317,-1.924,1.356,0.498
+PCL18,end stage (explant),,,4.0,8671,-1.521,1.603,0.846
+PHL1,healthy donor,,,,1649,-0.745,-0.756,-0.387
+PHL2,healthy donor,,,,842,-2.047,0.669,0.044

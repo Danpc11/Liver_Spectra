@@ -1,6 +1,6 @@
 """Layout helpers shared by the figure scripts of the extension (59b, 60b): the style of the main figures (step 58), axes placed
 in inches, aligned panel letters and an audit of overlaps. Step 58 carries its own copy of AX and finish."""
-import numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+import os, numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Liberation Sans', 'DejaVu Sans'], 'font.size': 7.5, 'axes.titlesize': 7.5, 'axes.labelsize': 8, 'xtick.labelsize': 7, 'ytick.labelsize': 7, 'legend.fontsize': 7, 'axes.spines.top': False, 'axes.spines.right': False,
                      'xtick.direction': 'out', 'ytick.direction': 'out', 'legend.frameon': False, 'axes.titlelocation': 'left', 'savefig.dpi': 400, 'pdf.fonttype': 42})
 WIDTH = 7.2; VERM, BLUE, ORANGE, GREEN, PINK, SKY, GREY = '#D55E00', '#0072B2', '#E69F00', '#009E73', '#CC79A7', '#56B4E9', '#8c8c8c'
@@ -11,6 +11,15 @@ from matplotlib.text import Text
 def AX(fig, x, y, w, h):
     """Axes placed in inches from the top-left corner of the figure, so that left edges and tops of panels are aligned by construction."""
     W, H = fig.get_size_inches(); return fig.add_axes([x / W, 1 - (y + h) / H, w / W, h / H])
+
+
+def reserve(fig, x, y, w, h, note):
+    """A panel left empty for a schematic drawn outside this script (dashed frame and a note of what it should show).
+    With the environment variable LS_SCHEMATIC=blank the frame and the note are not drawn, for the final export."""
+    ax = AX(fig, x, y, w, h); ax.set_xticks([]); ax.set_yticks([]); blank = os.environ.get('LS_SCHEMATIC') == 'blank'
+    for sp in ax.spines.values(): sp.set_visible(not blank); sp.set_linestyle((0, (4, 3))); sp.set_color('#9a9a9a'); sp.set_linewidth(0.8)
+    if not blank: ax.text(0.5, 0.5, 'Schematic (reserved)\n' + note, transform=ax.transAxes, ha='center', va='center', fontsize=7, color='#8a8a8a', style='italic', linespacing=1.5)
+    return ax
 
 
 def finish(fig, name, panels, OUT):

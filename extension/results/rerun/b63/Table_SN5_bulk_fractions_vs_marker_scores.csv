@@ -1,0 +1,49 @@
+cohort,marker score (primary model),estimated fraction,Spearman rho,n,reference markers used
+GSE130970,Hepatocyte,Hepatocyte,0.49,78,194
+GSE130970,Stellate cell,Stellate cell,0.78,78,194
+GSE130970,Cholangiocyte,Cholangiocyte,0.89,78,194
+GSE130970,Macrophage,Immune,0.71,78,194
+GSE130970,Lymphocyte,Immune,0.76,78,194
+GSE130970,Endothelium,Endothelium,0.25,78,194
+GSE135251,Hepatocyte,Hepatocyte,0.56,216,194
+GSE135251,Stellate cell,Stellate cell,0.6,216,194
+GSE135251,Cholangiocyte,Cholangiocyte,0.86,216,194
+GSE135251,Macrophage,Immune,0.7,216,194
+GSE135251,Lymphocyte,Immune,0.7,216,194
+GSE135251,Endothelium,Endothelium,0.7,216,194
+GSE162694,Hepatocyte,Hepatocyte,0.83,117,194
+GSE162694,Stellate cell,Stellate cell,0.73,117,194
+GSE162694,Cholangiocyte,Cholangiocyte,0.77,117,194
+GSE162694,Macrophage,Immune,0.59,117,194
+GSE162694,Lymphocyte,Immune,0.82,117,194
+GSE162694,Endothelium,Endothelium,0.76,117,194
+GSE174478,Hepatocyte,Hepatocyte,0.73,94,189
+GSE174478,Stellate cell,Stellate cell,0.84,94,189
+GSE174478,Cholangiocyte,Cholangiocyte,0.92,94,189
+GSE174478,Macrophage,Immune,0.74,94,189
+GSE174478,Lymphocyte,Immune,0.65,94,189
+GSE174478,Endothelium,Endothelium,0.18,94,189
+GSE281797,Hepatocyte,Hepatocyte,0.85,94,180
+GSE281797,Stellate cell,Stellate cell,0.87,94,180
+GSE281797,Cholangiocyte,Cholangiocyte,0.63,94,180
+GSE281797,Macrophage,Immune,0.36,94,180
+GSE281797,Lymphocyte,Immune,0.69,94,180
+GSE281797,Endothelium,Endothelium,0.75,94,180
+GSE193066,Hepatocyte,Hepatocyte,0.55,106,188
+GSE193066,Stellate cell,Stellate cell,0.61,106,188
+GSE193066,Cholangiocyte,Cholangiocyte,0.77,106,188
+GSE193066,Macrophage,Immune,0.26,106,188
+GSE193066,Lymphocyte,Immune,0.43,106,188
+GSE193066,Endothelium,Endothelium,0.27,106,188
+GSE192959,Hepatocyte,Hepatocyte,0.84,48,189
+GSE192959,Stellate cell,Stellate cell,0.84,48,189
+GSE192959,Cholangiocyte,Cholangiocyte,0.76,48,189
+GSE192959,Macrophage,Immune,0.17,48,189
+GSE192959,Lymphocyte,Immune,0.58,48,189
+GSE192959,Endothelium,Endothelium,0.31,48,189
+GSE193080,Hepatocyte,Hepatocyte,0.87,59,188
+GSE193080,Stellate cell,Stellate cell,0.87,59,188
+GSE193080,Cholangiocyte,Cholangiocyte,0.88,59,188
+GSE193080,Macrophage,Immune,0.63,59,188
+GSE193080,Lymphocyte,Immune,0.53,59,188
+GSE193080,Endothelium,Endothelium,0.61,59,188

@@ -1,25 +1,31 @@
 """58 — Main figures of the manuscript, in the style of the figures of the main pipeline (scripts/16).
 
-Fig. 1  Two separable components.        A NAS by stage (the clinical observation); B what was analysed; C, D stage and NAS effect per
-                                          gene before and after the composition scores; E robust genes; F effect left per cohort, with controls.
+Fig. 1  Two separable components.        A reserved for a schematic of the design; B NAS by stage (the clinical observation); C what was
+                                          analysed; D, E stage and NAS effect per gene before and after the cell-type scores; F robust genes;
+                                          G effect left per cohort, with controls; H effect left with fractions estimated
+                                          from an independent single-nucleus atlas (step 63) in place of the cell-type scores.
 Fig. 2  Two phases along fibrosis stage. A composition markers; B inflammatory programmes; C activity, EMT and fatty acid metabolism;
                                           D change of slope at F2 for the 15 scores.
 Fig. 3  Biology of the two phases.       Drawn by 62b_figure_biology.py from the tables of step 62.
 Fig. 4  The same contrast in other layers. A effect left with its interval; B, C liver proteome per protein; D agreement with RNA;
                                           E methylation scores per individual.
-Fig. 5  What reverts.                     A, B activity and composition scores per patient before and after; C change in histological
-                                          units; D per gene, change after surgery against the activity effect.
+Fig. 5  What reverts.                     A reserved for a schematic of the intervention cohort; B, C activity and remodelling scores per
+                                          patient before and after; D change in histological units; E per gene, change after surgery against
+                                          the activity effect.
 Fig. 6  Where the drugs act.              A programmes on which the drugs act, by phase and reversal (step 62); B a curated list of drugs
                                           for MASH (step 60), target by target; C activity candidates and their lines of evidence.
 Supplement (blocks 4 and 7 of the optional argument):
 SuppFig_activity_programme                A Hallmark sets across layers; B regulons across layers; C co-expression modules.
 SuppFig_additional_panels                 A features associated by layer; B effect left by range of stages; C serum proteins with
                                           semaglutide; D drug targets on the two components; E drug targets per gene.
+Panels reserved for schematics (Figs 1A, 3D, 5A) are drawn as a dashed frame with a note; LS_SCHEMATIC=blank leaves them empty.
 Layout: 183 mm wide, at most 247 mm tall; panels are placed in inches (left edges and tops aligned), letters of the left column share
 one x, and finish() prints an audit of text that leaves the page, overlaps other text or enters another panel.
 Every panel is drawn from a table of the extension; nothing is recomputed here except the counts of panel 1B.
 
-Usage: python 58_main_figures.py <repo_root> <geo_dir> <geo_series.pkl> <extension dir> <outdir> [blocks, e.g. 1,2,3; 1, 2 = Figs 1, 2; 3 = Fig. 4; 4 = SuppFig_activity_programme; 5 = Fig. 5; 6 = Fig. 6; 7 = SuppFig_additional_panels]
+Usage: python 58_main_figures.py <repo_root> <geo_dir> <geo_series.pkl> <extension dir> <outdir> [blocks, e.g. 1,2,3; 1, 2 = Figs 1, 2; 3 = Fig. 4; 4 = SuppFig_activity_programme; 5 = Fig. 5; 6 = Fig. 6; 7 = SuppFig_additional_panels] [results of this run, default <extension dir>/results/rerun] [primary results of this run, default <extension dir>/results/primary]
+       The launcher passes the two result folders of the run, so the figures are drawn from the tables just computed; the only archived
+       table read is results/block12/Table_Q2 (ATLAS scores per patient, block 12).
 Output: Fig1, Fig2, Fig4, Fig5, Fig6 (Fig3 comes from step 62b), SuppFig_activity_programme, SuppFig_additional_panels (png and pdf), Table_F1b_biopsies_per_dataset_and_stage.csv
 """
 import os, re, sys, warnings
@@ -28,7 +34,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from scipy import stats
 warnings.filterwarnings('ignore')
-EXT, OUT = sys.argv[4], sys.argv[5]; WHICH = [int(x) for x in sys.argv[6].split(',')] if len(sys.argv) > 6 else [1, 2, 3, 4, 5, 6, 7]; os.makedirs(OUT, exist_ok=True); rng = np.random.default_rng(7); RR = f'{EXT}/results/rerun'; RP = f'{EXT}/results/primary'
+EXT, OUT = sys.argv[4], sys.argv[5]; WHICH = [int(x) for x in sys.argv[6].split(',')] if len(sys.argv) > 6 else [1, 2, 3, 4, 5, 6, 7]; os.makedirs(OUT, exist_ok=True); rng = np.random.default_rng(7); RR = sys.argv[7] if len(sys.argv) > 7 else f'{EXT}/results/rerun'; RP = sys.argv[8] if len(sys.argv) > 8 else f'{EXT}/results/primary'
 plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Liberation Sans', 'DejaVu Sans'], 'font.size': 7.5, 'axes.titlesize': 7.5, 'axes.labelsize': 8, 'xtick.labelsize': 7, 'ytick.labelsize': 7, 'legend.fontsize': 7, 'axes.spines.top': False, 'axes.spines.right': False,
                      'xtick.direction': 'out', 'ytick.direction': 'out', 'axes.linewidth': 0.8, 'legend.frameon': False, 'savefig.dpi': 400, 'pdf.fonttype': 42})
 WIDTH = 7.2   # inches: 183 mm, a full page width; no figure is taller than 9.7 in (247 mm)
@@ -39,6 +45,15 @@ from matplotlib.text import Text
 def AX(fig, x, y, w, h):
     """Axes placed in inches from the top-left corner of the figure, so that left edges and tops of panels are aligned by construction."""
     W, H = fig.get_size_inches(); return fig.add_axes([x / W, 1 - (y + h) / H, w / W, h / H])
+
+
+def reserve(fig, x, y, w, h, note):
+    """A panel left empty for a schematic drawn outside this script (dashed frame and a note of what it should show).
+    With the environment variable LS_SCHEMATIC=blank the frame and the note are not drawn, for the final export."""
+    ax = AX(fig, x, y, w, h); ax.set_xticks([]); ax.set_yticks([]); blank = os.environ.get('LS_SCHEMATIC') == 'blank'
+    for sp in ax.spines.values(): sp.set_visible(not blank); sp.set_linestyle((0, (4, 3))); sp.set_color('#9a9a9a'); sp.set_linewidth(0.8)
+    if not blank: ax.text(0.5, 0.5, 'Schematic (reserved)\n' + note, transform=ax.transAxes, ha='center', va='center', fontsize=7, color='#8a8a8a', style='italic', linespacing=1.5)
+    return ax
 
 
 def finish(fig, name, panels):
@@ -103,30 +118,34 @@ if 1 in WHICH:
     A = pd.DataFrame(rows).reindex(columns=['layer', 'dataset'] + ST).fillna(0); A[ST] = A[ST].astype(int); A['n'] = A[ST].sum(1); A.to_csv(f'{OUT}/Table_F1b_biopsies_per_dataset_and_stage.csv', index=False)
     D1 = pd.read_csv(f'{RP}/b21/Table_D1_two_axes_meta_per_gene.csv', index_col=0); SC1 = pd.read_csv(f'{RR}/b56/Table_SC1_specificity_RNA_per_cohort.csv'); SC3 = pd.read_csv(f'{RR}/b56/Table_SC3_RNA_attenuation_by_fibrosis_range_per_cohort.csv'); ST3 = pd.read_csv(f'{RR}/b57/Table_ST3_per_cohort.csv'); PO = pd.read_csv(f'{RR}/b57/Table_ST1_difference_from_F0_by_stage.csv'); ST2 = pd.read_csv(f'{RR}/b57/Table_ST2_slopes_early_and_late.csv')
     # Methods:
-    # 1. Panel A: NAFLD Activity Score (NAS) by fibrosis stage, as cross-sectional difference from F0; grey lines are cohorts (stages with 3 patients or more), black is the random-effects pooled difference with its 95 % interval, and the number under each point is the number of cohorts.
-    # 2. Panel B counts the biopsies with a fibrosis stage in each dataset (methylome: stages 3 and 3-4 shown as F3).
-    # 3. Panels C and D plot, per gene, the random-effects meta-analysis z of eight cohorts for the stage effect and the NAS effect, without and with six cell-type marker scores in the model; marker genes are not tested. Dotted line: identity. Coloured line: least-squares fit.
-    # 4. Panel E: per cohort, median over robust genes of the ratio adjusted / unadjusted effect, with the composition scores, with six scores of random genes and with six principal components (built from a disjoint half of the genes).
-    # 5. Panel F: the same ratio with the composition scores when patients are restricted to a range of stages (cohorts with 30 patients or more in the range).
-    # 6. Panel G: genes robust across cohorts (FDR < 0.05, same sign in all but one cohort, nominal in three or more).
-    fig = plt.figure(figsize=(WIDTH, 8.75)); P = []
-    ax = AX(fig, 0.72, 0.75, 1.7, 1.95); P.append((ax, 'A', 1)); trajectory(ax, ST3, PO, 'NAS (points)', 'NAS, difference from F0 (points)', title=''); e = ST2[(ST2.score == 'NAS (points)') & (ST2.quantity == 'slope per stage, early, F0 to F2')].iloc[0]; l_ = ST2[(ST2.score == 'NAS (points)') & (ST2.quantity == 'slope per stage, late, F2 to F4')].iloc[0]
+    # 1. Panel A is reserved for a schematic of the design. Panel B: NAFLD Activity Score (NAS) by fibrosis stage, as cross-sectional difference from F0; grey lines are cohorts (stages with 3 patients or more), black is the random-effects pooled difference with its 95 % interval, and the number under each point is the number of cohorts.
+    # 2. Panel C counts the biopsies with a fibrosis stage in each dataset (methylome: stages 3 and 3-4 shown as F3).
+    # 3. Panels D and E plot, per gene, the random-effects meta-analysis z of eight cohorts for the stage effect and the NAS effect, without and with six cell-type marker scores in the model; marker genes are not tested. Dotted line: identity. Coloured line: least-squares fit.
+    # 4. Panel G: per cohort, median over robust genes of the ratio adjusted / unadjusted effect, with the cell-type scores, with six scores of random genes and with six principal components (built from a disjoint half of the genes).
+    # 5. Panel F: genes robust across cohorts (FDR < 0.05, same sign in all but one cohort, nominal in three or more).
+    # 6. Panel H: effect left (slope of adjusted on unadjusted z; per-gene linear models, eight cohorts) with the cell-type scores and with fractions estimated from an independent single-nucleus atlas (step 63).
+    fig = plt.figure(figsize=(WIDTH, 9.7)); P = []; P.append((reserve(fig, 0.3, 0.45, 6.6, 1.45, 'A biopsy is a mixture of cells; two histological readings (NAS and fibrosis stage);\nper-gene model with and without cell-type scores; the two components that result'), 'A', 0))
+    ax = AX(fig, 0.72, 2.65, 1.7, 1.55); P.append((ax, 'B', 1)); trajectory(ax, ST3, PO, 'NAS (points)', 'NAS, difference from F0 (points)', title=''); e = ST2[(ST2.score == 'NAS (points)') & (ST2.quantity == 'slope per stage, early, F0 to F2')].iloc[0]; l_ = ST2[(ST2.score == 'NAS (points)') & (ST2.quantity == 'slope per stage, late, F2 to F4')].iloc[0]
     ax.set_title('F0-F2: %+.2f per stage, %s\nF2 on: %+.2f per stage, %s' % (e['pooled estimate'], pfmt(e.P), l_['pooled estimate'], pfmt(l_.P)), loc='left', fontsize=7); ax.set_xlabel('Fibrosis stage')
-    ax = AX(fig, 4.6, 0.75, 2.35, 1.95); P.append((ax, 'B', 1)); y = np.arange(len(A))[::-1]; left = np.zeros(len(A))
+    ax = AX(fig, 4.6, 2.65, 2.35, 1.55); P.append((ax, 'C', 1)); y = np.arange(len(A))[::-1]; left = np.zeros(len(A))
     for s in ST: ax.barh(y, A[s].values, left=left, color=SC[s], height=0.72, label=s, lw=0); left += A[s].values
     for yi, n_ in zip(y, A.n): ax.text(n_ + 5, yi, f'{n_}', va='center', fontsize=6.5)
     ax.set_yticks(y); ax.set_yticklabels(A.dataset, fontsize=6.5); ax.set_xlabel('Liver biopsies with a fibrosis stage'); ax.set_xlim(0, A.n.max() * 1.1); ax.legend(ncol=3, loc='lower left', bbox_to_anchor=(0.0, 1.0), handlelength=1.0, columnspacing=1.0, handletextpad=0.4)
     for lay in A.layer.unique():
         yy = y[(A.layer == lay).values]; ax.annotate('', xy=(-0.47, yy.min() - 0.36), xytext=(-0.47, yy.max() + 0.36), xycoords=('axes fraction', 'data'), textcoords=('axes fraction', 'data'), arrowprops=dict(arrowstyle='-', lw=0.8, color='k')); ax.text(-0.49, yy.mean(), lay, transform=ax.get_yaxis_transform(), ha='right', va='center', fontsize=6.5)
     
-    ax = AX(fig, 0.72, 3.75, 1.7, 1.7); P.append((ax, 'C', 2)); hexpanel(ax, D1.U_fib_z.values, D1.A_fib_z.values, VERM, 'Stage effect per gene (z)', 'After composition scores (z)', f'robust genes {int(D1.U_fib_robust.sum()):,} to {int(D1.A_fib_robust.sum())}')
-    ax = AX(fig, 3.1, 3.75, 1.7, 1.7); P.append((ax, 'D', 2)); hexpanel(ax, D1.U_nas_z.values, D1.A_nas_z.values, BLUE, 'NAS effect per gene (z)', 'After composition scores (z)', f'robust genes {int(D1.U_nas_robust.sum())} to {int(D1.A_nas_robust.sum())}')
-    ax = AX(fig, 0.72, 6.45, 3.6, 1.7); P.append((ax, 'F', 3)); g = []; names = [('six composition scores', 'Composition\nscores'), ('six scores from random features', 'Random\nscores'), ('PC1-6 of the other features', 'Six principal\ncomponents')]
+    ax = AX(fig, 0.72, 5.2, 1.55, 1.55); P.append((ax, 'D', 2)); hexpanel(ax, D1.U_fib_z.values, D1.A_fib_z.values, VERM, 'Stage effect per gene (z)', 'After cell-type scores (z)', f'robust genes {int(D1.U_fib_robust.sum()):,} to {int(D1.A_fib_robust.sum())}')
+    ax = AX(fig, 3.1, 5.2, 1.55, 1.55); P.append((ax, 'E', 2)); hexpanel(ax, D1.U_nas_z.values, D1.A_nas_z.values, BLUE, 'NAS effect per gene (z)', 'After cell-type scores (z)', f'robust genes {int(D1.U_nas_robust.sum())} to {int(D1.A_nas_robust.sum())}')
+    ax = axG = AX(fig, 0.72, 7.7, 3.6, 1.45); P.append((ax, 'G', 3)); g = []; names = [('six composition scores', 'Cell-type\nscores'), ('six scores from random features', 'Random\nscores'), ('PC1-6 of the other features', 'Six principal\ncomponents')]
     for k, _ in names: t = SC1[SC1['scores in the model'] == k]; g.append((t['stage effect left (median ratio)'].values, t['NAS effect left (median ratio)'].values))
     strip(ax, g, [n.replace('\n', ' ') for _, n in names]); ax.set_xlabel('Scores in the model')
-    ax = AX(fig, 5.45, 3.75, 1.65, 1.7); P.append((ax, 'E', 2)); vals = [int(D1.U_fib_robust.sum()), int(D1.A_fib_robust.sum()), int(D1.U_nas_robust.sum()), int(D1.A_nas_robust.sum())]; xs = [0, 1, 2.6, 3.6]; ax.bar(xs, vals, color=[VERM, '#EBAF80', BLUE, '#80B8D9'], width=0.8)
+    ax = AX(fig, 5.45, 5.2, 1.65, 1.55); P.append((ax, 'F', 2)); vals = [int(D1.U_fib_robust.sum()), int(D1.A_fib_robust.sum()), int(D1.U_nas_robust.sum()), int(D1.A_nas_robust.sum())]; xs = [0, 1, 2.6, 3.6]; ax.bar(xs, vals, color=[VERM, '#EBAF80', BLUE, '#80B8D9'], width=0.8)
     for x_, v in zip(xs, vals): ax.text(x_, v + 25, f'{v:,}', ha='center', fontsize=7)
-    ax.set_xticks(xs); ax.set_xticklabels(['Stage', 'Stage,\nadjusted', 'NAS', 'NAS,\nadjusted']); ax.set_ylabel('Robust genes (8 cohorts)'); ax.set_ylim(0, max(vals) * 1.12); finish(fig, 'Fig1_two_components', P)
+    ax.set_xticks(xs); ax.set_xticklabels(['Stage', 'Stage,\nadjusted', 'NAS', 'NAS,\nadjusted']); ax.set_ylabel('Robust genes (8 cohorts)'); ax.set_ylim(0, max(vals) * 1.12); SN6 = pd.read_csv(f'{RR}/b63/Table_SN6_attenuation_with_estimated_fractions.csv'); ecol = 'effect left (slope of adjusted z on unadjusted z)'; ax = AX(fig, 5.45, 7.7, 1.65, 1.45); P.append((ax, 'H', 3))
+    for i, m in enumerate(['marker scores', 'estimated fractions']):
+        for o, e, c in [(-0.2, 'stage', VERM), (0.2, 'NAS', BLUE)]: v = float(SN6[(SN6['composition term in the model'] == m) & (SN6.effect == e)][ecol].iloc[0]); ax.bar(i + o, v, width=0.36, color=c); ax.text(i + o, v + 0.03, '%.2f' % v, ha='center', fontsize=6.5)
+    ax.axhline(1, color=GREY, lw=0.8, ls=':'); ax.set_xticks([0, 1]); ax.set_xticklabels(['Cell-type\nscores', 'Fractions from a\nsingle-nucleus atlas'], fontsize=6.8); ax.set_xlim(-0.6, 1.6); ax.set_ylim(*axG.get_ylim()); ax.set_yticks(axG.get_yticks()); ax.set_ylim(*axG.get_ylim()); ax.set_ylabel('Effect left'); ax.set_xlabel('Scores in the model')
+    finish(fig, 'Fig1_two_components', P)
 
 # =====================================================================================================================
 if 2 in WHICH:
@@ -170,8 +189,8 @@ if 3 in WHICH:
         r = tab[tab.iloc[:, 0] == lab_].iloc[0]; lo, hi = iv(r[col_iv]); c = VERM if lab_ != 'NAS' else BLUE; off = -0.17 if lab_ != 'NAS' else 0.17; ax.errorbar(x0 + off, r['median ratio adjusted / unadjusted effect'], yerr=[[r['median ratio adjusted / unadjusted effect'] - lo], [hi - r['median ratio adjusted / unadjusted effect']]], color=c, marker='o', ms=4, capsize=2, lw=1.2)
     r = M2.iloc[0]; lo, hi = iv(r['bootstrap 95% interval over individuals (20,000 CpGs)']); ax.errorbar(2 - 0.17, r['median ratio adjusted / unadjusted effect'], yerr=[[r['median ratio adjusted / unadjusted effect'] - lo], [hi - r['median ratio adjusted / unadjusted effect']]], color=VERM, marker='o', ms=4, capsize=2, lw=1.2)
     ax.axhline(1, color=GREY, lw=0.8, ls=':'); ax.axhline(0, color='k', lw=0.4); ax.set_xticks([0, 1, 1.83]); ax.set_xticklabels(['RNA', 'H3K27ac', 'Methyl-\nation']); ax.set_xlim(-0.5, 2.3); ax.set_ylabel('Effect left (adjusted / unadjusted)'); ax.set_ylim(-0.08, 1.15); ax.scatter([], [], s=12, color=VERM, label='Fibrosis'); ax.scatter([], [], s=12, color=BLUE, label='Activity'); ax.legend(ncol=2, loc='lower left', bbox_to_anchor=(-0.05, 1.0), handletextpad=0.2, columnspacing=0.8)
-    ax = AX(fig, 3.1, 0.75, 1.7, 1.7); P.append((ax, 'B', 1)); hexpanel(ax, N2['not adjusted: fibrosis stage | t'].values, N2['composition-adjusted: fibrosis stage | t'].values, VERM, 'Stage effect per protein (t)', 'After composition scores (t)', 'FDR < 0.05: %d to %d' % (cnt[1][1], cnt[1][2]))
-    ax = AX(fig, 5.4, 0.75, 1.7, 1.7); P.append((ax, 'C', 1)); hexpanel(ax, N2['not adjusted: NAS | t'].values, N2['composition-adjusted: NAS | t'].values, BLUE, 'NAS effect per protein (t)', 'After composition scores (t)', 'FDR < 0.05: %d to %d' % (cnt[1][3], cnt[1][4]))
+    ax = AX(fig, 3.1, 0.75, 1.7, 1.7); P.append((ax, 'B', 1)); hexpanel(ax, N2['not adjusted: fibrosis stage | t'].values, N2['composition-adjusted: fibrosis stage | t'].values, VERM, 'Stage effect per protein (t)', 'After cell-type scores (t)', 'FDR < 0.05: %d to %d' % (cnt[1][1], cnt[1][2]))
+    ax = AX(fig, 5.4, 0.75, 1.7, 1.7); P.append((ax, 'C', 1)); hexpanel(ax, N2['not adjusted: NAS | t'].values, N2['composition-adjusted: NAS | t'].values, BLUE, 'NAS effect per protein (t)', 'After cell-type scores (t)', 'FDR < 0.05: %d to %d' % (cnt[1][3], cnt[1][4]))
     ax = AX(fig, 1.35, 3.55, 2.6, 1.6); P.append((ax, 'D', 2)); ag = []
     for ds, pc, lab in [('liver, ATLAS', 'not adjusted: fibrosis stage', 'ATLAS'), ('liver, Niu', 'not adjusted: cirrhosis vs NASH', 'Niu')]: r = N5[(N5['data set'] == ds) & (N5['protein contrast'] == pc)].iloc[0]; ag.append((lab, 'F', r['same direction (%)'], int(r['robust RNA genes detected as protein']), r['sign test P']))
     r = K4[K4['promoter H3K27ac'] == 'fibrosis stage, not adjusted'].iloc[0]; ag.append(('H3K27ac', 'F', r['same direction (%)'], int(r['robust RNA genes with a promoter peak']), r['sign test P'])); r = M4.iloc[0]; ag.append(('Methylation', 'F', r['opposite direction, as expected (%)'], int(r['robust RNA genes with promoter CpGs']), r['sign test P']))
@@ -190,7 +209,7 @@ if 3 in WHICH:
 # =====================================================================================================================
 if 4 in WHICH:
     G1 = pd.read_csv(f'{RR}/b53/Table_G1_GSEA_hallmark_NES.csv', index_col=0); G2 = pd.read_csv(f'{RR}/b53/Table_G2_regulon_activity_t.csv', index_col=0); G3 = pd.read_csv(f'{RR}/b53/Table_G3_network_modules.csv'); G1b = pd.read_csv(f'{RR}/b53/Table_G1b_GSEA_long.csv')
-    cols = list(G1.columns); cl = ['RNA, activity', 'RNA, composition', 'Protein, ATLAS', 'Protein, Niu', 'H3K27ac promoter', 'After surgery', 'After diet, resolved']
+    cols = list(G1.columns); cl = ['RNA, activity', 'RNA, remodelling', 'Protein, ATLAS', 'Protein, Niu', 'H3K27ac promoter', 'After surgery', 'After diet, resolved']
     # Methods:
     # 1. Panel A: normalised enrichment score of Hallmark gene sets (ten with the largest positive and six with the largest negative score in the RNA activity ranking), in seven rankings: RNA activity (NAS, composition-adjusted), RNA composition (stage), liver protein (ATLAS, NAS adjusted; Niu, NASH against control, adjusted), promoter H3K27ac (NAS adjusted) and the paired change after bariatric surgery and after diet with resolution. Numbers are the scores; bold marks FDR < 0.05.
     # 2. Panel B: regulon activity (t of a univariate linear model of the ranking on CollecTRI targets) for the twelve regulons with the largest absolute value in the RNA activity ranking, same columns.
@@ -223,22 +242,22 @@ if 5 in WHICH:
     # 2. Panels A and B: activity and composition scores (mean z of the robust genes of each component, signed) of each patient at the two biopsies; P from a two-sided Wilcoxon signed-rank test within the group.
     # 3. Panel C: change between biopsies projected on the per-point effects of the primary model, in NAS points (activity, modules M3 and M2) or fibrosis stages (composition), with the 95 % interval of 4,000 resamples of the pairs.
     # 4. Panel D: per gene, moderated t of the paired change after surgery against the activity effect (meta-analysis z); activity genes in colour, those with FDR < 0.05 in the opposite direction filled; line: least-squares fit over the activity genes.
-    fig = plt.figure(figsize=(WIDTH, 7.45)); P = []
-    for k, (key, yl, L_) in enumerate([('activity', 'Activity score', 'A'), ('composition', 'Composition score', 'B')]):
-        ax = AX(fig, 0.72 + k * 3.65, 0.8, 2.6, 2.35); P.append((ax, L_, 1))
+    fig = plt.figure(figsize=(WIDTH, 9.2)); P = []; P.append((reserve(fig, 0.3, 0.45, 6.6, 1.3, 'Paired liver biopsies before and after bariatric surgery or diet;\nprojection of the change of each patient on the activity and remodelling scores'), 'A', 0))
+    for k, (key, yl, L_) in enumerate([('activity', 'Activity score', 'B'), ('composition', 'Remodelling score', 'C')]):
+        ax = AX(fig, 0.72 + k * 3.65, 2.55, 2.6, 2.35); P.append((ax, L_, 1))
         for i, g_ in enumerate(GR):
             d = RM2[RM2.group == g_]; b0, b1 = d[f'{key} | baseline'].values, d[f'{key} | follow-up'].values
             for a_, b_ in zip(b0, b1): ax.plot([i - 0.2, i + 0.2], [a_, b_], color=GC[i], lw=0.7, alpha=0.7, marker='o', ms=2.5)
             p = stats.wilcoxon(b0, b1).pvalue; ax.text(i, 1.01, 'n = %d\n%s' % (len(d), pfmt(p)), transform=ax.get_xaxis_transform(), ha='center', va='bottom', fontsize=6.3)
         ax.axhline(0, color='k', lw=0.4); ax.set_xticks(range(3)); ax.set_xticklabels(GL); ax.set_ylabel(f'{yl} (z), first to second biopsy'); ax.set_xlim(-0.6, 2.6)
-    ax = AX(fig, 0.72, 4.55, 2.6, 2.35); P.append((ax, 'C', 2)); sets = [('activity, all genes', 'Activity\n(NAS points)'), ('M3 (mostly up, smaller)', 'Module M3\n(NAS points)'), ('M2 (mostly up, larger)', 'Module M2\n(NAS points)'), ('composition, all genes', 'Composition\n(stages)')]
+    ax = AX(fig, 0.72, 6.3, 2.6, 2.35); P.append((ax, 'D', 2)); sets = [('activity, all genes', 'Activity\n(NAS points)'), ('M3 (mostly up, smaller)', 'Module M3\n(NAS points)'), ('M2 (mostly up, larger)', 'Module M2\n(NAS points)'), ('composition, all genes', 'Remodelling\n(stages)')]
     for j, (s_, lab) in enumerate(sets):
         for i, g_ in enumerate(GR):
             r = RM1[(RM1['gene set'] == s_) & (RM1.group == g_)].iloc[0]; lo, hi = [float(x) for x in r['change, 95% interval'].split(' to ')]; x_ = j + (i - 1) * 0.24; ax.errorbar(x_, r['change between biopsies (units)'], yerr=[[r['change between biopsies (units)'] - lo], [hi - r['change between biopsies (units)']]], color=GC[i], marker='o', ms=4, capsize=2, lw=1.2)
     ax.axhline(0, color='k', lw=0.6); ax.set_xticks(range(4)); ax.set_xticklabels([l for _, l in sets], fontsize=6.5); ax.set_ylabel('Change between biopsies\n(NAS points or stages)')
     for i in range(3): ax.plot([], [], 'o', color=GC[i], label=GL[i].replace('\n', ' '))
     ax.legend(ncol=1, loc='lower right', handletextpad=0.2)
-    ax = AX(fig, 4.37, 4.55, 2.6, 2.35); P.append((ax, 'D', 2)); x = RM3['activity z (primary model)'].values; y = RM3['bariatric surgery, NASH resolved | t'].values; a_ = RM3['activity gene'].astype(bool).values & np.isfinite(x) & np.isfinite(y); rev = RM3['bariatric surgery, NASH resolved | reverses the activity direction (FDR < 0.05)'].astype(bool).values & a_; k = np.isfinite(x) & np.isfinite(y) & ~a_
+    ax = AX(fig, 4.37, 6.3, 2.6, 2.35); P.append((ax, 'E', 2)); x = RM3['activity z (primary model)'].values; y = RM3['bariatric surgery, NASH resolved | t'].values; a_ = RM3['activity gene'].astype(bool).values & np.isfinite(x) & np.isfinite(y); rev = RM3['bariatric surgery, NASH resolved | reverses the activity direction (FDR < 0.05)'].astype(bool).values & a_; k = np.isfinite(x) & np.isfinite(y) & ~a_
     ax.scatter(x[k], y[k], s=2, color='#cfcfcf', lw=0, rasterized=True, label='other genes'); ax.scatter(x[a_ & ~rev], y[a_ & ~rev], s=7, facecolor='white', edgecolor=BLUE, lw=0.6, label='activity genes (%d)' % a_.sum()); ax.scatter(x[rev], y[rev], s=8, color=BLUE, lw=0, label='reversed, FDR < 0.05 (%d)' % rev.sum())
     b = np.polyfit(x[a_], y[a_], 1); xx = np.array([np.nanmin(x[a_]), np.nanmax(x[a_])]); ax.plot(xx, np.polyval(b, xx), color='k', lw=1.1); rho, p = stats.spearmanr(x[a_], y[a_]); ax.axhline(0, color='k', lw=0.4); ax.axvline(0, color='k', lw=0.4); ax.set_xlabel('Activity effect per gene (z, 8 cohorts)'); ax.set_ylabel('Change after surgery (paired t)')
     ax.legend(loc='lower left', bbox_to_anchor=(-0.05, 1.0), ncol=1, handletextpad=0.2, title='Activity genes: rho = %.2f, %s' % (rho, pfmt(p)), title_fontsize=7, alignment='left', markerscale=1.5); finish(fig, 'Fig5_reversal', P)
@@ -262,7 +281,7 @@ if 6 in WHICH:
         for sp in a.spines.values(): sp.set_visible(False)
         return a
     a1 = heat5(2.3, 0.96, BP5[['early slope', 'late slope']].values, 0.5, [BLUE, VERM], '%.2f'); a1.set_yticks(range(len(ORD5))); a1.set_yticklabels([n + (' regulon' if k == 'regulon' else '') for n, k in zip(ORD5, BP5.kind)], fontsize=6.6); P.append((a1, 'A', 1)); a2 = heat5(3.32, 0.48, BP5[['NAS at equal stage']].values, 0.2, [GREEN], '%.2f'); a3 = heat5(3.86, 0.48, BP5[[scol]].values, 4, [PINK], '%.1f')
-    for i_, (d_, ph) in enumerate(zip(BP5['drugs acting on it'], BP5.phase)): a3.text(1.25, i_, d_, transform=a3.get_yaxis_transform(), va='center', fontsize=6.2, color='#888888' if d_.startswith('none') else 'k', style='italic' if d_.startswith('none') else 'normal')
+    for i_, (d_, ph) in enumerate(zip(BP5['drugs acting on it'], BP5['slope detected in'])): a3.text(1.25, i_, d_, transform=a3.get_yaxis_transform(), va='center', fontsize=6.2, color='#888888' if d_.startswith('none') else 'k', style='italic' if d_.startswith('none') else 'normal')
     a3.text(1.25, -1.0, 'Drugs acting on the programme', transform=a3.get_yaxis_transform(), va='center', fontsize=6.6)
     a1.legend([plt.Rectangle((0, 0), 1, 1, color=c) for _, c in CODE], [l for l, _ in CODE], loc='lower left', bbox_to_anchor=(-1.7, 1.1), ncol=2, handlelength=1.0, columnspacing=1.2, fontsize=6.8)
     # panel C: the drugs, one row per target that is a robust gene of either component
@@ -276,7 +295,7 @@ if 6 in WHICH:
         ax.text(1.03, y_, '%s; %s' % (r.action, r.status), transform=ax.get_yaxis_transform(), va='center', fontsize=6, color='k' if r.status in ('approved', 'phase 3') else '#666666')
         if i and r.status != T9.status[i - 1]: ax.axhline(y_ + 0.5, color=GREY, lw=0.6, ls=':')
     ax.axvline(0, color='k', lw=0.6); ax.set_yticks(range(n9)); ax.set_yticklabels(['%s  ·  %s' % (r.drug, r.target) for _, r in T9.iloc[::-1].iterrows()], fontsize=6.2); ax.set_ylim(-0.7, n9 - 0.3); ax.set_xlabel('Effect of the target gene in the liver (z, 8 cohorts)')
-    ax.scatter([], [], s=22, color=VERM, label='Composition (stage)'); ax.scatter([], [], s=22, color=BLUE, label='Activity (NAS, adjusted)'); ax.scatter([], [], s=22, facecolor='white', edgecolor='k', lw=0.9, label='Not a robust gene'); ax.legend(ncol=3, loc='lower left', bbox_to_anchor=(-0.75, 1.0), handletextpad=0.2, columnspacing=1.0)
+    ax.scatter([], [], s=22, color=VERM, label='Remodelling (stage)'); ax.scatter([], [], s=22, color=BLUE, label='Activity (NAS, adjusted)'); ax.scatter([], [], s=22, facecolor='white', edgecolor='k', lw=0.9, label='Not a robust gene'); ax.legend(ncol=3, loc='lower left', bbox_to_anchor=(-0.75, 1.0), handletextpad=0.2, columnspacing=1.0)
     ax = AX(fig, 1.8, 8.35, 4.6, 1.2); P.append((ax, 'C', 3)); top = T8.sort_values(['layers of support', 'A_nas_z'], ascending=[False, False]).head(18).reset_index(drop=True); lay = [('stable', 'RNA, stable leaving a cohort out'), ('protein', 'Liver protein'), ('chromatin', 'Promoter H3K27ac'), ('plasma', 'Plasma protein'), ('reversal', 'Reversed by surgery or diet'), ('genetic support', 'Human genetics'), ('druggable', 'Druggable'), ('serum', 'Serum, with semaglutide')]; nl = len(lay)
     for i, r in top.iterrows():
         c = VERM if r['direction in disease'] == 'up' else BLUE
@@ -318,14 +337,14 @@ if 7 in WHICH:
         n = int(r['proteins tested in liver']); pos = int(r['z > 0']); c = VERM if r.axis == 'composition' else BLUE; ax.bar(i, pos, width=0.7, color=c); ax.bar(i, -(n - pos), width=0.7, color=c, alpha=0.45); ax.text(i, pos + 2, pfmt(r['sign test P']), ha='center', fontsize=5.8, rotation=90, va='bottom')
     assert list(T7['serum change with semaglutide']) == ['higher', 'higher', 'lower', 'lower'] and list(T7.axis) == ['activity', 'composition', 'activity', 'composition']
     ax.axhline(0, color='k', lw=0.6); ax.set_xticks([0.5, 2.5]); ax.set_xticklabels(['Higher\nin serum', 'Lower\nin serum'], fontsize=6.5); ax.set_xlabel('With semaglutide'); ax.set_ylabel('Genes with liver z > 0 (up)\nand z < 0 (down)', fontsize=7); ax.set_ylim(-48, 70); ax.set_yticks([-40, -20, 0, 20, 40]); ax.set_yticklabels(['40', '20', '0', '20', '40'])
-    hs = [plt.Rectangle((0, 0), 1, 1, color=c) for c in (BLUE, VERM)]; ax.legend(hs, ['Activity', 'Composition'], loc='lower left', bbox_to_anchor=(-0.55, 1.0), ncol=2, handlelength=1.0, columnspacing=0.8)
+    hs = [plt.Rectangle((0, 0), 1, 1, color=c) for c in (BLUE, VERM)]; ax.legend(hs, ['Activity', 'Remodelling'], loc='lower left', bbox_to_anchor=(-0.55, 1.0), ncol=2, handlelength=1.0, columnspacing=0.8)
     ax = AX(fig, 0.72, 6.6, 2.5, 1.7); P.append((ax, 'D', 3)); t = T4.copy(); t['ax_'] = np.where(t.axis.str.startswith('composition'), 'Composition', 'Activity'); t['set_'] = np.where(t['reference set'].str.contains('phase 2'), 'Phase 2 or later', 'Phase 3 or approved'); xs = np.arange(4); labs = []
     for i, (_, r) in enumerate(t.iterrows()):
         c = VERM if r.ax_ == 'Composition' else BLUE; ax.bar(i - 0.2, r['share of targets (%)'], width=0.38, color=c); ax.bar(i + 0.2, r['share of all tested genes (%)'], width=0.38, color='#cfcfcf'); ax.text(i, max(r['share of targets (%)'], r['share of all tested genes (%)']) + 0.8, 'OR %.2f\n%s' % (r['odds ratio'], pfmt(r['Fisher P'])), ha='center', fontsize=6.3); labs.append(r.ax_ + '\n' + r.set_.replace(' or ', ' or\n'))
-    ax.set_xticks(xs); ax.set_xticklabels(labs, fontsize=6); ax.set_ylabel('Robust genes of the component (%)'); ax.set_ylim(0, 26); hs = [plt.Rectangle((0, 0), 1, 1, color=c) for c in (VERM, BLUE, '#cfcfcf')]; ax.legend(hs, ['Targets, composition', 'Targets, activity', 'All tested genes'], loc='upper right', ncol=1, handlelength=1.0)
+    ax.set_xticks(xs); ax.set_xticklabels(labs, fontsize=6); ax.set_ylabel('Robust genes of the component (%)'); ax.set_ylim(0, 26); hs = [plt.Rectangle((0, 0), 1, 1, color=c) for c in (VERM, BLUE, '#cfcfcf')]; ax.legend(hs, ['Targets, remodelling', 'Targets, activity', 'All tested genes'], loc='upper right', ncol=1, handlelength=1.0)
     ax = AX(fig, 4.3, 6.6, 2.7, 1.7); P.append((ax, 'E', 3)); d = T5.dropna(subset=['activity z', 'composition z']); x, y = d['composition z'].values, d['activity z'].values; ax.scatter(x, y, s=10, color='#7f7f7f', alpha=0.75, lw=0); b = np.polyfit(x, y, 1); xx = np.array([x.min(), x.max()]); ax.plot(xx, np.polyval(b, xx), color='k', lw=1.0); rho, p = stats.spearmanr(x, y)
     top = d.assign(m=np.maximum(np.abs(x), np.abs(y))).nlargest(8, 'm'); OFF = {'DPP4': (6, 0), 'GHR': (6, 1), 'ESR1': (6, 5), 'THRB': (7, -1), 'ADRA2B': (1, -9), 'PDE3A': (-6, 6), 'PDE1A': (6, 0), 'ATP1B2': (6, -3)}
     ax.set_xlim(x.min() - 0.7, x.max() + 2.3)
     for _, r in top.iterrows(): o = OFF.get(r.target, (6, 4)); ax.annotate(r.target, (r['composition z'], r['activity z']), xytext=o, textcoords='offset points', fontsize=6, style='italic', ha='left' if o[0] > 0 else 'right', va='center')
-    ax.scatter(top['composition z'], top['activity z'], s=14, color='k', lw=0); ax.axhline(0, color='k', lw=0.4); ax.axvline(0, color='k', lw=0.4); ax.set_xlabel('Composition effect of the target (z)'); ax.set_ylabel('Activity effect of the target (z)'); ax.set_title('%d targets; rho = %.2f, %s' % (len(d), rho, pfmt(p)), loc='left', fontsize=7)
+    ax.scatter(top['composition z'], top['activity z'], s=14, color='k', lw=0); ax.axhline(0, color='k', lw=0.4); ax.axvline(0, color='k', lw=0.4); ax.set_xlabel('Remodelling effect of the target (z)'); ax.set_ylabel('Activity effect of the target (z)'); ax.set_title('%d targets; rho = %.2f, %s' % (len(d), rho, pfmt(p)), loc='left', fontsize=7)
     finish(fig, 'SuppFig_additional_panels', P)

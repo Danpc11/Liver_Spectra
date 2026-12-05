@@ -730,8 +730,9 @@ Supplementary figure S1 (`b61/SuppFig_quality`, panel F) was redrawn from them.
 | strata, cross-fitted (`RV8`) | 6 | 44 | 88 | 0 | 0.0099 | 0.028 (12.2 genes) |
 
 Empirical P = (1 + draws with 440 or more) / 101, the smallest attainable with 100 draws; the 95th percentile is interpolated.
-The mean of the null over the observed count estimates the share of false positives among the 440 activity genes: about 1 % to
-3 % under the two nulls that keep NAS on its scale, and below 0.1 % under the residual null.
+The observed count is compared with the three reference distributions: no draw reaches it. The mean of the null over the
+observed count is a description of that distance. It is not an estimate of the share of false positives in the list of 440
+genes: the nulls are approximate, and a false discovery rate for the list would need a calibration that was not done.
 
 - No draw of any null reaches the observed 440. The largest count is 131 (within stage, draw 61; 125 in draw 36), a third of the
   observed. The maximum of 44 quoted from 10 draws per null (ext-v0.17.0) is exceeded by two draws of the within-stage null and
@@ -751,18 +752,19 @@ Step 62 (`rerun/b62`) asks what changes before and after F2: activity of 465 tra
 signatures (`metadata/phase_signatures.csv`) and the targets of the curated drugs, with the slopes of step 57 (early, F0 to F2;
 late, F2 on), the coefficient of NAS at equal stage and the change after bariatric surgery.
 
-| phase | what moves | numbers (SD per stage; pooled) |
+| pattern | what moves | numbers (SD per stage; pooled) |
 |---|---|---|
-| early only | scar-associated macrophages, linked to NAS and reversed after surgery; regulons E2F1, SPI1, STAT1, IRF4 (118 regulons, q < 0.05) | macrophages early +0.43 (P 2e-10), late +0.10 (P 0.28), NAS +0.20 per point (P 1e-4), surgery mean t -3.3 (P 0.035) |
-| late only | de novo lipogenesis and the SREBF1 regulon fall; Kupffer cells fall; regulons SRF, NOTCH1, TGFB1I1, SOX9, TEAD1 rise (62 regulons) | lipogenesis early -0.02, late -0.35 (P 1e-4), still +0.09 per NAS point (P 0.002); Kupffer late -0.31; SRF late +0.50 |
+| slope detected in the early segment only | scar-associated macrophages, linked to NAS and reversed after surgery; regulons E2F1, SPI1, STAT1, IRF4 (118 regulons, q < 0.05) | macrophages early +0.43 (P 2e-10), late +0.10 (P 0.28), NAS +0.20 per point (P 1e-4), surgery mean t -3.3 (P 0.035) |
+| slope detected in the late segment only | de novo lipogenesis and the SREBF1 regulon fall; Kupffer cells fall; regulons SRF, NOTCH1, TGFB1I1, SOX9, TEAD1 rise (62 regulons) | lipogenesis early -0.02, late -0.35 (P 1e-4), still +0.09 per NAS point (P 0.002); Kupffer late -0.31; SRF late +0.50 |
 | both, faster after F2 | ductular reaction, capillarised endothelium, YAP and TEAD targets, MRTF and SRF targets rise; sinusoidal endothelium and pericentral hepatocytes fall | change of slope at F2: ductular +0.28 (P 0.025), capillarised +0.34 (P 0.005), YAP/TEAD +0.29 (P 0.010), MRTF/SRF +0.44 (P 0.007), sinusoidal -0.48 (P 0.001), pericentral -0.28 (P 0.016) |
 | both, steady | hepatocyte identity, periportal hepatocytes and fatty acid oxidation fall; regulons PPARA, NR1H4, HNF4A, THRB fall; stellate activation, stress and senescence, NFKB rise (103 regulons) | PPARA regulon -0.28 and -0.44; NR1H4 -0.31 and -0.41 |
 
-Fixed or reversible (Table_BP3). Robust genes of the composition component: promoter methylation in the direction expected from
-the RNA in 67.1 % (P 6e-40) and promoter H3K27ac in 82.1 %; after the cell-type scores 47.5 % and 53.4 %, so the epigenetic change
-of these genes follows the cells present, not a mark within a cell type; 63.6 % move back after surgery. Robust genes of the
-activity component: no agreement with methylation in advanced fibrosis (44.1 %), H3K27ac with NAS in 77.0 %, and 80.9 % move back
-after surgery (52.4 % with t above 2, against 29.5 % of the composition genes).
+Layers and reversal (Table_BP3). Robust genes of the composition component: promoter methylation with the sign expected from the
+RNA in 67.1 % (P 6e-40) and promoter H3K27ac in 82.1 %; after the cell-type scores 47.5 % and 53.4 %. That fall is compatible with
+a change of composition; these layers alone cannot tell it from a change within a cell type (step 63 addresses it). After
+surgery, 720 of 1,132 (63.6 %) move against the RNA direction, 180 (15.9 %) with FDR < 0.05 per gene. Robust genes of the
+activity component: 44.1 % agreement of sign with methylation in advanced fibrosis, 77.0 % with H3K27ac for NAS; after surgery 284
+of 351 (80.9 %) move against the RNA direction, 119 (33.9 %) with FDR < 0.05 per gene.
 
 Drugs (Table_BP4, Table_BP5). The receptors of the approved and late-stage metabolic drugs fall with stage: THRB -0.21 per stage
 early and -0.34 late; KLB -0.29 late; PPARA and NR1H4 regulons as above. The programmes that weight loss lowers (SREBF1 regulon,
@@ -782,3 +784,61 @@ and per-target panels moved to `SuppFig_additional_panels` (D, E). Obsolete: `Fi
 
 Fig. 6A carries a colour key for its four columns (early slope, late slope, NAS at equal stage, change after surgery) in place of
 column headers. With the 100 permutations of step 50 (ext-v0.25.0) the list of pending runs of the extension is empty.
+
+## ext-v0.27.0: eighth external review and an independent measurement of composition (step 63)
+
+Review of 19390f3, four points.
+
+1. Labels of Fig. 3. "Early only" and "late only" said in which segment a slope passes q < 0.05; they are not a test that the two
+   slopes differ. The direct test (change of slope at F2) passes q < 0.05 in 0 of 465 regulons (P < 0.05 in 41) and in 4 of 16
+   signatures (sinusoidal endothelium, capillarised endothelium, MRTF and SRF targets, YAP and TEAD targets). Step 62 now writes
+   the column `slope detected in` (early segment, late segment, both segments, neither) and prints those counts; Fig. 3A carries
+   them in its legend and Fig. 3B shows the P of the change of slope for each signature (bold: q < 0.05).
+2. Permutations. The sentence that read the mean of the null over 440 as a share of false positives is withdrawn (section of
+   ext-v0.25.0).
+3. Reversal and epigenetic layers. Counts and the per-gene FDR criterion are given next to the agreement of sign (Table_BP3,
+   Fig. 3D): 284 of 351 activity genes move against the RNA direction after surgery, 119 with FDR < 0.05.
+4. Step 58 reads the tables of the run: the launcher passes `$OUT` and `$Q` (arguments 7 and 8), and the only archived table read
+   is `results/block12/Table_Q2`.
+
+Step 63 (`rerun/b63`, `SuppFig_single_nucleus`). Composition measured without the marker scores, with two public single-nucleus
+data sets: GSE212837 (128,851 labelled nuclei of 12 livers) as reference and GSE202379 (59 samples, 47 patients, SAF score; 99,809
+nuclei labelled here with that reference). `63a_single_nucleus_reference.py` prepares the tables in `b63/single_nucleus`.
+
+| question | result |
+|---|---|
+| nuclei by stage (45 patients; share among non-hepatocyte nuclei) | cholangiocyte nuclei rise with stage (rho 0.37, P 0.013; median 10 % at F0 and 24 % at F4); lymphoid nuclei fall (rho -0.31, P 0.039); stellate, endothelial and myeloid nuclei show no trend (P 0.21 to 0.38); the share of hepatocyte nuclei varies between preparations (47 % to 92 % by stage) and has no trend |
+| class in which the genes are expressed (reference) | composition genes that rise: 0.3 % highest in hepatocytes (15.7 % of all tested genes), 33 % in stellate cells, 32 % in cholangiocytes, 25 % in immune cells; composition genes that fall: 55 % highest in hepatocytes; activity genes are spread over the classes (up: 32 % hepatocyte) |
+| within hepatocyte nuclei (pseudobulk per patient) | the 397 hepatocyte genes of the composition component that fall with stage also fall inside hepatocyte nuclei (score against stage rho 0.70, P 7e-8; +0.36 SD per stage at equal SAF activity, P 0.004); the activity genes follow the SAF activity grade weakly (rho 0.24, P 0.14, 40 biopsies) |
+| bulk cohorts, fractions estimated with the reference (NNLS) | against the marker scores, median rho over the 8 cohorts: hepatocyte 0.78, cholangiocyte 0.82, stellate 0.81, lymphocyte 0.67, macrophage 0.61, endothelium 0.46 |
+| the two components with estimated fractions in place of marker scores (linear models, 8 cohorts) | effect left for stage 0.28 (marker scores 0.23) and for NAS 0.83 (0.81); adjusted z of the two models agree with rho 0.87 and 0.91 |
+
+Reading. The separation into a stage component that the composition term absorbs and a NAS component that it leaves holds when
+composition is estimated from an independent atlas with markers taken from the data. What that stage component is has two parts:
+the genes that rise are genes of non-hepatocyte cells (stellate, cholangiocyte, immune), and the genes that fall are hepatocyte
+genes whose expression also falls inside hepatocyte nuclei. So "composition" in this repository means the remodelling of the
+tissue measured by the marker scores: more cells of the niche and hepatocytes that lose their programme, not only a change of
+proportions. Counting nuclei supports the expansion of cholangiocytes; it does not show the other changes of proportion.
+
+Limits, once: nuclei are not cells (hepatocytes are often polyploid or binucleate, and the yield of hepatocyte nuclei depends on
+the preparation); 45 patients, three at F0; the reference has no myeloid class, so macrophages are split from the immune nuclei
+with canonical genes and the bulk fraction is "immune"; labels of GSE202379 come from correlation with the reference, not from
+the authors; step 63 uses linear models on log expression, not the primary model.
+
+## ext-v0.28.0: panels reserved for schematics; "remodelling" in the figure labels
+
+Three main figures carry a panel reserved for a schematic drawn outside the scripts: Fig. 1A (design: the biopsy as a mixture of
+cells, the two histological readings, the model with and without cell-type scores), Fig. 3D (the tissue in the two phases) and
+Fig. 5A (the cohort with paired biopsies). `reserve()` draws a dashed frame with a note of what the schematic should show;
+`LS_SCHEMATIC=blank` leaves the space empty for the final export. Panel letters moved: Fig. 1 B to G, Fig. 5 B to E. The bars of
+agreement of sign that were Fig. 3D are `b58/SuppFig_sign_agreement` (S7); the single-nucleus figure is S6.
+
+Figure labels say "remodelling" for the stage component and "cell-type scores" for the marker scores, after step 63 showed that
+the component is more than a change of proportions. Table columns and file names keep "composition".
+
+## ext-v0.29.0: Fig. 1H
+
+Fig. 1 has an eighth panel beside G, on the same axis: the effect left for stage and NAS with the cell-type scores (0.23, 0.81)
+and with fractions estimated from the independent single-nucleus atlas (0.28, 0.83), from `b63/Table_SN6` (linear models, eight
+cohorts). Step 58 therefore needs step 63.
+

@@ -1,15 +1,15 @@
-robust genes of the component,layer,genes with data,in the expected direction (%),sign test P,median signed statistic,with signed statistic above 2 (%)
-"composition (stage, not adjusted)","promoter methylation, advanced fibrosis (opposite to RNA expected)",1464,67.1,6.16e-40,1.23,42.9
-"composition (stage, not adjusted)","promoter methylation, advanced fibrosis, adjusted for cell-type scores",1464,47.5,0.0564,-0.03,0.5
-"composition (stage, not adjusted)","promoter H3K27ac, fibrosis stage",970,82.1,1.31e-95,1.66,41.8
-"composition (stage, not adjusted)","promoter H3K27ac, fibrosis stage, adjusted",970,53.4,0.0368,0.08,2.4
-"composition (stage, not adjusted)","promoter H3K27ac, NAS",970,64.7,3.03e-20,0.5,13.4
-"composition (stage, not adjusted)","promoter H3K27ac, NAS, adjusted",970,72.3,4.83e-45,0.71,14.3
-"composition (stage, not adjusted)",change after bariatric surgery (reversal: opposite to RNA),1132,63.6,4.26e-20,0.68,29.5
-"activity (NAS, composition-adjusted)","promoter methylation, advanced fibrosis (opposite to RNA expected)",415,44.1,0.0184,-0.35,22.4
-"activity (NAS, composition-adjusted)","promoter methylation, advanced fibrosis, adjusted for cell-type scores",415,57.6,0.0023,0.11,1.0
-"activity (NAS, composition-adjusted)","promoter H3K27ac, fibrosis stage",304,41.1,0.00231,-0.46,9.2
-"activity (NAS, composition-adjusted)","promoter H3K27ac, fibrosis stage, adjusted",304,44.1,0.0445,-0.11,0.7
-"activity (NAS, composition-adjusted)","promoter H3K27ac, NAS",304,73.7,6.06e-17,0.9,22.7
-"activity (NAS, composition-adjusted)","promoter H3K27ac, NAS, adjusted",304,77.0,8.22e-22,0.8,21.1
-"activity (NAS, composition-adjusted)",change after bariatric surgery (reversal: opposite to RNA),351,80.9,6.34e-33,2.21,52.4
+robust genes of the component,layer,genes with data,genes in the expected direction,in the expected direction (%),in the expected direction with FDR < 0.05 (genes),in the expected direction with FDR < 0.05 (%),sign test P,median signed statistic,with signed statistic above 2 (%)
+"composition (stage, not adjusted)","promoter methylation, advanced fibrosis (opposite to RNA expected)",1464,983,67.1,,,6.16e-40,1.23,42.9
+"composition (stage, not adjusted)","promoter methylation, advanced fibrosis, adjusted for cell-type scores",1464,695,47.5,,,0.0564,-0.03,0.5
+"composition (stage, not adjusted)","promoter H3K27ac, fibrosis stage",970,796,82.1,,,1.31e-95,1.66,41.8
+"composition (stage, not adjusted)","promoter H3K27ac, fibrosis stage, adjusted",970,518,53.4,,,0.0368,0.08,2.4
+"composition (stage, not adjusted)","promoter H3K27ac, NAS",970,628,64.7,,,3.03e-20,0.5,13.4
+"composition (stage, not adjusted)","promoter H3K27ac, NAS, adjusted",970,701,72.3,,,4.83e-45,0.71,14.3
+"composition (stage, not adjusted)",change after bariatric surgery (reversal: opposite to RNA),1132,720,63.6,180.0,15.9,4.26e-20,0.68,29.5
+"activity (NAS, composition-adjusted)","promoter methylation, advanced fibrosis (opposite to RNA expected)",415,183,44.1,,,0.0184,-0.35,22.4
+"activity (NAS, composition-adjusted)","promoter methylation, advanced fibrosis, adjusted for cell-type scores",415,239,57.6,,,0.0023,0.11,1.0
+"activity (NAS, composition-adjusted)","promoter H3K27ac, fibrosis stage",304,125,41.1,,,0.00231,-0.46,9.2
+"activity (NAS, composition-adjusted)","promoter H3K27ac, fibrosis stage, adjusted",304,134,44.1,,,0.0445,-0.11,0.7
+"activity (NAS, composition-adjusted)","promoter H3K27ac, NAS",304,224,73.7,,,6.06e-17,0.9,22.7
+"activity (NAS, composition-adjusted)","promoter H3K27ac, NAS, adjusted",304,234,77.0,,,8.22e-22,0.8,21.1
+"activity (NAS, composition-adjusted)",change after bariatric surgery (reversal: opposite to RNA),351,284,80.9,119.0,33.9,6.34e-33,2.21,52.4

@@ -46,7 +46,7 @@ for i in range(6):
         if i != j: ax.text(j, i, '%.2f' % R[i, j], ha='center', va='center', fontsize=5.8, color='white' if abs(R[i, j]) > 0.6 else 'k')
 ax.set_xticks(range(6)); ax.set_xticklabels(ct, rotation=90, fontsize=6.3); ax.xaxis.tick_top(); ax.set_yticks(range(6)); ax.set_yticklabels(ct, fontsize=6.3); ax.tick_params(length=0); cb = plt.colorbar(im, cax=cax); cb.set_ticks([-1, 0, 1]); cb.ax.tick_params(labelsize=6); cb.outline.set_visible(False)
 for sp in ax.spines.values(): sp.set_visible(False)
-SETS = [('U_fib', 'Composition genes', VERM), ('A_nas', 'Activity genes', BLUE)]; ax = AX(fig, 0.72, 6.75, 1.7, 1.55); P.append((ax, 'D', 3))
+SETS = [('U_fib', 'Remodelling genes', VERM), ('A_nas', 'Activity genes', BLUE)]; ax = AX(fig, 0.72, 6.75, 1.7, 1.55); P.append((ax, 'D', 3))
 for o, (k, lab, c) in zip((-0.2, 0.2), SETS): v = R5[R5.axis == k].leave_one_out_rounds_robust.value_counts(normalize=True).reindex(range(9), fill_value=0) * 100; ax.bar(np.arange(9) + o, v.values, width=0.38, color=c, label='%s (%s)' % (lab, f'{int((R5.axis == k).sum()):,}'))
 ax.set_xticks(range(9)); ax.set_xlabel('Rounds (of 8) in which\nthe gene stays robust'); ax.set_ylabel('Robust genes (%)'); ax.legend(loc='lower left', bbox_to_anchor=(-0.1, 1.0), handlelength=1.0)
 ax = AX(fig, 3.2, 6.75, 1.6, 1.55); P.append((ax, 'E', 3))

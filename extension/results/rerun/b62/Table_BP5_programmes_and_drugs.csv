@@ -1,13 +1,13 @@
-programme,kind,early slope,early slope | P,late slope,late slope | P,NAS at equal stage,NAS at equal stage | P,phase,"after surgery (mean paired t of the genes, or regulon t)",drugs acting on it,how
-De novo lipogenesis,signature,-0.023,0.687,-0.351,9.76e-05,0.094,0.00169,late,-1.81,Denifanstat (FASN); firsocostat (ACACA and ACACB),inhibit the pathway
-Fatty acid oxidation,signature,-0.208,8.18e-05,-0.377,1.37e-06,-0.025,0.311,progressive,-0.15,Resmetirom (THRB); lanifibranor and elafibranor (PPARA),raise hepatic lipid oxidation through the receptor
-PPARA,regulon,-0.278,9.14e-09,-0.442,2.16e-08,-0.05,0.043,progressive,-0.72,Lanifibranor; elafibranor,agonists
-THRB,regulon,-0.253,1.26e-06,-0.263,0.00697,-0.036,0.203,progressive,0.77,Resmetirom,agonist
-NR1H4,regulon,-0.314,2.59e-10,-0.413,5.17e-07,-0.099,0.00466,progressive,0.31,Obeticholic acid,agonist
-SREBF1,regulon,-0.061,0.303,-0.296,0.00215,0.042,0.189,late,-4.05,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: weight loss and insulin sensitivity lower the lipogenic drive
-MLXIPL,regulon,-0.026,0.774,-0.233,0.0235,0.088,0.00728,none,-1.84,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: lower carbohydrate-driven lipogenesis
-Scar-associated macrophages,signature,0.428,2.29e-10,0.103,0.276,0.199,0.000126,early,-3.28,Cenicriviroc (CCR2 and CCR5); belapectin (LGALS3),block monocyte recruitment or galectin-3
-Stellate cell activation and matrix,signature,0.287,2.08e-06,0.557,3.52e-11,0.084,0.0246,progressive,-1.58,Simtuzumab (LOXL2),block collagen cross-linking
-Stress and senescence,signature,0.368,1.93e-13,0.395,0.00126,0.152,0.000543,progressive,-2.83,Emricasan (caspases); selonsertib (MAP3K5),block apoptosis or stress kinase signalling
-Ductular reaction,signature,0.257,2.43e-07,0.533,2.59e-14,0.004,0.898,progressive,-0.11,none in the curated list,
-YAP and TEAD targets,signature,0.232,7.41e-05,0.539,1.06e-13,-0.025,0.521,progressive,-1.55,none in the curated list,
+programme,kind,early slope,early slope | P,late slope,late slope | P,NAS at equal stage,NAS at equal stage | P,slope detected in,"after surgery (mean paired t of the genes, or regulon t)",drugs acting on it,how
+De novo lipogenesis,signature,-0.023,0.687,-0.351,9.76e-05,0.094,0.00169,late segment,-1.81,Denifanstat (FASN); firsocostat (ACACA and ACACB),inhibit the pathway
+Fatty acid oxidation,signature,-0.208,8.18e-05,-0.377,1.37e-06,-0.025,0.311,both segments,-0.15,Resmetirom (THRB); lanifibranor and elafibranor (PPARA),raise hepatic lipid oxidation through the receptor
+PPARA,regulon,-0.278,9.14e-09,-0.442,2.16e-08,-0.05,0.043,both segments,-0.72,Lanifibranor; elafibranor,agonists
+THRB,regulon,-0.253,1.26e-06,-0.263,0.00697,-0.036,0.203,both segments,0.77,Resmetirom,agonist
+NR1H4,regulon,-0.314,2.59e-10,-0.413,5.17e-07,-0.099,0.00466,both segments,0.31,Obeticholic acid,agonist
+SREBF1,regulon,-0.061,0.303,-0.296,0.00215,0.042,0.189,late segment,-4.05,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: weight loss and insulin sensitivity lower the lipogenic drive
+MLXIPL,regulon,-0.026,0.774,-0.233,0.0235,0.088,0.00728,neither,-1.84,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: lower carbohydrate-driven lipogenesis
+Scar-associated macrophages,signature,0.428,2.29e-10,0.103,0.276,0.199,0.000126,early segment,-3.28,Cenicriviroc (CCR2 and CCR5); belapectin (LGALS3),block monocyte recruitment or galectin-3
+Stellate cell activation and matrix,signature,0.287,2.08e-06,0.557,3.52e-11,0.084,0.0246,both segments,-1.58,Simtuzumab (LOXL2),block collagen cross-linking
+Stress and senescence,signature,0.368,1.93e-13,0.395,0.00126,0.152,0.000543,both segments,-2.83,Emricasan (caspases); selonsertib (MAP3K5),block apoptosis or stress kinase signalling
+Ductular reaction,signature,0.257,2.43e-07,0.533,2.59e-14,0.004,0.898,both segments,-0.11,none in the curated list,
+YAP and TEAD targets,signature,0.232,7.41e-05,0.539,1.06e-13,-0.025,0.521,both segments,-1.55,none in the curated list,

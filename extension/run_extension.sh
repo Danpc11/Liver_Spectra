@@ -76,8 +76,11 @@ if [ -n "${COLLECTRI:-}" ] && [ -f $OUT/b53/Table_G2_regulon_activity_t.csv ] &&
   python $S/62_biology_of_the_two_phases.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $COLLECTRI $HERE/metadata/phase_signatures.csv $HERE/metadata/programmes_and_drugs.csv $OUT/b60/Table_T9_curated_drugs_on_components.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $OUT/b53/Table_G2_regulon_activity_t.csv $OUT/b55/Table_ME3_promoter_per_gene.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b62
   python $S/62b_figure_biology.py $OUT/b62 $OUT/b58
 fi
+# independent measurement of composition with single-nucleus data (step 63); the tables of 63a are in the repository
+SN=${SN:-$HERE/results/rerun/b63/single_nucleus}
+python $S/63_independent_composition.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $SN $OUT/b63 && python $S/63b_figure_single_nucleus.py $OUT/b63 $OUT/b63
 # main figures (step 58); needs the tables of every step above
-[ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && [ -n "${METH:-}" ] && python $S/58_main_figures.py $B $HERE $OUT/b58
+[ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && [ -n "${METH:-}" ] && python $S/58_main_figures.py $B $HERE $OUT/b58 1,2,3,4,5,6,7 $OUT $Q
 # quality figure for the supplement (step 61); needs steps 40, 44, 50 and 59
 [ -f $OUT/b59/Table_HR0_scores_and_clinical_per_patient.csv ] && python $S/61_quality_figure.py $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HERE/intermediate/primary_per_cohort.pkl $Q/b40/Table_R5_per_gene_stability.csv.gz $OUT/b50 $OUT/b59/Table_HR0_scores_and_clinical_per_patient.csv $OUT/b61
 true

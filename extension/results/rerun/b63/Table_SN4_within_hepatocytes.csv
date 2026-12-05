@@ -1,0 +1,4 @@
+score within hepatocytes,"genes up, down",patients with stage,Spearman rho with stage,"P, stage",biopsies with SAF,Spearman rho with SAF activity,"P, activity",per stage at equal activity (SD),P ,per activity grade at equal stage (SD),P  
+activity genes,"203, 196",45,-0.12,0.422,40,0.24,0.144,0.09,0.463,0.16,0.163
+composition genes with highest expression in hepatocytes,"2, 397",45,0.7,7.39e-08,40,0.43,0.00587,0.36,0.00403,0.2,0.0897
+"composition genes, all detected in hepatocytes","711, 712",45,0.63,3.99e-06,40,0.41,0.00885,0.26,0.0382,0.21,0.087
