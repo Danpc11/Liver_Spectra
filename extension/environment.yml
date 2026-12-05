@@ -9,6 +9,8 @@ dependencies:
   - scikit-learn=1.9
   - matplotlib=3.11
   - openpyxl
+  - pyyaml
+  - setuptools<81
   - pip
   - pip:
       - pydeseq2==0.5.4

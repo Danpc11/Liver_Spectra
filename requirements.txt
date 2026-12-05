@@ -15,3 +15,4 @@ pyreadr==0.5.7
 pyannotables==0.5
 goatools==1.5.1
 openpyxl>=3.1
+setuptools<81  # pyannotables 0.5 imports pkg_resources, removed in setuptools 81

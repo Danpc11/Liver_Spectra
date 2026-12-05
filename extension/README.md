@@ -52,7 +52,7 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 24 | Patients shared between cohorts; identity of the labelled pairs | **43** | scripted, re-run |
 | 25 | Primary model; second cohort with repeated histology (ATLAS) | **44, 45** | scripted, run |
 | 26 | Targets and drugs; the two axes in liver and plasma proteomes; plasma replication | **46, 47, 49** | scripted, run |
-| 27 | Checks of the second review; permutation null of the primary model | **48, 50** | scripted, run (50: 10 permutations of each of three nulls) |
+| 27 | Checks of the second review; permutation null of the primary model | **48, 50** | scripted, run (50: 100 permutations of each of three nulls) |
 | 28 | H3K27ac, reversibility, pathways, regulons and networks, integrated targets | **51, 52, 53, 54** | scripted, run |
 | 29 | DNA methylation with advanced fibrosis; specificity of the composition scores | **55, 55b, 55c, 56** | scripted, run |
 | 30 | Stage-resolved trajectories of composition, inflammation and activity | **57** | scripted, run |
@@ -425,8 +425,8 @@ In the methylome (step 55) the NAS half of the control is not available.
   pipeline were regenerated with the corrected `scripts/05`: 53.9 % of neighbourhoods of three genes or more within one TAD
   against 53.8 % by chance, P 0.52 (68.2 % against 70.4 % in the table of 2026-10-02). No enrichment, as before.
 - `CHANGELOG.md` of the repository root had no entry for the extension; one is added in this version.
-- Step 50 has 10 permutations of each null (smallest attainable P 0.09); `NPERM=100 bash run_extension.sh` on the cluster closes it
-  (the launcher now runs both nulls; a run started before ext-v0.15.0 covers the within-stage null only).
+- (Closed in ext-v0.25.0.) Step 50 has 100 permutations of each of the three nulls (smallest attainable P 0.0099); see the
+  section of ext-v0.25.0 at the end.
 - Steps 47, 49, 51, 53 and 55 need files that `fetch_inputs.sh` does not download (supplementary tables of Boel 2025, Niu 2022 and
   De Nardo 2025; GSE267119; GSE296875; GSE180474; MSigDB Hallmark; CollecTRI). They run only when the variables ATLAS, CHROM,
   HALLMARK, COLLECTRI and METH are set; the README of each step lists the files.
@@ -713,6 +713,35 @@ the per-gene effects agree between cohorts more for stage (median Spearman rho 0
 composition scores (0.09); the stage effect of GSE130970 does not agree with five of the other cohorts (rho -0.15 to 0.04; 0.46 and 0.17 with the
 other two), with stage and NAS in the same model and 78 patients; the stellate and cholangiocyte scores are correlated (0.63) and both oppose the
 hepatocyte score (-0.52, -0.37); 54 % of the composition genes and 30 % of the activity genes keep the robust label in the eight
-leave-one-cohort-out rounds; median I2 0.43 and 0.29; the permutation panel reads the tables of step 50 (10 draws per null here; it
-redraws with the 100 draws of the cluster run). The sample checks of the methylome are in `b55/Table_ME0_sample_check.csv`.
+leave-one-cohort-out rounds; median I2 0.43 and 0.29; the permutation panel reads the tables of step 50 (100 draws per null since
+ext-v0.25.0). The sample checks of the methylome are in `b55/Table_ME0_sample_check.csv`.
+
+## ext-v0.25.0: step 50 with 100 permutations of each null (2026-12-04)
+
+The three nulls of step 50 were run with 100 permutations each (pyDESeq2 refitted in every draw; 16 threads on the cluster), with
+the code of ext-v0.17.0 for the cross-fitted strata null. Draws 1 to 10 of each null reproduce the earlier tables exactly (seeds
+20261204 + i), and `Table_RV7` is unchanged. `Table_RV5`, `RV6` and `RV8` now hold 100 draws; `Table_RV9` summarises them.
+Supplementary figure S1 (`b61/SuppFig_quality`, panel F) was redrawn from them.
+
+| null | robust genes: median | 95th percentile | maximum | draws with 440 or more | empirical P | mean of the null / 440 |
+|---|---|---|---|---|---|---|
+| within stage (`RV5`) | 0 | 13 | 131 | 0 | 0.0099 | 0.010 (4.4 genes) |
+| residual (`RV6`) | 0 | 0 | 2 | 0 | 0.0099 | 0.0001 (0.04 genes) |
+| strata, cross-fitted (`RV8`) | 6 | 44 | 88 | 0 | 0.0099 | 0.028 (12.2 genes) |
+
+Empirical P = (1 + draws with 440 or more) / 101, the smallest attainable with 100 draws; the 95th percentile is interpolated.
+The mean of the null over the observed count estimates the share of false positives among the 440 activity genes: about 1 % to
+3 % under the two nulls that keep NAS on its scale, and below 0.1 % under the residual null.
+
+- No draw of any null reaches the observed 440. The largest count is 131 (within stage, draw 61; 125 in draw 36), a third of the
+  observed. The maximum of 44 quoted from 10 draws per null (ext-v0.17.0) is exceeded by two draws of the within-stage null and
+  five of the strata null (largest 88): the null distributions have long right tails that ten draws did not show.
+- Genes with FDR < 0.05 (observed 1,274): maximum 790 within stage, 3 residual, 705 strata; medians 0, 0 and 21.
+- The ranking of the nulls follows `Table_RV7`: the residual null, which keeps the most of the relation between NAS and the
+  covariates, gives the fewest genes; the strata null, the most. None is an exact null of the adjusted model (see the fifth and
+  sixth reviews), and the result is quoted with the three.
+
+Environment notes for re-running: `pyannotables` 0.5 imports `pkg_resources`, removed in setuptools 81, so `requirements.txt`
+and `environment.yml` now pin `setuptools<81`; pyDESeq2 needs PyYAML through anndata and zarr, now listed in `environment.yml`.
+Run with `PYTHONNOUSERSITE=1` so that packages in the user site-packages do not shadow those of the environment.
 

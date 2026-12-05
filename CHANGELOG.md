@@ -1,6 +1,6 @@
 # Changelog
 
-## Extension (`extension/`, tags ext-v0.1.0 to ext-v0.19.0) — 2026-12-04
+## Extension (`extension/`, tags ext-v0.1.0 to ext-v0.25.0) — 2026-12-04
 Analyses with public data added after v1.0.0. They do not change the tables of the main pipeline except where stated.
 * ext-v0.1.0 to 0.5.0: robust meta-analysis of eight cohorts, composition and activity axes, paired cohorts, measurement model,
   audit, sample size, reduced panels, positional spectra against composition and gene length (steps 19-40).
@@ -26,6 +26,12 @@ Analyses with public data added after v1.0.0. They do not change the tables of t
   each point; unbounded ratios flagged in step 52.
 * ext-v0.19.0: Table S5k and supplementary figure S4 regenerated (53.9 % against 53.8 % by chance, P 0.52: no enrichment);
   CITATION.cff with authors; inventory path in README and Makefile; q values and two sentences in step 57.
+* ext-v0.20.0 to 0.24.0: main figures (step 58), robustness of the change of slope, NAS by component, covariates and curated
+  drugs (59, 60), quality figure (61); see `extension/README.md`.
+* ext-v0.25.0: step 50 with 100 permutations of each of the three nulls (`Table_RV5`, `RV6`, `RV8`; summary `RV9`): no draw reaches
+  the 440 observed activity genes (empirical P 0.0099 for each); maxima 131 (within stage), 2 (residual), 88 (strata); mean of the
+  null / observed 0.010, 0.0001 and 0.028. Supplementary figure S1 redrawn. `setuptools<81` pinned and PyYAML added to the
+  environment files.
 * Main pipeline: `scripts/05_composition_distance_tads.py` and `scripts/audit_numbers.py` corrected twice for Table S5k
   (neighbourhoods within one TAD); the table and figure S4 in the repository are now those of the corrected code.
 

@@ -6,7 +6,7 @@ abstract: >-
   GTEx tissues, liver eQTLs, GWAS Catalog loci and mouse liver RNA-seq (main pipeline), and an extension
   with public data that separates cell composition from metabolic activity in RNA, protein, H3K27ac and
   DNA methylation, describes their trajectories by fibrosis stage and their reversal after intervention.
-version: "ext-v0.19.0"
+version: "ext-v0.25.0"
 date-released: "2026-12-04"
 license: MIT
 authors:
