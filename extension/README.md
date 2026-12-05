@@ -745,3 +745,40 @@ Environment notes for re-running: `pyannotables` 0.5 imports `pkg_resources`, re
 and `environment.yml` now pin `setuptools<81`; pyDESeq2 needs PyYAML through anndata and zarr, now listed in `environment.yml`.
 Run with `PYTHONNOUSERSITE=1` so that packages in the user site-packages do not shadow those of the environment.
 
+## ext-v0.26.0: biology of the two phases and where the drugs act (step 62)
+
+Step 62 (`rerun/b62`) asks what changes before and after F2: activity of 465 transcription-factor regulons (CollecTRI), 16 curated
+signatures (`metadata/phase_signatures.csv`) and the targets of the curated drugs, with the slopes of step 57 (early, F0 to F2;
+late, F2 on), the coefficient of NAS at equal stage and the change after bariatric surgery.
+
+| phase | what moves | numbers (SD per stage; pooled) |
+|---|---|---|
+| early only | scar-associated macrophages, linked to NAS and reversed after surgery; regulons E2F1, SPI1, STAT1, IRF4 (118 regulons, q < 0.05) | macrophages early +0.43 (P 2e-10), late +0.10 (P 0.28), NAS +0.20 per point (P 1e-4), surgery mean t -3.3 (P 0.035) |
+| late only | de novo lipogenesis and the SREBF1 regulon fall; Kupffer cells fall; regulons SRF, NOTCH1, TGFB1I1, SOX9, TEAD1 rise (62 regulons) | lipogenesis early -0.02, late -0.35 (P 1e-4), still +0.09 per NAS point (P 0.002); Kupffer late -0.31; SRF late +0.50 |
+| both, faster after F2 | ductular reaction, capillarised endothelium, YAP and TEAD targets, MRTF and SRF targets rise; sinusoidal endothelium and pericentral hepatocytes fall | change of slope at F2: ductular +0.28 (P 0.025), capillarised +0.34 (P 0.005), YAP/TEAD +0.29 (P 0.010), MRTF/SRF +0.44 (P 0.007), sinusoidal -0.48 (P 0.001), pericentral -0.28 (P 0.016) |
+| both, steady | hepatocyte identity, periportal hepatocytes and fatty acid oxidation fall; regulons PPARA, NR1H4, HNF4A, THRB fall; stellate activation, stress and senescence, NFKB rise (103 regulons) | PPARA regulon -0.28 and -0.44; NR1H4 -0.31 and -0.41 |
+
+Fixed or reversible (Table_BP3). Robust genes of the composition component: promoter methylation in the direction expected from
+the RNA in 67.1 % (P 6e-40) and promoter H3K27ac in 82.1 %; after the cell-type scores 47.5 % and 53.4 %, so the epigenetic change
+of these genes follows the cells present, not a mark within a cell type; 63.6 % move back after surgery. Robust genes of the
+activity component: no agreement with methylation in advanced fibrosis (44.1 %), H3K27ac with NAS in 77.0 %, and 80.9 % move back
+after surgery (52.4 % with t above 2, against 29.5 % of the composition genes).
+
+Drugs (Table_BP4, Table_BP5). The receptors of the approved and late-stage metabolic drugs fall with stage: THRB -0.21 per stage
+early and -0.34 late; KLB -0.29 late; PPARA and NR1H4 regulons as above. The programmes that weight loss lowers (SREBF1 regulon,
+surgery t -4.0; de novo lipogenesis; scar-associated macrophages) belong to the early phase or are linked to NAS. The drugs that
+were stopped aimed at programmes of the early phase or of both (CCR2 and CCR5, caspases, LOXL2). The programmes that accelerate
+after F2 (ductular reaction, YAP and TEAD, MRTF and SRF, capillarisation) have no drug in the curated list and no clear change
+after surgery (mean t -0.1 to -1.6, P 0.13 to 0.85).
+
+Limits of this step, once: the slopes compare patients, not times; the signatures are curated by hand and three of them have
+three to six genes on the array of the surgery cohort; the ductular and stellate signatures share genes with the composition
+scores; the placement of drugs on programmes is a reading of their mechanism, not a test of efficacy.
+
+Figures: Fig. 3 is `Fig3_biology_of_the_two_phases` (62b). Main figures are now six: 1 two components, 2 two phases, 3 biology,
+4 other layers, 5 what reverts, 6 where the drugs act (A programmes and drugs, B curated drugs, C candidates). The enrichment
+and per-target panels moved to `SuppFig_additional_panels` (D, E). Obsolete: `Fig3_other_layers.*`, `Fig4_reversal.*`,
+`Fig5_drugs_and_candidates.*`.
+
+Fig. 6A carries a colour key for its four columns (early slope, late slope, NAS at equal stage, change after surgery) in place of
+column headers. With the 100 permutations of step 50 (ext-v0.25.0) the list of pending runs of the extension is empty.

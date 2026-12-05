@@ -1,0 +1,13 @@
+programme,kind,drugs acting on it,how
+De novo lipogenesis,signature,Denifanstat (FASN); firsocostat (ACACA and ACACB),inhibit the pathway
+Fatty acid oxidation,signature,Resmetirom (THRB); lanifibranor and elafibranor (PPARA),raise hepatic lipid oxidation through the receptor
+PPARA,regulon,Lanifibranor; elafibranor,agonists
+THRB,regulon,Resmetirom,agonist
+NR1H4,regulon,Obeticholic acid,agonist
+SREBF1,regulon,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: weight loss and insulin sensitivity lower the lipogenic drive
+MLXIPL,regulon,Semaglutide; tirzepatide; survodutide; FGF21 analogues,indirect: lower carbohydrate-driven lipogenesis
+Scar-associated macrophages,signature,Cenicriviroc (CCR2 and CCR5); belapectin (LGALS3),block monocyte recruitment or galectin-3
+Stellate cell activation and matrix,signature,Simtuzumab (LOXL2),block collagen cross-linking
+Stress and senescence,signature,Emricasan (caspases); selonsertib (MAP3K5),block apoptosis or stress kinase signalling
+Ductular reaction,signature,none in the curated list,
+YAP and TEAD targets,signature,none in the curated list,

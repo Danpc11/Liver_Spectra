@@ -1,0 +1,29 @@
+drug,status,target,action,"early slope (F0 to F2), SD per stage",early slope | 95% interval,early slope | P,early slope | q,"late slope (F2 on), SD per stage",late slope | 95% interval,late slope | P,late slope | q,change of slope at F2,change of slope at F2 | 95% interval,change of slope at F2 | P,change of slope at F2 | q,"NAS at equal stage, SD per point",NAS at equal stage | 95% interval,NAS at equal stage | P,NAS at equal stage | q,phase,after surgery: paired t
+Resmetirom,approved,THRB,agonist,-0.209,-0.31 to -0.11,3.19e-05,0.0001,-0.336,-0.49 to -0.18,2.26e-05,0.0002,-0.244,-0.47 to -0.02,0.0366,0.1726,-0.009,-0.06 to 0.04,0.694,0.7307,progressive,3.65
+Semaglutide,approved,GLP1R,agonist,,,,,,,,,,,,,,,,,,
+Lanifibranor,phase 3,PPARA,agonist,-0.116,-0.22 to -0.01,0.0346,0.0629,-0.2,-0.46 to 0.06,0.131,0.1693,-0.047,-0.38 to 0.29,0.785,0.8718,-0.104,-0.15 to -0.06,1.47e-05,0.0003,early,6.64
+Lanifibranor,phase 3,PPARD,agonist,0.137,-0.03 to 0.30,0.106,0.1622,0.117,-0.03 to 0.27,0.127,0.1693,0.044,-0.25 to 0.34,0.771,0.8718,0.025,-0.08 to 0.13,0.631,0.7009,none,-1.73
+Lanifibranor,phase 3,PPARG,agonist,0.133,-0.07 to 0.33,0.193,0.257,-0.143,-0.29 to 0.00,0.0576,0.1104,-0.33,-0.57 to -0.09,0.00678,0.1355,0.022,-0.04 to 0.08,0.466,0.5822,none,-2.83
+Survodutide,phase 3,GCGR,agonist,-0.1,-0.30 to 0.10,0.324,0.3598,-0.063,-0.29 to 0.16,0.582,0.6123,0.116,-0.23 to 0.46,0.511,0.6625,-0.068,-0.13 to -0.01,0.0199,0.0662,none,5.71
+Survodutide,phase 3,GLP1R,agonist,,,,,,,,,,,,,,,,,,
+Efruxifermin or pegozafermin,phase 3,KLB,agonist,-0.105,-0.24 to 0.03,0.114,0.1622,-0.285,-0.47 to -0.10,0.00236,0.0094,-0.158,-0.40 to 0.08,0.193,0.4243,0.017,-0.05 to 0.08,0.595,0.6999,late,1.12
+Efruxifermin or pegozafermin,phase 3,FGFR1,agonist,-0.067,-0.18 to 0.04,0.229,0.2691,0.167,-0.01 to 0.34,0.0607,0.1104,0.23,-0.01 to 0.47,0.06,0.1999,-0.01,-0.09 to 0.07,0.816,0.8155,none,
+Tirzepatide,phase 2,GIPR,agonist,,,,,,,,,,,,,,,,,,
+Tirzepatide,phase 2,GLP1R,agonist,,,,,,,,,,,,,,,,,,
+Denifanstat,phase 2,FASN,inhibitor,0.014,-0.12 to 0.15,0.84,0.8402,-0.035,-0.23 to 0.16,0.722,0.7215,-0.002,-0.31 to 0.31,0.991,0.9908,0.088,0.02 to 0.16,0.0101,0.0405,none,-3.4
+Firsocostat,phase 2,ACACA,inhibitor,-0.077,-0.20 to 0.04,0.214,0.2675,-0.192,-0.38 to -0.00,0.0455,0.101,-0.155,-0.42 to 0.11,0.255,0.4243,0.102,0.04 to 0.17,0.00214,0.0143,late,
+Firsocostat,phase 2,ACACB,inhibitor,-0.223,-0.32 to -0.13,6.24e-06,0.0,-0.43,-0.63 to -0.23,1.78e-05,0.0002,-0.182,-0.48 to 0.12,0.237,0.4243,-0.027,-0.08 to 0.03,0.35,0.4665,progressive,3.24
+Aldafermin,phase 2,FGFR4,agonist,-0.293,-0.43 to -0.16,2.85e-05,0.0001,-0.129,-0.41 to 0.16,0.374,0.4155,0.268,-0.14 to 0.67,0.193,0.4243,-0.093,-0.14 to -0.04,0.000466,0.0047,early,4.91
+Aldafermin,phase 2,KLB,agonist,-0.105,-0.24 to 0.03,0.114,0.1622,-0.285,-0.47 to -0.10,0.00236,0.0094,-0.158,-0.40 to 0.08,0.193,0.4243,0.017,-0.05 to 0.08,0.595,0.6999,late,1.12
+Belapectin,phase 2,LGALS3,inhibitor,0.381,0.23 to 0.53,6e-07,0.0,0.17,-0.05 to 0.39,0.135,0.1693,-0.269,-0.70 to 0.17,0.225,0.4243,0.112,0.01 to 0.21,0.0319,0.079,early,
+Pioglitazone,off-label,PPARG,agonist,0.133,-0.07 to 0.33,0.193,0.257,-0.143,-0.29 to 0.00,0.0576,0.1104,-0.33,-0.57 to -0.09,0.00678,0.1355,0.022,-0.04 to 0.08,0.466,0.5822,none,-2.83
+Obeticholic acid,stopped or not approved,NR1H4,agonist,-0.135,-0.24 to -0.03,0.0133,0.0266,-0.331,-0.54 to -0.12,0.00169,0.0085,-0.268,-0.50 to -0.03,0.0257,0.1713,-0.036,-0.08 to 0.01,0.137,0.2484,progressive,5.04
+Elafibranor,stopped or not approved,PPARA,agonist,-0.116,-0.22 to -0.01,0.0346,0.0629,-0.2,-0.46 to 0.06,0.131,0.1693,-0.047,-0.38 to 0.29,0.785,0.8718,-0.104,-0.15 to -0.06,1.47e-05,0.0003,early,6.64
+Elafibranor,stopped or not approved,PPARD,agonist,0.137,-0.03 to 0.30,0.106,0.1622,0.117,-0.03 to 0.27,0.127,0.1693,0.044,-0.25 to 0.34,0.771,0.8718,0.025,-0.08 to 0.13,0.631,0.7009,none,-1.73
+Selonsertib,stopped or not approved,MAP3K5,inhibitor,0.023,-0.09 to 0.14,0.685,0.7211,-0.193,-0.34 to -0.04,0.0113,0.0322,-0.155,-0.44 to 0.13,0.287,0.4375,-0.062,-0.16 to 0.04,0.211,0.3021,late,-4.19
+Cenicriviroc,stopped or not approved,CCR2,antagonist,0.23,0.12 to 0.34,1.94e-05,0.0001,0.285,0.08 to 0.49,0.00635,0.0212,0.016,-0.28 to 0.31,0.919,0.9673,0.047,-0.02 to 0.11,0.158,0.2505,progressive,
+Cenicriviroc,stopped or not approved,CCR5,antagonist,0.297,0.17 to 0.42,2.73e-06,0.0,0.228,-0.05 to 0.50,0.103,0.158,-0.241,-0.47 to -0.01,0.0432,0.1726,0.1,0.03 to 0.17,0.00786,0.0393,early,
+Emricasan,stopped or not approved,CASP1,inhibitor,0.326,0.14 to 0.51,0.000473,0.0012,0.086,-0.09 to 0.26,0.33,0.3884,-0.283,-0.62 to 0.05,0.0983,0.2807,0.063,0.00 to 0.12,0.0355,0.079,early,
+Emricasan,stopped or not approved,CASP3,inhibitor,0.143,-0.02 to 0.30,0.08,0.1333,-0.128,-0.28 to 0.02,0.0985,0.158,-0.367,-0.68 to -0.05,0.0226,0.1713,0.055,0.00 to 0.11,0.0345,0.079,none,-3.24
+Emricasan,stopped or not approved,CASP8,inhibitor,0.286,0.12 to 0.45,0.00067,0.0015,0.175,0.01 to 0.33,0.0322,0.0806,-0.08,-0.33 to 0.17,0.53,0.6625,0.041,-0.01 to 0.09,0.0889,0.1779,progressive,-1.19
+Simtuzumab,stopped or not approved,LOXL2,inhibitor (antibody),0.255,0.12 to 0.39,0.000269,0.0008,0.345,0.16 to 0.53,0.000302,0.002,0.194,-0.18 to 0.57,0.306,0.4375,0.067,-0.03 to 0.16,0.163,0.2505,progressive,1.11

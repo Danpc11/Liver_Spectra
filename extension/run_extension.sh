@@ -71,6 +71,11 @@ if [ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ]; then
 fi
 # curated list of drugs for MASH on the two components (step 60)
 python $S/60_curated_drugs_on_components.py $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HERE/metadata/curated_mash_drugs.csv $HERE/results/block5/Table_E0_open_targets_drugs_targets.csv $OUT/b60
+# biology of the two phases (step 62) and Fig. 3
+if [ -n "${COLLECTRI:-}" ] && [ -f $OUT/b53/Table_G2_regulon_activity_t.csv ] && [ -f $OUT/b55/Table_ME3_promoter_per_gene.csv ]; then
+  python $S/62_biology_of_the_two_phases.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $COLLECTRI $HERE/metadata/phase_signatures.csv $HERE/metadata/programmes_and_drugs.csv $OUT/b60/Table_T9_curated_drugs_on_components.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $OUT/b53/Table_G2_regulon_activity_t.csv $OUT/b55/Table_ME3_promoter_per_gene.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b62
+  python $S/62b_figure_biology.py $OUT/b62 $OUT/b58
+fi
 # main figures (step 58); needs the tables of every step above
 [ -n "${HALLMARK:-}" ] && [ -n "${ATLAS:-}" ] && [ -n "${CHROM:-}" ] && [ -n "${METH:-}" ] && python $S/58_main_figures.py $B $HERE $OUT/b58
 # quality figure for the supplement (step 61); needs steps 40, 44, 50 and 59
