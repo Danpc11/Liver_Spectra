@@ -19,7 +19,7 @@ E_, L_, N_ = 'early slope (F0 to F2), SD per stage', 'late slope (F2 on), SD per
 fig = plt.figure(figsize=(WIDTH, 8.75)); P = []
 ax = AX(fig, 0.72, 0.75, 2.45, 2.45); P.append((ax, 'A', 1)); t = BP1.dropna(subset=[E_, L_])
 for ph in ['neither', 'both segments', 'early segment', 'late segment']: g = t[t['slope detected in'] == ph]; ax.scatter(g[E_], g[L_], s=7 if ph == 'neither' else 10, color=PC[ph], lw=0, zorder=2 if ph == 'neither' else 3, label='%s (%d)' % ({'neither': 'In neither', 'both segments': 'In both', 'early segment': 'Early segment', 'late segment': 'Late segment'}[ph], len(g)))
-lim = 0.68; ax.plot([-lim, lim], [-lim, lim], color=GREY, lw=0.7, ls=':'); ax.axhline(0, color='k', lw=0.4); ax.axvline(0, color='k', lw=0.4); ax.set_xlim(-0.5, 0.5); ax.set_ylim(-lim, lim); ax.set_xlabel('Early slope, F0 to F2 (SD per stage)'); ax.set_ylabel('Late slope, F2 onwards (SD per stage)')
+lim = 0.68; ax.plot([-lim, lim], [-lim, lim], color=GREY, lw=0.7, ls=':'); ax.axhline(0, color='k', lw=0.4); ax.axvline(0, color='k', lw=0.4); ax.set_xlim(-0.5, 0.5); ax.set_ylim(-lim, lim); ax.set_xlabel('Early slope, F0 to F2 (SD per stage)'); ax.set_ylabel('Late slope, F2 to F4 (SD per stage)')
 LAB = {'SRF': (-5, 5), 'NOTCH1': (-5, -1), 'GLI1': (5, 5), 'SMAD3': (7, -3), 'TEAD1': (-5, 3), 'SOX9': (-5, -4), 'E2F1': (5, -5), 'SPI1': (4, -7), 'STAT1': (6, -1), 'RELA': (6, 4), 'PPARA': (-5, -4), 'NR1H4': (-5, 3), 'HNF4A': (-6, 1), 'SREBF1': (5, -5), 'THRB': (-5, 6)}
 for n, o in LAB.items():
     r = t[t.name == n]
@@ -44,7 +44,7 @@ for j, s in enumerate(SEL):
     p = BP6[BP6.score == 'SIG|' + s].sort_values('quantity'); xs = [int(q[1]) for q in p.quantity]; ax.errorbar([0] + xs, [0] + list(p.estimate), yerr=[0] + list(1.96 * p.se), color='k', lw=1.3, marker='o', ms=3, capsize=1.5, zorder=3)
     ax.axhline(0, color='k', lw=0.4); ax.set_xticks(range(5)); ax.set_xticklabels([f'F{k}' for k in range(5)], fontsize=6); ax.tick_params(axis='y', labelsize=6); ax.set_title(short[s], fontsize=6.8); ax.set_ylabel('Difference from F0 (SD)' if j == 0 else '', fontsize=7)
 P.append((reserve(fig, 0.3, 6.35, 4.2, 2.0, 'Early phase (F0 to F2): scar-associated macrophages, lipogenic hepatocytes;\nlate phase (F2 on): ductular reaction, capillarised sinusoid, stiff matrix,\nhepatocytes that lose their programme'), 'D', 3))
-ax = AX(fig, 5.35, 6.55, 1.65, 1.7); P.append((ax, 'E', 3)); RC = [('GENE|THRB', 'THRB (resmetirom)', VERM), ('GENE|KLB', 'KLB (FGF21 analogues)', GREEN), ('TF|PPARA', 'PPARA regulon (lanifibranor)', BLUE), ('TF|NR1H4', 'NR1H4 regulon (obeticholic acid)', ORANGE)]
+ax = AX(fig, 5.35, 6.55, 1.65, 1.7); P.append((ax, 'E', 3)); RC = [('GENE|THRB', 'THRB (resmetirom)', VERM), ('GENE|KLB', 'KLB (FGF21 analogues)', GREEN), ('TF|PPARA', 'PPARA regulon (lanifibranor)', BLUE), ('TF|NR1H4', 'NR1H4 regulon (FXR)', ORANGE)]
 for i, (k, lab, c) in enumerate(RC): p = BP6[BP6.score == k].sort_values('quantity'); xs = np.array([0] + [int(q[1]) for q in p.quantity]) + (i - 1.5) * 0.06; ax.errorbar(xs, [0] + list(p.estimate), yerr=[0] + list(1.96 * p.se), color=c, lw=1.2, marker='o', ms=3, capsize=1.5, label=lab)
 ax.axhline(0, color='k', lw=0.4); ax.set_xticks(range(5)); ax.set_xticklabels([f'F{k}' for k in range(5)]); ax.set_ylabel('Difference from F0 (SD)'); ax.set_xlabel('Fibrosis stage'); ax.legend(loc='lower left', bbox_to_anchor=(-0.35, 1.0), ncol=1, handlelength=1.4, fontsize=6.5)
 finish(fig, 'Fig3_biology_of_the_two_phases', P, OUT)

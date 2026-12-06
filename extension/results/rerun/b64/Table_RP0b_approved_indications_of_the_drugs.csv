@@ -1,0 +1,836 @@
+chembl_id,drug,approved indications (number),approved indications that are not cancers (number),oncology only,approved indications that are not cancers
+CHEMBL1002,LEVOSALBUTAMOL,1,1,False,asthma
+CHEMBL1008,BEPRIDIL,1,1,False,cardiovascular disorder
+CHEMBL101,PHENYLBUTAZONE,4,4,False,Arthralgia; Chronic pain; Myalgia; rheumatic disorder
+CHEMBL1018,DIENESTROL,1,1,False,Atrophic Vaginitis
+CHEMBL1020,TOLMETIN,4,4,False,Arthralgia; Myalgia; rheumatic disorder; rheumatoid arthritis
+CHEMBL1021,NEPAFENAC,4,4,False,cataract; eye inflammation; inflammation; osteoarthritis
+CHEMBL1026,FENOLDOPAM MESYLATE,1,1,False,hypertensive disorder
+CHEMBL1034,DICLOFENAC SODIUM,6,5,False,Pain; duodenal ulcer; hemorrhage; osteoarthritis; rheumatoid arthritis
+CHEMBL1042,CHOLECALCIFEROL,6,6,False,Hypocalcemia; Iron deficiency anemia; anemia (phenotype); osteoporosis; postmenopausal osteoporosis; vitamin D deficiency
+CHEMBL1046,AMINOCAPROIC ACID,2,2,False,hemorrhage; hemorrhagic disease
+CHEMBL1051,LATANOPROST,4,4,False,glaucoma; hypertensive disorder; ocular hypertension; open-angle glaucoma
+CHEMBL1059,PREGABALIN,9,9,False,Seizure; anxiety disorder; chronic obstructive pulmonary disease; epilepsy; fibromyalgia; neuralgia
+CHEMBL107,COLCHICINE,4,4,False,coronary artery disorder; familial Mediterranean fever; gout; myocardial infarction
+CHEMBL1071,OXAPROZIN,4,4,False,juvenile idiopathic arthritis; osteoarthritis; rheumatic disorder; rheumatoid arthritis
+CHEMBL1077,BROMFENAC,2,2,False,eye inflammation; inflammation
+CHEMBL1079,TIZANIDINE,1,1,False,muscle cramp
+CHEMBL1079742,ERLOTINIB HYDROCHLORIDE,1,0,True,
+CHEMBL1082607,SALMETEROL XINAFOATE,4,4,False,asthma; chronic bronchitis; chronic obstructive pulmonary disease; pulmonary emphysema
+CHEMBL1084172,VILANTEROL TRIFENATATE,5,5,False,asthma; bronchitis; chronic bronchitis; chronic obstructive pulmonary disease; pulmonary emphysema
+CHEMBL1085699,MANIDIPINE 6300,1,1,False,cardiovascular disorder
+CHEMBL1089,PHENELZINE,2,2,False,depressive disorder; major depressive disorder
+CHEMBL1094966,PIRBUTEROL,2,2,False,Airway obstruction; asthma
+CHEMBL1095097,EPLERENONE,6,6,False,cardiovascular disorder; congestive heart failure; heart failure; hypertensive disorder; myocardial infarction; stroke disorder
+CHEMBL1095607,REPROTEROL,1,1,False,Airway obstruction
+CHEMBL1095777,INDACATEROL,3,3,False,Airway obstruction; asthma; chronic obstructive pulmonary disease
+CHEMBL1096,AMLEXANOX,1,1,False,Airway obstruction
+CHEMBL1096146,PONESIMOD,2,2,False,multiple sclerosis symptom measurement; relapsing-remitting multiple sclerosis
+CHEMBL1096882,FLUDARABINE PHOSPHATE,2,0,True,
+CHEMBL1096885,VALRUBICIN,3,0,True,
+CHEMBL1096979,BENSERAZIDE,0,0,False,
+CHEMBL1100,PARAMETHADIONE,2,2,False,epilepsy; fetal trimethadione syndrome
+CHEMBL1102,GLUTETHIMIDE,1,1,False,insomnia
+CHEMBL1113,AMOXAPINE,1,1,False,major depressive disorder
+CHEMBL1117,IDARUBICIN,2,0,True,
+CHEMBL112,ACETAMINOPHEN,18,18,False,Back pain; Cough; Dysmenorrhea; Fever; Headache; Nasal congestion
+CHEMBL1120,BISMUTH SUBSALICYLATE,3,3,False,Nausea; diarrheal disease; dyspepsia
+CHEMBL1130,DOXIFLURIDINE,0,0,False,
+CHEMBL1131,ACITRETIN,2,2,False,psoriasis; psoriasis vulgaris
+CHEMBL113461,TEDISAMIL,1,1,False,cardiac arrhythmia
+CHEMBL1139,EPOPROSTENOL,2,2,False,Recurrent thrombophlebitis; pulmonary hypertension
+CHEMBL1159717,TULOBUTEROL,1,1,False,Airway obstruction
+CHEMBL1173655,AFATINIB,2,0,True,
+CHEMBL1186894,AMRUBICIN,1,0,True,
+CHEMBL1197051,ISOXSUPRINE,2,2,False,cardiovascular disorder; cerebrovascular disorder
+CHEMBL1198857,VILANTEROL,2,2,False,asthma; chronic obstructive pulmonary disease
+CHEMBL12,DIAZEPAM,6,6,False,Agitation; anxiety; anxiety disorder; cerebral palsy; epilepsy; stiff-person syndrome
+CHEMBL1200323,LABETALOL HYDROCHLORIDE,1,1,False,hypertensive disorder
+CHEMBL1200326,NICARDIPINE HYDROCHLORIDE,1,1,False,hypertensive disorder
+CHEMBL1200329,TIZANIDINE HYDROCHLORIDE,1,1,False,Spasticity
+CHEMBL1200338,PINACIDIL,1,1,False,hypertensive disorder
+CHEMBL1200339,PHENYLEPHRINE HYDROCHLORIDE,18,18,False,Back pain; Cough; Fever; Headache; Nasal congestion; Pruritus
+CHEMBL1200389,BRIMONIDINE TARTRATE,6,6,False,Erythema; glaucoma; hypertensive disorder; ocular hypertension; open-angle glaucoma; rosacea
+CHEMBL1200402,AMLODIPINE BESYLATE,13,13,False,Hypercholesterolemia; Prinzmetal angina; angina pectoris; congestive heart failure; coronary artery disorder; diabetes mellitus
+CHEMBL1200413,TETRAHYDROZOLINE HYDROCHLORIDE,0,0,False,
+CHEMBL1200418,DOBUTAMINE HYDROCHLORIDE,1,1,False,congestive heart failure
+CHEMBL1200420,MIDAZOLAM HYDROCHLORIDE,1,1,False,amnesia
+CHEMBL1200430,ESTRADIOL ACETATE,2,2,False,Atrophy; menopause
+CHEMBL1200432,METHYLDOPATE HYDROCHLORIDE,1,1,False,hypertensive disorder
+CHEMBL1200434,OXTRIPHYLLINE,2,2,False,Airway obstruction; Cough
+CHEMBL1200444,PIRBUTEROL ACETATE,1,1,False,asthma
+CHEMBL1200461,MIDODRINE HYDROCHLORIDE,0,0,False,
+CHEMBL1200472,QUAZEPAM,1,1,False,insomnia
+CHEMBL1200480,OCTREOTIDE ACETATE,5,2,False,acromegaly; metastasis
+CHEMBL1200494,GUANFACINE HYDROCHLORIDE,5,5,False,Alzheimer disease; Huntington disease; atopic eczema; attention deficit-hyperactivity disorder; hypertensive disorder
+CHEMBL1200542,DESOXYCORTICOSTERONE ACETATE,0,0,False,
+CHEMBL1200556,DESMOPRESSIN ACETATE,7,7,False,Nasal congestion; diabetes insipidus; enuresis; head injury; hemorrhage; neurohypophyseal diabetes insipidus
+CHEMBL1200561,DOXAZOSIN MESYLATE,3,2,False,hypertensive disorder; myocardial infarction
+CHEMBL1200592,DESOXYCORTICOSTERONE PIVALATE,1,1,False,chronic primary adrenal insufficiency
+CHEMBL1200598,DIETHYLSTILBESTROL DIPHOSPHATE,1,0,True,
+CHEMBL1200613,TOLMETIN SODIUM,2,2,False,osteoarthritis; rheumatoid arthritis
+CHEMBL1200622,PARICALCITOL,4,4,False,chronic kidney disease; hyperparathyroidism; parathyroid gland disorder; secondary hyperparathyroidism
+CHEMBL1200644,FONDAPARINUX SODIUM,6,6,False,Venous thrombosis; angina unstable; deep vein thrombosis; myocardial infarction; pulmonary embolism; venous thromboembolism
+CHEMBL1200645,ETOPOSIDE PHOSPHATE,0,0,False,
+CHEMBL1200666,CALCIPOTRIENE,2,2,False,psoriasis; psoriasis vulgaris
+CHEMBL1200675,TOREMIFENE CITRATE,2,0,True,
+CHEMBL1200682,SODIUM OXYBATE,3,3,False,Cataplexy; narcolepsy; narcolepsy-cataplexy syndrome
+CHEMBL1200689,NITRIC OXIDE,6,6,False,Respiratory insufficiency; hypertensive disorder; pulmonary arterial hypertension; pulmonary hypertension; respiratory failure; respiratory system disorder
+CHEMBL1200690,LYPRESSIN,1,1,False,amnesia
+CHEMBL1200694,SEVOFLURANE,0,0,False,
+CHEMBL1200695,PHENYLPROPANOLAMINE HYDROCHLORIDE,0,0,False,
+CHEMBL1200699,DOXYCYCLINE,16,16,False,acne; anthrax infection; bacterial infectious disease; brucellosis; chronic periodontitis; gonorrhea
+CHEMBL1200703,CHLORDIAZEPOXIDE HYDROCHLORIDE,0,0,False,
+CHEMBL1200705,HYDROXYAMPHETAMINE HYDROBROMIDE,1,1,False,Horner syndrome
+CHEMBL1200728,GUANIDINE HYDROCHLORIDE,4,3,False,Increased muscle fatiguability; Muscle weakness; myasthenia gravis
+CHEMBL1200733,DESFLURANE,0,0,False,
+CHEMBL1200748,CARBIDOPA,4,4,False,Parkinson disease; injury; postencephalitic Parkinson disease; secondary Parkinson disease
+CHEMBL1200759,ANAGRELIDE HYDROCHLORIDE,5,3,False,Recurrent thrombophlebitis; Thrombocytosis; thrombotic disease
+CHEMBL1200760,BALSALAZIDE DISODIUM,1,1,False,ulcerative colitis
+CHEMBL1200778,DEXRAZOXANE HYDROCHLORIDE,2,1,False,cardiomyopathy
+CHEMBL1200787,PHENOXYBENZAMINE HYDROCHLORIDE,1,0,True,
+CHEMBL1200789,TRICLOFOS SODIUM,1,1,False,insomnia
+CHEMBL1200790,METHYPRYLON,1,1,False,insomnia
+CHEMBL1200791,OXYMETAZOLINE HYDROCHLORIDE,6,6,False,Nasal congestion; common cold; ptosis; rosacea; seasonal allergic rhinitis; sinusitis
+CHEMBL1200799,TRAVOPROST,3,3,False,glaucoma; ocular hypertension; open-angle glaucoma
+CHEMBL1200802,TALBUTAL,1,1,False,Irritability
+CHEMBL1200804,DICLOFENAC POTASSIUM,4,4,False,Pain; migraine disorder; osteoarthritis; rheumatoid arthritis
+CHEMBL1200806,NAPROXEN SODIUM,14,14,False,Back pain; Dysmenorrhea; Headache; Pain; ankylosing spondylitis; bursitis
+CHEMBL1200810,DOXERCALCIFEROL,3,3,False,chronic kidney disease; parathyroid gland disorder; secondary hyperparathyroidism
+CHEMBL1200843,METHYLERGONOVINE MALEATE,1,1,False,hemorrhage
+CHEMBL1200870,TIMOLOL MALEATE,3,3,False,glaucoma; ocular hypertension; open-angle glaucoma
+CHEMBL1200873,PHENTOLAMINE MESYLATE,1,0,True,
+CHEMBL1200875,FLAVOXATE HYDROCHLORIDE,4,4,False,dysuria; prostatitis; urethritis; urinary tract infection
+CHEMBL1200893,PROTOKYLOL HYDROCHLORIDE,1,1,False,asthma
+CHEMBL1200895,PHENELZINE SULFATE,0,0,False,
+CHEMBL1200896,DINOPROST TROMETHAMINE,1,1,False,abortion
+CHEMBL1200903,SECOBARBITAL SODIUM,0,0,False,
+CHEMBL1200904,SELEGILINE HYDROCHLORIDE,1,1,False,Parkinson disease
+CHEMBL1200914,TAMSULOSIN HYDROCHLORIDE,2,0,True,
+CHEMBL1200947,METIPRANOLOL HYDROCHLORIDE,0,0,False,
+CHEMBL1200948,TRIMIPRAMINE MALEATE,0,0,False,
+CHEMBL1200955,MYCOPHENOLATE MOFETIL HYDROCHLORIDE,0,0,False,
+CHEMBL1200963,BIMATOPROST,6,6,False,alopecia; glaucoma; hypotrichosis; hypotrichosis simplex; ocular hypertension; open-angle glaucoma
+CHEMBL1200969,DUTASTERIDE,4,2,False,alopecia; androgenetic alopecia
+CHEMBL1200973,ESTRADIOL CYPIONATE,0,0,False,
+CHEMBL1200976,IDARUBICIN HYDROCHLORIDE,1,0,True,
+CHEMBL1200977,MILRINONE LACTATE,2,2,False,Ventricular arrhythmia; heart failure
+CHEMBL1200980,ESTROPIPATE,5,5,False,Atrophy; hypogonadism; menopause; osteoporosis; primary ovarian failure
+CHEMBL1200983,GALLIUM NITRATE,1,1,False,hypercalcemia disease
+CHEMBL1201002,CARTEOLOL HYDROCHLORIDE,3,3,False,glaucoma; ocular hypertension; open-angle glaucoma
+CHEMBL1201010,FLUDROCORTISONE ACETATE,3,3,False,adrenogenital syndrome; chronic primary adrenal insufficiency; primary adrenal insufficiency
+CHEMBL1201013,OLSALAZINE SODIUM,1,1,False,ulcerative colitis
+CHEMBL1201044,DAPIPRAZOLE HYDROCHLORIDE,2,2,False,Mydriasis; open-angle glaucoma
+CHEMBL1201061,LEVALBUTEROL HYDROCHLORIDE,2,2,False,Airway obstruction; asthma
+CHEMBL1201063,PROPAFENONE HYDROCHLORIDE,2,2,False,Ventricular arrhythmia; atrial fibrillation
+CHEMBL1201092,RIVASTIGMINE TARTRATE,2,2,False,Parkinson disease; dementia
+CHEMBL1201108,CONIVAPTAN HYDROCHLORIDE,1,1,False,heart failure
+CHEMBL1201115,ESMOLOL HYDROCHLORIDE,1,1,False,hypertensive disorder
+CHEMBL1201119,LIOTHYRONINE SODIUM,4,3,False,hypothyroidism; myxedema; nontoxic goiter
+CHEMBL1201124,KETOROLAC TROMETHAMINE,4,4,False,Ocular pain; Pain; cataract; inflammation
+CHEMBL1201129,DECITABINE,6,1,False,anemia
+CHEMBL1201141,IBUPROFEN LYSINE,1,1,False,Patent ductus arteriosus
+CHEMBL1201142,RASAGILINE MESYLATE,1,1,False,Parkinson disease
+CHEMBL1201151,MESTRANOL,1,1,False,contraception
+CHEMBL1201165,QUINESTROL,1,0,True,
+CHEMBL1201167,CARVEDILOL PHOSPHATE,2,2,False,hypertensive disorder; myocardial infarction
+CHEMBL1201168,ISOCARBOXAZID,2,2,False,depressive disorder; major depressive disorder
+CHEMBL1201174,SITAGLIPTIN PHOSPHATE,4,4,False,hyperlipidemia; myocardial infarction; stroke disorder; type 2 diabetes mellitus
+CHEMBL1201177,LEVOBUNOLOL HYDROCHLORIDE,1,1,False,glaucoma
+CHEMBL1201179,LAPATINIB DITOSYLATE,2,0,True,
+CHEMBL1201180,DICLOFENAC EPOLAMINE,2,2,False,Pain; sprain
+CHEMBL1201202,FONDAPARINUX,1,1,False,Recurrent thrombophlebitis
+CHEMBL1201212,MIDODRINE,2,2,False,cardiovascular disorder; orthostatic hypotension
+CHEMBL1201213,ISOETHARINE,2,2,False,Airway obstruction; asthma
+CHEMBL1201216,DAPIPRAZOLE,1,1,False,glaucoma
+CHEMBL1201234,MEPHENTERMINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL1201237,LEVOBUNOLOL,2,2,False,glaucoma; open-angle glaucoma
+CHEMBL1201262,DIPIVEFRIN,1,1,False,glaucoma
+CHEMBL1201293,ACAMPROSATE,1,1,False,alcohol dependence
+CHEMBL1201295,BITOLTEROL,3,3,False,Airway obstruction; asthma; chronic obstructive pulmonary disease
+CHEMBL1201319,METARAMINOL,2,2,False,cardiovascular disorder; hypotensive disorder
+CHEMBL1201346,BALSALAZIDE,1,1,False,inflammatory bowel disease
+CHEMBL1201356,METHYLERGONOVINE,1,1,False,spontaneous abortion
+CHEMBL1201414,TINZAPARIN SODIUM,2,2,False,Recurrent thrombophlebitis; deep vein thrombosis
+CHEMBL1201420,UROKINASE,2,2,False,Recurrent thrombophlebitis; myocardial infarction
+CHEMBL1201438,ALDESLEUKIN,3,0,True,
+CHEMBL1201439,BASILIXIMAB,2,2,False,immune system disorder; kidney transplant
+CHEMBL1201454,ALSEROXYLON,1,1,False,hypertensive disorder
+CHEMBL1201460,DALTEPARIN SODIUM,3,3,False,Recurrent thrombophlebitis; deep vein thrombosis; venous thromboembolism
+CHEMBL1201466,"ESTROGENS, CONJUGATED SYNTHETIC A",3,3,False,Atrophy; menopause; osteoporosis
+CHEMBL1201467,"SYNTHETIC CONJUGATED ESTROGENS, B",2,2,False,Atrophy; menopause
+CHEMBL1201468,"ESTROGENS, ESTERIFIED",5,4,False,Atrophy; hypogonadism; menopause; primary ovarian failure
+CHEMBL1201476,ENOXAPARIN SODIUM,6,6,False,Recurrent thrombophlebitis; deep vein thrombosis; hip fracture; myocardial infarction; pulmonary embolism; venous thromboembolism
+CHEMBL1201477,POLYESTRADIOL PHOSPHATE,2,0,True,
+CHEMBL1201513,HEPARIN CALCIUM,1,1,False,blood coagulation disease
+CHEMBL1201515,PEGVISOMANT,1,1,False,acromegaly
+CHEMBL1201534,DANAPAROID SODIUM,1,1,False,Recurrent thrombophlebitis
+CHEMBL1201535,PHENYLPROPANOLAMINE POLISTIREX,0,0,False,
+CHEMBL1201550,DENILEUKIN DIFTITOX,4,0,True,
+CHEMBL1201574,ONABOTULINUMTOXINA,0,0,False,
+CHEMBL1201575,EFALIZUMAB,2,2,False,psoriasis; psoriasis vulgaris
+CHEMBL1201577,CETUXIMAB,8,0,True,
+CHEMBL1201584,ABCIXIMAB,3,3,False,Recurrent thrombophlebitis; angina pectoris; intermediate coronary syndrome
+CHEMBL1201585,TRASTUZUMAB,8,0,True,
+CHEMBL1201593,ALTEPLASE,7,7,False,Recurrent thrombophlebitis; congestive heart failure; eye disorder; heart failure; myocardial infarction; pulmonary embolism
+CHEMBL1201605,DACLIZUMAB,4,4,False,immune system disorder; kidney transplant; multiple sclerosis symptom measurement; relapsing-remitting multiple sclerosis
+CHEMBL1201619,APROTININ,2,2,False,hemorrhage; hemorrhagic disease
+CHEMBL1201620,SOMATREM,0,0,False,
+CHEMBL1201621,SOMATROPIN,13,13,False,Cachexia; Growth delay; HIV infectious disease; Prader-Willi syndrome; Turner syndrome; chronic kidney disease
+CHEMBL1201649,"ESTROGENS, CONJUGATED",9,8,False,Atrophic Vaginitis; Atrophy; Dyspareunia; hypogonadism; menopause; osteoporosis
+CHEMBL1201657,HEPARIN SODIUM,6,6,False,Thromboembolism; Venous thrombosis; atrial fibrillation; blood coagulation disease; deep vein thrombosis; pulmonary embolism
+CHEMBL1201668,NESIRITIDE,2,2,False,cardiovascular disorder; congestive heart failure
+CHEMBL1201729,DRONEDARONE HYDROCHLORIDE,1,1,False,atrial fibrillation
+CHEMBL1201731,NEBIVOLOL HYDROCHLORIDE,2,2,False,hypertensive disorder; stroke disorder
+CHEMBL1201733,PAZOPANIB HYDROCHLORIDE,3,0,True,
+CHEMBL1201743,SAXAGLIPTIN HYDROCHLORIDE,1,1,False,type 2 diabetes mellitus
+CHEMBL1201748,CABAZITAXEL,4,0,True,
+CHEMBL1201752,IXABEPILONE,3,0,True,
+CHEMBL1201774,SAPROPTERIN,2,2,False,malnutrition; phenylketonuria
+CHEMBL1201775,SAPROPTERIN DIHYDROCHLORIDE,2,2,False,hyperphenylalaninemia due to tetrahydrobiopterin deficiency; phenylketonuria
+CHEMBL1201827,PANITUMUMAB,4,0,True,
+CHEMBL1201837,ECALLANTIDE,1,1,False,hereditary angioedema
+CHEMBL1204165,DILEVALOL HYDROCHLORIDE,0,0,False,
+CHEMBL1213252,CLORAZEPIC ACID,1,1,False,anxiety disorder
+CHEMBL1213492,GIVINOSTAT,1,1,False,Duchenne muscular dystrophy
+CHEMBL1214124,PERAMPANEL,4,4,False,Seizure; diabetic neuropathy; epilepsy; focal epilepsy
+CHEMBL1215,PHENYLEPHRINE,5,5,False,Nasal congestion; cardiovascular disorder; eye allergy; fecal incontinence; hemorrhoid
+CHEMBL1228,OXYPHENBUTAZONE ANHYDROUS,0,0,False,
+CHEMBL1237022,TOCILIZUMAB,5,5,False,immune system disorder; juvenile idiopathic arthritis; rheumatoid arthritis; systemic sclerosis; temporal arteritis
+CHEMBL1237105,CARBOPROST TROMETHAMINE,3,3,False,abortion; hemorrhage; postpartum hemorrhage
+CHEMBL1237119,TREPROSTINIL,3,3,False,Recurrent thrombophlebitis; pulmonary arterial hypertension; pulmonary hypertension
+CHEMBL1237122,CARBOPROST,0,0,False,
+CHEMBL1237132,CLEVIDIPINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL1256,ISOFLURANE,0,0,False,
+CHEMBL1256786,FORMOTEROL,3,3,False,Airway obstruction; asthma; chronic obstructive pulmonary disease
+CHEMBL1256841,NIALAMIDE,1,1,False,major depressive disorder
+CHEMBL1256958,EPINEPHRINE BITARTRATE,1,1,False,Pain
+CHEMBL1257,ENFLURANE,0,0,False,
+CHEMBL12610,BENZYDAMINE,4,4,False,Arthralgia; Myalgia; rheumatic disorder; vaginal inflammation
+CHEMBL1263,SALMETEROL,3,3,False,Airway obstruction; asthma; chronic obstructive pulmonary disease
+CHEMBL1265,ADAPALENE,1,1,False,acne
+CHEMBL1266,TETRAHYDROZOLINE,2,2,False,Nasal congestion; eye allergy
+CHEMBL12713,SERTINDOLE,2,2,False,psychotic disorder; schizophrenia
+CHEMBL1275,PERGOLIDE MESYLATE,0,0,False,
+CHEMBL1275868,AZELNIDIPINE,1,1,False,hypertensive disorder
+CHEMBL1280,VERAPAMIL HYDROCHLORIDE,3,3,False,cardiac arrhythmia; diabetes mellitus; hypertensive disorder
+CHEMBL12856,INAMRINONE,1,1,False,cardiovascular disorder
+CHEMBL1286,LEVETIRACETAM,4,4,False,Bilateral tonic-clonic seizure; Seizure; epilepsy; fibromyalgia
+CHEMBL1290,PENBUTOLOL,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL1291,METIPRANOLOL,2,2,False,glaucoma; open-angle glaucoma
+CHEMBL1297,FENOPROFEN,2,2,False,rheumatic disorder; rheumatoid arthritis
+CHEMBL1311,ISOSORBIDE MONONITRATE,4,4,False,Hydrocephalus; angina pectoris; cardiovascular disorder; coronary artery disorder
+CHEMBL1315867,TERBUTALINE SULFATE,2,2,False,asthma; bronchitis
+CHEMBL13280,FLUNITRAZEPAM,1,1,False,insomnia
+CHEMBL13376,CLOMETACIN,0,0,False,
+CHEMBL134,CLONIDINE,5,4,False,glaucoma; hypertensive disorder; migraine disorder; neuropathic pain
+CHEMBL1341,METHOXYFLURANE,2,2,False,Fever; Pain
+CHEMBL1342,OXYBATE,0,0,False,
+CHEMBL135,ESTRADIOL,12,10,False,Atrophic Vaginitis; Atrophy; Dyspareunia; contraception; hypogonadism; menopause
+CHEMBL1355736,THEOPHYLLINE,4,4,False,Airway obstruction; asthma; chronic bronchitis; chronic obstructive pulmonary disease
+CHEMBL1358,FULVESTRANT,4,0,True,
+CHEMBL1363,ARFORMOTEROL,1,1,False,chronic obstructive pulmonary disease
+CHEMBL1364551,MINAPRINE HYDROCHLORIDE,0,0,False,
+CHEMBL136478,SODIUM NITROPRUSSIDE,3,3,False,congestive heart failure; hemorrhage; hypertensive disorder
+CHEMBL1370561,AMINOPHYLLINE,2,2,False,Airway obstruction; asthma
+CHEMBL1371200,CANRENOATE POTASSIUM,1,1,False,cardiovascular disorder
+CHEMBL139,DICLOFENAC,14,14,False,Arthralgia; Dysmenorrhea; Myalgia; Pain; cataract; duodenal ulcer
+CHEMBL1393,SPIRONOLACTONE,12,12,False,Ascites; cardiovascular disorder; cirrhosis of liver; congestive heart failure; edema; essential hypertension
+CHEMBL1398126,AMILORIDE HYDROCHLORIDE,3,3,False,cardiac arrhythmia; congestive heart failure; hypertensive disorder
+CHEMBL1405,ESTRONE,0,0,False,
+CHEMBL141305,CYCLOFENIL,1,1,False,Infertility
+CHEMBL1417019,MITOXANTRONE HYDROCHLORIDE,2,1,False,multiple sclerosis symptom measurement
+CHEMBL1421,DASATINIB ANHYDROUS,3,0,True,
+CHEMBL1422,SITAGLIPTIN,2,2,False,diabetes mellitus; type 2 diabetes mellitus
+CHEMBL1423,PIMOZIDE,4,4,False,Tourette syndrome; psychotic disorder; schizophrenia; tic disorder
+CHEMBL142703,VILDAGLIPTIN,2,2,False,diabetes mellitus; type 2 diabetes mellitus
+CHEMBL1428,NIMODIPINE,1,1,False,cardiovascular disorder
+CHEMBL1429,DESMOPRESSIN,0,0,False,
+CHEMBL1431,METFORMIN,2,2,False,diabetes mellitus; type 2 diabetes mellitus
+CHEMBL1434513,NOREPINEPHRINE BITARTRATE,3,3,False,Sepsis; acute hypotension; poliomyelitis
+CHEMBL1437,NOREPINEPHRINE,2,2,False,Sepsis; cardiovascular disorder
+CHEMBL1441059,ALBUTEROL SULFATE,2,2,False,asthma; chronic obstructive pulmonary disease
+CHEMBL1456,MYCOPHENOLATE MOFETIL,0,0,False,
+CHEMBL146095,GLAFENINE,2,2,False,Fever; Pain
+CHEMBL1463345,CANRENONE,1,1,False,cardiovascular disorder
+CHEMBL1480,FELODIPINE,3,3,False,cardiovascular disorder; diabetes mellitus; hypertensive disorder
+CHEMBL1484,NICARDIPINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL1489,AZACITIDINE,5,0,True,
+CHEMBL1491,AMLODIPINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL1493,FLAVOXATE,3,3,False,Polyuria; Urinary incontinence; dysuria
+CHEMBL1509,DROSPIRENONE,5,5,False,Dysmenorrhea; Pain; acne; contraception; endometriosis
+CHEMBL1511,ESTRADIOL VALERATE,6,6,False,Atrophy; Menorrhagia; hypogonadism; menopause; premature menopause; primary ovarian failure
+CHEMBL1522,ESZOPICLONE,1,1,False,insomnia
+CHEMBL1523964,EPHEDRINE SULFATE,2,2,False,asthma; hypotensive disorder
+CHEMBL1528134,BENZYDAMINE HYDROCHLORIDE,0,0,False,
+CHEMBL1534525,MIBEFRADIL DIHYDROCHLORIDE,0,0,False,
+CHEMBL1536,ERGOCALCIFEROL,3,3,False,hypoparathyroidism; hypophosphatemia; hypophosphatemic rickets
+CHEMBL154,NAPROXEN,23,23,False,Arthralgia; Back pain; Dysmenorrhea; Fever; Headache; Myalgia
+CHEMBL1544,LIOTHYRONINE,1,1,False,hypothyroidism
+CHEMBL1551724,ACADESINE,1,1,False,cardiovascular disorder
+CHEMBL1558,PRAZOSIN HYDROCHLORIDE,2,2,False,diabetes mellitus; hypertensive disorder
+CHEMBL1562610,MECLOFENAMATE SODIUM,6,6,False,Dysmenorrhea; Fever; arthritic joint disease; juvenile idiopathic arthritis; osteoarthritis; rheumatoid arthritis
+CHEMBL1563,DAUNORUBICIN HYDROCHLORIDE,2,0,True,
+CHEMBL1565476,APAZONE,2,2,False,inflammation; rheumatic disorder
+CHEMBL15677,FENCLOFENAC,0,0,False,
+CHEMBL1568057,METAPROTERENOL SULFATE,1,1,False,asthma
+CHEMBL1568698,GANAXOLONE,4,4,False,Seizure; epilepsy; epilepsy syndrome; infantile spasms
+CHEMBL1569487,LORNOXICAM,2,2,False,migraine disorder; rheumatic disorder
+CHEMBL15770,SULINDAC,4,4,False,osteoarthritis; rheumatic disorder; rheumatoid arthritis; spondylitis
+CHEMBL15870,INDOPROFEN,2,2,False,gout; rheumatic disorder
+CHEMBL159,VINBLASTINE,1,0,True,
+CHEMBL159226,MOXISYLYTE,2,2,False,cardiovascular disorder; erectile dysfunction
+CHEMBL1601669,ALFACALCIDOL,0,0,False,
+CHEMBL160519,PROCATEROL,2,2,False,Airway obstruction; asthma
+CHEMBL1614,DESLANOSIDE,3,3,False,cardiac arrhythmia; cardiovascular disorder; heart failure
+CHEMBL1614701,SELUMETINIB,3,0,True,
+CHEMBL1624,LEVOTHYROXINE,1,1,False,hypothyroidism
+CHEMBL1628502,GABAPENTIN ENACARBIL,2,2,False,neuralgia; restless legs syndrome
+CHEMBL1637,GEMCITABINE HYDROCHLORIDE,6,0,True,
+CHEMBL1643,RIBAVIRIN,5,4,False,chronic hepatitis C virus infection; cirrhosis of liver; hepatitis C virus infection; viral infectious disease
+CHEMBL16476,PRONETALOL,0,0,False,
+CHEMBL1648,ISRADIPINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL1650443,TRELAGLIPTIN,0,0,False,
+CHEMBL1655,TOREMIFENE,3,0,True,
+CHEMBL1657,TAZAROTENE,4,4,False,Genetic hypopigmentation of the skin; acne; psoriasis; psoriasis vulgaris
+CHEMBL1671,PROPRANOLOL HYDROCHLORIDE,8,7,False,Wolff-Parkinson-White syndrome; angina pectoris; cardiac arrhythmia; coronary atherosclerosis; hypertensive disorder; migraine disorder
+CHEMBL1680,OCTREOTIDE,1,1,False,acromegaly
+CHEMBL1683544,ERIBULIN MESYLATE,2,0,True,
+CHEMBL1683590,ERIBULIN,4,0,True,
+CHEMBL1697,DILTIAZEM HYDROCHLORIDE,4,4,False,angina pectoris; atrial fibrillation; coronary vasospasm; hypertensive disorder
+CHEMBL1697737,CLOTIAZEPAM,2,2,False,anxiety; anxiety disorder
+CHEMBL1700,SOTALOL HYDROCHLORIDE,1,1,False,Ventricular arrhythmia
+CHEMBL1703,METFORMIN HYDROCHLORIDE,2,2,False,diabetes mellitus; type 2 diabetes mellitus
+CHEMBL1705,CLONIDINE HYDROCHLORIDE,2,2,False,attention deficit-hyperactivity disorder; hypertensive disorder
+CHEMBL1706,NAPHAZOLINE HYDROCHLORIDE,4,4,False,Nasal congestion; common cold; seasonal allergic rhinitis; sinusitis
+CHEMBL1711,ISOPROTERENOL HYDROCHLORIDE,1,1,False,congestive heart failure
+CHEMBL1723,ALFUZOSIN HYDROCHLORIDE,1,0,True,
+CHEMBL1726,NISOLDIPINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL1730601,GIMERACIL,4,0,True,
+CHEMBL1738,DEXRAZOXANE,1,0,True,
+CHEMBL1742994,BRENTUXIMAB VEDOTIN,4,0,True,
+CHEMBL1743028,GLEMBATUMUMAB VEDOTIN,1,0,True,
+CHEMBL1743047,NECITUMUMAB,4,0,True,
+CHEMBL1743082,TRASTUZUMAB EMTANSINE,4,0,True,
+CHEMBL175,DEXIBUPROFEN,2,2,False,ankylosing spondylitis; rheumatic disorder
+CHEMBL1750,CLOFARABINE,3,0,True,
+CHEMBL1751,DIGOXIN,5,5,False,atrial fibrillation; cardiac arrhythmia; cardiovascular disorder; congestive heart failure; heart failure
+CHEMBL1752,DYPHYLLINE,1,1,False,Airway obstruction
+CHEMBL1755,CONIVAPTAN,1,1,False,cardiovascular disorder
+CHEMBL1760,TERBUTALINE,2,2,False,Airway obstruction; asthma
+CHEMBL1767408,DIQUAFOSOL TETRASODIUM,0,0,False,
+CHEMBL1770916,NIROGACESTAT,2,0,True,
+CHEMBL1773,CAPECITABINE,8,0,True,
+CHEMBL1779710,EVOGLIPTIN,1,1,False,diabetes mellitus
+CHEMBL178,DAUNORUBICIN,4,0,True,
+CHEMBL17860,LOFEXIDINE,2,2,False,drug dependence; opiate dependence
+CHEMBL1788132,LOFEXIDINE HYDROCHLORIDE,1,1,False,substance withdrawal syndrome
+CHEMBL1789842,INDACATEROL MALEATE,4,4,False,bronchitis; chronic bronchitis; chronic obstructive pulmonary disease; pulmonary emphysema
+CHEMBL1789941,RUXOLITINIB,9,4,False,atopic eczema; chronic graft versus host disease; graft versus host disease; vitiligo
+CHEMBL18,ETHOXZOLAMIDE,1,1,False,duodenal ulcer
+CHEMBL180022,NERATINIB,2,0,True,
+CHEMBL18116,TOLOXATONE,1,1,False,major depressive disorder
+CHEMBL1823872,SOMATOSTATIN,0,0,False,
+CHEMBL1834657,INFIGRATINIB PHOSPHATE,1,0,True,
+CHEMBL184412,DRONEDARONE,3,3,False,angina pectoris; atrial fibrillation; cardiac arrhythmia
+CHEMBL185,FLUOROURACIL,11,1,False,keratosis
+CHEMBL1852688,INFIGRATINIB,2,0,True,
+CHEMBL188185,BUNAZOSIN,0,0,False,
+CHEMBL188952,PIRPROFEN,2,2,False,Dysmenorrhea; rheumatic disorder
+CHEMBL189,MILRINONE,2,2,False,cardiovascular disorder; congestive heart failure
+CHEMBL189171,ACEMETACIN,1,1,False,rheumatic disorder
+CHEMBL189963,PALBOCICLIB,4,0,True,
+CHEMBL1908391,MASITINIB,1,0,True,
+CHEMBL1909283,MEBANAZINE,0,0,False,
+CHEMBL1909286,PHENOXYPROPAZINE,0,0,False,
+CHEMBL1929396,ANAGLIPTIN,1,1,False,type 2 diabetes mellitus
+CHEMBL19299,LOXOPROFEN,4,4,False,Arthralgia; Myalgia; inflammation; rheumatic disorder
+CHEMBL193,NIFEDIPINE,4,4,False,angina pectoris; cardiovascular disorder; coronary vasospasm; hypertensive disorder
+CHEMBL193240,ROFLUMILAST,5,5,False,Airway obstruction; asthma; chronic bronchitis; chronic obstructive pulmonary disease; psoriasis
+CHEMBL193482,ESTRIOL,0,0,False,
+CHEMBL19449,IBUDILAST,2,2,False,Airway obstruction; Giant Lymph Node Hyperplasia
+CHEMBL1946170,REGORAFENIB,4,0,True,
+CHEMBL1951071,ARFORMOTEROL TARTRATE,3,3,False,chronic bronchitis; chronic obstructive pulmonary disease; pulmonary emphysema
+CHEMBL1963683,TAFLUPROST,3,3,False,glaucoma; ocular hypertension; open-angle glaucoma
+CHEMBL2,PRAZOSIN,3,2,False,congestive heart failure; hypertensive disorder
+CHEMBL2005186,BELUMOSUDIL,2,2,False,graft versus host disease; immune system disorder
+CHEMBL2007641,PERTUZUMAB,5,0,True,
+CHEMBL2048028,LIFITEGRAST,2,2,False,dry eye syndrome; eye disorder
+CHEMBL2051955,LEVOSIMENDAN,2,2,False,cardiovascular disorder; congestive heart failure
+CHEMBL2062264,PHENYLEPHRINE BITARTRATE,4,4,False,Cough; Headache; Nasal congestion; common cold
+CHEMBL2068724,ACAMPROSATE CALCIUM,1,1,False,alcohol dependence
+CHEMBL2074972,BENIDIPINE,1,1,False,cardiovascular disorder
+CHEMBL207538,BREXANOLONE,3,3,False,depressive disorder; major depressive disorder; postpartum depression
+CHEMBL2087361,ICOTINIB,1,0,True,
+CHEMBL20883,TEGAFUR,5,0,True,
+CHEMBL2095222,OCRIPLASMIN,2,2,False,eye disorder; retinal disorder
+CHEMBL2096631,CLORAZEPATE DIPOTASSIUM,2,2,False,Seizure; anxiety disorder
+CHEMBL2096642,INAMRINONE LACTATE,2,2,False,congestive heart failure; heart disorder
+CHEMBL2097081,NITROPRUSSIDE,1,1,False,hypertensive disorder
+CHEMBL2103736,FENOPROFEN CALCIUM,2,2,False,osteoarthritis; rheumatoid arthritis
+CHEMBL2103741,LEVOTHYROXINE SODIUM,5,2,False,congenital hypothyroidism; hypothyroidism
+CHEMBL2103743,TOFACITINIB CITRATE,2,2,False,psoriatic arthritis; rheumatoid arthritis
+CHEMBL2103761,BARNIDIPINE,1,1,False,cardiovascular disorder
+CHEMBL2103772,RACECADOTRIL,1,1,False,diarrheal disease
+CHEMBL2103827,DROXIDOPA,4,4,False,cardiovascular disorder; multiple system atrophy; orthostatic hypotension; primary orthostatic hypotension
+CHEMBL2103831,NAPROXCINOD,1,1,False,rheumatic disorder
+CHEMBL2103868,CABOZANTINIB S-MALATE,2,0,True,
+CHEMBL2103875,TRAMETINIB,4,0,True,
+CHEMBL2104386,CARPERITIDE,1,1,False,congestive heart failure
+CHEMBL2104987,TEDUGLUTIDE,3,3,False,malabsorption syndrome; primary short bowel syndrome; short bowel syndrome
+CHEMBL2105233,PROXIBARBAL,0,0,False,
+CHEMBL2105345,PROPANIDID,0,0,False,
+CHEMBL2105395,OSPEMIFENE,3,3,False,Atrophy; Dyspareunia; menopause
+CHEMBL2105527,TETRAZEPAM,0,0,False,
+CHEMBL2105648,PALOVAROTENE,1,1,False,fibrodysplasia ossificans progressiva
+CHEMBL2105662,LOMITAPIDE MESYLATE,2,2,False,Hypercholesterolemia; familial hypercholesterolemia
+CHEMBL2105684,SELUMETINIB SULFATE,3,0,True,
+CHEMBL2105712,AFATINIB DIMALEATE,1,0,True,
+CHEMBL2105717,CABOZANTINIB,6,0,True,
+CHEMBL2105719,DACOMITINIB,2,0,True,
+CHEMBL2105741,TRAMETINIB DIMETHYL SULFOXIDE,4,0,True,
+CHEMBL2105743,OLODATEROL HYDROCHLORIDE,4,4,False,bronchitis; chronic bronchitis; chronic obstructive pulmonary disease; pulmonary emphysema
+CHEMBL2105754,TRELAGLIPTIN SUCCINATE,1,1,False,type 2 diabetes mellitus
+CHEMBL2105762,OMARIGLIPTIN,1,1,False,type 2 diabetes mellitus
+CHEMBL2106195,DEXMEDETOMIDINE HYDROCHLORIDE,0,0,False,
+CHEMBL2106227,ETIFOXINE,1,1,False,anxiety
+CHEMBL2106615,BAZEDOXIFENE ACETATE,2,2,False,osteoporosis; postmenopausal osteoporosis
+CHEMBL2106643,MYCOPHENOLATE SODIUM,1,1,False,multiple sclerosis symptom measurement
+CHEMBL2106829,METHAQUALONE HYDROCHLORIDE,0,0,False,
+CHEMBL2107383,VERNAKALANT HYDROCHLORIDE,1,1,False,atrial fibrillation
+CHEMBL2107834,RIOCIGUAT,4,4,False,chronic thromboembolic pulmonary hypertension; hypertensive disorder; pulmonary arterial hypertension; pulmonary hypertension
+CHEMBL2107885,RETEPLASE,4,4,False,Recurrent thrombophlebitis; ST Elevation Myocardial Infarction; heart failure; myocardial infarction
+CHEMBL2108035,INCOBOTULINUMTOXINA,2,1,False,Spasticity
+CHEMBL2108072,PAMITEPLASE,0,0,False,
+CHEMBL2108147,STREPTOKINASE,2,2,False,Recurrent thrombophlebitis; pulmonary embolism
+CHEMBL2108175,HUMAN COAGULATION FACTOR VIII,0,0,False,
+CHEMBL2108184,CROFELEMER,1,1,False,diarrheal disease
+CHEMBL2108222,ALOXIPRIN,3,3,False,Fever; Pain; Recurrent thrombophlebitis
+CHEMBL2108250,ANISTREPLASE,2,2,False,Recurrent thrombophlebitis; acute coronary syndrome
+CHEMBL2108286,TUROCTOCOG ALFA,2,2,False,hemophilia; hemophilia A
+CHEMBL2108313,CONBERCEPT,0,0,False,
+CHEMBL2108319,SIMOCTOCOG ALFA,2,2,False,hemophilia A; hemorrhage
+CHEMBL2108324,OBLIMERSEN,1,0,True,
+CHEMBL2108359,NIMOTUZUMAB,1,0,True,
+CHEMBL2108375,DUTEPLASE,0,0,False,
+CHEMBL2108396,DEFIBROTIDE,2,2,False,Recurrent thrombophlebitis; hepatic veno-occlusive disease
+CHEMBL2108426,MONTEPLASE,0,0,False,
+CHEMBL2108570,ABOBOTULINUMTOXINA,1,0,True,
+CHEMBL2108628,PACLITAXEL POLIGLUMEX,1,0,True,
+CHEMBL2108709,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,6,4,False,Abnormality of connective tissue; Skin ulcer; sarcoidosis; ulcer disease
+CHEMBL2108730,SARILUMAB,2,2,False,immune system disorder; rheumatoid arthritis
+CHEMBL2108791,TENECTEPLASE,3,3,False,Recurrent thrombophlebitis; acute myocardial infarction; myocardial infarction
+CHEMBL2108986,ARGIPRESSIN TANNATE,0,0,False,
+CHEMBL2109065,DROTRECOGIN ALFA (ACTIVATED),3,3,False,Multiple Organ Failure; Recurrent thrombophlebitis; Sepsis
+CHEMBL2109137,MOROCTOCOG ALFA,2,2,False,hemophilia; hemophilia A
+CHEMBL2109171,DIBOTERMIN ALFA,3,3,False,bone disorder; spinal fusion; tibia fracture
+CHEMBL2109177,ODULIMOMAB,0,0,False,
+CHEMBL2109204,NADROPARIN CALCIUM,2,2,False,Recurrent thrombophlebitis; blood coagulation disease
+CHEMBL2110725,VINFLUNINE,2,0,True,
+CHEMBL2110732,DACOMITINIB ANHYDROUS,0,0,False,
+CHEMBL2111097,LEVAMLODIPINE,1,1,False,cardiovascular disorder
+CHEMBL2111112,VERNAKALANT,1,1,False,cardiac arrhythmia
+CHEMBL211456,EPHEDRINE,4,4,False,Nasal congestion; asthma; cardiovascular disorder; obesity disorder
+CHEMBL2135460,TERLIPRESSIN,3,3,False,hepatorenal syndrome; hypertensive disorder; kidney failure
+CHEMBL2146102,EPHEDRINE HYDROCHLORIDE,5,5,False,Nasal congestion; asthma; common cold; hypotensive disorder; seasonal allergic rhinitis
+CHEMBL2146883,COBIMETINIB,2,0,True,
+CHEMBL2147777,TENELIGLIPTIN,1,1,False,diabetes mellitus
+CHEMBL2181927,FINERENONE,4,4,False,cardiovascular disorder; chronic kidney disease; heart failure; type 2 diabetes mellitus
+CHEMBL220492,TOPIRAMATE,5,5,False,Lennox-Gastaut syndrome; Seizure; alcohol dependence; epilepsy; migraine disorder
+CHEMBL221326,DIQUAFOSOL,1,1,False,eye disorder
+CHEMBL221959,TOFACITINIB,1,1,False,rheumatoid arthritis
+CHEMBL225071,RALTITREXED,2,0,True,
+CHEMBL225072,PEMETREXED,4,0,True,
+CHEMBL226267,ARZOXIFENE,1,0,True,
+CHEMBL227529,ALOGLIPTIN BENZOATE,1,1,False,type 2 diabetes mellitus
+CHEMBL23,DILTIAZEM,3,3,False,cardiovascular disorder; hemorrhoid; hypertensive disorder
+CHEMBL2311030,ERGOLOID MESYLATES,1,1,False,cardiovascular disorder
+CHEMBL232201,BENZIODARONE,1,1,False,cardiovascular disorder
+CHEMBL2336071,SIPONIMOD,3,3,False,chronic progressive multiple sclerosis; multiple sclerosis symptom measurement; relapsing-remitting multiple sclerosis
+CHEMBL2348780,VAMOROLONE,1,1,False,Duchenne muscular dystrophy
+CHEMBL2355051,CLOMIPHENE,1,1,False,female infertility
+CHEMBL2356023,DIHYDROTACHYSTEROL,1,1,False,Hypocalcemia
+CHEMBL235668,TIPIRACIL,2,0,True,
+CHEMBL2360464,PEMETREXED DISODIUM,1,0,True,
+CHEMBL2364607,COBIMETINIB FUMARATE,1,0,True,
+CHEMBL2364612,LATANOPROSTENE BUNOD,3,3,False,glaucoma; ocular hypertension; open-angle glaucoma
+CHEMBL2364649,MARGETUXIMAB,3,0,True,
+CHEMBL237500,LINAGLIPTIN,2,2,False,diabetes mellitus; type 2 diabetes mellitus
+CHEMBL238804,SELEXIPAG,5,5,False,Recurrent thrombophlebitis; idiopathic pulmonary arterial hypertension; pulmonary arterial hypertension; pulmonary hypertension; thromboangiitis obliterans
+CHEMBL240163,PAZUFLOXACIN,4,4,False,Sepsis; bacterial infectious disease; legionellosis; pneumococcal pneumonia
+CHEMBL24072,PRENYLAMINE,1,1,False,cardiovascular disorder
+CHEMBL2448612,ERGOTAMINE TARTRATE,2,2,False,Headache; migraine disorder
+CHEMBL245019,MIZORIBINE,0,0,False,
+CHEMBL24778,SILODOSIN,1,0,True,
+CHEMBL24828,VANDETANIB,4,0,True,
+CHEMBL249856,ENOXIMONE,2,2,False,cardiovascular disorder; congestive heart failure
+CHEMBL25,ASPIRIN,30,30,False,Back pain; Cough; Dysmenorrhea; Fever; Headache; Muscle spasm
+CHEMBL250270,LERCANIDIPINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL254219,DIGITOXIN,3,3,False,cardiac arrhythmia; cardiovascular disorder; heart failure
+CHEMBL254328,ABIRATERONE,3,0,True,
+CHEMBL256087,MENTHOL,29,29,False,Arthralgia; Back pain; Cough; Headache; Muscle spasm; Myalgia
+CHEMBL256907,MARAVIROC,3,3,False,HIV infectious disease; HIV-1 infection; viral infectious disease
+CHEMBL256997,ATALUREN,1,1,False,Duchenne muscular dystrophy
+CHEMBL27,PROPRANOLOL,3,2,False,cardiovascular disorder; migraine disorder
+CHEMBL27193,DILEVALOL,0,0,False,
+CHEMBL277474,ANTIPYRINE,2,2,False,Fever; Pain
+CHEMBL27759,ENTINOSTAT,1,0,True,
+CHEMBL27810,CELIPROLOL,1,1,False,cardiovascular disorder
+CHEMBL278819,MINAPRINE,2,2,False,depressive disorder; major depressive disorder
+CHEMBL282052,METHAQUALONE,1,1,False,insomnia
+CHEMBL284348,DALFAMPRIDINE,1,1,False,multiple sclerosis symptom measurement
+CHEMBL285674,ESTAZOLAM,1,1,False,insomnia
+CHEMBL288441,BOSUTINIB,3,0,True,
+CHEMBL3039502,DUVELISIB,3,0,True,
+CHEMBL3039504,NINTEDANIB ESYLATE,2,2,False,idiopathic pulmonary fibrosis; systemic sclerosis
+CHEMBL3039507,SOTAGLIFLOZIN,6,5,False,chronic kidney disease; diabetes mellitus; heart failure; type 1 diabetes mellitus; type 2 diabetes mellitus
+CHEMBL3039545,LUSPATERCEPT,5,4,False,anemia; anemia (phenotype); beta thalassemia; thalassemia
+CHEMBL304087,MERIMEPODIB,1,0,True,
+CHEMBL312448,XYLOMETAZOLINE,2,2,False,Nasal congestion; eye allergy
+CHEMBL3137301,SACUBITRIL,2,2,False,congestive heart failure; heart failure
+CHEMBL3137309,VENETOCLAX,2,0,True,
+CHEMBL313972,MASOPROCOL,2,0,True,
+CHEMBL314854,FINGOLIMOD,3,3,False,multiple sclerosis symptom measurement; primary progressive multiple sclerosis; relapsing-remitting multiple sclerosis
+CHEMBL3181947,BROMFENAC SODIUM,3,3,False,Ocular pain; cataract; inflammation
+CHEMBL3185958,CLOMIPHENE CITRATE,4,4,False,female infertility; hemorrhage; infertility disorder; polycystic ovary syndrome
+CHEMBL3187723,BINIMETINIB,3,0,True,
+CHEMBL3188267,CAPMATINIB,2,0,True,
+CHEMBL321582,BUCINDOLOL,0,0,False,
+CHEMBL3261331,RESMETIROM,2,2,False,cirrhosis of liver; non-alcoholic fatty liver
+CHEMBL32800,FENOTEROL,2,2,False,Airway obstruction; asthma
+CHEMBL328190,LASOFOXIFENE,2,2,False,osteoporosis; postmenopausal osteoporosis
+CHEMBL328560,SULTHIAME,1,1,False,epilepsy
+CHEMBL3301582,POLATUZUMAB VEDOTIN,3,0,True,
+CHEMBL3301589,ENFORTUMAB VEDOTIN,3,0,True,
+CHEMBL3301607,FILGOTINIB,1,1,False,rheumatoid arthritis
+CHEMBL3301611,AMIFAMPRIDINE PHOSPHATE,4,3,False,Muscle weakness; congenital myasthenic syndrome; myasthenia gravis
+CHEMBL3349607,PASIREOTIDE,2,2,False,ACTH-dependent Cushing syndrome; acromegaly
+CHEMBL3353410,OSIMERTINIB,2,0,True,
+CHEMBL3358920,ETRASIMOD,1,1,False,ulcerative colitis
+CHEMBL3402762,TEPOTINIB,2,0,True,
+CHEMBL341812,IBUFENAC,0,0,False,
+CHEMBL3426621,RIPASUDIL,1,1,False,glaucoma
+CHEMBL343448,ROMIDEPSIN,5,0,True,
+CHEMBL345524,ANTRAFENINE,0,0,False,
+CHEMBL354077,AMIFAMPRIDINE,14,9,False,autoimmune disease; autoimmune disorder of the nervous system; congenital myasthenic syndrome; immune system disorder; myasthenia gravis; nervous system disorder
+CHEMBL3544909,CALCIFEDIOL,4,4,False,chronic kidney disease; parathyroid gland disorder; secondary hyperparathyroidism; vitamin D deficiency
+CHEMBL3544910,MOTEXAFIN GADOLINIUM,1,0,True,
+CHEMBL3545057,ACETYLDIGITOXIN,2,2,False,cardiovascular disorder; congestive heart failure
+CHEMBL3545058,DEXTROTHYROXINE SODIUM,0,0,False,
+CHEMBL3545063,OSIMERTINIB MESYLATE,1,0,True,
+CHEMBL3545125,MIROGABALIN,1,1,False,neuropathy
+CHEMBL3545132,MIRVETUXIMAB SORAVTANSINE,6,0,True,
+CHEMBL3545189,LANADELUMAB,1,1,False,hereditary angioedema
+CHEMBL3545252,DOCETAXEL,10,0,True,
+CHEMBL3545257,MIROGABALIN BESYLATE,0,0,False,
+CHEMBL3545308,ROCILETINIB,1,0,True,
+CHEMBL3545311,BRIGATINIB,3,0,True,
+CHEMBL3545368,PANOBINOSTAT LACTATE,1,0,True,
+CHEMBL3545376,ERDAFITINIB,4,0,True,
+CHEMBL3545393,XL550,1,1,False,hypertensive disorder
+CHEMBL354541,LOMITAPIDE,2,2,False,Hypercholesterolemia; cardiovascular disorder
+CHEMBL3559672,RAUWOLFIA SERPENTINA,1,1,False,hypertensive disorder
+CHEMBL359744,DOXORUBICIN HYDROCHLORIDE,19,2,False,AIDS; heart failure
+CHEMBL3622821,UPADACITINIB,7,7,False,Crohn disease; ankylosing spondylitis; atopic eczema; psoriatic arthritis; rheumatoid arthritis; temporal arteritis
+CHEMBL363295,TERODILINE,2,2,False,Polyuria; Urinary incontinence
+CHEMBL3647420,PYROTINIB,0,0,False,
+CHEMBL3686884,E-7090,2,0,True,
+CHEMBL3701238,FUTIBATINIB,5,0,True,
+CHEMBL3707226,DEFIBROTIDE SODIUM,2,2,False,hepatic veno-occlusive disease; spondylo-ocular syndrome
+CHEMBL3707235,GEMIGLIPTIN,1,1,False,diabetes mellitus
+CHEMBL3707246,OZANIMOD HYDROCHLORIDE,2,2,False,multiple sclerosis symptom measurement; ulcerative colitis
+CHEMBL3707247,OZANIMOD,3,3,False,multiple sclerosis symptom measurement; relapsing-remitting multiple sclerosis; ulcerative colitis
+CHEMBL3707290,SOMAPACITAN,1,1,False,growth
+CHEMBL3707313,TRIFAROTENE,1,1,False,acne
+CHEMBL3707322,LETIBOTULINUMTOXINA,1,1,False,skin aging
+CHEMBL3707359,DAXIBOTULINUMTOXINA,1,1,False,skin aging
+CHEMBL373742,VASOPRESSIN,4,4,False,Polyuria; Sepsis; diabetes insipidus; enuresis
+CHEMBL376359,ALOGLIPTIN,2,2,False,diabetes mellitus; type 2 diabetes mellitus
+CHEMBL378544,VINBLASTINE SULFATE,4,1,False,fungal infectious disease
+CHEMBL3786343,OLMUTINIB,2,0,True,
+CHEMBL38,TRETINOIN,5,3,False,acne; freckles; hyperpigmentation of the skin
+CHEMBL3833307,SATRALIZUMAB,2,2,False,immune system disorder; neuromyelitis optica
+CHEMBL3833346,TOFERSEN,1,1,False,amyotrophic lateral sclerosis
+CHEMBL38380,FASUDIL,1,1,False,cardiovascular disorder
+CHEMBL3948730,UMBRALISIB,3,0,True,
+CHEMBL396778,SAFINAMIDE,1,1,False,Parkinson disease
+CHEMBL3989562,TERAZOSIN HYDROCHLORIDE,1,0,True,
+CHEMBL3989676,OXYPHENBUTAZONE,5,5,False,Arthralgia; Myalgia; arthritic joint disease; eye inflammation; rheumatic disorder
+CHEMBL3989698,TRANYLCYPROMINE SULFATE,2,2,False,major depressive disorder; melancholia
+CHEMBL3989724,FLURAZEPAM HYDROCHLORIDE,1,1,False,insomnia
+CHEMBL3989740,DOXYCYCLINE HYCLATE,1,1,False,acne
+CHEMBL3989798,FORMOTEROL FUMARATE,4,4,False,asthma; chronic bronchitis; chronic obstructive pulmonary disease; pulmonary emphysema
+CHEMBL3989803,DIPYRONE,2,2,False,Fever; Pain
+CHEMBL3989843,TRANYLCYPROMINE,1,1,False,major depressive disorder
+CHEMBL3989868,TUCATINIB,7,1,False,metastasis
+CHEMBL3989869,UMBRALISIB TOSYLATE,2,0,True,
+CHEMBL3989921,NERATINIB MALEATE,2,0,True,
+CHEMBL3989933,ETRASIMOD ARGININE,1,1,False,ulcerative colitis
+CHEMBL3989937,CAPMATINIB HYDROCHLORIDE,1,0,True,
+CHEMBL3989949,CENOBAMATE,3,3,False,Focal impaired awareness seizure; Seizure; epilepsy
+CHEMBL3989958,IVOSIDENIB,3,0,True,
+CHEMBL404849,SULOCTIDIL,1,1,False,cardiovascular disorder
+CHEMBL405110,METHYLENE BLUE ANHYDROUS,2,1,False,methemoglobinemia
+CHEMBL4066936,VERICIGUAT,2,2,False,cardiovascular disorder; heart failure
+CHEMBL407,FLUMAZENIL,0,0,False,
+CHEMBL408513,BELINOSTAT,3,0,True,
+CHEMBL4085457,RITLECITINIB,1,1,False,alopecia areata
+CHEMBL4094894,CIPEPOFOL,0,0,False,
+CHEMBL4105630,ZURANOLONE,2,2,False,major depressive disorder; postpartum depression
+CHEMBL411,DIETHYLSTILBESTROL,1,0,True,
+CHEMBL41632,TIRATRICOL,1,1,False,thyrotoxicosis
+CHEMBL418995,AMINEPTINE,1,1,False,major depressive disorder
+CHEMBL420,GUANABENZ,1,1,False,hypertensive disorder
+CHEMBL421,SULFASALAZINE,4,4,False,irritable bowel syndrome; juvenile idiopathic arthritis; rheumatoid arthritis; ulcerative colitis
+CHEMBL425,OLSALAZINE,1,1,False,ulcerative colitis
+CHEMBL4279047,VORASIDENIB,3,0,True,
+CHEMBL428647,PACLITAXEL,11,0,True,
+CHEMBL429,LABETALOL,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL4297223,MITAPIVAT SULFATE,1,1,False,familial hemolytic anemia
+CHEMBL4297229,PRABOTULINUMTOXIN A,1,1,False,skin aging
+CHEMBL4297232,DICLOFENAC ETALHYALURONATE SODIUM,0,0,False,
+CHEMBL4297258,FIRMONERTINIB,0,0,False,
+CHEMBL4297507,DELGOCITINIB,2,2,False,atopic eczema; dermatitis
+CHEMBL4297508,DORZAGLIATIN,1,1,False,diabetes mellitus
+CHEMBL4297509,ELACESTRANT,3,0,True,
+CHEMBL4297522,PEMIGATINIB,4,0,True,
+CHEMBL4297526,REMIMAZOLAM,0,0,False,
+CHEMBL4297545,LUTETIUM OXODOTREOTIDE LU-177,2,0,True,
+CHEMBL4297549,HUMAN C1-ESTERASE INHIBITOR,1,1,False,hereditary angioedema
+CHEMBL4297608,ELDECALCITOL,1,1,False,osteoporosis
+CHEMBL4297610,OLUTASIDENIB,2,0,True,
+CHEMBL4297754,FITUSIRAN,0,0,False,
+CHEMBL4297774,AMIVANTAMAB,2,0,True,
+CHEMBL4297830,SOMATROGON,1,1,False,pituitary dwarfism
+CHEMBL4297841,TISOTUMAB VEDOTIN,3,0,True,
+CHEMBL4297844,TRASTUZUMAB DERUXTECAN,4,0,True,
+CHEMBL4297862,BOTULINUM TOXIN TYPE A,5,5,False,benign essential blepharospasm; migraine disorder; overactive bladder; skin aging; urgency urinary incontinence
+CHEMBL4297873,OCTOCOG ALFA,2,2,False,hemophilia; hemophilia A
+CHEMBL4297911,SPESOLIMAB,4,4,False,immune system disorder; psoriasis; psoriasis vulgaris; pustular psoriasis
+CHEMBL4297945,EFMOROCTOCOG ALFA,3,3,False,hemophilia; hemophilia A; hemorrhage
+CHEMBL4298025,ZENOCUTUZUMAB,2,0,True,
+CHEMBL4298088,CETUXIMAB SAROTALOCAN,1,0,True,
+CHEMBL4298150,SIPONIMOD FUMARIC ACID,4,4,False,chronic progressive multiple sclerosis; multiple sclerosis symptom measurement; relapsing-remitting multiple sclerosis; secondary progressive multiple sclerosis
+CHEMBL4298153,NIROGACESTAT HYDROBROMIDE,0,0,False,
+CHEMBL4298167,FILGOTINIB MALEATE,1,1,False,rheumatoid arthritis
+CHEMBL4298178,TRASTUZUMAB DUOCARMAZINE,1,0,True,
+CHEMBL4298185,LONAPEGSOMATROPIN,2,2,False,Growth delay; pituitary dwarfism
+CHEMBL4298189,ELADOCAGENE EXUPARVOVEC,1,1,False,inborn disorder of amino acid metabolism
+CHEMBL4298209,BELANTAMAB MAFODOTIN,2,0,True,
+CHEMBL4299940,MITAPIVAT,1,1,False,Hemolytic anemia
+CHEMBL43,AMSACRINE,1,0,True,
+CHEMBL4303525,OMAVELOXOLONE,1,1,False,Friedreich ataxia
+CHEMBL43064,CINNARIZINE,1,1,False,Vertigo
+CHEMBL434,ISOPROTERENOL,3,3,False,Airway obstruction; Heart block; cardiovascular disorder
+CHEMBL434394,NEBIVOLOL,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL43452,POMALIDOMIDE,3,2,False,immune system disorder; systemic sclerosis
+CHEMBL435298,ESFLURBIPROFEN,5,5,False,Arthralgia; Myalgia; Pain; inflammation; osteoarthritis
+CHEMBL440,THIAMYLAL,0,0,False,
+CHEMBL441,THIOPENTAL,0,0,False,
+CHEMBL442,ERGOTAMINE,2,2,False,Headache; migraine disorder
+CHEMBL443684,NAVITOCLAX,1,0,True,
+CHEMBL44657,ETOPOSIDE,5,0,True,
+CHEMBL447,SECOBARBITAL,0,0,False,
+CHEMBL448,PENTOBARBITAL,1,1,False,insomnia
+CHEMBL449,BUTABARBITAL,1,1,False,insomnia
+CHEMBL450,METHARBITAL,1,1,False,epilepsy
+CHEMBL451,CHLORDIAZEPOXIDE,3,3,False,alcohol dependence; anxiety; anxiety disorder
+CHEMBL452,CLONAZEPAM,3,3,False,Seizure; epilepsy; panic disorder
+CHEMBL452076,CILNIDIPINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL452231,TENIPOSIDE,1,0,True,
+CHEMBL454,BUTALBITAL,4,4,False,Headache; anxiety disorder; drug dependence; migraine disorder
+CHEMBL4558324,LAZERTINIB,2,0,True,
+CHEMBL45816,MIBEFRADIL,2,1,False,cardiovascular disorder
+CHEMBL459,METHYLDOPA,1,1,False,hypertensive disorder
+CHEMBL4594250,NETARSUDIL,3,3,False,glaucoma; ocular hypertension; open-angle glaucoma
+CHEMBL4594251,NETARSUDIL DIMESYLATE,2,2,False,ocular hypertension; open-angle glaucoma
+CHEMBL4594262,AMLODIPINE BENZOATE,1,1,False,hypertensive disorder
+CHEMBL4594273,ELACESTRANT HYDROCHLORIDE,2,0,True,
+CHEMBL4594287,ENSIFENTRINE,1,1,False,chronic obstructive pulmonary disease
+CHEMBL4594288,LEVAMLODIPINE MALEATE,1,1,False,hypertensive disorder
+CHEMBL4594292,TEPOTINIB HYDROCHLORIDE,1,0,True,
+CHEMBL4594301,REMIMAZOLAM BESYLATE,0,0,False,
+CHEMBL4594382,DEURUXOLITINIB PHOSPHATE,1,1,False,alopecia areata
+CHEMBL4594406,LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN,1,0,True,
+CHEMBL4594454,RIPASUDIL HYDROCHLORIDE DIHYDRATE,2,2,False,glaucoma; ocular hypertension
+CHEMBL4594584,"ANTIHEMOPHILIC FACTOR, PEGYLATED (MW 20000) HUMAN SEQUENCE RECOMBINANT",3,3,False,hemophilia; hemophilia A; hemorrhage
+CHEMBL4594603,LONOCTOCOG ALFA,3,3,False,hemophilia; hemophilia A; hemorrhage
+CHEMBL4594605,OMFILOCTOCOG ALFA,0,0,False,
+CHEMBL460291,LACIDIPINE,1,1,False,cardiovascular disorder
+CHEMBL461522,METAMIZOLE,2,2,False,Fever; Pain
+CHEMBL464,ETRETINATE,2,2,False,keratosis; psoriasis
+CHEMBL4650256,ZANIDATAMAB,2,0,True,
+CHEMBL4650299,HEPARIN,6,6,False,Recurrent thrombophlebitis; Varicose veins; Venous thrombosis; blood coagulation disease; eye disorder; hematologic disorder
+CHEMBL4650319,MOBOCERTINIB,2,0,True,
+CHEMBL4650406,LEVILIMAB,1,1,False,immune system disorder
+CHEMBL466659,PENTAERYTHRITOL TETRANITRATE,2,2,False,angina pectoris; cardiovascular disorder
+CHEMBL467,HYDROXYUREA,5,1,False,sickle cell disease
+CHEMBL46740,BAZEDOXIFENE,2,2,False,osteopetrosis; postmenopausal osteoporosis
+CHEMBL468,THALIDOMIDE,2,1,False,immune system disorder
+CHEMBL469,KETOROLAC,2,2,False,eye inflammation; rheumatic disorder
+CHEMBL471,SOTALOL,1,1,False,cardiovascular disorder
+CHEMBL473159,PHLOROGLUCINOL,2,2,False,gastrointestinal disease; urinary system disorder
+CHEMBL475534,NITRENDIPINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL4761468,AUMOLERTINIB,2,0,True,
+CHEMBL477772,PAZOPANIB,2,0,True,
+CHEMBL4802130,BELUMOSUDIL MESYLATE,1,1,False,graft versus host disease
+CHEMBL4802239,MOBOCERTINIB SUCCINATE,1,0,True,
+CHEMBL483254,PANOBINOSTAT,2,0,True,
+CHEMBL484785,CRISABOROLE,1,1,False,atopic eczema
+CHEMBL48582,SAFINAMIDE MESYLATE,1,1,False,Parkinson disease
+CHEMBL49080,CLENBUTEROL,1,1,False,Airway obstruction
+CHEMBL494,ILOPROST,3,3,False,Recurrent thrombophlebitis; pulmonary arterial hypertension; pulmonary hypertension
+CHEMBL499,TIMOLOL,5,5,False,cardiovascular disorder; glaucoma; hypertensive disorder; ocular hypertension; open-angle glaucoma
+CHEMBL499915,CARBENOXOLONE,2,2,False,gastroesophageal reflux disease; peptic ulcer disease
+CHEMBL500,PINDOLOL,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL501867,VINCRISTINE SULFATE,1,0,True,
+CHEMBL502835,NINTEDANIB,7,4,False,idiopathic pulmonary fibrosis; interstitial lung disease; pulmonary fibrosis; systemic sclerosis
+CHEMBL506569,LANATOSIDE C,1,1,False,cardiovascular disorder
+CHEMBL507361,MIRDAMETINIB,3,0,True,
+CHEMBL509,MECLOFENAMIC ACID,4,4,False,Arthralgia; Myalgia; ankylosing spondylitis; rheumatic disorder
+CHEMBL5095050,FINGOLIMOD LAURYL SULFATE,1,1,False,multiple sclerosis symptom measurement
+CHEMBL5095273,DISITAMAB VEDOTIN,0,0,False,
+CHEMBL5095275,EFANESOCTOCOG ALFA,2,2,False,hemophilia A; hemorrhage
+CHEMBL514800,APREMILAST,6,6,False,Behcet disease; Oral ulcer; immune system disorder; psoriasis; psoriasis vulgaris; psoriatic arthritis
+CHEMBL517427,NILVADIPINE,1,1,False,cardiovascular disorder
+CHEMBL5189739,BEROTRALSTAT,1,1,False,hereditary angioedema
+CHEMBL521,IBUPROFEN,23,23,False,Arthralgia; Back pain; Dysmenorrhea; Fever; Headache; Myalgia
+CHEMBL521589,BAMBUTEROL,2,2,False,Airway obstruction; asthma
+CHEMBL521606,NADOLOL,5,5,False,angina pectoris; cardiovascular disorder; hypertensive disorder; myocardial infarction; stroke disorder
+CHEMBL524,METHOXAMINE,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL526,PROPOFOL,0,0,False,
+CHEMBL527,PIROXICAM,7,7,False,Arthralgia; Myalgia; Pain; eye inflammation; osteoarthritis; rheumatic disorder
+CHEMBL531,PERGOLIDE,1,1,False,Parkinson disease
+CHEMBL5314379,VOCLOSPORIN,2,2,False,immune system disorder; lupus nephritis
+CHEMBL5314382,PASIREOTIDE PAMOATE,1,1,False,acromegaly
+CHEMBL5314649,RITLECITINIB TOSYLATE,1,1,False,alopecia areata
+CHEMBL5315049,SITAGLIPTIN FUMARATE,1,1,False,type 2 diabetes mellitus
+CHEMBL5315069,DAMOCTOCOG ALFA PEGOL,2,2,False,hemophilia A; hemorrhage
+CHEMBL5315071,TUROCTOCOG ALFA PEGOL,2,2,False,hemophilia A; hemorrhage
+CHEMBL5315075,SUSOCTOCOG ALFA,2,2,False,hemophilia A; hemorrhage
+CHEMBL5315119,UPADACITINIB HEMIHYDRATE,2,2,False,rheumatoid arthritis; ulcerative colitis
+CHEMBL5315125,DUVELISIB MONOHYDRATE,4,0,True,
+CHEMBL53292,ISOXICAM,1,1,False,osteoarthritis
+CHEMBL53463,DOXORUBICIN,5,0,True,
+CHEMBL538943,VINORELBINE TARTRATE,0,0,False,
+CHEMBL539770,TERODILINE HYDROCHLORIDE,0,0,False,
+CHEMBL544665,FINGOLIMOD HYDROCHLORIDE,1,1,False,multiple sclerosis symptom measurement
+CHEMBL546,OXPRENOLOL,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL547,ISOTRETINOIN,1,1,False,acne
+CHEMBL551978,DROTAVERINE,2,2,False,gastrointestinal disease; irritable bowel syndrome
+CHEMBL553,ERLOTINIB,4,0,True,
+CHEMBL553025,VINORELBINE,1,0,True,
+CHEMBL554,LAPATINIB,3,0,True,
+CHEMBL559,DEXTROTHYROXINE,1,1,False,cardiovascular disorder
+CHEMBL561157,TREPROSTINIL SODIUM,0,0,False,
+CHEMBL563,FLURBIPROFEN,6,6,False,Arthralgia; Miosis; Myalgia; eye inflammation; rheumatic disorder; rheumatoid arthritis
+CHEMBL568,OXAZEPAM,3,3,False,Agitation; anxiety; anxiety disorder
+CHEMBL571,KETOPROFEN,7,7,False,Arthralgia; Dysmenorrhea; Myalgia; Pain; osteoarthritis; rheumatic disorder
+CHEMBL571546,TIRBANIBULIN,1,0,True,
+CHEMBL58,MITOXANTRONE,1,0,True,
+CHEMBL580,LORAZEPAM,4,4,False,anxiety; anxiety disorder; major depressive disorder; status epilepticus
+CHEMBL585,TRIAMTERENE,8,8,False,cardiovascular disorder; cirrhosis of liver; congestive heart failure; edema; hyperaldosteronism; hypertensive disorder
+CHEMBL588,FENOLDOPAM,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL591,ETHCHLORVYNOL,1,1,False,insomnia
+CHEMBL597,PHENTOLAMINE,1,1,False,cardiovascular disorder
+CHEMBL6,INDOMETHACIN,12,12,False,Arthralgia; Myalgia; Pain; Patent ductus arteriosus; ankylosing spondylitis; cardiovascular disorder
+CHEMBL601719,CRIZOTINIB,2,0,True,
+CHEMBL605846,OLODATEROL,2,2,False,Airway obstruction; chronic obstructive pulmonary disease
+CHEMBL6067995,BEROTRALSTAT HYDROCHLORIDE,2,2,False,angioedema; hereditary angioedema
+CHEMBL6068330,NOGAPENDEKIN ALFA INBAKICEPT,0,0,False,
+CHEMBL6068334,SITAGLIPTIN HYDROCHLORIDE MONOHYDRATE,1,1,False,type 2 diabetes mellitus
+CHEMBL6068400,GIVINOSTAT HYDROCHLORIDE,1,1,False,Duchenne muscular dystrophy
+CHEMBL6068423,ESTETROL,2,2,False,menopause; pregnancy
+CHEMBL6068478,LAZERTINIB MESYLATE,1,0,True,
+CHEMBL607400,BRIVARACETAM,3,3,False,Focal impaired awareness seizure; Seizure; epilepsy
+CHEMBL608533,MIDOSTAURIN,6,0,True,
+CHEMBL61006,PHENYLPROPANOLAMINE,2,2,False,Nasal congestion; obesity disorder
+CHEMBL611,TERAZOSIN,1,0,True,
+CHEMBL628,PENTOXIFYLLINE,2,2,False,cardiovascular disorder; intermittent vascular claudication
+CHEMBL631,PROPAFENONE,1,1,False,cardiac arrhythmia
+CHEMBL636,RIVASTIGMINE,3,3,False,Alzheimer disease; Parkinson disease; dementia
+CHEMBL644,TRIMIPRAMINE,1,1,False,major depressive disorder
+CHEMBL646,TRIAZOLAM,1,1,False,insomnia
+CHEMBL647,APRACLONIDINE,1,1,False,glaucoma
+CHEMBL65375,TIPIRACIL HYDROCHLORIDE,2,0,True,
+CHEMBL654,MIRTAZAPINE,3,3,False,depressive disorder; insomnia; major depressive disorder
+CHEMBL655,MIDAZOLAM,3,3,False,Irritability; epilepsy; status epilepticus
+CHEMBL661,ALPRAZOLAM,4,4,False,anxiety; anxiety disorder; generalized anxiety disorder; panic disorder
+CHEMBL6622,ISOSORBIDE DINITRATE,6,6,False,Anal fissure; angina pectoris; cardiovascular disorder; coronary artery disorder; heart failure; hemorrhoid
+CHEMBL673,PARGYLINE,1,1,False,hypertensive disorder
+CHEMBL679,EPINEPHRINE,19,19,False,Airway obstruction; Allergy; Mydriasis; Nasal congestion; allergic disease; allergic rhinitis
+CHEMBL681,ETOMIDATE,0,0,False,
+CHEMBL68117,VOSAROXIN,1,0,True,
+CHEMBL686,MEFENAMIC ACID,2,2,False,Dysmenorrhea; rheumatic disorder
+CHEMBL691,ETHINYL ESTRADIOL,5,4,False,Dysmenorrhea; acne; contraception; endometriosis
+CHEMBL695,TRIMETHADIONE,3,1,False,epilepsy
+CHEMBL696,ETHOSUXIMIDE,1,1,False,epilepsy
+CHEMBL6966,VERAPAMIL,2,2,False,cardiovascular disorder; hypertensive disorder
+CHEMBL697,METHSUXIMIDE,2,2,False,Seizure; epilepsy
+CHEMBL701,BACLOFEN,7,7,False,Rigidity; Spasticity; brain injury; cerebral palsy; multiple sclerosis symptom measurement; spinal cord disorder
+CHEMBL704,MESALAMINE,2,2,False,proctitis; ulcerative colitis
+CHEMBL70418,CLOBAZAM,5,5,False,Lennox-Gastaut syndrome; Seizure; anxiety; anxiety disorder; epilepsy
+CHEMBL705,ALITRETINOIN,3,1,False,atopic eczema
+CHEMBL707,DOXAZOSIN,1,1,False,hypertensive disorder
+CHEMBL709,ALFUZOSIN,1,0,True,
+CHEMBL710,FINASTERIDE,4,2,False,androgenetic alopecia; hypotrichosis
+CHEMBL714,ALBUTEROL,3,3,False,Airway obstruction; asthma; chronic obstructive pulmonary disease
+CHEMBL723,CARVEDILOL,5,5,False,cardiovascular disorder; congestive heart failure; heart failure; hypertensive disorder; myocardial infarction
+CHEMBL727,THIOGUANINE,3,0,True,
+CHEMBL730,NITROGLYCERIN,10,10,False,Pain; angina pectoris; cardiovascular disorder; congestive heart failure; coronary artery disorder; diabetic foot
+CHEMBL738,THIOPENTAL SODIUM,0,0,False,
+CHEMBL7413,METHOHEXITAL,0,0,False,
+CHEMBL753,PHENOXYBENZAMINE,1,1,False,cardiovascular disorder
+CHEMBL75435,DEXKETOPROFEN,3,3,False,Arthralgia; Myalgia; rheumatic disorder
+CHEMBL760,ANAGRELIDE,3,1,False,Thrombocytosis
+CHEMBL761,NAPHAZOLINE,3,3,False,Nasal congestion; Pruritus; eye allergy
+CHEMBL762,OXYMETAZOLINE,3,3,False,Nasal congestion; eye allergy; eye inflammation
+CHEMBL768,ESMOLOL,1,1,False,cardiovascular disorder
+CHEMBL770,TOLAZOLINE,4,4,False,Arthralgia; Myalgia; cardiovascular disorder; pulmonary hypertension
+CHEMBL776,METAPROTERENOL,1,1,False,Airway obstruction
+CHEMBL778,DEXMEDETOMIDINE,1,1,False,Irritability
+CHEMBL786,TAMOXIFEN CITRATE,1,0,True,
+CHEMBL797,PHENSUXIMIDE,1,1,False,epilepsy
+CHEMBL799,CILOSTAZOL,2,2,False,Recurrent thrombophlebitis; intermittent vascular claudication
+CHEMBL802,MINOXIDIL,2,2,False,hypertensive disorder; hypotrichosis
+CHEMBL81,RALOXIFENE,2,2,False,osteoporosis; postmenopausal osteoporosis
+CHEMBL83,TAMOXIFEN,2,0,True,
+CHEMBL83063,RITODRINE,0,0,False,
+CHEMBL836,TAMSULOSIN,1,0,True,
+CHEMBL839,CARTEOLOL,3,3,False,cardiovascular disorder; glaucoma; ocular hypertension
+CHEMBL844,BRIMONIDINE,4,4,False,eye allergy; glaucoma; ocular hypertension; skin disorder
+CHEMBL846,CALCITRIOL,5,5,False,Hypocalcemia; chronic kidney disease; hypoparathyroidism; psoriasis; psoriasis vulgaris
+CHEMBL848,LENALIDOMIDE,6,2,False,anemia; immune system disorder
+CHEMBL856,PRIMIDONE,1,1,False,epilepsy
+CHEMBL862,GUANFACINE,2,2,False,attention deficit-hyperactivity disorder; hypertensive disorder
+CHEMBL86304,MOCLOBEMIDE,2,2,False,depressive disorder; major depressive disorder
+CHEMBL866,MYCOPHENOLIC ACID,2,2,False,Crohn disease; immune system disorder
+CHEMBL877,TRANEXAMIC ACID,4,4,False,Menorrhagia; blood coagulation disease; hemophilia A; hemorrhage
+CHEMBL88055,RIMITEROL,2,2,False,Airway obstruction; asthma
+CHEMBL887,RASAGILINE,1,1,False,Parkinson disease
+CHEMBL888,GEMCITABINE,2,0,True,
+CHEMBL89598,VIGABATRIN,5,5,False,Focal impaired awareness seizure; complex partial epilepsy; epilepsy; focal epilepsy; infantile spasms
+CHEMBL898,DIFLUNISAL,5,5,False,Fever; Pain; hereditary ATTR amyloidosis; osteoarthritis; rheumatoid arthritis
+CHEMBL90555,VINCRISTINE,1,0,True,
+CHEMBL917,FLOXURIDINE,2,0,True,
+CHEMBL92401,IPRONIAZID,1,1,False,major depressive disorder
+CHEMBL926,DOBUTAMINE,2,2,False,cardiovascular disorder; heart failure
+CHEMBL931,HALOTHANE,0,0,False,
+CHEMBL932,DIPYRIDAMOLE,4,4,False,Recurrent thrombophlebitis; coronary artery disorder; hypertensive disorder; stroke disorder
+CHEMBL939,GEFITINIB,3,0,True,
+CHEMBL940,GABAPENTIN,6,6,False,Focal impaired awareness seizure; Focal-onset seizure; Seizure; epilepsy; neuralgia; restless legs syndrome
+CHEMBL94081,ALCLOFENAC,2,2,False,rheumatic disorder; rheumatoid arthritis
+CHEMBL945,AMILORIDE,2,2,False,cardiovascular disorder; congestive heart failure
+CHEMBL95,TACRINE,2,2,False,Alzheimer disease; dementia
+CHEMBL956,SUPROFEN,2,2,False,Miosis; rheumatic disorder
+CHEMBL95889,BETAINE,3,3,False,homocystinuria; inborn errors of metabolism; major depressive disorder
+CHEMBL962,EPOPROSTENOL SODIUM,3,3,False,idiopathic pulmonary arterial hypertension; pulmonary arterial hypertension; pulmonary hypertension
+CHEMBL964,DISULFIRAM,2,2,False,alcohol dependence; parasitic infectious disease
+CHEMBL967,TEMAZEPAM,1,1,False,insomnia
+CHEMBL968,FLURAZEPAM,1,1,False,insomnia
+CHEMBL969,PRAZEPAM,2,2,False,anxiety; anxiety disorder
+CHEMBL970,HALAZEPAM,2,2,False,anxiety; anxiety disorder
+CHEMBL971,PENTOBARBITAL SODIUM,0,0,False,
+CHEMBL972,SELEGILINE,2,2,False,Parkinson disease; major depressive disorder
+CHEMBL979,MEPROBAMATE,3,3,False,anxiety; anxiety disorder; malaria
+CHEMBL98,VORINOSTAT,3,0,True,

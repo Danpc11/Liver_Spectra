@@ -905,3 +905,21 @@ Limits. The list is mechanical: it holds cytotoxic drugs, toxins and pairs in wh
 and ITGAV, doxycycline and MMP7). The direction of expression is not a causal effect: a gene can rise as a response that protects. Open
 Targets marks a trial in MASLD or MASH only when the indication is annotated; the absence of the mark is not the absence of a trial.
 Nothing is tested in step 64. It is a list of hypotheses.
+Labels: the late segment reads "F2 to F4" in Fig. 3A and Fig. 6A, and the legend of Fig. 3E names the NR1H4 regulon as FXR, without a drug.
+
+## ext-v0.32.0: repair of the figure script, uniform labels, repositioning panel without oncology-only drugs
+
+Repair. The edit of ext-v0.31.0 removed by mistake the block of `58_main_figures.py` that draws Fig. 4 (block 3) and left the method
+notes of Fig. 6 in the block of the supplementary figure of the activity programme. The file `Fig4_other_layers` of the repository was
+not affected, because nothing redrew it, but the script of ext-v0.31.0 could not draw it. The block is back, taken from ext-v0.29.0, and
+all the figures of the script were drawn again with it.
+
+Labels. Fig. 4 says "Remodelling" and "Remodelling genes" where it said "Fibrosis" and "Fibrosis genes". The late segment reads "F2-F4"
+in Fig. 1B and in the twelve panels of Fig. 2. The layer labels of Fig. 1C sit next to the names of the data sets.
+
+Step 64. `64b` asked Open Targets for the approved indications of the 835 approved drugs of Table_RP0 (`rerun/b64/Table_RP0b`): 160 have
+only cancers among them ("oncology only") and 88 have no approved indication listed. Step 64 marks them in RP1 and counts apart, in RP2,
+the drugs outside oncology. Candidate targets with a drug approved outside oncology: 17 of 20 in the activity component and 32 of 40 in
+the remodelling component. Fig. 6C shows those 17 and the 20 of the 32 with the largest z, and names only drugs outside oncology. The
+mark follows the annotation of Open Targets: a cytotoxic drug with one approved indication that is not a cancer stays (doxorubicin,
+fluorouracil).

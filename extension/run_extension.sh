@@ -72,7 +72,7 @@ fi
 # curated list of drugs for MASH on the two components (step 60)
 python $S/60_curated_drugs_on_components.py $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HERE/metadata/curated_mash_drugs.csv $HERE/results/block5/Table_E0_open_targets_drugs_targets.csv $OUT/b60 $ROOT
 RP0=${RP0:-$HERE/results/rerun/b64/Table_RP0_open_targets_drugs_of_robust_genes.csv}
-python $S/64_repositioning_candidates.py $Q/b21/Table_D1_two_axes_meta_per_gene.csv $RP0 $HERE/results/block5/Table_E0_open_targets_drugs_targets.csv $OUT/b60/Table_T9_curated_drugs_on_components.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $OUT/b64
+python $S/64_repositioning_candidates.py $Q/b21/Table_D1_two_axes_meta_per_gene.csv $RP0 ${RP0%_open_targets_drugs_of_robust_genes.csv}b_approved_indications_of_the_drugs.csv $HERE/results/block5/Table_E0_open_targets_drugs_targets.csv $OUT/b60/Table_T9_curated_drugs_on_components.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $OUT/b64
 # biology of the two phases (step 62) and Fig. 3
 if [ -n "${COLLECTRI:-}" ] && [ -f $OUT/b53/Table_G2_regulon_activity_t.csv ] && [ -f $OUT/b55/Table_ME3_promoter_per_gene.csv ]; then
   python $S/62_biology_of_the_two_phases.py $B $Q/b21/Table_D1_two_axes_meta_per_gene.csv $COLLECTRI $HERE/metadata/phase_signatures.csv $HERE/metadata/programmes_and_drugs.csv $OUT/b60/Table_T9_curated_drugs_on_components.csv $OUT/b52/Table_RM3_reversal_per_gene.csv.gz $OUT/b53/Table_G2_regulon_activity_t.csv $OUT/b55/Table_ME3_promoter_per_gene.csv $OUT/b51/Table_K3c_promoter_per_gene.csv $OUT/b62
