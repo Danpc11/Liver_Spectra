@@ -991,3 +991,13 @@ commit of ext-v0.33.0 replaced this README with an earlier copy:
 - `environment.yml` lists `h5py` (step 63a).
 - Test suite in `tests/` (see the main README). Step 66 and the tables of `supplementary_tables/` are checked as well: step 66
   rerun from the shipped inputs reproduces `results/rerun/b66`, and each numbered table is an exact copy of its source.
+
+## v2.1.1: final figures; drug names in step 64 (2026-12-05)
+
+`manuscript_figures/` holds the six main figures in their final form, with the schematics of Figs. 1A, 3D and 5A drawn outside the scripts.
+
+Step 64 counted salts and esters of one drug once by keeping the first word of the name. That cut METHYLENE BLUE to "Methylene" in
+Fig. 6C and merged different drugs (SODIUM NITROPRUSSIDE with SODIUM OXYBATE; two biologics named HUMAN ...). It now drops only the
+trailing words that name the form (HYDROCHLORIDE, SODIUM, MESYLATE, ANHYDROUS, ...). Table_RP2 changes in drug names and in two
+counts (IMPDH1 6 to 7 and PTGS1 49 to 50 approved drugs); the candidate targets and the counts with a drug outside oncology are the
+same. Fig. 6 was redrawn and `supplementary_tables/Table_S8` copied again.

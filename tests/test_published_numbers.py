@@ -132,3 +132,11 @@ def test_step_66_reproduces_its_tables(tmp_path):
     t = 'Table_ME3_per_gene_REML_HK.csv.gz'
     new, old = (pd.read_csv(d / t, header=[0, 1], index_col=0) for d in (tmp_path, EXT / 'rerun/b66'))
     pd.testing.assert_frame_equal(new, old, check_exact=False, rtol=1e-9, atol=1e-12)
+
+
+def test_repositioning_drug_names_are_whole():
+    """Salts are merged, drug names are not cut (up to ext-v0.34.0 METHYLENE BLUE was shown as METHYLENE)."""
+    t = pd.read_csv(EXT / 'rerun/b64/Table_RP2_repositioning_candidates_per_target.csv')
+    names = {n.strip() for x in t['approved drugs'].dropna() for n in x.replace(' ...', '').split(';')}
+    assert 'METHYLENE BLUE' in names and 'METHYLENE' not in names
+    assert not [n for n in names if n.split()[-1] in {'HYDROCHLORIDE', 'SODIUM', 'MESYLATE', 'SULFATE', 'ANHYDROUS'}]

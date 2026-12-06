@@ -41,7 +41,27 @@ for _, r in A.iterrows():
 RP1 = pd.DataFrame(rows); ts, fdr = RM['bariatric surgery, NASH resolved | t'], RM['bariatric surgery, NASH resolved | FDR']
 RP1['after bariatric surgery: paired t'] = ts.reindex(RP1.gene_id).round(2).values; RP1['after bariatric surgery: FDR'] = fdr.reindex(RP1.gene_id).map(lambda p: float('%.3g' % p) if p == p else np.nan).values
 RP1.to_csv(f'{OUT}/Table_RP1_approved_drug_target_pairs.csv', index=False)
-base = lambda n: n.split(' ')[0]  # salts and esters of one drug count once
+# Salts, esters and hydrates of one drug count once: drop trailing words that name the form, not the drug. (Up to ext-v0.34.0 the
+# first word was kept, which merged different drugs, SODIUM NITROPRUSSIDE and SODIUM OXYBATE, and cut METHYLENE BLUE to METHYLENE.)
+FORM = {'HYDROCHLORIDE', 'DIHYDROCHLORIDE', 'HYDROBROMIDE', 'SODIUM', 'DISODIUM', 'TETRASODIUM', 'POTASSIUM', 'DIPOTASSIUM', 'CALCIUM',
+        'MAGNESIUM', 'SULFATE', 'MESYLATE', 'DIMESYLATE', 'ESYLATE', 'BESYLATE', 'TOSYLATE', 'DITOSYLATE', 'MALEATE', 'DIMALEATE', 'CITRATE',
+        'TARTRATE', 'BITARTRATE', 'FUMARATE', 'PHOSPHATE', 'DIPHOSPHATE', 'ACETATE', 'BENZOATE', 'SUCCINATE', 'LACTATE', 'PAMOATE',
+        'TROMETHAMINE', 'XINAFOATE', 'TRIFENATATE', 'HYCLATE', 'LYSINE', 'ARGININE', 'EPOLAMINE', 'S-MALATE', 'CYPIONATE', 'VALERATE',
+        'PIVALATE', 'ANHYDROUS', 'MONOHYDRATE', 'HEMIHYDRATE', 'DIHYDRATE', 'POLISTIREX'}
+FORM2 = (' FUMARIC ACID', ' DIMETHYL SULFOXIDE', ' LAURYL SULFATE')
+
+
+def base(n):
+    n = n.upper()
+    for f in FORM2:
+        if n.endswith(f):
+            n = n[:-len(f)]
+    w = n.split()
+    while len(w) > 1 and w[-1] in FORM:
+        w = w[:-1]
+    return ' '.join(w)
+
+
 C = RP1[RP1.candidate]; rows = []
 for (t, comp), d in C.groupby(['target', 'component']):
     names = sorted({base(n) for n in d.drug[~d['oncology only']]}) + sorted({base(n) for n in d.drug[d['oncology only']]} - {base(n) for n in d.drug[~d['oncology only']]}); nonc = len({base(n) for n in d.drug[~d['oncology only']]}); new = sorted({base(n) for n in d.drug[~d['trial in MASLD or MASH (Open Targets) or in the curated list']]}); f = d.iloc[0]

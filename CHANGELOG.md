@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.1.1 (2026-12-05)
+* `extension/manuscript_figures/`: the six main figures in their final form, with the schematics of Figs. 1A, 3D and 5A; Figs. 2, 4 and 6
+  are copies of `results/rerun/b58`. The README shows these figures.
+* Step 64: salts and hydrates of one drug are merged by dropping the words that name the form; until now the first word was kept,
+  which cut METHYLENE BLUE to "Methylene" in Fig. 6C and merged different drugs (SODIUM NITROPRUSSIDE and SODIUM OXYBATE). Table_RP2
+  (and its copy, Table S8) changes only in drug names and in the counts of two targets (IMPDH1 6 to 7, PTGS1 49 to 50 approved
+  drugs); the 20 and 40 candidate targets, and the 17 and 32 with a drug outside oncology, do not change. Fig. 6 redrawn.
+* Tests: Figs. 2, 4 and 6 of `manuscript_figures` are identical to the script output; drug names in Table_RP2 are whole.
+
 ## v2.1.0 (2026-12-05)
 The repository at ext-v0.34.0, with the repairs and tests of v2.0.0. Numbers of earlier steps do not change.
 

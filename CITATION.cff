@@ -8,7 +8,7 @@ abstract: >-
   fibrosis stage from a metabolic-activity component that follows NAS, replicates the contrast in liver and
   plasma proteomes, H3K27ac and DNA methylation, describes stage-resolved trajectories with a change of slope
   at F2, their reversal after intervention, and the drugs and repositioning candidates that act on each component.
-version: "v2.1.0"
+version: "v2.1.1"
 date-released: "2026-12-05"
 license: MIT
 authors:

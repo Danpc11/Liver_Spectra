@@ -200,12 +200,23 @@ def test_every_csv_has_one_width():
     assert not bad
 
 
+FIGS = ['Fig1_two_components', 'Fig2_two_phases', 'Fig3_biology_of_the_two_phases', 'Fig4_other_layers', 'Fig5_reversal',
+        'Fig6_where_the_drugs_act']
+
+
 def test_main_figures_of_the_manuscript_exist():
-    b58 = ROOT / 'extension' / 'results' / 'rerun' / 'b58'
-    for stem in ['Fig1_two_components', 'Fig2_two_phases', 'Fig3_biology_of_the_two_phases', 'Fig4_other_layers',
-                 'Fig5_reversal', 'Fig6_where_the_drugs_act']:
-        for ext in ('pdf', 'png'):
-            assert (b58 / f'{stem}.{ext}').exists(), f'{stem}.{ext}'
+    for folder in ('results/rerun/b58', 'manuscript_figures'):
+        for stem in FIGS:
+            for ext in ('pdf', 'png'):
+                assert (ROOT / 'extension' / folder / f'{stem}.{ext}').exists(), f'{folder}/{stem}.{ext}'
+
+
+@pytest.mark.parametrize('stem', ['Fig2_two_phases', 'Fig4_other_layers', 'Fig6_where_the_drugs_act'])
+def test_manuscript_figures_without_schematics_are_the_script_output(stem):
+    """Figs. 2, 4 and 6 have no schematic: the final file must be the one the scripts drew (an older copy is caught here)."""
+    import filecmp
+    for ext in ('pdf', 'png'):
+        assert filecmp.cmp(ROOT / 'extension/results/rerun/b58' / f'{stem}.{ext}', ROOT / 'extension/manuscript_figures' / f'{stem}.{ext}', shallow=False)
 
 
 def test_numbered_supplementary_tables_are_copies_of_their_sources():

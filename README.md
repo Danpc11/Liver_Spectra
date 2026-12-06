@@ -19,7 +19,8 @@ that share code and data:
 | **Main pipeline** (v1.0.0) | 437 biopsies of three cohorts; scRNA-seq, snRNA-seq, GTEx, eQTL, GWAS | positional spectra of the transcriptome, cell composition across stages, an F4 mechanotransduction signature | `scripts/`, `results/` |
 | **Extension** (steps 19 to 67) | 812 biopsies of eight cohorts; liver and plasma proteomes, H3K27ac, DNA methylation, paired biopsies, single-nucleus atlas | a remodelling component that follows stage and an activity component that follows NAS; their two phases, reversal and drug targets | `extension/` |
 
-The figures of the manuscript are drawn by the extension (step 58), from the primary model of step 44.
+The figures of the manuscript are drawn by the extension (step 58), from the primary model of step 44; the final
+versions, with their schematics, are in `extension/manuscript_figures/`.
 `extension/results/primary` holds the numbers to quote.
 
 ---
@@ -59,8 +60,8 @@ signature, neighbouring genes and shared eQTLs) are summarised under [Main pipel
 
 | | | |
 | --- | --- | --- |
-| [![Fig. 1](extension/results/rerun/b58/Fig1_two_components.png)](extension/results/rerun/b58/Fig1_two_components.pdf) **Fig. 1** Two components | [![Fig. 2](extension/results/rerun/b58/Fig2_two_phases.png)](extension/results/rerun/b58/Fig2_two_phases.pdf) **Fig. 2** Two phases | [![Fig. 3](extension/results/rerun/b58/Fig3_biology_of_the_two_phases.png)](extension/results/rerun/b58/Fig3_biology_of_the_two_phases.pdf) **Fig. 3** Biology of the two phases |
-| [![Fig. 4](extension/results/rerun/b58/Fig4_other_layers.png)](extension/results/rerun/b58/Fig4_other_layers.pdf) **Fig. 4** Other layers | [![Fig. 5](extension/results/rerun/b58/Fig5_reversal.png)](extension/results/rerun/b58/Fig5_reversal.pdf) **Fig. 5** What reverts | [![Fig. 6](extension/results/rerun/b58/Fig6_where_the_drugs_act.png)](extension/results/rerun/b58/Fig6_where_the_drugs_act.pdf) **Fig. 6** Where the drugs act |
+| [![Fig. 1](extension/manuscript_figures/Fig1_two_components.png)](extension/manuscript_figures/Fig1_two_components.pdf) **Fig. 1** Two components | [![Fig. 2](extension/manuscript_figures/Fig2_two_phases.png)](extension/manuscript_figures/Fig2_two_phases.pdf) **Fig. 2** Two phases | [![Fig. 3](extension/manuscript_figures/Fig3_biology_of_the_two_phases.png)](extension/manuscript_figures/Fig3_biology_of_the_two_phases.pdf) **Fig. 3** Biology of the two phases |
+| [![Fig. 4](extension/manuscript_figures/Fig4_other_layers.png)](extension/manuscript_figures/Fig4_other_layers.pdf) **Fig. 4** Other layers | [![Fig. 5](extension/manuscript_figures/Fig5_reversal.png)](extension/manuscript_figures/Fig5_reversal.pdf) **Fig. 5** What reverts | [![Fig. 6](extension/manuscript_figures/Fig6_where_the_drugs_act.png)](extension/manuscript_figures/Fig6_where_the_drugs_act.pdf) **Fig. 6** Where the drugs act |
 
 Supplementary figures of the manuscript (all under `extension/results/rerun/`):
 
@@ -137,6 +138,7 @@ extension/
     scripts/                     steps 19-67; ext_common.py (loaders), ext_stats.py (statistics), ext_fig.py, ext_opentargets.py
     run_extension.sh             launcher of steps 21b-67; fetch_inputs.sh downloads the GEO inputs
     metadata/                    sample annotation, curated drugs, signatures and programmes
+    manuscript_figures/          the six main figures in their final form, with their schematics
     supplementary_tables/        tables cited in the manuscript, named by their number (step 67)
     results/primary/             every step on the primary model: the numbers to quote
     results/rerun/b19-b66/       tables and figures of each step, including the figures of the manuscript (b58)
