@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![tests](https://github.com/Danpc11/Liver_Spectra/actions/workflows/tests.yml/badge.svg)](https://github.com/Danpc11/Liver_Spectra/actions/workflows/tests.yml)
-[![DOI](https://img.shields.io/badge/DOI-pending-lightgrey)](#citation)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24886357.svg)](https://doi.org/10.5281/zenodo.24886357)
 
 [![Graphical abstract](extension/manuscript_figures/Graphical_Abstract_MASLD.png)](extension/manuscript_figures/Graphical_Abstract_MASLD.pdf)
 
@@ -220,8 +220,9 @@ cite the archived software release below.
 
 ## Citation
 
-The release is archived on Zenodo (DOI to be added on publication of the release). A machine-readable citation is in
-[`CITATION.cff`](CITATION.cff), which GitHub exposes through *Cite this repository*.
+Software: Torres-Pantoja SM, Violante-Soria V, Tovar H, Pérez-Calixto MP, Vázquez-Victorio G, Cervera A, Pérez-Calixto D.
+*Liver_Spectra* (v2.1.2). Zenodo; 2026. [doi:10.5281/zenodo.24886357](https://doi.org/10.5281/zenodo.24886357).
+A machine-readable citation is in [`CITATION.cff`](CITATION.cff), which GitHub exposes through *Cite this repository*.
 
 ---
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+* Zenodo DOI of v2.1.2 (10.5281/zenodo.24886357) in the README badge, the citation and CITATION.cff.
+
 ## v2.1.2 (2026-12-05)
 * Graphical abstract (`extension/manuscript_figures/Graphical_Abstract_MASLD`, PDF and PNG), shown at the top of the README.
 

@@ -9,6 +9,7 @@ abstract: >-
   plasma proteomes, H3K27ac and DNA methylation, describes stage-resolved trajectories with a change of slope
   at F2, their reversal after intervention, and the drugs and repositioning candidates that act on each component.
 version: "v2.1.2"
+doi: "10.5281/zenodo.24886357"
 date-released: "2026-12-05"
 license: MIT
 authors:
@@ -37,3 +38,7 @@ authors:
     affiliation: "Instituto Nacional de Medicina Genomica (INMEGEN)"
 keywords: [MASLD, liver fibrosis, tissue remodelling, cell composition, metabolic activity, drug repositioning, gene order, local co-expression, eQTL, DNA methylation, H3K27ac]
 repository-code: "https://github.com/Danpc11/Liver_Spectra"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24886357"
+    description: "Zenodo archive of release v2.1.2"
