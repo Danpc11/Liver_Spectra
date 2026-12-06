@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.1.2 (2026-12-05)
+* Graphical abstract (`extension/manuscript_figures/Graphical_Abstract_MASLD`, PDF and PNG), shown at the top of the README.
+
 ## v2.1.1 (2026-12-05)
 * `extension/manuscript_figures/`: the six main figures in their final form, with the schematics of Figs. 1A, 3D and 5A; Figs. 2, 4 and 6
   are copies of `results/rerun/b58`. The README shows these figures.

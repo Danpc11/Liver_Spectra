@@ -6,6 +6,8 @@
 [![tests](https://github.com/Danpc11/Liver_Spectra/actions/workflows/tests.yml/badge.svg)](https://github.com/Danpc11/Liver_Spectra/actions/workflows/tests.yml)
 [![DOI](https://img.shields.io/badge/DOI-pending-lightgrey)](#citation)
 
+[![Graphical abstract](extension/manuscript_figures/Graphical_Abstract_MASLD.png)](extension/manuscript_figures/Graphical_Abstract_MASLD.pdf)
+
 ---
 
 ## What this is

@@ -205,6 +205,8 @@ FIGS = ['Fig1_two_components', 'Fig2_two_phases', 'Fig3_biology_of_the_two_phase
 
 
 def test_main_figures_of_the_manuscript_exist():
+    for ext in ('pdf', 'png'):
+        assert (ROOT / 'extension' / 'manuscript_figures' / f'Graphical_Abstract_MASLD.{ext}').exists()
     for folder in ('results/rerun/b58', 'manuscript_figures'):
         for stem in FIGS:
             for ext in ('pdf', 'png'):
