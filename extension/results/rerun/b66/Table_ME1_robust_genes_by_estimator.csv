@@ -1,0 +1,17 @@
+model,estimator,genes tested,FDR < 0.05,robust genes,"of the robust genes of the primary analysis, still robust","the same, %","of them with the same sign, %","of the robust genes of the primary analysis, nominal (P < 0.05)"
+"stage, not adjusted",DL,13213,2801,1567,1567,100.0,100.0,1567
+"stage, not adjusted",REML,13213,2824,1550,1531,97.7,100.0,1567
+"stage, not adjusted","REML, Hartung-Knapp",13213,892,653,653,41.7,100.0,1535
+"stage, not adjusted","REML, Hartung-Knapp truncated",13213,419,396,396,25.3,100.0,1533
+"stage, adjusted",DL,13213,149,61,61,100.0,100.0,61
+"stage, adjusted",REML,13213,156,61,58,95.1,100.0,61
+"stage, adjusted","REML, Hartung-Knapp",13213,1,0,0,0.0,,61
+"stage, adjusted","REML, Hartung-Knapp truncated",13213,0,0,0,0.0,,61
+"NAS, not adjusted",DL,13213,1695,579,579,100.0,100.0,579
+"NAS, not adjusted",REML,13213,1730,579,571,98.6,100.0,579
+"NAS, not adjusted","REML, Hartung-Knapp",13213,26,15,15,2.6,100.0,576
+"NAS, not adjusted","REML, Hartung-Knapp truncated",13213,0,0,0,0.0,,576
+"NAS, adjusted (activity)",DL,13213,1274,440,440,100.0,100.0,440
+"NAS, adjusted (activity)",REML,13213,1253,441,428,97.3,100.0,440
+"NAS, adjusted (activity)","REML, Hartung-Knapp",13213,1,1,1,0.2,100.0,439
+"NAS, adjusted (activity)","REML, Hartung-Knapp truncated",13213,0,0,0,0.0,,439

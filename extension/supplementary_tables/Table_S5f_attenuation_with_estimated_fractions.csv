@@ -1,0 +1,7 @@
+composition term in the model,effect,genes,robust genes without a composition term,robust genes with it,effect left (slope of adjusted z on unadjusted z),"median ratio of adjusted to unadjusted effect, robust genes",Spearman rho of adjusted z between the two models,robust in both
+marker scores,stage,13062,2443.0,31.0,0.226,0.186,,
+marker scores,NAS,13062,477.0,345.0,0.805,0.759,,
+estimated fractions,stage,13062,2443.0,99.0,0.278,0.231,,
+estimated fractions,NAS,13062,477.0,306.0,0.83,0.828,,
+agreement of the two adjusted models,stage,13062,,,,,0.873,23.0
+agreement of the two adjusted models,NAS,13062,,,,,0.909,187.0

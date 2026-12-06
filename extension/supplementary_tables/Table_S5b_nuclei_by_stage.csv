@@ -1,0 +1,12 @@
+class,denominator,patients,"healthy donors, median","F0, median (n = 3)","F1, median (n = 9)","F2, median (n = 12)","F3, median (n = 12)","F4, median (n = 9)",Spearman rho with stage,P,"F0 to F2 against F3 and F4, Mann-Whitney P","rho, biopsies only (no explants)","P, biopsies only",direction of the bulk marker score with stage (step 57)
+Hepatocyte,% of nuclei,45,53.1,92.3,46.8,62.1,84.9,79.5,-0.03,0.828,0.641,0.04,0.798,falls
+Cholangiocyte,% of nuclei,45,3.1,0.9,3.0,4.1,1.4,8.7,0.23,0.136,0.495,0.07,0.665,rises
+Cholangiocyte,% of non-hepatocyte nuclei,45,5.8,9.7,8.2,12.0,12.9,24.5,0.37,0.0127,0.0621,0.26,0.109,rises
+Endothelium,% of nuclei,45,23.3,5.9,20.2,12.2,7.1,6.5,-0.08,0.585,0.345,-0.08,0.62,no slope detected
+Endothelium,% of non-hepatocyte nuclei,45,51.4,61.2,43.2,34.2,40.8,41.8,-0.19,0.215,0.776,-0.09,0.59,no slope detected
+Stellate cell,% of nuclei,45,5.3,1.3,3.7,2.3,2.4,3.6,0.07,0.665,0.657,0.03,0.854,rises
+Stellate cell,% of non-hepatocyte nuclei,45,11.4,14.1,12.9,4.8,18.3,11.4,0.13,0.377,0.0417,0.2,0.206,rises
+Myeloid,% of nuclei,45,5.6,0.2,2.0,1.4,1.5,2.0,0.14,0.374,0.811,0.02,0.883,no slope detected
+Myeloid,% of non-hepatocyte nuclei,45,12.3,3.7,6.6,6.5,8.1,7.8,0.16,0.309,0.381,0.02,0.927,no slope detected
+Lymphoid,% of nuclei,45,9.6,1.8,10.8,9.5,2.1,2.4,-0.17,0.256,0.0395,-0.2,0.214,rises
+Lymphoid,% of non-hepatocyte nuclei,45,19.1,15.0,22.8,32.2,15.7,12.3,-0.31,0.0386,0.00372,-0.29,0.0726,rises

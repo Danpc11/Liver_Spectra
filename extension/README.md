@@ -947,3 +947,24 @@ held-out score follows the NAS at equal stage in the eight cohorts (0.03 to 0.41
 GSE193080 the activity score does not rise before F2 nor fall after it (change 0.02 and −0.03), and in GSE281797, with six
 patients above F2, it is not estimable with precision (−0.10; −1.09 to 0.88). The cancer context does not produce the hinge;
 it dilutes it.
+
+## ext-v0.34.0: meta-analysis estimator, figure 2 and numbered supplementary tables (steps 66 and 67)
+
+**Meta-analysis estimator** (`scripts/66_meta_analysis_estimator_sensitivity.py`, results in `results/rerun/b66`). The per-cohort
+estimates of the primary model and of the hinge model were pooled again with the REML estimate of the between-cohort variance, and with
+the Hartung-Knapp standard error tested against t with k - 1 degrees of freedom.
+
+- REML with the normal test: 1,550 and 61 robust genes for stage (without and with cell-type scores), 579 and 441 for NAS; 95 to 99 % of
+  the robust genes of the primary analysis remain robust.
+- Hartung-Knapp: 653, 0, 15 and 1 robust genes. With five to eight cohorts this test has little power for a genome-wide FDR; 439 of the
+  440 activity genes and 1,535 of the 1,567 remodelling genes keep P < 0.05 with the same sign. The identity of the gene sets therefore
+  rests on the normal test; the held-out signature of step 65 is the check that does not depend on it.
+- Change of slope at F2 with Hartung-Knapp: activity score -0.72 (-1.11 to -0.32, P = 0.004; q over the 15 scores 0.067), NAS -0.86
+  points (-1.67 to -0.05, P = 0.041), cholangiocyte +0.32 (P = 0.017), macrophage -0.34 (P = 0.040). Estimates unchanged, intervals wider.
+
+**Figure 2** (`scripts/58_main_figures.py`, block 2). The activity panel is titled "Activity score", segment labels use an en dash, and
+P and q are written with two significant digits (powers of ten below 1e-4). The title of panel 1B uses the same format from now on.
+
+**Supplementary tables** (`scripts/67_supplementary_tables.sh`, folder `supplementary_tables/`). Copies of the tables cited in the
+manuscript, named by their number there (order of first citation in the main text); see the README of that folder.
+

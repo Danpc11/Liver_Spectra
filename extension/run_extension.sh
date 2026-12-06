@@ -88,3 +88,6 @@ python $S/63_independent_composition.py $B $Q/b21/Table_D1_two_axes_meta_per_gen
 true
 # Cohort context and held-out signature
 python $S/65_cohort_context_and_held_out_signature.py $B $OUT/b44/primary_per_cohort.pkl $HERE/metadata/phase_signatures.csv $OUT/b65 && python $S/65b_figure_held_out_signature.py $OUT/b65 $OUT/b65
+# Meta-analysis estimator (REML, Hartung-Knapp) and the supplementary tables named by their number in the manuscript
+[ -f $OUT/b57/Table_ST3_per_cohort.csv ] && python $S/66_meta_analysis_estimator_sensitivity.py $OUT/b44/primary_per_cohort.pkl $OUT/b57/Table_ST3_per_cohort.csv $OUT/b66
+[ -f $OUT/b64/Table_RP2_repositioning_candidates_per_target.csv ] && bash $S/67_supplementary_tables.sh $HERE $OUT $Q

@@ -79,6 +79,7 @@ def finish(fig, name, panels):
     fig.savefig(f'{OUT}/{name}.png'); fig.savefig(f'{OUT}/{name}.pdf'); plt.close(fig)
 
 
+sig2 = lambda p: ('%.*f' % (1 - int(np.floor(np.log10(p))), p)) if p >= 1e-4 else (lambda m, e: '%s × 10$^{%d}$' % (m, int(e)))(*('%.0e' % p).split('e'))  # two significant digits; powers of ten below 1e-4 (Fig. 2D)
 pfmt = lambda p: ('P = %.2g' % p) if p >= 1e-4 else ('P = %.0e' % p).replace('e-0', 'e-')
 
 
@@ -126,7 +127,7 @@ if 1 in WHICH:
     # 6. Panel H: effect left (slope of adjusted on unadjusted z; per-gene linear models, eight cohorts) with the cell-type scores and with fractions estimated from an independent single-nucleus atlas (step 63).
     fig = plt.figure(figsize=(WIDTH, 9.7)); P = []; P.append((reserve(fig, 0.3, 0.45, 6.6, 1.45, 'A biopsy is a mixture of cells; two histological readings (NAS and fibrosis stage);\nper-gene model with and without cell-type scores; the two components that result'), 'A', 0))
     ax = AX(fig, 0.72, 2.65, 1.7, 1.55); P.append((ax, 'B', 1)); trajectory(ax, ST3, PO, 'NAS (points)', 'NAS, difference from F0 (points)', title=''); e = ST2[(ST2.score == 'NAS (points)') & (ST2.quantity == 'slope per stage, early, F0 to F2')].iloc[0]; l_ = ST2[(ST2.score == 'NAS (points)') & (ST2.quantity == 'slope per stage, late, F2 to F4')].iloc[0]
-    ax.set_title('F0-F2: %+.2f per stage, %s\nF2-F4: %+.2f per stage, %s' % (e['pooled estimate'], pfmt(e.P), l_['pooled estimate'], pfmt(l_.P)), loc='left', fontsize=7); ax.set_xlabel('Fibrosis stage')
+    ax.set_title('F0–F2: %+.2f per stage, P = %s\nF2–F4: %+.2f per stage, P = %s' % (e['pooled estimate'], sig2(e.P), l_['pooled estimate'], sig2(l_.P)), loc='left', fontsize=7); ax.set_xlabel('Fibrosis stage')
     ax = AX(fig, 4.6, 2.65, 2.35, 1.55); P.append((ax, 'C', 1)); y = np.arange(len(A))[::-1]; left = np.zeros(len(A))
     for s in ST: ax.barh(y, A[s].values, left=left, color=SC[s], height=0.72, label=s, lw=0); left += A[s].values
     for yi, n_ in zip(y, A.n): ax.text(n_ + 5, yi, f'{n_}', va='center', fontsize=6.5)
@@ -155,16 +156,16 @@ if 2 in WHICH:
     # 2. Panels A to C: grey lines are cohorts (stages with 3 patients or more); black is the random-effects pooled difference from F0 with its 95 % interval; the number under each point is the number of cohorts. Titles give the pooled slope per stage from F0 to F2 and from F2 on.
     # 3. Panel D: change of slope at F2 (late minus early) from a hinge model per cohort, score ~ stage + max(stage - 2, 0), pooled over seven cohorts, with 95 % interval, P and Benjamini-Hochberg q over the 15 scores. NAS is in points per stage; the other scores in SD per stage.
     def ttl(sc, name=None):
-        e = ST2[(ST2.score == sc) & (ST2.quantity == 'slope per stage, early, F0 to F2')].iloc[0]; l_ = ST2[(ST2.score == sc) & (ST2.quantity == 'slope per stage, late, F2 to F4')].iloc[0]; return '%s\nF0-F2 %+.2f, F2-F4 %+.2f' % (name or sc, e['pooled estimate'], l_['pooled estimate'])
+        e = ST2[(ST2.score == sc) & (ST2.quantity == 'slope per stage, early, F0 to F2')].iloc[0]; l_ = ST2[(ST2.score == sc) & (ST2.quantity == 'slope per stage, late, F2 to F4')].iloc[0]; return '%s\nF0–F2 %+.2f, F2–F4 %+.2f' % (name or sc, e['pooled estimate'], l_['pooled estimate'])
     fig = plt.figure(figsize=(WIDTH, 9.7)); P = []; XS = [0.72, 3.05, 5.38]; YS = [0.7, 2.33, 3.96, 5.59]; row_ax = {}
     grid = [('Hepatocyte', 'Hepatocyte markers'), ('Stellate cell', 'Stellate cell markers'), ('Cholangiocyte', 'Cholangiocyte markers'), ('Macrophage', 'Macrophage markers'), ('Lymphocyte', 'Lymphocyte markers'), ('Endothelium', 'Endothelium markers'),
-            ('Inflammatory response', None), ('TNFA signalling via NFKB', None), ('Interferon gamma response', None), ('Activity score', 'Activity programme'), ('Epithelial-mesenchymal transition', None), ('Fatty acid metabolism', None)]
+            ('Inflammatory response', None), ('TNFA signalling via NFKB', None), ('Interferon gamma response', None), ('Activity score', None), ('Epithelial-mesenchymal transition', None), ('Fatty acid metabolism', None)]
     for j, (sc, nm) in enumerate(grid):
         ax = AX(fig, XS[j % 3], YS[j // 3], 1.7, 0.95); row_ax.setdefault(j // 3, []).append(ax); trajectory(ax, ST3, PO, sc, 'Difference from F0 (SD)' if j % 3 == 0 else '', title=ttl(sc, nm))
     P += [(row_ax[0][0], 'A', 1), (row_ax[2][0], 'B', 3), (row_ax[3][0], 'C', 4)]; ax = AX(fig, 2.3, 7.3, 2.9, 1.95); P.append((ax, 'D', 5)); t = ST4.sort_values('pooled estimate').reset_index(drop=True); iv = t['95% interval'].str.extract(r'^(-?[\d.]+) to (-?[\d.]+)$').astype(float); qcol = [c for c in t.columns if c.startswith('q (')][0]
     for i, r in t.iterrows():
         sig = r[qcol] < 0.05; ax.plot([iv.loc[i, 0], iv.loc[i, 1]], [i, i], color='k' if sig else GREY, lw=1.2); ax.plot(r['pooled estimate'], i, 'o', ms=4.5, color=(VERM if r['pooled estimate'] > 0 else BLUE) if sig else 'white', mec='k' if sig else GREY, mew=0.8)
-        ax.text(1.02, i, '%s, q = %.2g' % (pfmt(r.P), r[qcol]), transform=ax.get_yaxis_transform(), va='center', fontsize=6.5)
+        ax.text(1.02, i, 'P = %s, q = %s' % (sig2(r.P), sig2(r[qcol]) if r[qcol] >= 0.001 else ('%.4f' % r[qcol])), transform=ax.get_yaxis_transform(), va='center', fontsize=6.5)
     ax.axvline(0, color='k', lw=0.6); ax.set_yticks(range(len(t))); ax.set_yticklabels([s.replace(' (points)', ' (points per stage)') for s in t.score]); ax.set_xlabel('Change of slope at F2: late minus early (per stage)'); ax.set_ylim(-0.7, len(t) - 0.3); finish(fig, 'Fig2_two_phases', P)
 
 # =====================================================================================================================

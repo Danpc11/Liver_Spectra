@@ -1,0 +1,6 @@
+component,direction in disease,robust genes,expressed in the reference,highest in Cholangiocyte (%),highest in Endothelium (%),highest in Hepatocyte (%),highest in Immune (%),highest in Stellate cell (%),median share of the top class
+"composition (stage, not adjusted)",up,836,797,32.2,9.7,0.3,25.2,32.6,0.51
+"composition (stage, not adjusted)",down,731,704,12.1,10.2,55.1,15.8,6.8,0.34
+"activity (NAS, composition-adjusted)",up,218,205,22.4,9.3,32.2,27.8,8.3,0.37
+"activity (NAS, composition-adjusted)",down,222,217,28.6,11.1,20.3,23.5,16.6,0.32
+all tested genes,,13213,12413,29.0,13.3,15.7,30.6,11.5,0.31

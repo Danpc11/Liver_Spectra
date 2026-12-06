@@ -1,0 +1,61 @@
+score,estimator,cohorts,change of slope at F2,95% interval,P,q (Benjamini-Hochberg over the scores)
+Activity score,DL,7,-0.72,-1.04 to -0.40,7.88e-06,0.000118
+Cholangiocyte,DL,7,0.318,0.11 to 0.52,0.0023,0.0172
+Cholesterol homeostasis,DL,7,-0.016,-0.31 to 0.28,0.913,0.977
+Endothelium,DL,7,-0.103,-0.34 to 0.14,0.401,0.572
+Epithelial-mesenchymal transition,DL,7,0.238,-0.10 to 0.57,0.163,0.345
+Fatty acid metabolism,DL,7,-0.156,-0.39 to 0.07,0.184,0.345
+Hepatocyte,DL,7,-0.052,-0.28 to 0.17,0.648,0.748
+Immediate-early genes,DL,7,0.09,-0.22 to 0.40,0.566,0.708
+Inflammatory response,DL,7,-0.097,-0.33 to 0.14,0.419,0.572
+Interferon gamma response,DL,7,-0.171,-0.41 to 0.07,0.159,0.345
+Lymphocyte,DL,7,-0.105,-0.34 to 0.13,0.376,0.572
+Macrophage,DL,7,-0.329,-0.59 to -0.06,0.0146,0.0549
+NAS (points),DL,7,-0.869,-1.47 to -0.26,0.00491,0.0245
+Stellate cell,DL,7,0.253,-0.02 to 0.53,0.0695,0.208
+TNFA signalling via NFKB,DL,7,0.003,-0.23 to 0.23,0.977,0.977
+Activity score,REML,7,-0.716,-1.04 to -0.39,1.38e-05,0.000207
+Cholangiocyte,REML,7,0.318,0.11 to 0.52,0.0023,0.0172
+Cholesterol homeostasis,REML,7,-0.006,-0.31 to 0.30,0.972,0.972
+Endothelium,REML,7,-0.103,-0.34 to 0.14,0.401,0.572
+Epithelial-mesenchymal transition,REML,7,0.239,-0.11 to 0.58,0.174,0.345
+Fatty acid metabolism,REML,7,-0.156,-0.39 to 0.07,0.184,0.345
+Hepatocyte,REML,7,-0.052,-0.28 to 0.17,0.648,0.748
+Immediate-early genes,REML,7,0.092,-0.22 to 0.41,0.57,0.712
+Inflammatory response,REML,7,-0.097,-0.33 to 0.14,0.419,0.572
+Interferon gamma response,REML,7,-0.171,-0.41 to 0.07,0.159,0.345
+Lymphocyte,REML,7,-0.105,-0.34 to 0.13,0.376,0.572
+Macrophage,REML,7,-0.343,-0.58 to -0.10,0.00496,0.0248
+NAS (points),REML,7,-0.858,-1.50 to -0.22,0.00849,0.0318
+Stellate cell,REML,7,0.252,-0.02 to 0.52,0.067,0.201
+TNFA signalling via NFKB,REML,7,0.005,-0.23 to 0.24,0.966,0.972
+Activity score,"REML, Hartung-Knapp",7,-0.716,-1.11 to -0.32,0.00446,0.0669
+Cholangiocyte,"REML, Hartung-Knapp",7,0.318,0.08 to 0.55,0.0166,0.124
+Cholesterol homeostasis,"REML, Hartung-Knapp",7,-0.006,-0.35 to 0.34,0.97,0.97
+Endothelium,"REML, Hartung-Knapp",7,-0.103,-0.34 to 0.14,0.336,0.503
+Epithelial-mesenchymal transition,"REML, Hartung-Knapp",7,0.239,-0.19 to 0.67,0.222,0.37
+Fatty acid metabolism,"REML, Hartung-Knapp",7,-0.156,-0.40 to 0.09,0.171,0.352
+Hepatocyte,"REML, Hartung-Knapp",7,-0.052,-0.30 to 0.20,0.628,0.724
+Immediate-early genes,"REML, Hartung-Knapp",7,0.092,-0.29 to 0.47,0.575,0.719
+Inflammatory response,"REML, Hartung-Knapp",7,-0.097,-0.36 to 0.16,0.4,0.545
+Interferon gamma response,"REML, Hartung-Knapp",7,-0.171,-0.45 to 0.11,0.185,0.352
+Lymphocyte,"REML, Hartung-Knapp",7,-0.105,-0.28 to 0.07,0.188,0.352
+Macrophage,"REML, Hartung-Knapp",7,-0.343,-0.66 to -0.02,0.0397,0.155
+NAS (points),"REML, Hartung-Knapp",7,-0.858,-1.67 to -0.05,0.0413,0.155
+Stellate cell,"REML, Hartung-Knapp",7,0.252,-0.09 to 0.60,0.123,0.352
+TNFA signalling via NFKB,"REML, Hartung-Knapp",7,0.005,-0.28 to 0.29,0.967,0.97
+Activity score,"REML, Hartung-Knapp truncated",7,-0.716,-1.12 to -0.31,0.00484,0.0726
+Cholangiocyte,"REML, Hartung-Knapp truncated",7,0.318,0.06 to 0.57,0.0226,0.155
+Cholesterol homeostasis,"REML, Hartung-Knapp truncated",7,-0.006,-0.39 to 0.38,0.973,0.973
+Endothelium,"REML, Hartung-Knapp truncated",7,-0.103,-0.40 to 0.20,0.433,0.614
+Epithelial-mesenchymal transition,"REML, Hartung-Knapp truncated",7,0.239,-0.19 to 0.67,0.223,0.436
+Fatty acid metabolism,"REML, Hartung-Knapp truncated",7,-0.156,-0.44 to 0.13,0.232,0.436
+Hepatocyte,"REML, Hartung-Knapp truncated",7,-0.052,-0.33 to 0.23,0.665,0.767
+Immediate-early genes,"REML, Hartung-Knapp truncated",7,0.092,-0.30 to 0.49,0.59,0.738
+Inflammatory response,"REML, Hartung-Knapp truncated",7,-0.097,-0.39 to 0.20,0.45,0.614
+Interferon gamma response,"REML, Hartung-Knapp truncated",7,-0.171,-0.47 to 0.13,0.209,0.436
+Lymphocyte,"REML, Hartung-Knapp truncated",7,-0.105,-0.39 to 0.18,0.41,0.614
+Macrophage,"REML, Hartung-Knapp truncated",7,-0.343,-0.66 to -0.02,0.0397,0.155
+NAS (points),"REML, Hartung-Knapp truncated",7,-0.858,-1.67 to -0.05,0.0413,0.155
+Stellate cell,"REML, Hartung-Knapp truncated",7,0.252,-0.09 to 0.60,0.123,0.37
+TNFA signalling via NFKB,"REML, Hartung-Knapp truncated",7,0.005,-0.29 to 0.30,0.967,0.973
