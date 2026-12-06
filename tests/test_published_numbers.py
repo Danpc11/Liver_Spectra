@@ -125,5 +125,10 @@ def test_step_66_reproduces_its_tables(tmp_path):
                         str(ROOT / 'extension/intermediate/primary_per_cohort.pkl'), str(EXT / 'rerun/b57/Table_ST3_per_cohort.csv'),
                         str(tmp_path)], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr[-3000:]
-    for t in ['Table_ME1_robust_genes_by_estimator.csv', 'Table_ME2_hinge_by_estimator.csv', 'Table_ME3_per_gene_REML_HK.csv.gz']:
-        pd.testing.assert_frame_equal(pd.read_csv(tmp_path / t), pd.read_csv(EXT / 'rerun/b66' / t), check_exact=False, rtol=1e-6)
+    for t in ['Table_ME1_robust_genes_by_estimator.csv', 'Table_ME2_hinge_by_estimator.csv']:
+        pd.testing.assert_frame_equal(pd.read_csv(tmp_path / t), pd.read_csv(EXT / 'rerun/b66' / t))
+    # ME3 has two header rows (component | estimator, statistic): read them as such, so the values are compared as numbers.
+    # The last digits differ between platforms (macOS and Linux numerical libraries), hence the tolerance.
+    t = 'Table_ME3_per_gene_REML_HK.csv.gz'
+    new, old = (pd.read_csv(d / t, header=[0, 1], index_col=0) for d in (tmp_path, EXT / 'rerun/b66'))
+    pd.testing.assert_frame_equal(new, old, check_exact=False, rtol=1e-9, atol=1e-12)
