@@ -1,0 +1,75 @@
+cohort set,activity genes,score,cohorts in the hinge model,patients,patients above F2,slope F0 to F2,"slope F0 to F2, 95% interval","slope F0 to F2, P",slope F2 to F4,"slope F2 to F4, 95% interval","slope F2 to F4, P",change of slope at F2,"change of slope at F2, 95% interval","change of slope at F2, P",cohorts with the pooled sign,"change of slope at F2, q in this family of 24 scores"
+eight cohorts,,Hepatocyte,7,719,184,-0.297,-0.41 to -0.19,1.61e-07,-0.324,-0.47 to -0.18,1.16e-05,-0.052,-0.28 to 0.17,0.648,4,0.676
+eight cohorts,,Stellate cell,7,719,184,0.187,0.08 to 0.30,0.00106,0.464,0.28 to 0.65,1.4e-06,0.253,-0.02 to 0.53,0.0694,6,0.119
+eight cohorts,,Cholangiocyte,7,719,184,0.277,0.18 to 0.37,2.78e-08,0.622,0.49 to 0.76,8.99e-20,0.318,0.11 to 0.52,0.0023,5,0.0184
+eight cohorts,,Macrophage,7,719,184,0.157,0.05 to 0.27,0.00549,-0.162,-0.37 to 0.04,0.12,-0.329,-0.59 to -0.06,0.0146,5,0.0435
+eight cohorts,,Lymphocyte,7,719,184,0.267,0.16 to 0.37,1.32e-06,0.183,0.01 to 0.36,0.0404,-0.105,-0.34 to 0.13,0.376,4,0.467
+eight cohorts,,Endothelium,7,719,184,-0.058,-0.17 to 0.05,0.312,-0.131,-0.28 to 0.02,0.0951,-0.103,-0.34 to 0.14,0.401,5,0.467
+eight cohorts,,De novo lipogenesis,7,719,184,-0.017,-0.13 to 0.09,0.767,-0.28,-0.48 to -0.08,0.00691,-0.287,-0.56 to -0.01,0.0428,5,0.0807
+eight cohorts,,Cholesterol synthesis,7,719,184,0.018,-0.10 to 0.13,0.759,0.083,-0.13 to 0.29,0.441,0.139,-0.19 to 0.47,0.409,4,0.467
+eight cohorts,,Fatty acid oxidation,7,719,184,-0.198,-0.31 to -0.09,0.000552,-0.325,-0.47 to -0.18,1.83e-05,-0.182,-0.41 to 0.05,0.124,5,0.198
+eight cohorts,,Hepatocyte identity,7,719,184,-0.304,-0.41 to -0.20,4.64e-08,-0.171,-0.32 to -0.02,0.0232,0.108,-0.12 to 0.34,0.358,5,0.467
+eight cohorts,,Pericentral hepatocytes,7,719,184,-0.202,-0.32 to -0.08,0.00104,-0.421,-0.59 to -0.25,1.91e-06,-0.281,-0.51 to -0.05,0.0163,6,0.0435
+eight cohorts,,Periportal hepatocytes,7,719,184,-0.293,-0.40 to -0.19,9.36e-08,-0.17,-0.32 to -0.02,0.0253,0.102,-0.13 to 0.33,0.388,4,0.467
+eight cohorts,,Ductular reaction,7,719,184,0.252,0.15 to 0.35,9.67e-07,0.551,0.40 to 0.70,3.07e-13,0.281,0.04 to 0.53,0.0246,5,0.059
+eight cohorts,,Scar-associated macrophages,7,719,184,0.44,0.31 to 0.57,7.37e-11,0.09,-0.15 to 0.33,0.467,-0.342,-0.66 to -0.02,0.0353,5,0.077
+eight cohorts,,Kupffer cells,7,719,184,-0.017,-0.13 to 0.10,0.775,-0.267,-0.46 to -0.07,0.00665,-0.282,-0.56 to -0.01,0.0437,5,0.0807
+eight cohorts,,Stellate cell activation and matrix,7,719,184,0.289,0.16 to 0.42,1.25e-05,0.524,0.31 to 0.74,1.28e-06,0.223,-0.08 to 0.53,0.151,4,0.226
+eight cohorts,,Quiescent stellate cells,7,719,184,-0.063,-0.22 to 0.09,0.425,-0.041,-0.33 to 0.25,0.782,-0.024,-0.39 to 0.34,0.897,4,0.897
+eight cohorts,,Sinusoidal endothelium,7,719,184,-0.148,-0.29 to -0.01,0.0406,-0.612,-0.79 to -0.44,1.02e-11,-0.483,-0.77 to -0.20,0.000936,6,0.0112
+eight cohorts,,Capillarised endothelium,7,719,184,0.196,0.09 to 0.30,0.000182,0.537,0.37 to 0.71,9.68e-10,0.337,0.10 to 0.57,0.00538,6,0.0258
+eight cohorts,,YAP and TEAD targets,7,719,184,0.216,0.10 to 0.33,0.000341,0.52,0.38 to 0.66,3.89e-13,0.289,0.07 to 0.51,0.00999,5,0.0343
+eight cohorts,,MRTF and SRF targets,7,719,184,0.093,-0.02 to 0.20,0.0952,0.538,0.33 to 0.74,2.24e-07,0.444,0.12 to 0.77,0.0068,6,0.0272
+eight cohorts,,Stress and senescence,7,719,184,0.373,0.27 to 0.47,1.3e-13,0.422,0.14 to 0.70,0.0033,0.077,-0.25 to 0.40,0.645,5,0.676
+eight cohorts,activity genes of the eight cohorts,Activity score,7,719,184,0.298,0.16 to 0.44,4.23e-05,-0.409,-0.61 to -0.21,7.4e-05,-0.72,-1.04 to -0.40,7.88e-06,7,0.000189
+eight cohorts,,NAS (points),7,719,184,0.911,0.61 to 1.21,3.21e-09,-0.004,-0.36 to 0.35,0.981,-0.869,-1.47 to -0.26,0.00491,5,0.0258
+without the two cohorts sampled at treatment of HCC,,Hepatocyte,6,660,160,-0.301,-0.43 to -0.18,2.22e-06,-0.344,-0.50 to -0.19,1.35e-05,-0.058,-0.29 to 0.18,0.626,4,0.653
+without the two cohorts sampled at treatment of HCC,,Stellate cell,6,660,160,0.187,0.06 to 0.31,0.00397,0.486,0.26 to 0.71,2.71e-05,0.268,-0.05 to 0.58,0.0977,5,0.173
+without the two cohorts sampled at treatment of HCC,,Cholangiocyte,6,660,160,0.273,0.17 to 0.37,1.09e-07,0.614,0.44 to 0.78,1.82e-12,0.319,0.10 to 0.54,0.00474,4,0.0163
+without the two cohorts sampled at treatment of HCC,,Macrophage,6,660,160,0.15,0.04 to 0.26,0.0101,-0.109,-0.34 to 0.12,0.348,-0.282,-0.57 to 0.00,0.0513,4,0.112
+without the two cohorts sampled at treatment of HCC,,Lymphocyte,6,660,160,0.259,0.15 to 0.37,5.62e-06,0.095,-0.07 to 0.26,0.249,-0.136,-0.38 to 0.11,0.279,4,0.394
+without the two cohorts sampled at treatment of HCC,,Endothelium,6,660,160,-0.062,-0.19 to 0.06,0.321,-0.141,-0.31 to 0.02,0.0942,-0.111,-0.36 to 0.14,0.388,4,0.517
+without the two cohorts sampled at treatment of HCC,,De novo lipogenesis,6,660,160,-0.001,-0.11 to 0.11,0.982,-0.381,-0.54 to -0.22,3.99e-06,-0.403,-0.65 to -0.16,0.00137,5,0.00658
+without the two cohorts sampled at treatment of HCC,,Cholesterol synthesis,6,660,160,0.037,-0.08 to 0.15,0.522,0.082,-0.17 to 0.33,0.521,0.104,-0.26 to 0.47,0.574,3,0.626
+without the two cohorts sampled at treatment of HCC,,Fatty acid oxidation,6,660,160,-0.206,-0.33 to -0.08,0.00151,-0.342,-0.50 to -0.18,2.75e-05,-0.19,-0.43 to 0.05,0.124,4,0.186
+without the two cohorts sampled at treatment of HCC,,Hepatocyte identity,6,660,160,-0.296,-0.42 to -0.17,2.74e-06,-0.194,-0.35 to -0.04,0.0164,0.084,-0.16 to 0.32,0.491,4,0.561
+without the two cohorts sampled at treatment of HCC,,Pericentral hepatocytes,6,660,160,-0.196,-0.33 to -0.06,0.00388,-0.463,-0.62 to -0.31,7.37e-09,-0.331,-0.57 to -0.09,0.00666,6,0.02
+without the two cohorts sampled at treatment of HCC,,Periportal hepatocytes,6,660,160,-0.291,-0.40 to -0.18,2.37e-07,-0.183,-0.34 to -0.02,0.0249,0.089,-0.15 to 0.33,0.474,3,0.561
+without the two cohorts sampled at treatment of HCC,,Ductular reaction,6,660,160,0.24,0.13 to 0.35,7.76e-06,0.579,0.41 to 0.74,7.68e-12,0.321,0.06 to 0.58,0.0169,5,0.0406
+without the two cohorts sampled at treatment of HCC,,Scar-associated macrophages,6,660,160,0.426,0.28 to 0.57,3.89e-09,0.151,-0.11 to 0.41,0.259,-0.275,-0.60 to 0.05,0.101,4,0.173
+without the two cohorts sampled at treatment of HCC,,Kupffer cells,6,660,160,-0.039,-0.15 to 0.07,0.503,-0.224,-0.40 to -0.05,0.0102,-0.221,-0.47 to 0.03,0.0831,4,0.166
+without the two cohorts sampled at treatment of HCC,,Stellate cell activation and matrix,6,660,160,0.286,0.14 to 0.43,9.87e-05,0.575,0.35 to 0.80,5.42e-07,0.267,-0.07 to 0.60,0.117,4,0.186
+without the two cohorts sampled at treatment of HCC,,Quiescent stellate cells,6,660,160,-0.085,-0.25 to 0.08,0.303,-0.094,-0.40 to 0.22,0.551,-0.027,-0.45 to 0.39,0.9,4,0.9
+without the two cohorts sampled at treatment of HCC,,Sinusoidal endothelium,6,660,160,-0.128,-0.27 to 0.02,0.0863,-0.682,-0.83 to -0.53,2.45e-19,-0.582,-0.82 to -0.34,1.81e-06,6,2.17e-05
+without the two cohorts sampled at treatment of HCC,,Capillarised endothelium,6,660,160,0.183,0.08 to 0.29,0.000642,0.602,0.45 to 0.75,2.14e-15,0.404,0.18 to 0.63,0.0005,6,0.003
+without the two cohorts sampled at treatment of HCC,,YAP and TEAD targets,6,660,160,0.228,0.10 to 0.35,0.000392,0.536,0.39 to 0.69,2.49e-12,0.281,0.05 to 0.51,0.0164,4,0.0406
+without the two cohorts sampled at treatment of HCC,,MRTF and SRF targets,6,660,160,0.082,-0.03 to 0.20,0.168,0.59,0.38 to 0.80,6.85e-08,0.506,0.17 to 0.85,0.00359,6,0.0144
+without the two cohorts sampled at treatment of HCC,,Stress and senescence,6,660,160,0.38,0.28 to 0.48,1.58e-13,0.508,0.23 to 0.79,0.000349,0.126,-0.23 to 0.48,0.487,5,0.561
+without the two cohorts sampled at treatment of HCC,activity genes of the eight cohorts,Activity score,6,660,160,0.317,0.17 to 0.46,2.67e-05,-0.497,-0.67 to -0.33,8.37e-09,-0.819,-1.11 to -0.53,4.34e-08,6,1.04e-06
+without the two cohorts sampled at treatment of HCC,,NAS (points),6,660,160,0.986,0.70 to 1.28,3.04e-11,-0.1,-0.46 to 0.26,0.582,-1.042,-1.62 to -0.46,0.000443,5,0.003
+without the two cohorts sampled at treatment of HCC,activity genes selected in this set,Activity score,6,660,160,0.323,0.17 to 0.48,5.12e-05,-0.46,-0.66 to -0.26,5.61e-06,-0.786,-1.11 to -0.46,2.44e-06,5,
+without the three cohorts of Fujiwara et al.,,Hepatocyte,5,554,134,-0.267,-0.38 to -0.15,3.76e-06,-0.369,-0.55 to -0.18,9.04e-05,-0.122,-0.37 to 0.13,0.341,4,0.455
+without the three cohorts of Fujiwara et al.,,Stellate cell,5,554,134,0.162,0.03 to 0.30,0.0186,0.494,0.22 to 0.77,0.00044,0.3,-0.08 to 0.68,0.123,4,0.184
+without the three cohorts of Fujiwara et al.,,Cholangiocyte,5,554,134,0.262,0.14 to 0.38,1.65e-05,0.602,0.39 to 0.81,2.31e-08,0.31,0.03 to 0.59,0.0305,3,0.0732
+without the three cohorts of Fujiwara et al.,,Macrophage,5,554,134,0.168,0.05 to 0.29,0.00624,-0.212,-0.40 to -0.02,0.0289,-0.387,-0.65 to -0.12,0.00432,4,0.0148
+without the three cohorts of Fujiwara et al.,,Lymphocyte,5,554,134,0.268,0.15 to 0.39,9.02e-06,0.063,-0.11 to 0.24,0.475,-0.178,-0.44 to 0.09,0.185,4,0.261
+without the three cohorts of Fujiwara et al.,,Endothelium,5,554,134,-0.038,-0.17 to 0.09,0.562,-0.112,-0.29 to 0.06,0.212,-0.109,-0.38 to 0.16,0.425,3,0.51
+without the three cohorts of Fujiwara et al.,,De novo lipogenesis,5,554,134,0.012,-0.11 to 0.13,0.847,-0.419,-0.59 to -0.25,1.7e-06,-0.462,-0.73 to -0.20,0.000558,5,0.00268
+without the three cohorts of Fujiwara et al.,,Cholesterol synthesis,5,554,134,0.066,-0.05 to 0.19,0.285,0.109,-0.20 to 0.41,0.482,0.096,-0.33 to 0.52,0.661,2,0.755
+without the three cohorts of Fujiwara et al.,,Fatty acid oxidation,5,554,134,-0.171,-0.29 to -0.05,0.00458,-0.345,-0.51 to -0.17,7.02e-05,-0.235,-0.49 to 0.02,0.0751,4,0.129
+without the three cohorts of Fujiwara et al.,,Hepatocyte identity,5,554,134,-0.273,-0.41 to -0.14,7.57e-05,-0.202,-0.37 to -0.03,0.0208,0.051,-0.20 to 0.31,0.694,3,0.757
+without the three cohorts of Fujiwara et al.,,Pericentral hepatocytes,5,554,134,-0.165,-0.30 to -0.03,0.0162,-0.469,-0.64 to -0.30,6.33e-08,-0.373,-0.63 to -0.12,0.00417,5,0.0148
+without the three cohorts of Fujiwara et al.,,Periportal hepatocytes,5,554,134,-0.291,-0.41 to -0.17,1e-06,-0.159,-0.33 to 0.01,0.0662,0.112,-0.15 to 0.37,0.396,3,0.5
+without the three cohorts of Fujiwara et al.,,Ductular reaction,5,554,134,0.226,0.11 to 0.35,0.000209,0.581,0.37 to 0.79,3.59e-08,0.339,0.02 to 0.66,0.0377,4,0.0823
+without the three cohorts of Fujiwara et al.,,Scar-associated macrophages,5,554,134,0.454,0.30 to 0.60,3.03e-09,0.121,-0.18 to 0.42,0.43,-0.341,-0.70 to 0.02,0.061,4,0.113
+without the three cohorts of Fujiwara et al.,,Kupffer cells,5,554,134,-0.042,-0.16 to 0.08,0.49,-0.271,-0.44 to -0.10,0.00218,-0.265,-0.53 to 0.00,0.0509,4,0.102
+without the three cohorts of Fujiwara et al.,,Stellate cell activation and matrix,5,554,134,0.255,0.10 to 0.41,0.00105,0.603,0.33 to 0.87,1.14e-05,0.325,-0.06 to 0.71,0.0989,4,0.158
+without the three cohorts of Fujiwara et al.,,Quiescent stellate cells,5,554,134,-0.074,-0.26 to 0.12,0.443,-0.128,-0.48 to 0.23,0.48,-0.074,-0.56 to 0.41,0.766,4,0.768
+without the three cohorts of Fujiwara et al.,,Sinusoidal endothelium,5,554,134,-0.074,-0.20 to 0.05,0.259,-0.671,-0.83 to -0.51,1.01e-16,-0.61,-0.89 to -0.33,1.93e-05,5,0.000154
+without the three cohorts of Fujiwara et al.,,Capillarised endothelium,5,554,134,0.158,0.05 to 0.27,0.00533,0.613,0.46 to 0.77,2.22e-14,0.442,0.20 to 0.68,0.000335,5,0.00201
+without the three cohorts of Fujiwara et al.,,YAP and TEAD targets,5,554,134,0.178,0.07 to 0.29,0.00199,0.533,0.36 to 0.71,2.24e-09,0.328,0.08 to 0.57,0.00903,4,0.0241
+without the three cohorts of Fujiwara et al.,,MRTF and SRF targets,5,554,134,0.059,-0.06 to 0.18,0.328,0.604,0.34 to 0.87,5.8e-06,0.551,0.15 to 0.95,0.00723,5,0.0217
+without the three cohorts of Fujiwara et al.,,Stress and senescence,5,554,134,0.396,0.29 to 0.50,2.37e-13,0.469,0.15 to 0.79,0.00369,0.059,-0.34 to 0.45,0.768,4,0.768
+without the three cohorts of Fujiwara et al.,activity genes of the eight cohorts,Activity score,5,554,134,0.351,0.20 to 0.50,3.94e-06,-0.562,-0.73 to -0.40,2.82e-11,-0.954,-1.21 to -0.70,1.79e-13,5,4.3e-12
+without the three cohorts of Fujiwara et al.,,NAS (points),5,554,134,1.102,0.87 to 1.33,1.42e-20,-0.187,-0.55 to 0.18,0.318,-1.265,-1.76 to -0.77,5.57e-07,5,6.68e-06
+without the three cohorts of Fujiwara et al.,activity genes selected in this set,Activity score,5,554,134,0.298,0.16 to 0.43,1.62e-05,-0.613,-0.78 to -0.45,3.91e-13,-0.942,-1.20 to -0.69,3.88e-13,5,

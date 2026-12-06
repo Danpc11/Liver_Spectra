@@ -1,0 +1,12 @@
+design,cohort left out,cohorts used to select the genes,genes selected,of them among the 440,patients,held-out score per NAS point at equal stage (SD),Spearman rho of the held-out score with NAS,Pearson r between the held-out and the in-sample score,"slope F0 to F2, held-out","slope F0 to F2, held-out, SE","slope F2 to F4, held-out","slope F2 to F4, held-out, SE","change of slope at F2, held-out","change of slope at F2, held-out, SE","slope F0 to F2, in-sample","slope F0 to F2, in-sample, SE","slope F2 to F4, in-sample","slope F2 to F4, in-sample, SE","change of slope at F2, in-sample","change of slope at F2, in-sample, SE"
+leave one cohort out,GSE130970,7,227,221,74,0.404,0.433,0.988,0.152,0.181,-0.62,0.292,-0.772,0.426,0.183,0.183,-0.562,0.294,-0.744,0.429
+leave one cohort out,GSE135251,7,248,220,206,0.249,0.431,0.879,0.541,0.096,-0.34,0.122,-0.881,0.19,0.468,0.097,-0.553,0.123,-1.021,0.191
+leave one cohort out,GSE162694,7,486,330,86,0.033,0.151,0.882,0.397,0.132,-0.083,0.234,-0.48,0.305,0.478,0.128,-0.505,0.227,-0.983,0.297
+leave one cohort out,GSE174478,7,220,211,94,0.406,0.477,0.972,0.282,0.177,-0.655,0.16,-0.937,0.293,0.398,0.178,-0.639,0.161,-1.037,0.294
+leave one cohort out,GSE281797,7,451,315,94,0.249,0.472,0.695,0.304,0.129,0.202,0.441,-0.102,0.503,0.126,0.134,-0.29,0.456,-0.416,0.52
+leave one cohort out,GSE193066,7,392,349,106,0.259,0.406,0.947,-0.016,0.181,0.009,0.254,0.024,0.371,0.087,0.181,0.022,0.253,-0.065,0.37
+leave one cohort out,GSE192959,7,488,400,48,0.21,0.111,0.961,,,,,,,,,,,,
+leave one cohort out,GSE193080,7,509,403,59,0.261,0.358,0.938,0.049,0.254,0.016,0.215,-0.033,0.419,0.048,0.254,-0.033,0.215,-0.081,0.419
+leave the three cohorts of Fujiwara et al. out together,GSE193066,5,406,286,106,0.236,0.357,0.92,-0.142,0.181,-0.008,0.253,0.134,0.369,0.087,0.181,0.022,0.253,-0.065,0.37
+leave the three cohorts of Fujiwara et al. out together,GSE192959,5,406,286,48,0.145,-0.012,0.926,,,,,,,,,,,,
+leave the three cohorts of Fujiwara et al. out together,GSE193080,5,406,286,59,0.23,0.275,0.891,-0.027,0.253,-0.083,0.215,-0.056,0.418,0.048,0.254,-0.033,0.215,-0.081,0.419

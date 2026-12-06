@@ -1,0 +1,13 @@
+design,cohort left out,score,quantity,pooled estimate,95% interval,P,cohorts with the pooled sign
+leave one cohort out,"pooled, 7 cohorts",held-out,slope F0 to F2,0.294,0.14 to 0.45,0.000169,6
+leave one cohort out,"pooled, 7 cohorts",held-out,slope F2 to F4,-0.268,-0.50 to -0.04,0.0212,4
+leave one cohort out,"pooled, 7 cohorts",held-out,change of slope at F2,-0.55,-0.86 to -0.24,0.000479,6
+leave one cohort out,"pooled, 7 cohorts",in-sample,slope F0 to F2,0.298,0.16 to 0.44,4.23e-05,7
+leave one cohort out,"pooled, 7 cohorts",in-sample,slope F2 to F4,-0.409,-0.61 to -0.21,7.4e-05,6
+leave one cohort out,"pooled, 7 cohorts",in-sample,change of slope at F2,-0.72,-1.04 to -0.40,7.88e-06,7
+leave the three cohorts of Fujiwara et al. out together,"pooled, 2 cohorts",held-out,slope F0 to F2,-0.103,-0.39 to 0.18,0.482,2
+leave the three cohorts of Fujiwara et al. out together,"pooled, 2 cohorts",held-out,slope F2 to F4,-0.052,-0.37 to 0.27,0.753,2
+leave the three cohorts of Fujiwara et al. out together,"pooled, 2 cohorts",held-out,change of slope at F2,0.051,-0.49 to 0.59,0.854,1
+leave the three cohorts of Fujiwara et al. out together,"pooled, 2 cohorts",in-sample,slope F0 to F2,0.074,-0.22 to 0.36,0.617,2
+leave the three cohorts of Fujiwara et al. out together,"pooled, 2 cohorts",in-sample,slope F2 to F4,-0.01,-0.33 to 0.31,0.952,1
+leave the three cohorts of Fujiwara et al. out together,"pooled, 2 cohorts",in-sample,change of slope at F2,-0.072,-0.62 to 0.47,0.796,2

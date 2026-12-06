@@ -7,7 +7,7 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19 to 64; `ext_common.py` (loaders), `ext_stats.py` (the single implementation of the meta-analysis, FDR, per-gene OLS and scores, used by steps 21b, 31 to 35, 37 and 38 and tested in `tests/`), `ext_fig.py` (figure style), `ext_meth.py` (methylome helpers), `ext_opentargets.py` (Open Targets client of steps 64a and 64b) |
+| `scripts/` | Steps 19–58 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
@@ -56,10 +56,6 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 28 | H3K27ac, reversibility, pathways, regulons and networks, integrated targets | **51, 52, 53, 54** | scripted, run |
 | 29 | DNA methylation with advanced fibrosis; specificity of the composition scores | **55, 55b, 55c, 56** | scripted, run |
 | 30 | Stage-resolved trajectories of composition, inflammation and activity | **57** | scripted, run |
-| 31 | Main figures; robustness of the change of slope, NAS by component, covariates; curated drugs; quality figure | **58, 59, 59b, 60, 61** | scripted, run |
-| 32 | Biology of the two phases and where the drugs act | **62, 62b** | scripted, run |
-| 33 | Independent measurement of composition with single-nucleus data (reference tables by 63a, figure by 63b) | **63, 63a, 63b** | scripted, run |
-| 34 | Repositioning candidates from the robust genes (Open Targets queries by 64a and 64b) | **64, 64a, 64b** | scripted, run |
 
 Re-run check: steps 31–35 reproduce the tables of the analysis (modules identical; `Table_Y1`, `Table_Y5` identical;
 measurement model 0.96 [0.51, 1.34] against 0.96 [0.51, 1.37], the difference is the bootstrap seed).
@@ -928,19 +924,26 @@ the remodelling component. Fig. 6C shows those 17 and the 20 of the 32 with the 
 mark follows the annotation of Open Targets: a cytotoxic drug with one approved indication that is not a cancer stays (doxorubicin,
 fluorouracil).
 
-## v2.0.0: release (2026-12-05)
+## ext-v0.33.0: cohort context and a signature selected out of sample (step 65)
 
-No analysis changed. The release adds tests and repairs files of the repository:
+Two objections of an internal review were tested (`scripts/65_cohort_context_and_held_out_signature.py`, figure with `65b`;
+results in `results/rerun/b65`).
 
-- **Eleven tables of `results/primary` could not be read** by a CSV reader: the module labels `module M4, long genes (G)` and
-  `M1 (mostly down, smaller) (membership)` to `M4 (...)`, renamed in the tables in ext-v0.13.0, were written without quotes,
-  so their rows had one field too many (`b33/Table_Y5`, `Y6`, `Y7`, `Y7b`, `Y7c`; `b34/Table_W1` to `W4`; `b38/Table_SP3`,
-  `SP4`). The labels are now quoted; no value changed. The scripts write these tables with pandas, which quotes them.
-- **Steps 64a and 64b** called a function `open_targets_graphql` that existed only in the session that wrote their tables.
-  `ext_opentargets.py` provides it, and both scripts now run from the command line (a new query reads the current release
-  of the Open Targets Platform).
-- **`ext_stats.py`** holds the statistics of `ext_common.py` (bh, dl_meta, dl_scalar, ols_genes, zmat, zc, set_score), moved
-  unchanged except for `.sum(axis=1)` in place of `.sum(1)`, which pandas 4 will require. `ext_common` imports them, so every
-  script sees the same functions; they can now be tested without the intermediate files.
-- `environment.yml` lists `h5py` (step 63a).
-- Test suite in `tests/` (see the main README).
+**Clinical context of two cohorts.** The GEO records state that GSE192959 holds biopsies taken when a NAFLD-related
+hepatocellular carcinoma was ablated and GSE193080 tumour-adjacent tissue from resections; together they hold 37 of the 68
+patients at F4. GSE192959 never entered the hinge model (two patients below F2). Without the two cohorts (six cohorts, 705
+patients): robust genes 1,224 for stage and 59 after the cell-type scores; 734 and 526 for NAS. 85.4% of the 440 activity genes
+and 71.6% of the 1,567 remodelling genes remain robust, all with the same sign. Change of slope at F2: activity score −0.82
+(−1.11 to −0.53; −0.79 with the genes selected again), NAS −1.04 points (−1.62 to −0.46), sinusoidal endothelium −0.58,
+capillarised endothelium +0.40, MRTF and SRF targets +0.51, YAP and TEAD targets +0.28, cholangiocyte score +0.32, de novo
+lipogenesis −0.40. The macrophage score (−0.28, P = 0.051) and the scar-associated macrophages (−0.28, P = 0.10) weaken.
+Without the three cohorts of Fujiwara et al. the change of slope of the activity score is −0.95 (−1.21 to −0.70).
+
+**Signature selected without the cohort in which it is read.** Genes selected in seven cohorts, score and hinge in the eighth:
+pooled change of slope −0.55 (−0.86 to −0.24; P = 0.0005; six of seven cohorts with that sign), against −0.72 in sample. The
+held-out score follows the NAS at equal stage in the eight cohorts (0.03 to 0.41 SD per point).
+
+**What it also shows.** The change of slope comes from GSE130970, GSE135251, GSE162694 and GSE174478. In GSE193066 and
+GSE193080 the activity score does not rise before F2 nor fall after it (change 0.02 and −0.03), and in GSE281797, with six
+patients above F2, it is not estimable with precision (−0.10; −1.09 to 0.88). The cancer context does not produce the hinge;
+it dilutes it.

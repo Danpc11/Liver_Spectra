@@ -1,0 +1,981 @@
+,design,cohort,stage,nas,held-out activity score,in-sample activity score
+GSM3758005,leave one cohort out,GSE130970,3.0,5.0,0.2902,0.51
+GSM3758006,leave one cohort out,GSE130970,3.0,4.0,-0.1719,-0.1309
+GSM3758007,leave one cohort out,GSE130970,3.0,5.0,-0.8241,-0.6309
+GSM3758008,leave one cohort out,GSE130970,3.0,5.0,0.1108,0.1414
+GSM3758009,leave one cohort out,GSE130970,3.0,6.0,-3.0336,-2.9829
+GSM3758010,leave one cohort out,GSE130970,3.0,6.0,-0.2002,-0.0552
+GSM3758011,leave one cohort out,GSE130970,3.0,5.0,-0.9766,-1.078
+GSM3758012,leave one cohort out,GSE130970,3.0,6.0,0.9502,0.7259
+GSM3758013,leave one cohort out,GSE130970,3.0,4.0,-0.902,-0.8324
+GSM3758014,leave one cohort out,GSE130970,3.0,4.0,-0.3219,-0.606
+GSM3758015,leave one cohort out,GSE130970,3.0,4.0,-0.2321,-0.0431
+GSM3758016,leave one cohort out,GSE130970,2.0,5.0,0.5258,0.6093
+GSM3758017,leave one cohort out,GSE130970,1.0,5.0,1.8541,1.595
+GSM3758018,leave one cohort out,GSE130970,2.0,5.0,0.2655,0.6143
+GSM3758019,leave one cohort out,GSE130970,2.0,5.0,0.1953,0.2229
+GSM3758020,leave one cohort out,GSE130970,2.0,3.0,-2.2602,-2.5442
+GSM3758021,leave one cohort out,GSE130970,2.0,4.0,0.7512,0.7167
+GSM3758022,leave one cohort out,GSE130970,1.0,5.0,1.0713,1.1425
+GSM3758023,leave one cohort out,GSE130970,1.0,4.0,1.9011,1.9881
+GSM3758024,leave one cohort out,GSE130970,2.0,3.0,-0.9077,-0.9749
+GSM3758025,leave one cohort out,GSE130970,1.0,3.0,0.4433,0.2766
+GSM3758026,leave one cohort out,GSE130970,2.0,3.0,-0.5339,-0.7238
+GSM3758027,leave one cohort out,GSE130970,1.0,3.0,-0.5507,-0.6508
+GSM3758028,leave one cohort out,GSE130970,2.0,2.0,-0.9623,-0.947
+GSM3758029,leave one cohort out,GSE130970,1.0,2.0,-0.9789,-0.8844
+GSM3758030,leave one cohort out,GSE130970,2.0,5.0,0.5015,0.4987
+GSM3758031,leave one cohort out,GSE130970,3.0,4.0,-0.458,-0.2533
+GSM3758032,leave one cohort out,GSE130970,3.0,3.0,-0.4566,-0.5155
+GSM3758033,leave one cohort out,GSE130970,4.0,3.0,-1.6874,-1.4227
+GSM3758034,leave one cohort out,GSE130970,4.0,5.0,0.4018,0.5281
+GSM3758035,leave one cohort out,GSE130970,0.0,3.0,0.3888,0.3307
+GSM3758036,leave one cohort out,GSE130970,1.0,5.0,0.9634,1.0392
+GSM3758037,leave one cohort out,GSE130970,0.0,3.0,-0.5558,-0.6307
+GSM3758038,leave one cohort out,GSE130970,1.0,3.0,1.1653,1.0215
+GSM3758039,leave one cohort out,GSE130970,0.0,1.0,-1.4725,-1.3433
+GSM3758040,leave one cohort out,GSE130970,1.0,6.0,1.0842,1.3034
+GSM3758041,leave one cohort out,GSE130970,0.0,4.0,0.9423,0.7706
+GSM3758042,leave one cohort out,GSE130970,0.0,3.0,-0.8557,-0.8341
+GSM3758043,leave one cohort out,GSE130970,0.0,3.0,0.2562,0.015
+GSM3758044,leave one cohort out,GSE130970,0.0,2.0,0.126,0.03
+GSM3758045,leave one cohort out,GSE130970,0.0,2.0,-1.8522,-2.0127
+GSM3758046,leave one cohort out,GSE130970,0.0,4.0,0.2847,0.3042
+GSM3758047,leave one cohort out,GSE130970,0.0,3.0,-1.5007,-1.3776
+GSM3758048,leave one cohort out,GSE130970,0.0,2.0,0.4395,0.3287
+GSM3758049,leave one cohort out,GSE130970,0.0,4.0,0.9492,1.0375
+GSM3758050,leave one cohort out,GSE130970,0.0,4.0,-1.1207,-1.0418
+GSM3758051,leave one cohort out,GSE130970,0.0,5.0,1.1553,0.7619
+GSM3758052,leave one cohort out,GSE130970,0.0,3.0,0.3435,0.1892
+GSM3758053,leave one cohort out,GSE130970,0.0,2.0,-1.0379,-1.0344
+GSM3758054,leave one cohort out,GSE130970,0.0,2.0,0.1187,0.081
+GSM3758055,leave one cohort out,GSE130970,0.0,1.0,-0.0693,-0.2509
+GSM3758056,leave one cohort out,GSE130970,0.0,2.0,0.6274,0.5801
+GSM3758057,leave one cohort out,GSE130970,1.0,4.0,-0.7532,-0.5025
+GSM3758058,leave one cohort out,GSE130970,1.0,4.0,0.4428,0.4356
+GSM3758059,leave one cohort out,GSE130970,1.0,4.0,1.3669,1.4646
+GSM3758060,leave one cohort out,GSE130970,1.0,5.0,0.2919,0.2341
+GSM3758061,leave one cohort out,GSE130970,1.0,3.0,0.1503,0.109
+GSM3758062,leave one cohort out,GSE130970,1.0,4.0,0.8043,0.9306
+GSM3758063,leave one cohort out,GSE130970,1.0,3.0,0.117,0.0559
+GSM3758064,leave one cohort out,GSE130970,1.0,2.0,-0.0086,-0.1917
+GSM3758065,leave one cohort out,GSE130970,1.0,5.0,0.7935,0.9455
+GSM3758066,leave one cohort out,GSE130970,1.0,5.0,1.6631,1.4523
+GSM3758067,leave one cohort out,GSE130970,1.0,1.0,-0.0119,-0.2541
+GSM3758068,leave one cohort out,GSE130970,1.0,5.0,-0.1045,-0.0916
+GSM3758069,leave one cohort out,GSE130970,1.0,6.0,-0.2092,-0.1012
+GSM3758070,leave one cohort out,GSE130970,1.0,4.0,0.2313,0.2186
+GSM3758071,leave one cohort out,GSE130970,1.0,3.0,0.2577,0.1609
+GSM3758072,leave one cohort out,GSE130970,1.0,6.0,1.3233,1.5235
+GSM3758073,leave one cohort out,GSE130970,0.0,1.0,-2.9106,-2.8577
+GSM3758074,leave one cohort out,GSE130970,0.0,1.0,-0.1467,-0.2617
+GSM3758078,leave one cohort out,GSE130970,3.0,6.0,0.4677,0.7511
+GSM3758079,leave one cohort out,GSE130970,1.0,6.0,1.4804,1.5534
+GSM3758080,leave one cohort out,GSE130970,1.0,5.0,0.4577,0.6287
+GSM3758081,leave one cohort out,GSE130970,1.0,3.0,0.113,0.236
+GSM3998167,leave one cohort out,GSE135251,2.0,4.0,0.0503,0.1738
+GSM3998168,leave one cohort out,GSE135251,3.0,7.0,-0.4489,-0.3594
+GSM3998169,leave one cohort out,GSE135251,2.0,7.0,0.6418,0.781
+GSM3998170,leave one cohort out,GSE135251,3.0,6.0,-1.7105,-1.5432
+GSM3998171,leave one cohort out,GSE135251,0.0,5.0,0.4139,0.554
+GSM3998172,leave one cohort out,GSE135251,1.0,5.0,-1.1998,-0.8351
+GSM3998173,leave one cohort out,GSE135251,3.0,6.0,0.1757,0.172
+GSM3998174,leave one cohort out,GSE135251,2.0,6.0,-0.626,-0.6124
+GSM3998175,leave one cohort out,GSE135251,0.0,2.0,-2.0687,-1.8103
+GSM3998176,leave one cohort out,GSE135251,2.0,5.0,-0.1969,0.4093
+GSM3998177,leave one cohort out,GSE135251,1.0,1.0,-0.3623,-0.3659
+GSM3998178,leave one cohort out,GSE135251,2.0,5.0,-0.9575,-0.7864
+GSM3998179,leave one cohort out,GSE135251,3.0,8.0,0.9968,1.0783
+GSM3998180,leave one cohort out,GSE135251,2.0,5.0,0.162,0.943
+GSM3998181,leave one cohort out,GSE135251,1.0,4.0,-1.2087,-0.8104
+GSM3998182,leave one cohort out,GSE135251,2.0,3.0,-2.4268,-2.3129
+GSM3998183,leave one cohort out,GSE135251,1.0,6.0,0.1462,0.645
+GSM3998184,leave one cohort out,GSE135251,2.0,5.0,0.8173,0.9407
+GSM3998185,leave one cohort out,GSE135251,3.0,6.0,0.1969,0.2646
+GSM3998186,leave one cohort out,GSE135251,2.0,3.0,1.0998,1.5971
+GSM3998187,leave one cohort out,GSE135251,2.0,8.0,1.6434,1.7952
+GSM3998188,leave one cohort out,GSE135251,3.0,7.0,1.2856,1.3897
+GSM3998189,leave one cohort out,GSE135251,0.0,5.0,-0.9714,-0.7761
+GSM3998190,leave one cohort out,GSE135251,3.0,6.0,-0.6305,-0.3764
+GSM3998191,leave one cohort out,GSE135251,4.0,6.0,1.0903,0.6732
+GSM3998192,leave one cohort out,GSE135251,1.0,2.0,-0.4357,-0.7035
+GSM3998193,leave one cohort out,GSE135251,3.0,5.0,1.3066,1.063
+GSM3998194,leave one cohort out,GSE135251,1.0,3.0,1.4042,1.4795
+GSM3998195,leave one cohort out,GSE135251,3.0,5.0,0.1896,0.0412
+GSM3998196,leave one cohort out,GSE135251,1.0,4.0,-0.2239,-0.6453
+GSM3998197,leave one cohort out,GSE135251,1.0,2.0,0.8303,1.3895
+GSM3998198,leave one cohort out,GSE135251,1.0,2.0,-0.6816,-0.4397
+GSM3998199,leave one cohort out,GSE135251,2.0,5.0,1.2563,0.8872
+GSM3998200,leave one cohort out,GSE135251,3.0,4.0,0.586,0.7884
+GSM3998201,leave one cohort out,GSE135251,4.0,8.0,0.9087,0.7366
+GSM3998202,leave one cohort out,GSE135251,0.0,5.0,0.5397,0.5988
+GSM3998203,leave one cohort out,GSE135251,3.0,4.0,-0.893,-0.8804
+GSM3998204,leave one cohort out,GSE135251,1.0,6.0,-0.2973,-0.3039
+GSM3998205,leave one cohort out,GSE135251,1.0,3.0,-0.347,-0.2862
+GSM3998206,leave one cohort out,GSE135251,0.0,6.0,0.7882,0.8761
+GSM3998207,leave one cohort out,GSE135251,3.0,6.0,0.5687,0.5204
+GSM3998208,leave one cohort out,GSE135251,4.0,5.0,-0.9541,-0.7788
+GSM3998209,leave one cohort out,GSE135251,3.0,8.0,0.7075,0.5011
+GSM3998210,leave one cohort out,GSE135251,3.0,5.0,0.9746,0.9145
+GSM3998211,leave one cohort out,GSE135251,2.0,5.0,1.5183,1.7436
+GSM3998212,leave one cohort out,GSE135251,1.0,5.0,-0.4496,0.0187
+GSM3998213,leave one cohort out,GSE135251,0.0,4.0,0.5273,0.7561
+GSM3998214,leave one cohort out,GSE135251,4.0,6.0,0.3032,0.0277
+GSM3998215,leave one cohort out,GSE135251,2.0,7.0,0.0244,0.6792
+GSM3998219,leave one cohort out,GSE135251,0.0,2.0,-1.1852,-0.9026
+GSM3998225,leave one cohort out,GSE135251,3.0,6.0,1.3362,0.5066
+GSM3998226,leave one cohort out,GSE135251,4.0,7.0,1.0247,0.9648
+GSM3998227,leave one cohort out,GSE135251,4.0,3.0,-1.7522,-2.1618
+GSM3998228,leave one cohort out,GSE135251,1.0,7.0,1.1006,1.2175
+GSM3998229,leave one cohort out,GSE135251,3.0,5.0,1.2468,1.2164
+GSM3998230,leave one cohort out,GSE135251,4.0,3.0,-0.0972,-1.0668
+GSM3998231,leave one cohort out,GSE135251,1.0,3.0,-1.0473,-0.8495
+GSM3998232,leave one cohort out,GSE135251,1.0,1.0,-0.7411,-2.2024
+GSM3998233,leave one cohort out,GSE135251,3.0,4.0,1.2268,-0.1082
+GSM3998234,leave one cohort out,GSE135251,1.0,6.0,1.8122,2.2649
+GSM3998235,leave one cohort out,GSE135251,2.0,4.0,-0.2294,-0.075
+GSM3998236,leave one cohort out,GSE135251,1.0,3.0,0.7076,0.6723
+GSM3998237,leave one cohort out,GSE135251,2.0,4.0,1.0916,1.423
+GSM3998238,leave one cohort out,GSE135251,2.0,4.0,-0.3947,-0.4114
+GSM3998239,leave one cohort out,GSE135251,3.0,5.0,-0.8193,-0.5357
+GSM3998240,leave one cohort out,GSE135251,2.0,4.0,0.1541,0.3934
+GSM3998241,leave one cohort out,GSE135251,3.0,6.0,0.8669,0.9507
+GSM3998242,leave one cohort out,GSE135251,4.0,5.0,0.0865,-0.856
+GSM3998243,leave one cohort out,GSE135251,2.0,4.0,0.4752,-0.1622
+GSM3998244,leave one cohort out,GSE135251,0.0,3.0,-1.0258,-0.8987
+GSM3998245,leave one cohort out,GSE135251,2.0,4.0,1.9872,1.7189
+GSM3998246,leave one cohort out,GSE135251,2.0,5.0,0.5915,0.3413
+GSM3998247,leave one cohort out,GSE135251,0.0,4.0,-1.7711,-1.5395
+GSM3998248,leave one cohort out,GSE135251,2.0,7.0,1.7497,1.8386
+GSM3998249,leave one cohort out,GSE135251,0.0,2.0,-0.8516,-0.9172
+GSM3998250,leave one cohort out,GSE135251,4.0,5.0,0.9133,0.6687
+GSM3998251,leave one cohort out,GSE135251,3.0,5.0,0.2224,-0.1244
+GSM3998252,leave one cohort out,GSE135251,2.0,4.0,0.2334,-0.0114
+GSM3998253,leave one cohort out,GSE135251,3.0,8.0,0.351,0.3049
+GSM3998254,leave one cohort out,GSE135251,0.0,4.0,-0.1929,-0.5695
+GSM3998255,leave one cohort out,GSE135251,1.0,5.0,-0.6437,-0.5083
+GSM3998256,leave one cohort out,GSE135251,2.0,6.0,1.2078,0.7636
+GSM3998257,leave one cohort out,GSE135251,2.0,7.0,1.4522,0.888
+GSM3998258,leave one cohort out,GSE135251,4.0,2.0,-1.9904,-2.548
+GSM3998259,leave one cohort out,GSE135251,2.0,6.0,0.5274,-0.6895
+GSM3998260,leave one cohort out,GSE135251,2.0,3.0,0.9779,-0.8876
+GSM3998261,leave one cohort out,GSE135251,3.0,7.0,0.6413,1.2755
+GSM3998262,leave one cohort out,GSE135251,3.0,4.0,0.0785,0.381
+GSM3998263,leave one cohort out,GSE135251,2.0,6.0,0.6917,1.1424
+GSM3998264,leave one cohort out,GSE135251,2.0,6.0,0.1854,0.5928
+GSM3998265,leave one cohort out,GSE135251,3.0,3.0,-0.7293,-0.4125
+GSM3998266,leave one cohort out,GSE135251,0.0,3.0,-3.1845,-2.7793
+GSM3998267,leave one cohort out,GSE135251,0.0,2.0,-0.7422,-0.1807
+GSM3998268,leave one cohort out,GSE135251,3.0,5.0,-0.0613,-1.1932
+GSM3998269,leave one cohort out,GSE135251,2.0,5.0,0.1721,0.516
+GSM3998270,leave one cohort out,GSE135251,0.0,4.0,-0.809,-0.4913
+GSM3998271,leave one cohort out,GSE135251,1.0,6.0,0.0689,0.3472
+GSM3998272,leave one cohort out,GSE135251,0.0,3.0,-1.368,-1.0736
+GSM3998273,leave one cohort out,GSE135251,1.0,6.0,-0.6921,0.0106
+GSM3998274,leave one cohort out,GSE135251,3.0,6.0,-0.4704,-0.0504
+GSM3998275,leave one cohort out,GSE135251,4.0,1.0,-0.6759,-0.6093
+GSM3998276,leave one cohort out,GSE135251,0.0,2.0,0.9642,1.3496
+GSM3998277,leave one cohort out,GSE135251,2.0,4.0,1.5168,1.5312
+GSM3998278,leave one cohort out,GSE135251,2.0,5.0,-0.3107,-0.4104
+GSM3998279,leave one cohort out,GSE135251,1.0,2.0,-0.1509,0.3263
+GSM3998280,leave one cohort out,GSE135251,3.0,5.0,0.9709,-1.3997
+GSM3998281,leave one cohort out,GSE135251,0.0,1.0,-0.4665,-0.3757
+GSM3998282,leave one cohort out,GSE135251,3.0,5.0,0.6011,0.891
+GSM3998283,leave one cohort out,GSE135251,1.0,2.0,-1.623,-1.738
+GSM3998284,leave one cohort out,GSE135251,2.0,4.0,-1.3102,-1.1741
+GSM3998285,leave one cohort out,GSE135251,4.0,4.0,-2.0999,-3.9962
+GSM3998286,leave one cohort out,GSE135251,0.0,2.0,-1.9637,-1.4098
+GSM3998287,leave one cohort out,GSE135251,2.0,4.0,-1.1634,-1.0438
+GSM3998288,leave one cohort out,GSE135251,0.0,2.0,-1.6919,-1.2186
+GSM3998289,leave one cohort out,GSE135251,0.0,3.0,-1.2381,-0.7716
+GSM3998290,leave one cohort out,GSE135251,0.0,4.0,-0.2554,-0.3569
+GSM3998291,leave one cohort out,GSE135251,1.0,6.0,-0.0099,0.2426
+GSM3998292,leave one cohort out,GSE135251,1.0,6.0,-0.03,0.1888
+GSM3998293,leave one cohort out,GSE135251,0.0,3.0,-0.2652,0.0496
+GSM3998294,leave one cohort out,GSE135251,1.0,2.0,-2.2188,-1.8487
+GSM3998295,leave one cohort out,GSE135251,1.0,3.0,-0.5574,-0.0834
+GSM3998296,leave one cohort out,GSE135251,1.0,3.0,0.7975,1.4515
+GSM3998297,leave one cohort out,GSE135251,2.0,5.0,0.7078,1.2861
+GSM3998298,leave one cohort out,GSE135251,3.0,5.0,0.7652,0.8998
+GSM3998299,leave one cohort out,GSE135251,2.0,4.0,-1.2354,-0.8455
+GSM3998300,leave one cohort out,GSE135251,1.0,5.0,0.3546,0.8143
+GSM3998301,leave one cohort out,GSE135251,3.0,4.0,-0.8306,-0.4715
+GSM3998302,leave one cohort out,GSE135251,1.0,3.0,0.0015,0.2359
+GSM3998303,leave one cohort out,GSE135251,0.0,1.0,-1.3231,-0.9523
+GSM3998304,leave one cohort out,GSE135251,0.0,2.0,-2.1036,-1.3927
+GSM3998305,leave one cohort out,GSE135251,0.0,1.0,-1.0341,-0.9467
+GSM3998306,leave one cohort out,GSE135251,1.0,3.0,-1.2949,-0.7852
+GSM3998307,leave one cohort out,GSE135251,0.0,1.0,-0.1034,0.021
+GSM3998308,leave one cohort out,GSE135251,3.0,7.0,1.2316,1.4403
+GSM3998309,leave one cohort out,GSE135251,3.0,5.0,0.4336,0.8895
+GSM3998310,leave one cohort out,GSE135251,1.0,1.0,-0.3739,-0.0332
+GSM3998311,leave one cohort out,GSE135251,1.0,3.0,-0.5909,-0.2704
+GSM3998312,leave one cohort out,GSE135251,2.0,6.0,-0.1041,0.0095
+GSM3998313,leave one cohort out,GSE135251,2.0,7.0,1.8849,2.0791
+GSM3998314,leave one cohort out,GSE135251,3.0,8.0,-0.1498,0.3248
+GSM3998315,leave one cohort out,GSE135251,1.0,5.0,-1.1611,-0.6219
+GSM3998316,leave one cohort out,GSE135251,1.0,4.0,-0.4211,-0.0885
+GSM3998317,leave one cohort out,GSE135251,1.0,5.0,-0.4067,0.1313
+GSM3998318,leave one cohort out,GSE135251,2.0,6.0,0.0214,0.7204
+GSM3998319,leave one cohort out,GSE135251,3.0,4.0,-1.6284,-1.0169
+GSM3998320,leave one cohort out,GSE135251,1.0,6.0,1.0308,1.4729
+GSM3998321,leave one cohort out,GSE135251,0.0,4.0,0.0029,0.0826
+GSM3998322,leave one cohort out,GSE135251,3.0,5.0,-1.7249,-1.4586
+GSM3998323,leave one cohort out,GSE135251,0.0,4.0,-0.6427,0.2314
+GSM3998324,leave one cohort out,GSE135251,3.0,7.0,-0.1166,0.1927
+GSM3998325,leave one cohort out,GSE135251,0.0,4.0,-1.4369,-0.672
+GSM3998326,leave one cohort out,GSE135251,0.0,2.0,1.2142,1.582
+GSM3998327,leave one cohort out,GSE135251,3.0,7.0,-0.8989,-0.7254
+GSM3998328,leave one cohort out,GSE135251,3.0,6.0,0.2024,0.355
+GSM3998329,leave one cohort out,GSE135251,3.0,7.0,-0.4604,-0.2402
+GSM3998330,leave one cohort out,GSE135251,3.0,4.0,-1.2287,-0.8385
+GSM3998331,leave one cohort out,GSE135251,1.0,3.0,-0.1107,-0.7051
+GSM3998332,leave one cohort out,GSE135251,4.0,8.0,0.486,-0.6389
+GSM3998333,leave one cohort out,GSE135251,3.0,5.0,-0.6013,-1.018
+GSM3998334,leave one cohort out,GSE135251,3.0,3.0,-0.4715,-0.464
+GSM3998335,leave one cohort out,GSE135251,2.0,4.0,-0.7384,-0.9034
+GSM3998336,leave one cohort out,GSE135251,0.0,2.0,-0.3899,-0.6471
+GSM3998337,leave one cohort out,GSE135251,2.0,5.0,-0.4271,0.1981
+GSM3998338,leave one cohort out,GSE135251,3.0,4.0,-1.7536,-2.0172
+GSM3998339,leave one cohort out,GSE135251,0.0,4.0,-0.6116,-1.2096
+GSM3998340,leave one cohort out,GSE135251,3.0,3.0,1.0447,0.3595
+GSM3998343,leave one cohort out,GSE135251,2.0,5.0,0.1361,0.0394
+GSM3998344,leave one cohort out,GSE135251,1.0,1.0,0.1394,-0.1057
+GSM3998345,leave one cohort out,GSE135251,0.0,2.0,-1.8664,-1.4869
+GSM3998346,leave one cohort out,GSE135251,0.0,2.0,1.2766,1.1948
+GSM3998347,leave one cohort out,GSE135251,2.0,6.0,0.254,0.3216
+GSM3998348,leave one cohort out,GSE135251,2.0,6.0,0.8659,0.9157
+GSM3998349,leave one cohort out,GSE135251,0.0,1.0,-0.5862,-1.0764
+GSM3998350,leave one cohort out,GSE135251,2.0,6.0,1.0244,1.0409
+GSM3998351,leave one cohort out,GSE135251,1.0,4.0,1.1955,0.7088
+GSM3998352,leave one cohort out,GSE135251,1.0,3.0,0.9829,0.847
+GSM3998353,leave one cohort out,GSE135251,0.0,2.0,-0.2631,-0.1395
+GSM3998354,leave one cohort out,GSE135251,3.0,6.0,1.0677,0.8633
+GSM3998355,leave one cohort out,GSE135251,2.0,7.0,2.0044,1.4269
+GSM3998356,leave one cohort out,GSE135251,2.0,5.0,1.1425,1.0963
+GSM3998357,leave one cohort out,GSE135251,1.0,6.0,0.2276,0.6974
+GSM3998358,leave one cohort out,GSE135251,1.0,5.0,0.9589,0.6548
+GSM3998359,leave one cohort out,GSE135251,4.0,5.0,-0.7352,-1.3693
+GSM3998360,leave one cohort out,GSE135251,2.0,5.0,0.8123,0.4759
+GSM3998361,leave one cohort out,GSE135251,0.0,1.0,-0.7699,-0.8077
+GSM3998362,leave one cohort out,GSE135251,2.0,8.0,1.3663,1.3328
+GSM3998363,leave one cohort out,GSE135251,1.0,5.0,0.7291,1.0391
+GSM3998364,leave one cohort out,GSE135251,3.0,6.0,0.722,0.9765
+GSM3998365,leave one cohort out,GSE135251,3.0,3.0,0.611,0.2887
+GSM3998366,leave one cohort out,GSE135251,0.0,2.0,0.0583,-0.4325
+GSM3998367,leave one cohort out,GSE135251,1.0,5.0,1.8759,1.3521
+GSM3998368,leave one cohort out,GSE135251,2.0,5.0,-0.9445,-0.8443
+GSM3998369,leave one cohort out,GSE135251,3.0,6.0,0.5942,-0.0707
+GSM3998370,leave one cohort out,GSE135251,2.0,4.0,1.1396,0.1281
+GSM3998371,leave one cohort out,GSE135251,2.0,6.0,0.3275,0.4438
+GSM3998372,leave one cohort out,GSE135251,3.0,4.0,-0.2837,-0.6506
+GSM3998373,leave one cohort out,GSE135251,3.0,5.0,0.952,0.4244
+GSM3998374,leave one cohort out,GSE135251,3.0,5.0,0.9059,-0.0114
+GSM3998375,leave one cohort out,GSE135251,1.0,6.0,1.1343,0.6817
+GSM3998376,leave one cohort out,GSE135251,2.0,7.0,1.2369,0.7344
+GSM3998377,leave one cohort out,GSE135251,1.0,4.0,0.8025,0.5061
+GSM3998378,leave one cohort out,GSE135251,3.0,6.0,-0.1378,-0.7356
+GSM3998379,leave one cohort out,GSE135251,3.0,7.0,-0.3611,-0.5167
+GSM3998380,leave one cohort out,GSE135251,1.0,3.0,0.4376,0.1978
+GSM3998381,leave one cohort out,GSE135251,2.0,5.0,0.1421,-0.1132
+GSM3998382,leave one cohort out,GSE135251,3.0,7.0,0.5512,0.0101
+GSM4957321,leave one cohort out,GSE162694,0.0,3.0,-0.8795,-1.3814
+GSM4957322,leave one cohort out,GSE162694,1.0,3.0,-1.163,-1.5941
+GSM4957324,leave one cohort out,GSE162694,3.0,7.0,1.4077,1.475
+GSM4957325,leave one cohort out,GSE162694,1.0,5.0,0.2494,0.5838
+GSM4957327,leave one cohort out,GSE162694,0.0,4.0,-1.8456,-1.2944
+GSM4957328,leave one cohort out,GSE162694,2.0,5.0,-1.083,-0.3512
+GSM4957329,leave one cohort out,GSE162694,1.0,4.0,0.6682,0.9195
+GSM4957332,leave one cohort out,GSE162694,1.0,5.0,0.0208,0.3338
+GSM4957333,leave one cohort out,GSE162694,2.0,6.0,-0.228,0.1722
+GSM4957334,leave one cohort out,GSE162694,2.0,5.0,-0.7444,-0.4658
+GSM4957343,leave one cohort out,GSE162694,2.0,7.0,2.3104,1.9878
+GSM4957344,leave one cohort out,GSE162694,2.0,5.0,1.3773,1.4018
+GSM4957345,leave one cohort out,GSE162694,3.0,7.0,0.203,0.682
+GSM4957346,leave one cohort out,GSE162694,2.0,7.0,1.828,1.8397
+GSM4957347,leave one cohort out,GSE162694,1.0,4.0,0.3069,0.9432
+GSM4957348,leave one cohort out,GSE162694,2.0,5.0,0.0299,0.26
+GSM4957349,leave one cohort out,GSE162694,4.0,4.0,-0.8813,-1.3817
+GSM4957350,leave one cohort out,GSE162694,2.0,6.0,-0.0722,0.445
+GSM4957351,leave one cohort out,GSE162694,2.0,6.0,0.8045,0.5952
+GSM4957353,leave one cohort out,GSE162694,2.0,7.0,-0.135,0.3125
+GSM4957354,leave one cohort out,GSE162694,2.0,7.0,-0.2981,-0.3118
+GSM4957357,leave one cohort out,GSE162694,2.0,7.0,0.5108,0.897
+GSM4957359,leave one cohort out,GSE162694,1.0,3.0,-1.1667,-1.034
+GSM4957360,leave one cohort out,GSE162694,4.0,6.0,1.1048,0.6225
+GSM4957361,leave one cohort out,GSE162694,1.0,6.0,-0.9583,-0.2188
+GSM4957362,leave one cohort out,GSE162694,2.0,6.0,0.4766,1.2139
+GSM4957363,leave one cohort out,GSE162694,0.0,2.0,0.1191,0.3885
+GSM4957364,leave one cohort out,GSE162694,0.0,5.0,0.1657,0.5466
+GSM4957371,leave one cohort out,GSE162694,0.0,3.0,-0.0347,0.3651
+GSM4957381,leave one cohort out,GSE162694,1.0,5.0,-0.0641,-0.0962
+GSM4957383,leave one cohort out,GSE162694,1.0,4.0,0.9722,1.1141
+GSM4957384,leave one cohort out,GSE162694,2.0,4.0,0.9367,0.8562
+GSM4957385,leave one cohort out,GSE162694,2.0,4.0,-1.1301,-1.2287
+GSM4957386,leave one cohort out,GSE162694,0.0,3.0,-0.6589,-0.8478
+GSM4957387,leave one cohort out,GSE162694,1.0,5.0,-1.7656,-1.6931
+GSM4957388,leave one cohort out,GSE162694,0.0,2.0,-1.0755,-1.3136
+GSM4957389,leave one cohort out,GSE162694,0.0,1.0,-1.5462,-1.2155
+GSM4957390,leave one cohort out,GSE162694,2.0,5.0,0.4857,0.6663
+GSM4957392,leave one cohort out,GSE162694,1.0,5.0,-1.4243,-0.9146
+GSM4957393,leave one cohort out,GSE162694,1.0,6.0,-0.0206,0.6345
+GSM4957394,leave one cohort out,GSE162694,0.0,3.0,0.2222,-0.0695
+GSM4957395,leave one cohort out,GSE162694,4.0,0.0,-0.1461,-2.5121
+GSM4957396,leave one cohort out,GSE162694,2.0,7.0,1.5519,2.0181
+GSM4957397,leave one cohort out,GSE162694,0.0,4.0,0.5657,0.7865
+GSM4957399,leave one cohort out,GSE162694,0.0,1.0,-2.1819,-1.7011
+GSM4957400,leave one cohort out,GSE162694,2.0,7.0,1.416,1.5072
+GSM4957401,leave one cohort out,GSE162694,0.0,3.0,-0.4477,-0.604
+GSM4957403,leave one cohort out,GSE162694,3.0,5.0,0.095,0.3001
+GSM4957405,leave one cohort out,GSE162694,0.0,1.0,-0.9252,-0.5297
+GSM4957407,leave one cohort out,GSE162694,3.0,6.0,-0.8691,-0.5206
+GSM4957408,leave one cohort out,GSE162694,0.0,2.0,0.1609,0.2903
+GSM4957410,leave one cohort out,GSE162694,0.0,2.0,-0.2202,-0.2648
+GSM4957411,leave one cohort out,GSE162694,1.0,2.0,0.6585,0.1243
+GSM4957412,leave one cohort out,GSE162694,1.0,2.0,-0.1801,-0.6227
+GSM4957414,leave one cohort out,GSE162694,0.0,3.0,-0.785,-0.4651
+GSM4957415,leave one cohort out,GSE162694,2.0,1.0,1.1152,0.9237
+GSM4957416,leave one cohort out,GSE162694,0.0,1.0,-0.6976,-1.1615
+GSM4957417,leave one cohort out,GSE162694,1.0,1.0,0.257,-0.259
+GSM4957419,leave one cohort out,GSE162694,1.0,4.0,0.3534,0.2901
+GSM4957420,leave one cohort out,GSE162694,1.0,4.0,2.1076,1.6422
+GSM4957422,leave one cohort out,GSE162694,0.0,3.0,1.1056,0.6275
+GSM4957424,leave one cohort out,GSE162694,1.0,6.0,0.3108,0.1371
+GSM4957426,leave one cohort out,GSE162694,1.0,5.0,-0.1612,-0.5557
+GSM4957428,leave one cohort out,GSE162694,0.0,5.0,-1.4907,-1.514
+GSM4957431,leave one cohort out,GSE162694,1.0,1.0,0.1024,-0.1773
+GSM4957432,leave one cohort out,GSE162694,2.0,3.0,0.4668,-0.285
+GSM4957433,leave one cohort out,GSE162694,2.0,4.0,3.005,2.4217
+GSM4957436,leave one cohort out,GSE162694,0.0,2.0,-0.3543,-0.4924
+GSM4957442,leave one cohort out,GSE162694,0.0,1.0,-0.8416,-1.4958
+GSM4957443,leave one cohort out,GSE162694,1.0,1.0,0.5431,-0.0847
+GSM4957445,leave one cohort out,GSE162694,2.0,3.0,-1.4469,-2.0708
+GSM4957446,leave one cohort out,GSE162694,2.0,5.0,0.8244,0.8563
+GSM4957447,leave one cohort out,GSE162694,1.0,5.0,0.8317,0.7141
+GSM4957448,leave one cohort out,GSE162694,2.0,5.0,0.069,-0.5214
+GSM4957449,leave one cohort out,GSE162694,0.0,2.0,-0.2148,-0.3544
+GSM4957450,leave one cohort out,GSE162694,0.0,1.0,0.6878,0.1021
+GSM4957451,leave one cohort out,GSE162694,4.0,4.0,0.556,-0.3148
+GSM4957452,leave one cohort out,GSE162694,0.0,2.0,-0.0797,-0.2696
+GSM4957454,leave one cohort out,GSE162694,1.0,6.0,-0.9798,-0.4782
+GSM4957455,leave one cohort out,GSE162694,1.0,1.0,1.2896,1.2655
+GSM4957457,leave one cohort out,GSE162694,2.0,6.0,-1.7352,-1.0227
+GSM4957458,leave one cohort out,GSE162694,3.0,4.0,0.942,1.1753
+GSM4957459,leave one cohort out,GSE162694,0.0,1.0,0.142,0.1921
+GSM4957460,leave one cohort out,GSE162694,2.0,6.0,-1.0644,-0.5195
+GSM4957461,leave one cohort out,GSE162694,0.0,5.0,-0.0949,-0.0146
+GSM4957462,leave one cohort out,GSE162694,1.0,5.0,-1.2661,-0.4068
+Patient_10,leave one cohort out,GSE174478,0.0,2.0,-1.2476,-1.4971
+Patient_11,leave one cohort out,GSE174478,0.0,2.0,-0.9783,-0.7384
+Patient_12,leave one cohort out,GSE174478,1.0,2.0,-1.3186,-1.436
+Patient_13,leave one cohort out,GSE174478,3.0,4.0,-2.5813,-2.4973
+Patient_14,leave one cohort out,GSE174478,1.0,4.0,1.3679,1.1535
+Patient_18,leave one cohort out,GSE174478,1.0,6.0,1.9387,2.2493
+Patient_19,leave one cohort out,GSE174478,3.0,2.0,-0.3878,-0.3469
+Patient_23,leave one cohort out,GSE174478,2.0,5.0,-0.3447,-0.4301
+Patient_24,leave one cohort out,GSE174478,2.0,6.0,1.0611,0.9732
+Patient_25,leave one cohort out,GSE174478,1.0,5.0,0.147,-0.0464
+Patient_26,leave one cohort out,GSE174478,1.0,2.0,0.2903,-0.1419
+Patient_27,leave one cohort out,GSE174478,3.0,5.0,-0.3775,-0.2029
+Patient_28,leave one cohort out,GSE174478,2.0,2.0,0.4858,0.2749
+Patient_29,leave one cohort out,GSE174478,1.0,5.0,1.0771,1.1184
+Patient_32,leave one cohort out,GSE174478,1.0,2.0,-0.7035,-1.031
+Patient_33,leave one cohort out,GSE174478,1.0,3.0,0.3697,0.0998
+Patient_34,leave one cohort out,GSE174478,0.0,2.0,-0.1587,-0.1953
+Patient_35,leave one cohort out,GSE174478,1.0,4.0,0.6645,0.6271
+Patient_36,leave one cohort out,GSE174478,0.0,6.0,1.1247,0.9732
+Patient_45,leave one cohort out,GSE174478,3.0,5.0,-0.0097,0.0485
+Patient_5,leave one cohort out,GSE174478,4.0,1.0,-2.8159,-2.6061
+Patient_53,leave one cohort out,GSE174478,3.0,6.0,1.6433,1.6611
+Patient_55,leave one cohort out,GSE174478,1.0,5.0,0.6746,0.7913
+Patient_56,leave one cohort out,GSE174478,2.0,7.0,0.9619,1.2061
+Patient_57,leave one cohort out,GSE174478,3.0,6.0,0.5293,0.5714
+Patient_58,leave one cohort out,GSE174478,1.0,5.0,0.2275,0.1362
+Patient_59,leave one cohort out,GSE174478,1.0,6.0,0.4264,0.3787
+Patient_61,leave one cohort out,GSE174478,1.0,5.0,0.5495,0.3427
+Patient_63,leave one cohort out,GSE174478,0.0,3.0,-0.1106,-0.5251
+Patient_64,leave one cohort out,GSE174478,3.0,4.0,-0.0531,-0.0613
+Patient_65,leave one cohort out,GSE174478,4.0,5.0,-0.4732,-0.8838
+Patient_67,leave one cohort out,GSE174478,1.0,2.0,-2.2269,-2.1549
+Patient_68,leave one cohort out,GSE174478,2.0,6.0,0.7309,1.0668
+Patient_69,leave one cohort out,GSE174478,3.0,6.0,-0.4058,-0.0021
+Patient_7,leave one cohort out,GSE174478,3.0,3.0,-0.0962,-0.1863
+Patient_70,leave one cohort out,GSE174478,1.0,5.0,-0.3868,-0.307
+Patient_71,leave one cohort out,GSE174478,2.0,5.0,1.0337,0.9131
+Patient_72,leave one cohort out,GSE174478,1.0,3.0,0.9292,0.7233
+Patient_73,leave one cohort out,GSE174478,3.0,5.0,0.2706,0.1905
+Patient_75,leave one cohort out,GSE174478,4.0,2.0,-2.4669,-3.0353
+Patient_77,leave one cohort out,GSE174478,1.0,5.0,0.3846,0.358
+Patient_79,leave one cohort out,GSE174478,1.0,5.0,0.3188,0.2258
+Patient_8,leave one cohort out,GSE174478,1.0,4.0,1.2915,1.0747
+Patient_81,leave one cohort out,GSE174478,3.0,5.0,0.4168,0.6846
+Patient_82,leave one cohort out,GSE174478,2.0,5.0,1.4176,1.4845
+Patient_9,leave one cohort out,GSE174478,1.0,3.0,0.8202,0.3756
+Patient_1,leave one cohort out,GSE174478,4.0,5.0,-0.6145,-0.5783
+Patient_101,leave one cohort out,GSE174478,1.0,5.0,0.8591,0.6089
+Patient_102,leave one cohort out,GSE174478,2.0,4.0,-0.1429,0.1105
+Patient_103,leave one cohort out,GSE174478,3.0,5.0,-0.2074,-0.2033
+Patient_104,leave one cohort out,GSE174478,2.0,5.0,1.4535,1.5653
+Patient_105,leave one cohort out,GSE174478,3.0,4.0,-0.5376,-0.368
+Patient_106,leave one cohort out,GSE174478,3.0,6.0,-0.9099,-0.6118
+Patient_107,leave one cohort out,GSE174478,3.0,4.0,-0.9844,-0.988
+Patient_108,leave one cohort out,GSE174478,3.0,3.0,-1.0949,-1.0046
+Patient_109,leave one cohort out,GSE174478,4.0,4.0,-0.7856,-0.6494
+Patient_110,leave one cohort out,GSE174478,3.0,5.0,0.0646,0.101
+Patient_111,leave one cohort out,GSE174478,4.0,3.0,-0.6605,-0.6556
+Patient_112,leave one cohort out,GSE174478,1.0,7.0,0.2946,0.49
+Patient_114,leave one cohort out,GSE174478,2.0,5.0,1.0371,0.7171
+Patient_115,leave one cohort out,GSE174478,3.0,5.0,-0.6701,-0.5449
+Patient_116,leave one cohort out,GSE174478,3.0,6.0,0.7675,0.6464
+Patient_119,leave one cohort out,GSE174478,4.0,6.0,0.4953,0.5794
+Patient_121,leave one cohort out,GSE174478,2.0,5.0,-0.287,-0.3856
+Patient_122,leave one cohort out,GSE174478,1.0,6.0,2.0273,1.7542
+Patient_123,leave one cohort out,GSE174478,0.0,2.0,-1.2242,-1.4119
+Patient_124,leave one cohort out,GSE174478,3.0,5.0,0.8832,0.7356
+Patient_125,leave one cohort out,GSE174478,2.0,4.0,-1.7754,-1.6064
+Patient_126,leave one cohort out,GSE174478,2.0,5.0,-0.1814,0.3839
+Patient_127,leave one cohort out,GSE174478,3.0,4.0,-0.7812,-0.8695
+Patient_128,leave one cohort out,GSE174478,2.0,7.0,0.7813,1.2156
+Patient_2,leave one cohort out,GSE174478,4.0,5.0,-0.4743,-0.0282
+Patient_37,leave one cohort out,GSE174478,4.0,6.0,-0.536,-0.0791
+Patient_39,leave one cohort out,GSE174478,2.0,5.0,1.5141,1.3977
+Patient_40,leave one cohort out,GSE174478,1.0,6.0,0.7283,0.5701
+Patient_42,leave one cohort out,GSE174478,1.0,6.0,1.2047,1.0014
+Patient_43,leave one cohort out,GSE174478,2.0,4.0,-0.5578,-0.5999
+Patient_44,leave one cohort out,GSE174478,4.0,3.0,-1.7687,-1.7213
+Patient_48,leave one cohort out,GSE174478,3.0,5.0,-0.804,-0.5222
+Patient_50,leave one cohort out,GSE174478,2.0,5.0,0.6252,0.7619
+Patient_84,leave one cohort out,GSE174478,1.0,6.0,0.0916,0.0201
+Patient_85,leave one cohort out,GSE174478,2.0,4.0,-0.007,0.1139
+Patient_86,leave one cohort out,GSE174478,0.0,3.0,0.2848,0.2009
+Patient_87,leave one cohort out,GSE174478,4.0,4.0,0.5523,0.6933
+Patient_88,leave one cohort out,GSE174478,2.0,5.0,0.3375,0.0836
+Patient_89,leave one cohort out,GSE174478,1.0,4.0,-2.1663,-2.3678
+Patient_90,leave one cohort out,GSE174478,2.0,4.0,0.8446,0.558
+Patient_92,leave one cohort out,GSE174478,1.0,5.0,-1.088,-1.3446
+Patient_93,leave one cohort out,GSE174478,2.0,4.0,-0.3553,0.1847
+Patient_94,leave one cohort out,GSE174478,3.0,5.0,-0.2687,-0.0765
+Patient_95,leave one cohort out,GSE174478,2.0,5.0,-0.2868,-0.4534
+Patient_96,leave one cohort out,GSE174478,1.0,5.0,-0.9208,-0.2838
+Patient_97,leave one cohort out,GSE174478,2.0,6.0,0.3971,0.4138
+Patient_98,leave one cohort out,GSE174478,3.0,5.0,0.8371,1.0696
+S308,leave one cohort out,GSE281797,0.0,4.0,1.458,1.8563
+S309,leave one cohort out,GSE281797,0.0,2.0,-0.1553,0.1132
+S310,leave one cohort out,GSE281797,0.0,2.0,-0.3854,1.1249
+S311,leave one cohort out,GSE281797,2.0,2.0,-1.371,-0.4465
+S312,leave one cohort out,GSE281797,0.0,1.0,-0.7548,-0.5274
+S313,leave one cohort out,GSE281797,0.0,7.0,0.8351,2.0819
+S314,leave one cohort out,GSE281797,3.0,2.0,2.6984,1.8269
+S315,leave one cohort out,GSE281797,1.0,2.0,-0.0487,-0.3521
+S316,leave one cohort out,GSE281797,1.0,6.0,0.9223,0.1855
+S317,leave one cohort out,GSE281797,1.0,1.0,-0.0302,0.6801
+S319,leave one cohort out,GSE281797,1.0,0.0,-1.45,-0.9187
+S320,leave one cohort out,GSE281797,0.0,2.0,-0.1576,0.0897
+S321,leave one cohort out,GSE281797,0.0,0.0,-0.2409,0.7593
+S322,leave one cohort out,GSE281797,0.0,0.0,-0.6165,-1.6302
+S323,leave one cohort out,GSE281797,0.0,2.0,0.0488,0.4854
+S324,leave one cohort out,GSE281797,2.0,4.0,1.311,1.1616
+S325,leave one cohort out,GSE281797,0.0,4.0,0.8722,1.1734
+S326,leave one cohort out,GSE281797,3.0,5.0,-1.9586,-1.9362
+S328,leave one cohort out,GSE281797,2.0,2.0,-1.1577,-0.6815
+S329,leave one cohort out,GSE281797,2.0,2.0,0.4785,0.0737
+S330,leave one cohort out,GSE281797,0.0,0.0,-0.4481,0.8108
+S331,leave one cohort out,GSE281797,0.0,0.0,-0.854,-1.0936
+S332,leave one cohort out,GSE281797,1.0,4.0,0.3618,1.2959
+S333,leave one cohort out,GSE281797,0.0,0.0,-1.3344,-0.5898
+S334,leave one cohort out,GSE281797,1.0,3.0,0.8618,0.3088
+S336,leave one cohort out,GSE281797,1.0,2.0,-0.1512,0.1615
+S337,leave one cohort out,GSE281797,1.0,1.0,-1.0958,-0.5595
+S338,leave one cohort out,GSE281797,0.0,1.0,-0.1476,0.9928
+S340,leave one cohort out,GSE281797,0.0,2.0,0.5169,0.4544
+S341,leave one cohort out,GSE281797,1.0,4.0,0.1511,0.8061
+S342,leave one cohort out,GSE281797,1.0,0.0,-0.1575,-0.2871
+S343,leave one cohort out,GSE281797,3.0,4.0,0.0108,-0.1635
+S344,leave one cohort out,GSE281797,0.0,2.0,-0.0983,0.336
+S345,leave one cohort out,GSE281797,0.0,0.0,-0.5731,-1.1734
+S347,leave one cohort out,GSE281797,0.0,1.0,-0.6452,0.2132
+S348,leave one cohort out,GSE281797,0.0,1.0,-0.4198,-0.4381
+S349,leave one cohort out,GSE281797,0.0,0.0,0.4981,0.6924
+S351,leave one cohort out,GSE281797,2.0,4.0,-0.809,-0.9933
+S352,leave one cohort out,GSE281797,2.0,4.0,0.1813,0.4637
+S353,leave one cohort out,GSE281797,2.0,3.0,-0.2051,-0.3983
+S354,leave one cohort out,GSE281797,1.0,2.0,0.5039,0.2219
+S355,leave one cohort out,GSE281797,0.0,0.0,-1.6599,-0.4297
+S356,leave one cohort out,GSE281797,0.0,0.0,-0.6743,-0.6815
+S358,leave one cohort out,GSE281797,1.0,2.0,1.1843,0.5418
+S359,leave one cohort out,GSE281797,1.0,2.0,0.1649,1.5921
+S361,leave one cohort out,GSE281797,2.0,3.0,1.4072,0.6457
+S362,leave one cohort out,GSE281797,2.0,3.0,0.2848,0.3539
+S363,leave one cohort out,GSE281797,1.0,0.0,-0.9289,-1.1483
+S364,leave one cohort out,GSE281797,2.0,3.0,1.6169,0.6498
+S365,leave one cohort out,GSE281797,0.0,2.0,-0.0349,0.5247
+S366,leave one cohort out,GSE281797,0.0,3.0,1.7973,0.5497
+S367,leave one cohort out,GSE281797,0.0,0.0,-1.6358,-0.9487
+S368,leave one cohort out,GSE281797,0.0,1.0,-0.6033,0.0299
+S369,leave one cohort out,GSE281797,0.0,0.0,-0.2032,1.5267
+S370,leave one cohort out,GSE281797,1.0,3.0,-0.052,-0.198
+S371,leave one cohort out,GSE281797,2.0,2.0,0.8707,1.6429
+S372,leave one cohort out,GSE281797,3.0,2.0,0.1525,-1.3415
+S373,leave one cohort out,GSE281797,0.0,0.0,-0.6778,-0.6657
+S374,leave one cohort out,GSE281797,1.0,0.0,-0.0057,-2.1012
+S375,leave one cohort out,GSE281797,0.0,0.0,0.5393,-0.4478
+S376,leave one cohort out,GSE281797,0.0,1.0,0.1056,0.0175
+S377,leave one cohort out,GSE281797,0.0,0.0,0.1478,0.2584
+S378,leave one cohort out,GSE281797,0.0,1.0,-1.0206,0.1648
+S379,leave one cohort out,GSE281797,0.0,0.0,0.1855,-0.1178
+S380,leave one cohort out,GSE281797,2.0,2.0,-0.0412,1.2748
+S382,leave one cohort out,GSE281797,2.0,3.0,1.7554,1.5558
+S384,leave one cohort out,GSE281797,2.0,3.0,0.5493,1.2066
+S385,leave one cohort out,GSE281797,1.0,2.0,-0.1171,-0.489
+S386,leave one cohort out,GSE281797,3.0,3.0,0.5048,0.2408
+S387,leave one cohort out,GSE281797,1.0,1.0,-0.189,-1.2692
+S388,leave one cohort out,GSE281797,2.0,1.0,0.8043,0.0017
+S389,leave one cohort out,GSE281797,1.0,2.0,0.0558,-0.2536
+S390,leave one cohort out,GSE281797,2.0,1.0,-0.0843,-0.6025
+S391,leave one cohort out,GSE281797,1.0,2.0,0.4245,-0.1424
+S392,leave one cohort out,GSE281797,2.0,4.0,1.4818,0.6962
+S393,leave one cohort out,GSE281797,0.0,0.0,1.6927,0.3822
+S394,leave one cohort out,GSE281797,0.0,1.0,-1.1753,-1.4044
+S396,leave one cohort out,GSE281797,2.0,4.0,-0.2227,-0.6698
+S397,leave one cohort out,GSE281797,3.0,6.0,1.8558,0.6252
+S399,leave one cohort out,GSE281797,2.0,4.0,1.0508,-0.0028
+S401,leave one cohort out,GSE281797,0.0,0.0,0.5082,-0.2014
+S402,leave one cohort out,GSE281797,0.0,0.0,1.4918,0.9456
+S403,leave one cohort out,GSE281797,1.0,1.0,-0.1644,-0.0591
+S404,leave one cohort out,GSE281797,0.0,0.0,-3.918,-2.9168
+S405,leave one cohort out,GSE281797,0.0,0.0,-0.5371,-1.4545
+S406,leave one cohort out,GSE281797,1.0,5.0,1.9424,1.8979
+S409,leave one cohort out,GSE281797,1.0,2.0,-0.5724,-1.0409
+S411,leave one cohort out,GSE281797,1.0,1.0,-0.0002,0.2027
+S412,leave one cohort out,GSE281797,0.0,0.0,-0.1201,-0.5029
+S413,leave one cohort out,GSE281797,1.0,0.0,-0.527,0.6353
+S414,leave one cohort out,GSE281797,0.0,0.0,-1.5391,-0.7074
+S415,leave one cohort out,GSE281797,2.0,3.0,-0.9123,-1.9304
+S416,leave one cohort out,GSE281797,0.0,1.0,-1.0424,-2.5709
+S398,leave one cohort out,GSE281797,1.0,2.0,-0.3602,-0.0452
+HUnafld001,leave one cohort out,GSE193066,0.0,5.0,1.8444,1.7227
+HUnafld002,leave one cohort out,GSE193066,1.0,2.0,-1.782,-2.2169
+HUnafld003,leave one cohort out,GSE193066,0.0,3.0,0.4524,-0.0831
+HUnafld004,leave one cohort out,GSE193066,1.0,5.0,0.247,-0.0154
+HUnafld005,leave one cohort out,GSE193066,1.0,6.0,0.7398,0.935
+HUnafld006,leave one cohort out,GSE193066,1.0,3.0,1.1802,0.9068
+HUnafld007,leave one cohort out,GSE193066,1.0,5.0,0.0139,-0.2077
+HUnafld008,leave one cohort out,GSE193066,0.0,6.0,0.6269,0.4038
+HUnafld009,leave one cohort out,GSE193066,1.0,2.0,-1.8287,-1.8698
+HUnafld010,leave one cohort out,GSE193066,1.0,3.0,0.1712,-0.2809
+HUnafld011,leave one cohort out,GSE193066,0.0,3.0,-0.0734,-0.541
+HUnafld012,leave one cohort out,GSE193066,0.0,5.0,1.4031,1.4482
+HUnafld013,leave one cohort out,GSE193066,0.0,1.0,-0.1627,-0.7903
+HUnafld015,leave one cohort out,GSE193066,1.0,6.0,-0.6985,-0.4509
+HUnafld016,leave one cohort out,GSE193066,1.0,4.0,-1.6712,-1.3981
+HUnafld017,leave one cohort out,GSE193066,1.0,1.0,-1.0205,-1.0406
+HUnafld018,leave one cohort out,GSE193066,1.0,3.0,-1.5655,-0.9575
+HUnafld019,leave one cohort out,GSE193066,1.0,3.0,-0.9671,-0.9946
+HUnafld020,leave one cohort out,GSE193066,1.0,6.0,0.3963,0.3088
+HUnafld021,leave one cohort out,GSE193066,1.0,4.0,0.092,-0.149
+HUnafld023,leave one cohort out,GSE193066,1.0,4.0,-0.9434,-0.4402
+HUnafld024,leave one cohort out,GSE193066,1.0,6.0,-0.3341,0.3495
+HUnafld025,leave one cohort out,GSE193066,1.0,3.0,-0.857,-1.0025
+HUnafld026,leave one cohort out,GSE193066,1.0,3.0,0.5805,0.0873
+HUnafld027,leave one cohort out,GSE193066,1.0,3.0,-0.2744,-0.2128
+HUnafld029,leave one cohort out,GSE193066,1.0,3.0,-1.81,-1.747
+HUnafld034,leave one cohort out,GSE193066,2.0,5.0,-0.5038,-0.7381
+HUnafld035_1,leave one cohort out,GSE193066,2.0,4.0,0.7263,0.6233
+HUnafld036,leave one cohort out,GSE193066,3.0,4.0,-1.7101,-1.8234
+HUnafld037,leave one cohort out,GSE193066,2.0,3.0,0.4027,0.1701
+HUnafld038_1,leave one cohort out,GSE193066,2.0,6.0,0.5073,0.8305
+HUnafld039_1,leave one cohort out,GSE193066,2.0,3.0,-1.4746,-1.6778
+HUnafld040,leave one cohort out,GSE193066,2.0,3.0,-0.3426,-0.6218
+HUnafld041,leave one cohort out,GSE193066,1.0,4.0,1.0202,0.7186
+HUnafld042,leave one cohort out,GSE193066,2.0,3.0,-0.3623,-0.4123
+HUnafld043,leave one cohort out,GSE193066,2.0,4.0,0.2356,0.5902
+HUnafld044,leave one cohort out,GSE193066,2.0,3.0,0.3927,0.3659
+HUnafld045,leave one cohort out,GSE193066,1.0,2.0,-3.0173,-2.6959
+HUnafld046_1,leave one cohort out,GSE193066,2.0,3.0,0.8475,0.4977
+HUnafld047_1,leave one cohort out,GSE193066,1.0,5.0,0.6608,0.5666
+HUnafld048_1,leave one cohort out,GSE193066,1.0,3.0,-0.0051,0.2163
+HUnafld049_1,leave one cohort out,GSE193066,2.0,3.0,-2.5169,-3.2636
+HUnafld050_1,leave one cohort out,GSE193066,3.0,4.0,-0.166,-0.2691
+HUnafld051,leave one cohort out,GSE193066,2.0,3.0,-0.9948,-1.1512
+HUnafld052_1,leave one cohort out,GSE193066,3.0,2.0,-0.3223,-0.6076
+HUnafld053_1,leave one cohort out,GSE193066,2.0,4.0,0.8245,0.7305
+HUnafld054_1,leave one cohort out,GSE193066,2.0,3.0,1.0474,0.7769
+HUnafld055,leave one cohort out,GSE193066,3.0,7.0,0.8093,0.5678
+HUnafld056_1,leave one cohort out,GSE193066,3.0,7.0,0.4316,0.4256
+HUnafld057_1,leave one cohort out,GSE193066,3.0,4.0,-0.0144,0.004
+HUnafld058_1,leave one cohort out,GSE193066,2.0,4.0,0.1467,0.2664
+HUnafld059_1,leave one cohort out,GSE193066,3.0,7.0,1.0644,1.4491
+HUnafld060_1,leave one cohort out,GSE193066,2.0,4.0,0.8461,1.0514
+HUnafld061,leave one cohort out,GSE193066,2.0,4.0,0.0264,-0.0583
+HUnafld062,leave one cohort out,GSE193066,2.0,7.0,0.9679,1.0396
+HUnafld063_1,leave one cohort out,GSE193066,3.0,3.0,-0.5306,-0.1916
+HUnafld064_1,leave one cohort out,GSE193066,2.0,5.0,0.4531,0.3488
+HUnafld065,leave one cohort out,GSE193066,2.0,4.0,-1.6863,-0.9949
+HUnafld066_1,leave one cohort out,GSE193066,3.0,8.0,-0.0443,0.3243
+HUnafld067_1,leave one cohort out,GSE193066,3.0,4.0,-0.6762,-0.4279
+HUnafld068_1,leave one cohort out,GSE193066,2.0,3.0,-1.1056,-1.001
+HUnafld069_1,leave one cohort out,GSE193066,3.0,7.0,0.8904,1.2755
+HUnafld070_1,leave one cohort out,GSE193066,3.0,7.0,0.1621,0.2476
+HUnafld071_1,leave one cohort out,GSE193066,2.0,3.0,-0.7351,-0.5584
+HUnafld072_1,leave one cohort out,GSE193066,3.0,3.0,0.332,-0.0003
+HUnafld073,leave one cohort out,GSE193066,2.0,7.0,0.7991,1.1357
+HUnafld074_1,leave one cohort out,GSE193066,2.0,6.0,0.5301,0.8524
+HUnafld075_1,leave one cohort out,GSE193066,3.0,6.0,0.7952,0.6287
+HUnafld076_1,leave one cohort out,GSE193066,3.0,8.0,1.2775,1.2174
+HUnafld077_1,leave one cohort out,GSE193066,2.0,6.0,1.9463,2.544
+HUnafld078_1,leave one cohort out,GSE193066,2.0,3.0,-0.1982,-0.2261
+HUnafld079_1,leave one cohort out,GSE193066,3.0,3.0,0.4492,0.7023
+HUnafld080_1,leave one cohort out,GSE193066,3.0,4.0,-1.116,-0.1766
+HUnafld081_1,leave one cohort out,GSE193066,2.0,4.0,0.7243,0.5968
+HUnafld082_1,leave one cohort out,GSE193066,2.0,5.0,0.6151,1.3984
+HUnafld083,leave one cohort out,GSE193066,3.0,3.0,-0.2448,0.1203
+HUnafld084,leave one cohort out,GSE193066,1.0,4.0,-0.7846,-0.6399
+HUnafld085_1,leave one cohort out,GSE193066,3.0,7.0,0.9314,1.0888
+HUnafld086,leave one cohort out,GSE193066,2.0,5.0,-0.415,-0.3305
+HUnafld087_1,leave one cohort out,GSE193066,2.0,4.0,-0.2979,-0.4416
+HUnafld088_1,leave one cohort out,GSE193066,1.0,4.0,0.1156,0.2026
+HUnafld089_1,leave one cohort out,GSE193066,1.0,4.0,0.6029,0.378
+HUnafld090_1,leave one cohort out,GSE193066,1.0,4.0,0.8277,0.6659
+HUnafld091_1,leave one cohort out,GSE193066,1.0,3.0,-0.0632,-0.3843
+HUnafld092_1,leave one cohort out,GSE193066,3.0,2.0,0.2023,-0.247
+HUnafld093_1,leave one cohort out,GSE193066,1.0,5.0,-0.4257,-0.3565
+HUnafld094_1,leave one cohort out,GSE193066,2.0,6.0,1.0679,0.8141
+HUnafld095_1,leave one cohort out,GSE193066,3.0,5.0,-2.4476,-2.3026
+HUnafld096_1,leave one cohort out,GSE193066,2.0,5.0,0.7323,0.486
+HUnafld097_1,leave one cohort out,GSE193066,1.0,4.0,1.0484,0.8409
+HUnafld098_1,leave one cohort out,GSE193066,2.0,7.0,1.4684,1.2101
+HUnafld099_1,leave one cohort out,GSE193066,2.0,3.0,-0.1431,-0.4137
+HUnafld100,leave one cohort out,GSE193066,1.0,5.0,1.7059,1.5012
+HUnafld101_1,leave one cohort out,GSE193066,3.0,4.0,-0.1703,-0.2846
+HUnafld102_1,leave one cohort out,GSE193066,2.0,7.0,-1.0545,-0.1983
+HUnafld103_1,leave one cohort out,GSE193066,1.0,6.0,0.9869,1.8248
+HUnafld104,leave one cohort out,GSE193066,1.0,3.0,-0.1969,-0.2747
+HUnafld105,leave one cohort out,GSE193066,2.0,3.0,1.8618,1.6045
+HUnafld106_1,leave one cohort out,GSE193066,3.0,3.0,0.7957,0.5956
+HUnafld107_1,leave one cohort out,GSE193066,3.0,3.0,-0.8926,-0.8592
+HUnafld108_1,leave one cohort out,GSE193066,1.0,6.0,-1.1061,-0.9316
+HUnafld109_1,leave one cohort out,GSE193066,3.0,3.0,0.2602,0.1795
+HUnafld110_1,leave one cohort out,GSE193066,3.0,3.0,-0.0864,-0.1544
+HUnafld111_1,leave one cohort out,GSE193066,1.0,3.0,-0.1636,-0.2912
+HUnafld112_1,leave one cohort out,GSE193066,1.0,3.0,1.4407,1.1285
+HUnafld113,leave one cohort out,GSE193066,2.0,3.0,-1.7239,-1.5613
+TUnafld001,leave one cohort out,GSE192959,4.0,4.0,0.2988,0.1912
+TUnafld003,leave one cohort out,GSE192959,2.0,3.0,1.3238,1.3749
+TUnafld004,leave one cohort out,GSE192959,3.0,3.0,1.1847,0.8408
+TUnafld005,leave one cohort out,GSE192959,4.0,4.0,-1.2354,-1.137
+TUnafld006,leave one cohort out,GSE192959,4.0,2.0,0.2372,-0.1779
+TUnafld007,leave one cohort out,GSE192959,4.0,5.0,-2.5287,-2.1425
+TUnafld008,leave one cohort out,GSE192959,4.0,5.0,0.3553,0.6615
+TUnafld009,leave one cohort out,GSE192959,3.0,2.0,-0.4928,-1.3547
+TUnafld010,leave one cohort out,GSE192959,4.0,5.0,-0.9083,-0.2275
+TUnafld011,leave one cohort out,GSE192959,4.0,4.0,0.8012,0.8629
+TUnafld012,leave one cohort out,GSE192959,3.0,3.0,0.8846,0.8915
+TUnafld013,leave one cohort out,GSE192959,4.0,1.0,-1.3941,-1.6532
+TUnafld014,leave one cohort out,GSE192959,4.0,3.0,-0.0277,-0.1772
+TUnafld015,leave one cohort out,GSE192959,3.0,6.0,1.1002,1.6306
+TUnafld016,leave one cohort out,GSE192959,0.0,2.0,1.0985,1.1959
+TUnafld017,leave one cohort out,GSE192959,4.0,4.0,0.1807,-0.1923
+TUnafld018,leave one cohort out,GSE192959,3.0,3.0,0.8124,0.8423
+TUnafld019,leave one cohort out,GSE192959,3.0,2.0,0.1585,-0.1729
+TUnafld020,leave one cohort out,GSE192959,4.0,5.0,0.3957,0.4076
+TUnafld021,leave one cohort out,GSE192959,2.0,1.0,-0.8315,-0.9088
+TUnafld022,leave one cohort out,GSE192959,3.0,3.0,1.2917,1.1643
+TUnafld023,leave one cohort out,GSE192959,4.0,4.0,0.5027,0.4475
+TUnafld024,leave one cohort out,GSE192959,4.0,5.0,0.1928,0.2809
+TUnafld025,leave one cohort out,GSE192959,3.0,3.0,1.3389,1.3572
+TUnafld026,leave one cohort out,GSE192959,4.0,4.0,0.6594,0.5347
+TUnafld027,leave one cohort out,GSE192959,4.0,3.0,0.1579,0.2063
+TUnafld028,leave one cohort out,GSE192959,4.0,3.0,-0.3954,-0.2366
+TUnafld029,leave one cohort out,GSE192959,3.0,2.0,-0.7438,-1.0765
+TUnafld030,leave one cohort out,GSE192959,1.0,2.0,1.4812,1.4933
+TUnafld031,leave one cohort out,GSE192959,4.0,3.0,0.431,-0.1735
+TUnafld032,leave one cohort out,GSE192959,3.0,0.0,-0.2488,-0.5454
+TUnafld034,leave one cohort out,GSE192959,3.0,2.0,-1.079,-0.9746
+TUnafld035,leave one cohort out,GSE192959,4.0,5.0,-0.2565,-0.1593
+TUnafld037,leave one cohort out,GSE192959,4.0,5.0,-0.613,-0.2947
+TUnafld038,leave one cohort out,GSE192959,3.0,4.0,1.088,1.1727
+TUnafld039,leave one cohort out,GSE192959,4.0,4.0,0.0181,0.1831
+TUnafld040,leave one cohort out,GSE192959,3.0,1.0,-1.1242,-0.9496
+TUnafld041,leave one cohort out,GSE192959,4.0,3.0,-2.3282,-2.5087
+TUnafld044,leave one cohort out,GSE192959,3.0,2.0,-1.3305,-1.0748
+TUnafld045,leave one cohort out,GSE192959,4.0,3.0,-1.2853,-1.3525
+TUnafld046,leave one cohort out,GSE192959,4.0,5.0,0.0094,0.3059
+TUnafld048,leave one cohort out,GSE192959,3.0,5.0,0.1091,0.133
+TUnafld050,leave one cohort out,GSE192959,4.0,1.0,-0.601,-0.6145
+TUnafld052,leave one cohort out,GSE192959,4.0,5.0,-0.5653,-0.3152
+TUnafld055,leave one cohort out,GSE192959,4.0,5.0,0.1168,0.2702
+TUnafld059,leave one cohort out,GSE192959,4.0,4.0,-0.3991,-0.1113
+TUnafld060,leave one cohort out,GSE192959,2.0,2.0,-0.2936,-0.1615
+TUnafld061,leave one cohort out,GSE192959,3.0,2.0,2.4539,2.2445
+KU002a,leave one cohort out,GSE193080,2.0,0.0,-0.0913,-0.277
+KU012a,leave one cohort out,GSE193080,3.0,2.0,-0.8937,-0.6381
+KU020a,leave one cohort out,GSE193080,1.0,0.0,-0.4803,-0.4791
+KU022a,leave one cohort out,GSE193080,1.0,3.0,0.6066,0.4617
+KU039a,leave one cohort out,GSE193080,3.0,1.0,-0.0411,-0.3425
+KU050a,leave one cohort out,GSE193080,3.0,2.0,2.0644,1.7149
+KU059a,leave one cohort out,GSE193080,2.0,4.0,0.0809,0.098
+KU061a,leave one cohort out,GSE193080,1.0,0.0,-0.3127,-0.3098
+KU062a,leave one cohort out,GSE193080,1.0,1.0,0.2317,0.2406
+KU065a,leave one cohort out,GSE193080,3.0,5.0,1.7698,1.8224
+KU068a,leave one cohort out,GSE193080,0.0,2.0,1.523,1.9908
+KU069a,leave one cohort out,GSE193080,1.0,0.0,-0.7053,-0.6691
+KU072a,leave one cohort out,GSE193080,3.0,0.0,-0.8298,-0.8959
+KU073a,leave one cohort out,GSE193080,4.0,5.0,1.5949,1.6761
+KU074a,leave one cohort out,GSE193080,3.0,0.0,0.1691,0.2377
+KU075a,leave one cohort out,GSE193080,2.0,3.0,-0.0814,0.1084
+KU076a,leave one cohort out,GSE193080,2.0,0.0,0.839,0.7142
+KU077a,leave one cohort out,GSE193080,0.0,0.0,-0.4879,-0.4324
+KU078a,leave one cohort out,GSE193080,1.0,0.0,-0.5501,-0.8147
+KU079a,leave one cohort out,GSE193080,4.0,3.0,-1.029,-0.8277
+KU081a,leave one cohort out,GSE193080,3.0,0.0,-0.7607,-0.6926
+KU085a,leave one cohort out,GSE193080,1.0,2.0,-0.9229,-0.6764
+KU086a,leave one cohort out,GSE193080,3.0,0.0,0.5724,0.3131
+KU087a,leave one cohort out,GSE193080,3.0,2.0,-2.0349,-1.9677
+KU088a,leave one cohort out,GSE193080,4.0,1.0,-1.4707,-1.6768
+KU089a,leave one cohort out,GSE193080,1.0,0.0,0.9579,0.5101
+KU091a,leave one cohort out,GSE193080,3.0,0.0,0.7393,0.6712
+KU092a,leave one cohort out,GSE193080,1.0,1.0,0.2616,0.1392
+KU093a,leave one cohort out,GSE193080,0.0,2.0,-0.6173,-0.3541
+KU095a,leave one cohort out,GSE193080,4.0,3.0,-0.2999,0.2826
+KU097a,leave one cohort out,GSE193080,0.0,0.0,-0.4685,-0.6414
+KU100a,leave one cohort out,GSE193080,4.0,6.0,1.0221,1.0048
+KU101a,leave one cohort out,GSE193080,3.0,0.0,-0.5013,-0.453
+KU102a,leave one cohort out,GSE193080,3.0,3.0,-0.4055,-0.2023
+KU106a,leave one cohort out,GSE193080,2.0,1.0,0.6446,0.5772
+KU107a,leave one cohort out,GSE193080,1.0,0.0,-0.1664,0.047
+KU109a,leave one cohort out,GSE193080,2.0,4.0,1.4448,2.7071
+KU111a,leave one cohort out,GSE193080,1.0,0.0,-1.4118,-1.5046
+KU113a,leave one cohort out,GSE193080,2.0,0.0,-0.8199,-0.5942
+KU115a,leave one cohort out,GSE193080,4.0,3.0,-0.0589,0.0381
+KU116a,leave one cohort out,GSE193080,1.0,0.0,-0.6443,-0.3401
+KU118a,leave one cohort out,GSE193080,1.0,0.0,0.0167,-0.5049
+KU119a,leave one cohort out,GSE193080,1.0,5.0,0.7239,1.3035
+KU120a,leave one cohort out,GSE193080,1.0,0.0,0.3532,0.3098
+KU121a,leave one cohort out,GSE193080,3.0,3.0,1.1605,1.4825
+KU122a,leave one cohort out,GSE193080,1.0,0.0,-1.8529,-1.4926
+KU124a,leave one cohort out,GSE193080,1.0,1.0,-1.3115,-1.0531
+KU126a,leave one cohort out,GSE193080,1.0,0.0,0.1201,-0.0068
+KU128a,leave one cohort out,GSE193080,4.0,2.0,1.51,1.2946
+KU130a,leave one cohort out,GSE193080,2.0,1.0,-0.6866,-0.5748
+KU131a,leave one cohort out,GSE193080,1.0,2.0,0.4862,0.7022
+KU135a,leave one cohort out,GSE193080,4.0,0.0,-2.0009,-1.9871
+KU138a,leave one cohort out,GSE193080,2.0,0.0,-1.2626,-1.1337
+KU140a,leave one cohort out,GSE193080,1.0,3.0,0.7286,0.4323
+KU143a,leave one cohort out,GSE193080,3.0,0.0,-0.4903,-0.5512
+KU144a,leave one cohort out,GSE193080,2.0,1.0,1.6586,0.4373
+TH102a,leave one cohort out,GSE193080,4.0,0.0,-0.3637,-1.2626
+TH103a,leave one cohort out,GSE193080,4.0,1.0,1.5292,1.0546
+TH105a,leave one cohort out,GSE193080,0.0,0.0,1.2454,0.9842
+HUnafld001,leave the three cohorts of Fujiwara et al. out together,GSE193066,0.0,5.0,2.3746,1.7227
+HUnafld002,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,2.0,-1.6079,-2.2169
+HUnafld003,leave the three cohorts of Fujiwara et al. out together,GSE193066,0.0,3.0,0.4078,-0.0831
+HUnafld004,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,5.0,0.3133,-0.0154
+HUnafld005,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,6.0,0.5856,0.935
+HUnafld006,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,1.328,0.9068
+HUnafld007,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,5.0,0.0711,-0.2077
+HUnafld008,leave the three cohorts of Fujiwara et al. out together,GSE193066,0.0,6.0,0.7443,0.4038
+HUnafld009,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,2.0,-1.6887,-1.8698
+HUnafld010,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,0.4677,-0.2809
+HUnafld011,leave the three cohorts of Fujiwara et al. out together,GSE193066,0.0,3.0,0.3371,-0.541
+HUnafld012,leave the three cohorts of Fujiwara et al. out together,GSE193066,0.0,5.0,2.1081,1.4482
+HUnafld013,leave the three cohorts of Fujiwara et al. out together,GSE193066,0.0,1.0,0.4062,-0.7903
+HUnafld015,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,6.0,-0.6027,-0.4509
+HUnafld016,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,4.0,-1.0876,-1.3981
+HUnafld017,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,1.0,-0.9641,-1.0406
+HUnafld018,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,-1.0159,-0.9575
+HUnafld019,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,-0.4216,-0.9946
+HUnafld020,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,6.0,0.5889,0.3088
+HUnafld021,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,4.0,-0.0941,-0.149
+HUnafld023,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,4.0,-0.9843,-0.4402
+HUnafld024,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,6.0,0.0337,0.3495
+HUnafld025,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,-0.6151,-1.0025
+HUnafld026,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,0.7894,0.0873
+HUnafld027,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,0.0734,-0.2128
+HUnafld029,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,-1.8453,-1.747
+HUnafld034,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,5.0,-0.3314,-0.7381
+HUnafld035_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,4.0,0.6255,0.6233
+HUnafld036,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,4.0,-1.6897,-1.8234
+HUnafld037,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,0.2571,0.1701
+HUnafld038_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,6.0,0.3283,0.8305
+HUnafld039_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,-1.4509,-1.6778
+HUnafld040,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,-0.1832,-0.6218
+HUnafld041,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,4.0,0.9746,0.7186
+HUnafld042,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,-0.3879,-0.4123
+HUnafld043,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,4.0,0.1358,0.5902
+HUnafld044,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,0.3804,0.3659
+HUnafld045,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,2.0,-3.2551,-2.6959
+HUnafld046_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,0.781,0.4977
+HUnafld047_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,5.0,0.5079,0.5666
+HUnafld048_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,-0.3164,0.2163
+HUnafld049_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,-2.7227,-3.2636
+HUnafld050_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,4.0,-0.5978,-0.2691
+HUnafld051,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,-1.1034,-1.1512
+HUnafld052_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,2.0,-0.342,-0.6076
+HUnafld053_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,4.0,0.6549,0.7305
+HUnafld054_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,0.8545,0.7769
+HUnafld055,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,7.0,0.6127,0.5678
+HUnafld056_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,7.0,0.1261,0.4256
+HUnafld057_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,4.0,-0.4512,0.004
+HUnafld058_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,4.0,0.4697,0.2664
+HUnafld059_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,7.0,1.0489,1.4491
+HUnafld060_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,4.0,1.1842,1.0514
+HUnafld061,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,4.0,0.003,-0.0583
+HUnafld062,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,7.0,0.7146,1.0396
+HUnafld063_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,3.0,-0.6221,-0.1916
+HUnafld064_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,5.0,0.1882,0.3488
+HUnafld065,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,4.0,-1.6983,-0.9949
+HUnafld066_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,8.0,-0.1655,0.3243
+HUnafld067_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,4.0,-0.8094,-0.4279
+HUnafld068_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,-1.3082,-1.001
+HUnafld069_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,7.0,0.4329,1.2755
+HUnafld070_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,7.0,0.0475,0.2476
+HUnafld071_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,-0.3704,-0.5584
+HUnafld072_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,3.0,0.3184,-0.0003
+HUnafld073,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,7.0,1.2402,1.1357
+HUnafld074_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,6.0,0.5222,0.8524
+HUnafld075_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,6.0,1.1732,0.6287
+HUnafld076_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,8.0,1.2622,1.2174
+HUnafld077_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,6.0,1.6288,2.544
+HUnafld078_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,0.1579,-0.2261
+HUnafld079_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,3.0,0.354,0.7023
+HUnafld080_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,4.0,-0.5665,-0.1766
+HUnafld081_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,4.0,0.7818,0.5968
+HUnafld082_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,5.0,0.9614,1.3984
+HUnafld083,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,3.0,0.0015,0.1203
+HUnafld084,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,4.0,-1.023,-0.6399
+HUnafld085_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,7.0,0.8211,1.0888
+HUnafld086,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,5.0,-0.2387,-0.3305
+HUnafld087_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,4.0,-0.3162,-0.4416
+HUnafld088_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,4.0,-0.3892,0.2026
+HUnafld089_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,4.0,0.3219,0.378
+HUnafld090_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,4.0,0.8629,0.6659
+HUnafld091_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,-0.2438,-0.3843
+HUnafld092_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,2.0,0.1894,-0.247
+HUnafld093_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,5.0,-0.3751,-0.3565
+HUnafld094_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,6.0,0.6026,0.8141
+HUnafld095_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,5.0,-2.727,-2.3026
+HUnafld096_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,5.0,0.6014,0.486
+HUnafld097_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,4.0,1.0074,0.8409
+HUnafld098_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,7.0,1.1943,1.2101
+HUnafld099_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,-0.3297,-0.4137
+HUnafld100,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,5.0,1.5614,1.5012
+HUnafld101_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,4.0,-0.2528,-0.2846
+HUnafld102_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,7.0,-1.2453,-0.1983
+HUnafld103_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,6.0,0.8285,1.8248
+HUnafld104,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,-0.437,-0.2747
+HUnafld105,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,1.5919,1.6045
+HUnafld106_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,3.0,0.701,0.5956
+HUnafld107_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,3.0,-0.9225,-0.8592
+HUnafld108_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,6.0,-1.4454,-0.9316
+HUnafld109_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,3.0,0.2939,0.1795
+HUnafld110_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,3.0,3.0,-0.1048,-0.1544
+HUnafld111_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,-0.2804,-0.2912
+HUnafld112_1,leave the three cohorts of Fujiwara et al. out together,GSE193066,1.0,3.0,1.1753,1.1285
+HUnafld113,leave the three cohorts of Fujiwara et al. out together,GSE193066,2.0,3.0,-1.4813,-1.5613
+TUnafld001,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,4.0,-0.0393,0.1912
+TUnafld003,leave the three cohorts of Fujiwara et al. out together,GSE192959,2.0,3.0,1.4019,1.3749
+TUnafld004,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,3.0,0.8519,0.8408
+TUnafld005,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,4.0,-1.7314,-1.137
+TUnafld006,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,2.0,0.093,-0.1779
+TUnafld007,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,-2.6838,-2.1425
+TUnafld008,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,-0.3386,0.6615
+TUnafld009,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,2.0,-0.6615,-1.3547
+TUnafld010,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,-0.6309,-0.2275
+TUnafld011,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,4.0,0.7333,0.8629
+TUnafld012,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,3.0,0.7481,0.8915
+TUnafld013,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,1.0,-1.7184,-1.6532
+TUnafld014,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,3.0,-0.4459,-0.1772
+TUnafld015,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,6.0,0.8909,1.6306
+TUnafld016,leave the three cohorts of Fujiwara et al. out together,GSE192959,0.0,2.0,1.475,1.1959
+TUnafld017,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,4.0,-0.2436,-0.1923
+TUnafld018,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,3.0,0.8649,0.8423
+TUnafld019,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,2.0,0.1823,-0.1729
+TUnafld020,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,0.3671,0.4076
+TUnafld021,leave the three cohorts of Fujiwara et al. out together,GSE192959,2.0,1.0,-0.2914,-0.9088
+TUnafld022,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,3.0,0.8966,1.1643
+TUnafld023,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,4.0,0.0568,0.4475
+TUnafld024,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,0.1081,0.2809
+TUnafld025,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,3.0,1.2299,1.3572
+TUnafld026,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,4.0,0.6846,0.5347
+TUnafld027,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,3.0,0.0441,0.2063
+TUnafld028,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,3.0,-0.2094,-0.2366
+TUnafld029,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,2.0,-0.7187,-1.0765
+TUnafld030,leave the three cohorts of Fujiwara et al. out together,GSE192959,1.0,2.0,1.4255,1.4933
+TUnafld031,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,3.0,-0.1146,-0.1735
+TUnafld032,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,0.0,0.3976,-0.5454
+TUnafld034,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,2.0,-1.0186,-0.9746
+TUnafld035,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,-0.1512,-0.1593
+TUnafld037,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,-1.0569,-0.2947
+TUnafld038,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,4.0,1.366,1.1727
+TUnafld039,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,4.0,0.0635,0.1831
+TUnafld040,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,1.0,-0.6723,-0.9496
+TUnafld041,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,3.0,-2.0943,-2.5087
+TUnafld044,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,2.0,-1.0308,-1.0748
+TUnafld045,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,3.0,-1.3886,-1.3525
+TUnafld046,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,0.0899,0.3059
+TUnafld048,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,5.0,0.1458,0.133
+TUnafld050,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,1.0,-0.0449,-0.6145
+TUnafld052,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,-0.4925,-0.3152
+TUnafld055,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,5.0,0.3285,0.2702
+TUnafld059,leave the three cohorts of Fujiwara et al. out together,GSE192959,4.0,4.0,0.3137,-0.1113
+TUnafld060,leave the three cohorts of Fujiwara et al. out together,GSE192959,2.0,2.0,0.4152,-0.1615
+TUnafld061,leave the three cohorts of Fujiwara et al. out together,GSE192959,3.0,2.0,2.6029,2.2445
+KU002a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,0.0,-0.0283,-0.277
+KU012a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,2.0,-0.5814,-0.6381
+KU020a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,-1.1306,-0.4791
+KU022a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,3.0,0.5987,0.4617
+KU039a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,1.0,-0.6613,-0.3425
+KU050a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,2.0,2.0031,1.7149
+KU059a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,4.0,-0.281,0.098
+KU061a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,-0.124,-0.3098
+KU062a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,1.0,0.0224,0.2406
+KU065a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,5.0,1.9565,1.8224
+KU068a,leave the three cohorts of Fujiwara et al. out together,GSE193080,0.0,2.0,1.0533,1.9908
+KU069a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,-0.5767,-0.6691
+KU072a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,0.0,-0.9825,-0.8959
+KU073a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,5.0,0.536,1.6761
+KU074a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,0.0,-0.3223,0.2377
+KU075a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,3.0,-0.1813,0.1084
+KU076a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,0.0,0.6983,0.7142
+KU077a,leave the three cohorts of Fujiwara et al. out together,GSE193080,0.0,0.0,-0.1086,-0.4324
+KU078a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,-0.6239,-0.8147
+KU079a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,3.0,-1.0642,-0.8277
+KU081a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,0.0,-0.2177,-0.6926
+KU085a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,2.0,-1.0924,-0.6764
+KU086a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,0.0,0.9452,0.3131
+KU087a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,2.0,-2.227,-1.9677
+KU088a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,1.0,-2.0801,-1.6768
+KU089a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,0.9052,0.5101
+KU091a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,0.0,1.3834,0.6712
+KU092a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,1.0,-0.1626,0.1392
+KU093a,leave the three cohorts of Fujiwara et al. out together,GSE193080,0.0,2.0,-0.3163,-0.3541
+KU095a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,3.0,0.3418,0.2826
+KU097a,leave the three cohorts of Fujiwara et al. out together,GSE193080,0.0,0.0,0.505,-0.6414
+KU100a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,6.0,0.718,1.0048
+KU101a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,0.0,-0.7316,-0.453
+KU102a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,3.0,-0.2601,-0.2023
+KU106a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,1.0,0.602,0.5772
+KU107a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,0.2881,0.047
+KU109a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,4.0,1.6581,2.7071
+KU111a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,-1.4009,-1.5046
+KU113a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,0.0,-0.6016,-0.5942
+KU115a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,3.0,-0.1021,0.0381
+KU116a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,-0.25,-0.3401
+KU118a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,0.8588,-0.5049
+KU119a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,5.0,0.9562,1.3035
+KU120a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,1.0873,0.3098
+KU121a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,3.0,1.0097,1.4825
+KU122a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,-1.4143,-1.4926
+KU124a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,1.0,-1.1105,-1.0531
+KU126a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,0.0,-0.2591,-0.0068
+KU128a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,2.0,1.6926,1.2946
+KU130a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,1.0,-0.8113,-0.5748
+KU131a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,2.0,0.4231,0.7022
+KU135a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,0.0,-2.2636,-1.9871
+KU138a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,0.0,-1.0276,-1.1337
+KU140a,leave the three cohorts of Fujiwara et al. out together,GSE193080,1.0,3.0,0.8235,0.4323
+KU143a,leave the three cohorts of Fujiwara et al. out together,GSE193080,3.0,0.0,-0.3664,-0.5512
+KU144a,leave the three cohorts of Fujiwara et al. out together,GSE193080,2.0,1.0,1.1991,0.4373
+TH102a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,0.0,-0.708,-1.2626
+TH103a,leave the three cohorts of Fujiwara et al. out together,GSE193080,4.0,1.0,0.7966,1.0546
+TH105a,leave the three cohorts of Fujiwara et al. out together,GSE193080,0.0,0.0,1.0071,0.9842

@@ -86,3 +86,5 @@ python $S/63_independent_composition.py $B $Q/b21/Table_D1_two_axes_meta_per_gen
 # quality figure for the supplement (step 61); needs steps 40, 44, 50 and 59
 [ -f $OUT/b59/Table_HR0_scores_and_clinical_per_patient.csv ] && python $S/61_quality_figure.py $Q/b21/Table_D1_two_axes_meta_per_gene.csv $HERE/intermediate/primary_per_cohort.pkl $Q/b40/Table_R5_per_gene_stability.csv.gz $OUT/b50 $OUT/b59/Table_HR0_scores_and_clinical_per_patient.csv $OUT/b61
 true
+# Cohort context and held-out signature
+python $S/65_cohort_context_and_held_out_signature.py $B $OUT/b44/primary_per_cohort.pkl $HERE/metadata/phase_signatures.csv $OUT/b65 && python $S/65b_figure_held_out_signature.py $OUT/b65 $OUT/b65
