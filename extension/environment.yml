@@ -9,6 +9,7 @@ dependencies:
   - scikit-learn=1.9
   - matplotlib=3.11
   - openpyxl
+  - h5py
   - pyyaml
   - setuptools<81
   - pip

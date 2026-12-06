@@ -1,14 +1,14 @@
 """64a — Drugs that Open Targets lists, in any disease, for every robust gene of the primary model (input of step 64).
 
 One GraphQL query per 20 targets to the Open Targets Platform (field drugAndClinicalCandidates of each target: drug, type, highest
-clinical stage and action on that target). It needs the function open_targets_graphql(query) in scope: here it came from the
-calls of the drug-research skill of the session that wrote the table (2026-12-05); any client that posts the query to
-https://api.platform.opentargets.org/api/v4/graphql and returns {"data": ...} serves. The table it writes is in the repository
+clinical stage and action on that target). The client is ext_opentargets.open_targets_graphql (the table in the repository was written on 2026-12-05 with
+an equivalent client; a new query reads the current release of the Platform). The table it writes is in the repository
 (results/rerun/b64/Table_RP0_open_targets_drugs_of_robust_genes.csv), so step 64 runs without this script.
 
 Usage: python 64a_open_targets_drugs_of_robust_genes.py <primary Table_D1> <outdir>
 """
 import json, os, pandas as pd, sys
+from ext_opentargets import open_targets_graphql
 D1, OUT = sys.argv[1:3]; os.makedirs(OUT, exist_ok=True)
 g=pd.read_csv(D1,index_col=0)
 ids=list(g.index[g.A_nas_robust.astype(bool)|g.U_fib_robust.astype(bool)]); print(len(ids),flush=True)

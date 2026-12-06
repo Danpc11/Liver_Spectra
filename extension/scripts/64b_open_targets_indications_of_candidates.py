@@ -2,12 +2,13 @@
 
 For every approved drug of Table_RP0, the indications that Open Targets lists at the stage APPROVAL, with their therapeutic areas.
 A drug whose approved indications are all cancers is marked "oncology only": step 64 keeps it in the tables and leaves it out of the
-figure. It needs open_targets_graphql(query) in scope, as 64a. The table it writes is in the repository.
+figure. The client is ext_opentargets.open_targets_graphql, as in 64a. The table it writes is in the repository.
 
 Usage: python 64b_open_targets_indications_of_candidates.py <Table_RP0> <outdir>
 """
 import os, sys, pandas as pd
-RP0, OUT = sys.argv[1:3]; D = pd.read_csv(RP0); ids = sorted(set(D.chembl_id[D['highest stage of the drug'] == 'APPROVAL'])); print(len(ids), flush=True)
+from ext_opentargets import open_targets_graphql
+RP0, OUT = sys.argv[1:3]; os.makedirs(OUT, exist_ok=True); D = pd.read_csv(RP0); ids = sorted(set(D.chembl_id[D['highest stage of the drug'] == 'APPROVAL'])); print(len(ids), flush=True)
 F = '{ name indications{ rows{ maxClinicalStage disease{ name therapeuticAreas{ name } } } } }'; rows = []; N = 15; CA = 'cancer or benign tumor'
 for i in range(0, len(ids), N):
     b = ids[i:i + N]; r = open_targets_graphql('query{ ' + ' '.join('d%d: drug(chemblId:"%s")%s' % (j, x, F) for j, x in enumerate(b)) + ' }')

@@ -4,3 +4,4 @@ data/external/*.zip
 data/external/*.tar
 __pycache__/
 .venv/
+.pytest_cache/

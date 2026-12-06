@@ -1,5 +1,37 @@
 # Changelog
 
+## v2.0.0 (2026-12-05)
+Release that brings the main pipeline (v1.0.0) and the extension (ext-v0.1.0 to ext-v0.32.0) together, with the figures of the
+manuscript drawn by the extension (step 58). No analysis and no number changed.
+
+* Tests: `tests/` with about 300 tests (statistics against reference implementations, integrity of the repository, numbers of
+  the shipped tables, including the 81 checks of `audit_numbers.py`, and an end-to-end run of steps 01 and 21b that reproduces
+  `extension/results/primary/b21` exactly); `make test`; GitHub Actions workflow
+  (`.github/workflows/tests.yml`); `requirements-test.txt`, `pytest.ini`.
+* Repaired: eleven tables of `extension/results/primary` (b33, b34, b38) had unquoted module labels with commas and could not be
+  read as CSV; labels quoted, values unchanged.
+* Repaired: steps 64a and 64b needed a function defined only in the session that wrote their tables; `extension/scripts/ext_opentargets.py`
+  provides the Open Targets client. 64b creates its output folder.
+* `extension/scripts/ext_stats.py`: the statistics of `ext_common.py`, moved unchanged (except `.sum(axis=1)` for pandas 4) so
+  that they can be tested; `ext_common` imports them.
+* `scripts/audit_numbers.py` writes its table to `LS_AUDIT_OUT` when set.
+* README rewritten around the two parts of the repository and the current figures; Makefile help (run time, figure steps);
+  `extension/environment.yml` lists `h5py`; LICENSE names the authors; CITATION.cff with version, abstract, ORCID and
+  Valeria Violante-Soria among the authors.
+
+## Extension (`extension/`, tags ext-v0.26.0 to ext-v0.32.0) - 2026-12-05
+* ext-v0.26.0: biology of the two phases (step 62): CollecTRI regulons, 16 curated signatures and drug targets with the early and
+  late slopes, NAS at equal stage and the change after surgery; Fig. 3.
+* ext-v0.27.0: eighth external review (change of slope tested directly: 4 of 16 signatures and 0 of 465 regulons with q < 0.05;
+  permutation sentence withdrawn; counts beside agreement of sign) and step 63, composition measured with single-nucleus data
+  (GSE212837 reference, GSE202379; effect left 0.28 for stage and 0.83 for NAS with estimated fractions).
+* ext-v0.28.0 and 0.29.0: panels reserved for schematics (Figs 1A, 3D, 5A); "remodelling" in figure labels; Fig. 1H.
+* ext-v0.30.0: seven drugs directed at the fibrotic niche in the curated list (24 drugs, 40 drug-target pairs); marker genes
+  (LOXL2, CCN2) told apart from undetected targets in step 60.
+* ext-v0.31.0: Fig. 6 without the drugs that were stopped; step 64, repositioning candidates from the robust genes (Open Targets).
+* ext-v0.32.0: Fig. 4 block of `58_main_figures.py` restored; uniform labels; candidates with drugs approved outside oncology
+  (17 activity, 32 remodelling targets) in Fig. 6C.
+
 ## Extension (`extension/`, tags ext-v0.1.0 to ext-v0.25.0) — 2026-12-04
 Analyses with public data added after v1.0.0. They do not change the tables of the main pipeline except where stated.
 * ext-v0.1.0 to 0.5.0: robust meta-analysis of eight cohorts, composition and activity axes, paired cohorts, measurement model,

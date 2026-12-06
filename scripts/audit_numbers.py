@@ -1,8 +1,8 @@
 """audit_numbers.py — cross-check the numbers quoted in the manuscripts against the regenerated tables.
 Run after the pipeline (`make all`). Writes results/tables/audit_number_checks.csv and exits non-zero if
-any check fails, so it can be used in CI.
+any check fails, so it can be used in CI. Set LS_AUDIT_OUT to write the table elsewhere (the tests do).
 """
-import sys
+import os, sys
 import numpy as np, pandas as pd
 from common import *
 
@@ -93,7 +93,7 @@ chk('THBS2 adjusted t', 7.45, pd.read_csv(tab('Table_S9a_candidate_targets_linea
 chk('HSC dAIC at F1', 12.3, B7.loc['HSC', 'dAIC_step_at_F1']); chk('cholangiocyte dAIC at F1', 16.7, B7.loc['Colangiocito', 'dAIC_step_at_F1'])
 G16 = pd.read_csv(tab('Table_S16c_GWAS_catalog_enrichment_by_trait.csv')).set_index('trait_set'); chk('height pair P', 0.040, G16.loc['height (control)', 'P_coupled'], tol=0.1)
 
-R = pd.DataFrame(checks); R.to_csv(tab('audit_number_checks.csv'), index=False)
+R = pd.DataFrame(checks); R.to_csv(os.environ.get('LS_AUDIT_OUT', tab('audit_number_checks.csv')), index=False)
 pd.set_option('display.width', 200); print(R.to_string(index=False))
 failed = int((~R.ok).sum()); print(f'\n{len(R) - failed} of {len(R)} checks passed.')
 sys.exit(1 if failed else 0)

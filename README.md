@@ -1,53 +1,85 @@
 # Liver Spectra
 
-### Cellular composition and mechanotransduction signatures across fibrosis stages in MASLD
+### Tissue remodelling and metabolic activity across fibrosis stages in the human MASLD liver
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![tests](https://github.com/Danpc11/Liver_Spectra/actions/workflows/tests.yml/badge.svg)](https://github.com/Danpc11/Liver_Spectra/actions/workflows/tests.yml)
 [![DOI](https://img.shields.io/badge/DOI-pending-lightgrey)](#citation)
 
 ---
 
 ## What this is
 
-This repository reproduces every table and figure of a study of how the human liver transcriptome changes from
-normal histology to cirrhosis (F4) in metabolic dysfunction-associated steatotic liver disease (MASLD): which part of
-that change is associated with cell composition, which part remains after adjusting for composition, and whether a
-mechanotransduction signature appears at the transition to cirrhosis.
+This repository reproduces the tables and figures of a study of how the human liver transcriptome changes with fibrosis
+stage and with histological activity in metabolic dysfunction-associated steatotic liver disease (MASLD). It has two parts
+that share code and data:
 
-The study separates **two components** of the fibrosis-associated transcriptome:
+| Part | Data | Question | Where |
+| --- | --- | --- | --- |
+| **Main pipeline** (v1.0.0) | 437 biopsies of three cohorts; scRNA-seq, snRNA-seq, GTEx, eQTL, GWAS | positional spectra of the transcriptome, cell composition across stages, an F4 mechanotransduction signature | `scripts/`, `results/` |
+| **Extension** (steps 19 to 64) | 812 biopsies of eight cohorts; liver and plasma proteomes, H3K27ac, DNA methylation, paired biopsies, single-nucleus atlas | a remodelling component that follows stage and an activity component that follows NAS; their two phases, reversal and drug targets | `extension/` |
 
-| Component | What it is | How it behaves |
-| --- | --- | --- |
-| **Composition-associated** | changes tracking marker-based scores for hepatocytes, hepatic stellate cells, immune cells and ductular epithelium | largely linear with stage; adjusting for it reduces the variance of gene-level stage statistics by about **80%** |
-| **Residual (within-lineage)** | changes that remain after adjustment and are supported within cell populations in single-cell and single-nucleus data | includes a YAP/TAZ mechanotransduction signature with an **additional increase at F4** |
-
-More than half of F3 biopsies have an F4-like composition but lower YAP/TAZ target scores than F4 biopsies, so the F4
-signature carries information beyond estimated composition. These are cross-sectional data: they support a model of a
-mechanical transition but do not establish causality or irreversibility.
+The figures of the manuscript are drawn by the extension (step 58), from the primary model of step 44.
+`extension/results/primary` holds the numbers to quote.
 
 ---
 
 ## Key findings
 
-1. **A stage-stable positional architecture.** Ordering genes by chromosomal position and computing positional
-   spectra in 437 biopsies reveals 186 spatial frequencies above the 1/f background in ≥90% of biopsies, most enriched
-   in liver among 11 GTEx tissues and unchanged from normal liver to F4 (Fig. 1).
-2. **Composition changes with thresholds.** Composition scores change largely linearly with stage, with additional
-   steps at fibrosis onset and, for cholangiocytes, at F3–F4 (Fig. 2).
-3. **An F4-associated mechanotransduction signature.** After composition adjustment, 291 genes increase and 547
-   decrease at F4 beyond their linear trends, including YAP/TAZ targets (*CCN1*, *CCN2*, *AMOTL2*, *THBS1*), with
-   SMAD, NF-κB, STAT3 and HIF1A activity (Fig. 3).
-4. **Coordinated neighbouring genes within lineages.** Stage effects are autocorrelated between neighbouring genes
-   (lag-1 r = 0.17, z = 20), independent of TADs, and coupled within cell populations, including hepatocyte nuclei
-   (z = 17). Stage-coupled pairs share same-direction liver eQTLs more often (odds ratio 1.76) (Fig. 4).
-5. **Candidate genes with different trajectories.** Of 154 within-lineage candidates, 86 rise with linear trends
-   (*THBS2*, *TREM2*, *IL32*, *LGALS3*) and 17 increase at F4 (*CCN2*/CTGF, *CCN1*, *TIMP1*, *VWF*). Targets of
-   hepatocyte-directed drugs decline mainly with hepatocyte composition; THRB also falls within hepatocyte nuclei
-   (Figs. 5–6).
+Primary model, eight cohorts, 812 biopsies, 13,213 genes.
+
+1. **Two separable components.** 1,567 genes change robustly with fibrosis stage and 579 with NAS. Cell-type scores
+   absorb most of the stage effect and little of the NAS effect: the effect left is 0.23 for stage and 0.81 for NAS,
+   and 0.28 and 0.83 when composition is estimated from an independent single-nucleus atlas. At equal stage and
+   cell-type scores, 440 genes follow NAS (the activity component); none of 300 permutations under three nulls reaches
+   that count (maximum 131; empirical P 0.0099 for each null) (Fig. 1).
+2. **Remodelling, not only proportions.** The stage genes that rise are genes of stellate, cholangiocyte and immune
+   cells; those that fall are hepatocyte genes that also fall inside hepatocyte nuclei (rho 0.70 with stage) (Fig. 1).
+3. **Two phases along stage.** The slope changes at F2 in 4 of 16 curated signatures (q < 0.05): sinusoidal endothelium
+   falls faster, and capillarised endothelium, YAP/TEAD targets and MRTF/SRF targets rise faster after F2.
+   Scar-associated macrophages rise mainly before F2 and follow NAS (Figs. 2, 3).
+4. **The same contrast in other layers.** Cell-type scores remove the stage association in promoter H3K27ac (17,894 peaks
+   to 0) and in the liver proteome (87 proteins to 0), and leave most of the NAS association (2,944 to 2,434 peaks;
+   132 to 102 proteins) (Fig. 4).
+5. **What reverts.** After bariatric surgery with resolution of NASH the activity programme falls by 3.68 NAS points
+   (2.91 to 4.73) and remodelling by 0.29 stages; after diet with resolution, by 0.64 NAS points (Fig. 5).
+6. **Where the drugs act.** Receptors of the hepatocyte-directed metabolic drugs fall with stage (THRB -0.21 SD per stage
+   before F2 and -0.34 after). The programmes that accelerate after F2 have no drug tested in MASH. 20 activity and 40
+   remodelling genes are targets of approved drugs that act against their direction in disease (17 and 32 with a drug
+   approved outside oncology): a list of hypotheses for repositioning (Fig. 6).
+
+Results of the main pipeline (positional architecture, thresholds of composition, the F4 mechanotransduction
+signature, neighbouring genes and shared eQTLs) are summarised under [Main pipeline](#main-pipeline-v100).
+
+---
+
+## Figures
+
+| | | |
+| --- | --- | --- |
+| [![Fig. 1](extension/results/rerun/b58/Fig1_two_components.png)](extension/results/rerun/b58/Fig1_two_components.pdf) **Fig. 1** Two components | [![Fig. 2](extension/results/rerun/b58/Fig2_two_phases.png)](extension/results/rerun/b58/Fig2_two_phases.pdf) **Fig. 2** Two phases | [![Fig. 3](extension/results/rerun/b58/Fig3_biology_of_the_two_phases.png)](extension/results/rerun/b58/Fig3_biology_of_the_two_phases.pdf) **Fig. 3** Biology of the two phases |
+| [![Fig. 4](extension/results/rerun/b58/Fig4_other_layers.png)](extension/results/rerun/b58/Fig4_other_layers.pdf) **Fig. 4** Other layers | [![Fig. 5](extension/results/rerun/b58/Fig5_reversal.png)](extension/results/rerun/b58/Fig5_reversal.pdf) **Fig. 5** What reverts | [![Fig. 6](extension/results/rerun/b58/Fig6_where_the_drugs_act.png)](extension/results/rerun/b58/Fig6_where_the_drugs_act.pdf) **Fig. 6** Where the drugs act |
+
+Supplementary figures of the manuscript (all under `extension/results/rerun/`):
+
+| | File | Content |
+| --- | --- | --- |
+| S1 | [`b61/SuppFig_quality`](extension/results/rerun/b61/SuppFig_quality.pdf) | meta-analysis P values, agreement between cohorts, leave one cohort out, heterogeneity, permutation nulls |
+| S2 | [`b58/SuppFig_additional_panels`](extension/results/rerun/b58/SuppFig_additional_panels.pdf) | features by layer, effect left by range of stages, serum proteins with semaglutide, drug targets |
+| S3 | [`b59/SuppFig_hinge_robustness`](extension/results/rerun/b59/SuppFig_hinge_robustness.pdf) | position of the breakpoint, leave one cohort out, age and sex, protein against RNA, NAS by component |
+| S4 | [`b58/SuppFig_activity_programme`](extension/results/rerun/b58/SuppFig_activity_programme.pdf) | Hallmark sets and regulons across layers, co-expression modules |
+| S5 | [`b55/Fig_methylome_composition`](extension/results/rerun/b55/Fig_methylome_composition.pdf) | DNA methylation with advanced fibrosis (GSE180474) |
+| S6 | [`b63/SuppFig_single_nucleus`](extension/results/rerun/b63/SuppFig_single_nucleus.pdf) | composition measured with single-nucleus data |
+| S7 | [`b58/SuppFig_sign_agreement`](extension/results/rerun/b58/SuppFig_sign_agreement.pdf) | agreement of sign between RNA, methylation, H3K27ac and the change after surgery |
+
+The figure sets of v1.0.0 are kept: `results/figures/jhep/` (main and supplementary) and
+`results/figures/genome_research/`.
 
 ---
 
 ## Included datasets
+
+### Main pipeline
 
 | Dataset | Content | Role here | Reference |
 | --- | --- | --- | --- |
@@ -66,35 +98,42 @@ The three bulk cohorts are shipped in `data/raw/` as raw counts; all other resou
 
 ---
 
-## Figures
 
-| | | |
+### Extension
+
+The extension downloads its inputs with `extension/fetch_inputs.sh` (checksums in
+`extension/results/rerun/b35/Table_Z4_input_manifest_sha256.csv`); steps that need files outside GEO run only when the
+corresponding variable is set (see `extension/README.md`).
+
+| Data | Accession | Role |
 | --- | --- | --- |
-| [![Fig. 1](results/figures/jhep/Fig1_design_and_positional_framework.png)](results/figures/jhep/Fig1_design_and_positional_framework.pdf) **Fig. 1** Positional architecture | [![Fig. 2](results/figures/jhep/Fig2_linear_replacement_thresholds.png)](results/figures/jhep/Fig2_linear_replacement_thresholds.pdf) **Fig. 2** Composition and thresholds | [![Fig. 3](results/figures/jhep/Fig3_mechanical_switch.png)](results/figures/jhep/Fig3_mechanical_switch.pdf) **Fig. 3** F4 mechanotransduction signature |
-| [![Fig. 4](results/figures/jhep/Fig4_neighbourhood_coupling.png)](results/figures/jhep/Fig4_neighbourhood_coupling.pdf) **Fig. 4** Neighbouring genes within lineages | [![Fig. 5](results/figures/jhep/Fig5_genome_circos.png)](results/figures/jhep/Fig5_genome_circos.pdf) **Fig. 5** Genome-wide map | [![Fig. 6](results/figures/jhep/Fig6_two_layers_and_targets.png)](results/figures/jhep/Fig6_two_layers_and_targets.pdf) **Fig. 6** Residual programmes and candidates |
-
-Vector PDFs and 300-dpi TIFFs are in `results/figures/jhep/`; supplementary figures are in
-`results/figures/jhep/supplementary/`. A second figure set formatted for *Genome Research* is in
-`results/figures/genome_research/`.
+| bulk RNA-seq and arrays, five more staged cohorts | GSE174478, GSE281797, GSE193066, GSE192959, GSE193080 | discovery (eight cohorts with the three above) |
+| external cohorts | GSE225740, GSE240729, GSE276114 | validation of the scores |
+| paired biopsies | GSE193066 (untreated), GSE83452 (diet, bariatric surgery), GSE150026 (tesamorelin), GSE175448 (cenicriviroc) | persistence and reversal |
+| liver and plasma proteomes | ATLAS (Boel et al. 2025), Niu et al. 2022 (PXD027722), De Nardo et al. 2025 | protein layer, repeated histology |
+| H3K27ac CUT&RUN, 99 biopsies; liver multiome peaks | GSE267119; GSE296875 | chromatin layer |
+| DNA methylation, 325 individuals | GSE180474 | methylome with advanced fibrosis |
+| single-nucleus atlases | GSE212837 (reference), GSE202379 | composition measured without marker scores |
+| regulons, drugs | CollecTRI, MSigDB Hallmark, Open Targets Platform | mechanism, targets and drugs |
 
 ---
 
 ## Repository structure
 
 ```
-scripts/
-    common.py                    paths, constants, marker sets, shared statistics
-    00_fetch_external.sh         download the public resources
-    01–08                        expression, positional spectra, DE, composition and TADs, single cell, GSEA/TF, candidates
-    12–15b                       eQTL, GTEx tissues, GWAS loci, the F4 signature
-    18_snrnaseq_gse202379.py     single-nucleus validation (47 donors)
-    09, 10                       Genome Research figure set
-    16, 17                       JHEP main figures (Figs. 1–6, Table 1) and supplementary figures
+scripts/                         main pipeline: common.py, steps 00-18, audit_numbers.py
 data/raw/                        bulk counts, GEO metadata, gene-order grid (shipped)
 data/external/                   downloaded resources (inventory: Data manifest, section B, below)
 data/curated/drug_landscape.csv  curated pharmacology of candidate genes, with reviewed evidence categories
-results/tables/                  supplementary tables (CSV)
-results/figures/                 jhep/ (main and supplementary) and genome_research/ figure sets
+results/tables/                  supplementary tables of the main pipeline (CSV)
+results/figures/                 v1.0.0 figure sets: jhep/ (main and supplementary) and genome_research/
+extension/
+    scripts/                     steps 19-64; ext_common.py (loaders), ext_stats.py (statistics), ext_fig.py, ext_opentargets.py
+    run_extension.sh             launcher of steps 21b-64; fetch_inputs.sh downloads the GEO inputs
+    metadata/                    sample annotation, curated drugs, signatures and programmes
+    results/primary/             every step on the primary model: the numbers to quote
+    results/rerun/b19-b64/       tables and figures of each step, including the figures of the manuscript (b58)
+tests/                           test suite (pytest)
 CHANGELOG.md · CITATION.cff · LICENSE
 ```
 
@@ -108,7 +147,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 make external     # DoRothEA, Hallmark GMT, liver TADs; then add the files listed in the Data manifest, section B, below
-make all          # full pipeline, raw counts to every table and figure (~60 min, one core, < 3 GB RAM)
+make all          # main pipeline, raw counts to every table and figure (~60 min, one core, < 3 GB RAM)
 ```
 
 | Target | Runs |
@@ -117,38 +156,60 @@ make all          # full pipeline, raw counts to every table and figure (~60 min
 | `make analysis` | the analysis steps (tables only) |
 | `make figures` | steps 09, 10, 16 and 17 (needs `results/intermediate/` from a previous run) |
 | `make all` | everything, in order |
+| `make audit` | checks the numbers quoted from the main pipeline against the tables |
+| `make test` | runs the test suite |
 | `make clean` | deletes generated results |
+
+The extension runs after step 01 of the main pipeline, in its own environment:
+
+```bash
+conda env create -f extension/environment.yml && conda activate liver-spectra-ext
+bash extension/fetch_inputs.sh /path/to/inputs              # GEO supplementary files, about 1.9 GB
+bash extension/run_extension.sh /path/to/inputs /path/to/out
+```
+
+### Tests
+
+```bash
+pip install -r requirements.txt -r requirements-test.txt
+python -m pytest                      # about 300 tests, 10 s; no download
+LS_NETWORK_TESTS=1 python -m pytest   # also queries the Open Targets API
+```
+
+The suite checks the shared statistics against reference implementations (Benjamini-Hochberg, DerSimonian-Laird,
+per-gene OLS, positional spectra on signals of known period), the integrity of the repository (every script compiles,
+launchers and documentation point at existing files, every shipped table parses, metadata agree), and the numbers
+quoted from the shipped tables (the 81 checks of `audit_numbers.py` and the headline counts of the primary model). One
+end-to-end test runs step 01 and the meta-analysis of step 21b on the shipped inputs and reproduces
+`extension/results/primary/b21` exactly (`-m "not slow"` skips it). The suite runs on every push through GitHub Actions.
 
 ---
 
 ## Limitations
 
-- **Cross-sectional data.** The F4 signature is inferred from threshold models and composition adjustment, not
-  observed longitudinally; liver stiffness was not measured. The data do not establish causality, bistability or
-  irreversibility.
-- **Marker-based composition.** Scores are not cell fractions and can change with activation; the ~80% figure is a
-  reduction in the variance of test statistics, not a measured fraction of cell replacement.
-- **Cohort structure.** Most normal biopsies come from one cohort, so the step between normal/F0 and F1–F4 combines
-  disease onset with cohort composition.
-- **Few F4 biopsies in snRNA-seq.** GSE202379 has four biopsy-staged F4 donors; F4 estimates lean on five end-stage
-  explants and are reported with and without them.
-- **eQTL sharing** is enriched among stage-coupled pairs but not among pairs coupled after composition adjustment.
-- **GWAS overlap tests are nominal** (15 tests; none survives Bonferroni correction), and gene mapping assigns
-  bystander genes to loci.
-- **Candidate genes** are a ranking for follow-up, not a validated discovery set with error control.
+- **Cross-sectional data.** Stage trajectories, the change of slope at F2 and the F4 signature compare patients, not
+  times; liver stiffness was not measured. The data do not establish causality, bistability or irreversibility.
+- **Cell-type scores.** Marker-based scores are not cell fractions and change with cell state; "remodelling" means the
+  part of the stage effect that they absorb.
+- **Set-level replication.** No single activity gene passes the modified Hartung-Knapp test with eight cohorts; the
+  activity genes are a set of consistent direction, replicated across cohorts, layers and permutations.
+- **Cohort structure.** Most normal biopsies come from one cohort; the paired and interventional cohorts are small.
+- **Targets and drugs** are ranked hypotheses, not tested effects.
+
+Limits of each step are in `extension/README.md` (Known limits) and in the main pipeline section below.
 
 ---
 
 ## Publication
 
-**Cellular composition and mechanotransduction signatures across fibrosis stages in MASLD.** Manuscript submitted to
-the *Journal of Hepatology*. Until it is published, please cite the archived software release below.
+A manuscript based on these analyses is in preparation for the *Journal of Hepatology*. Until it is published, please
+cite the archived software release below.
 
 ---
 
 ## Citation
 
-The software will be archived on Zenodo at the v1.0.0 release (DOI to be added). A machine-readable citation is in
+The release is archived on Zenodo (DOI to be added on publication of the release). A machine-readable citation is in
 [`CITATION.cff`](CITATION.cff), which GitHub exposes through *Cite this repository*.
 
 ---
@@ -156,8 +217,31 @@ The software will be archived on Zenodo at the v1.0.0 release (DOI to be added).
 ## Licence
 
 Source code is distributed under the [MIT licence](LICENSE). The third-party datasets analysed here (GEO, GTEx, eQTL
-Catalogue, GWAS Catalog, liver TAD partitions) remain under their own terms; values derived from them in
-`results/tables/` should be cited together with the original sources listed in [Included datasets](#included-datasets).
+Catalogue, GWAS Catalog, PRIDE, Open Targets, liver TAD partitions) remain under their own terms; values derived from
+them in `results/` and `extension/results/` should be cited together with the original sources listed in
+[Included datasets](#included-datasets).
+
+---
+
+## Main pipeline (v1.0.0)
+
+1. **A stage-stable positional architecture.** Ordering genes by chromosomal position and computing positional
+   spectra in 437 biopsies reveals 186 spatial frequencies above the 1/f background in ≥90% of biopsies, most enriched
+   in liver among 11 GTEx tissues and unchanged from normal liver to F4.
+2. **Composition changes with thresholds.** Composition scores change largely linearly with stage, with additional
+   steps at fibrosis onset and, for cholangiocytes, at F3–F4.
+3. **An F4-associated mechanotransduction signature.** After composition adjustment, 291 genes increase and 547
+   decrease at F4 beyond their linear trends, including YAP/TAZ targets (*CCN1*, *CCN2*, *AMOTL2*, *THBS1*), with
+   SMAD, NF-κB, STAT3 and HIF1A activity.
+4. **Coordinated neighbouring genes within lineages.** Stage effects are autocorrelated between neighbouring genes
+   (lag-1 r = 0.17, z = 20), independent of TADs, and coupled within cell populations, including hepatocyte nuclei
+   (z = 17). Stage-coupled pairs share same-direction liver eQTLs more often (odds ratio 1.76).
+5. **Candidate genes with different trajectories.** Of 154 within-lineage candidates, 86 rise with linear trends
+   (*THBS2*, *TREM2*, *IL32*, *LGALS3*) and 17 increase at F4 (*CCN2*/CTGF, *CCN1*, *TIMP1*, *VWF*).
+
+Limits specific to this part: the F4 signature rests on threshold models; GSE202379 has four biopsy-staged F4 donors;
+eQTL sharing is enriched among stage-coupled pairs but not among pairs coupled after composition adjustment; the GWAS
+overlap tests are nominal (15 tests, none survives Bonferroni correction).
 
 ---
 
@@ -265,8 +349,10 @@ not otherwise analysed but contribute gene slots, so all five files are required
 
 ## Extension with public data
 
-`extension/` holds the analyses added after v1.0.0 (steps 19 to 56): a meta-analysis of eight cohorts that separates a
-composition component from a metabolic-activity component of the MASLD liver transcriptome, its replication in proteomes,
-H3K27ac and DNA methylation, paired biopsies, reversibility after intervention and target prioritisation. It has its own
-`README.md`, environment and run script, and does not modify the main pipeline. Numbers to quote are in
+`extension/` holds the analyses added after v1.0.0 (steps 19 to 64): a meta-analysis of eight cohorts that separates a
+remodelling (composition) component from a metabolic-activity component of the MASLD liver transcriptome, its replication
+in proteomes, H3K27ac and DNA methylation, paired biopsies, reversibility after intervention, stage-resolved trajectories,
+an independent measurement of composition with single-nucleus data, curated drugs and repositioning candidates, and the
+figures of the manuscript. It has its own `README.md` (step by step, with the external reviews), environment and run
+script. Table and file names keep "composition"; the figures say "remodelling". Numbers to quote are in
 `extension/results/primary`.
