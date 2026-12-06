@@ -206,3 +206,24 @@ def test_main_figures_of_the_manuscript_exist():
                  'Fig5_reversal', 'Fig6_where_the_drugs_act']:
         for ext in ('pdf', 'png'):
             assert (b58 / f'{stem}.{ext}').exists(), f'{stem}.{ext}'
+
+
+def test_numbered_supplementary_tables_are_copies_of_their_sources():
+    """extension/supplementary_tables is written by step 67; each file must equal the table it was copied from."""
+    import filecmp
+    X = ROOT / 'extension'
+    sh = (X / 'scripts' / '67_supplementary_tables.sh').read_text()
+    base = {'$Q': X / 'results' / 'primary', '$R': X / 'results' / 'rerun', '$X': X}
+    pairs = [(base[a] / src, X / 'supplementary_tables' / dst) for a, src, dst in re.findall(r'^cp (\$[QRX])/(\S+) \$T/(\S+)$', sh, re.M)]
+    for f in sorted((X / 'results' / 'rerun' / 'b63').glob('Table_SN[1-8]_*.csv')):   # the loop of step 67: SN1..SN8 -> S5a..S5h
+        n, rest = f.name[len('Table_SN'):].split('_', 1)
+        pairs.append((f, X / 'supplementary_tables' / f'Table_S5{"abcdefgh"[int(n) - 1]}_{rest}'))
+    assert len(pairs) >= 16
+    bad = [str(d.relative_to(ROOT)) for s, d in pairs if not d.exists() or not filecmp.cmp(s, d, shallow=False)]
+    assert not bad
+
+
+def test_helper_modules_are_named_in_the_extension_readme():
+    """Guards against replacing extension/README.md with an earlier copy (it happened with ext-v0.33.0)."""
+    readme = (ROOT / 'extension' / 'README.md').read_text()
+    assert not [p.name for p in (ROOT / 'extension' / 'scripts').glob('ext_*.py') if p.name not in readme]

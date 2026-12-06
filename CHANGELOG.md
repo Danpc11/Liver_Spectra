@@ -1,5 +1,22 @@
 # Changelog
 
+## v2.1.0 (2026-12-05)
+The repository at ext-v0.34.0, with the repairs and tests of v2.0.0. Numbers of earlier steps do not change.
+
+* ext-v0.33.0, step 65: cohort context and a signature selected out of sample. Without GSE192959 and GSE193080 (biopsies at
+  ablation of hepatocellular carcinoma and tumour-adjacent tissue; 37 of the 68 patients at F4), 85.4 % of the 440 activity genes
+  and 71.6 % of the 1,567 remodelling genes stay robust with the same sign, and the change of slope at F2 of the activity score is
+  -0.82 (-1.11 to -0.53). Genes selected in seven cohorts and scored in the eighth give a change of slope of -0.55 (-0.86 to -0.24;
+  P = 0.0005), against -0.72 in sample. Supplementary figure `b65/SuppFig_held_out_signature`.
+* ext-v0.34.0, step 66: meta-analysis estimator. REML keeps 95 to 99 % of the robust genes; with Hartung-Knapp the genome-wide counts
+  fall (653, 0, 15 and 1), while 439 of the 440 activity genes and 1,535 of the 1,567 remodelling genes keep P < 0.05 with the same
+  sign; change of slope of the activity score -0.72 (-1.11 to -0.32, P = 0.004).
+* ext-v0.34.0, step 67: `extension/supplementary_tables/`, the tables cited in the manuscript named by their number (S2 to S9).
+  Fig. 2 relabelled (activity score, P and q with two significant digits).
+* Repaired: `extension/README.md` lost the sections of v2.0.0 when ext-v0.33.0 replaced it with an earlier copy; restored.
+* Tests: step 66 rerun from the shipped inputs reproduces `results/rerun/b66`; the numbered supplementary tables are exact copies
+  of their sources; every helper module of the extension is named in its README.
+
 ## v2.0.0 (2026-12-05)
 Release that brings the main pipeline (v1.0.0) and the extension (ext-v0.1.0 to ext-v0.32.0) together, with the figures of the
 manuscript drawn by the extension (step 58). No analysis and no number changed.
@@ -94,6 +111,6 @@ Verified in this release:
 * clean end-to-end re-run on one core, < 3 GB RAM, ~35 min;
 * automated cross-check of 60 numbers quoted in the manuscripts against the regenerated tables
   (`results/tables/audit_number_checks.csv`): 58 matched, 2 corrected (lineage-intrinsic targets 154
-  not 152; distance-stratified TAD test P = 0.26 not ≈ 0.5). See `AUDIT.md`.
+  not 152; distance-stratified TAD test P = 0.26 not ≈ 0.5). See `scripts/audit_numbers.py` and `results/tables/audit_number_checks.csv`.
 
-Known limitations and planned work are listed in `AUDIT.md` section 3.
+Known limitations are listed in the README (Limitations) and in `extension/README.md` (Known limits).

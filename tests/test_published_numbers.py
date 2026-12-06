@@ -111,3 +111,19 @@ def test_step_01_and_21b_reproduce_the_primary_meta_analysis(tmp_path):
     old = pd.read_csv(EXT / 'primary/b21/Table_D1_two_axes_meta_per_gene.csv', index_col=0)
     pd.testing.assert_frame_equal(new, old)
     pd.testing.assert_frame_equal(pd.read_csv(out / 'Table_D2_two_axes_summary.csv'), pd.read_csv(EXT / 'primary/b21/Table_D2_two_axes_summary.csv'))
+
+
+def test_estimator_sensitivity_starts_from_the_primary_counts():
+    t = pd.read_csv(EXT / 'rerun/b66/Table_ME1_robust_genes_by_estimator.csv')
+    dl = t[t.estimator == 'DL'].set_index('model')['robust genes'].to_dict()
+    assert sorted(dl.values()) == sorted([1567, 61, 579, 440])
+
+
+@pytest.mark.slow
+def test_step_66_reproduces_its_tables(tmp_path):
+    r = subprocess.run([sys.executable, str(ROOT / 'extension/scripts/66_meta_analysis_estimator_sensitivity.py'),
+                        str(ROOT / 'extension/intermediate/primary_per_cohort.pkl'), str(EXT / 'rerun/b57/Table_ST3_per_cohort.csv'),
+                        str(tmp_path)], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr[-3000:]
+    for t in ['Table_ME1_robust_genes_by_estimator.csv', 'Table_ME2_hinge_by_estimator.csv', 'Table_ME3_per_gene_REML_HK.csv.gz']:
+        pd.testing.assert_frame_equal(pd.read_csv(tmp_path / t), pd.read_csv(EXT / 'rerun/b66' / t), check_exact=False, rtol=1e-6)

@@ -17,7 +17,7 @@ that share code and data:
 | Part | Data | Question | Where |
 | --- | --- | --- | --- |
 | **Main pipeline** (v1.0.0) | 437 biopsies of three cohorts; scRNA-seq, snRNA-seq, GTEx, eQTL, GWAS | positional spectra of the transcriptome, cell composition across stages, an F4 mechanotransduction signature | `scripts/`, `results/` |
-| **Extension** (steps 19 to 64) | 812 biopsies of eight cohorts; liver and plasma proteomes, H3K27ac, DNA methylation, paired biopsies, single-nucleus atlas | a remodelling component that follows stage and an activity component that follows NAS; their two phases, reversal and drug targets | `extension/` |
+| **Extension** (steps 19 to 67) | 812 biopsies of eight cohorts; liver and plasma proteomes, H3K27ac, DNA methylation, paired biopsies, single-nucleus atlas | a remodelling component that follows stage and an activity component that follows NAS; their two phases, reversal and drug targets | `extension/` |
 
 The figures of the manuscript are drawn by the extension (step 58), from the primary model of step 44.
 `extension/results/primary` holds the numbers to quote.
@@ -37,7 +37,9 @@ Primary model, eight cohorts, 812 biopsies, 13,213 genes.
    cells; those that fall are hepatocyte genes that also fall inside hepatocyte nuclei (rho 0.70 with stage) (Fig. 1).
 3. **Two phases along stage.** The slope changes at F2 in 4 of 16 curated signatures (q < 0.05): sinusoidal endothelium
    falls faster, and capillarised endothelium, YAP/TEAD targets and MRTF/SRF targets rise faster after F2.
-   Scar-associated macrophages rise mainly before F2 and follow NAS (Figs. 2, 3).
+   Scar-associated macrophages rise mainly before F2 and follow NAS. The activity score falls after F2 (change of slope
+   -0.72), also when its genes are selected without the cohort in which it is scored (-0.55; P = 0.0005) and without the
+   two cohorts sampled around liver cancer (Figs. 2, 3).
 4. **The same contrast in other layers.** Cell-type scores remove the stage association in promoter H3K27ac (17,894 peaks
    to 0) and in the liver proteome (87 proteins to 0), and leave most of the NAS association (2,944 to 2,434 peaks;
    132 to 102 proteins) (Fig. 4).
@@ -71,6 +73,10 @@ Supplementary figures of the manuscript (all under `extension/results/rerun/`):
 | S5 | [`b55/Fig_methylome_composition`](extension/results/rerun/b55/Fig_methylome_composition.pdf) | DNA methylation with advanced fibrosis (GSE180474) |
 | S6 | [`b63/SuppFig_single_nucleus`](extension/results/rerun/b63/SuppFig_single_nucleus.pdf) | composition measured with single-nucleus data |
 | S7 | [`b58/SuppFig_sign_agreement`](extension/results/rerun/b58/SuppFig_sign_agreement.pdf) | agreement of sign between RNA, methylation, H3K27ac and the change after surgery |
+| S8 | [`b65/SuppFig_held_out_signature`](extension/results/rerun/b65/SuppFig_held_out_signature.pdf) | activity signature selected without the cohort in which it is scored; cohort context |
+
+The supplementary tables of the manuscript, named by their number there (S2 to S9), are in
+[`extension/supplementary_tables/`](extension/supplementary_tables/README.md).
 
 The figure sets of v1.0.0 are kept: `results/figures/jhep/` (main and supplementary) and
 `results/figures/genome_research/`.
@@ -128,11 +134,12 @@ data/curated/drug_landscape.csv  curated pharmacology of candidate genes, with r
 results/tables/                  supplementary tables of the main pipeline (CSV)
 results/figures/                 v1.0.0 figure sets: jhep/ (main and supplementary) and genome_research/
 extension/
-    scripts/                     steps 19-64; ext_common.py (loaders), ext_stats.py (statistics), ext_fig.py, ext_opentargets.py
-    run_extension.sh             launcher of steps 21b-64; fetch_inputs.sh downloads the GEO inputs
+    scripts/                     steps 19-67; ext_common.py (loaders), ext_stats.py (statistics), ext_fig.py, ext_opentargets.py
+    run_extension.sh             launcher of steps 21b-67; fetch_inputs.sh downloads the GEO inputs
     metadata/                    sample annotation, curated drugs, signatures and programmes
+    supplementary_tables/        tables cited in the manuscript, named by their number (step 67)
     results/primary/             every step on the primary model: the numbers to quote
-    results/rerun/b19-b64/       tables and figures of each step, including the figures of the manuscript (b58)
+    results/rerun/b19-b66/       tables and figures of each step, including the figures of the manuscript (b58)
 tests/                           test suite (pytest)
 CHANGELOG.md · CITATION.cff · LICENSE
 ```
@@ -349,7 +356,7 @@ not otherwise analysed but contribute gene slots, so all five files are required
 
 ## Extension with public data
 
-`extension/` holds the analyses added after v1.0.0 (steps 19 to 64): a meta-analysis of eight cohorts that separates a
+`extension/` holds the analyses added after v1.0.0 (steps 19 to 67): a meta-analysis of eight cohorts that separates a
 remodelling (composition) component from a metabolic-activity component of the MASLD liver transcriptome, its replication
 in proteomes, H3K27ac and DNA methylation, paired biopsies, reversibility after intervention, stage-resolved trajectories,
 an independent measurement of composition with single-nucleus data, curated drugs and repositioning candidates, and the

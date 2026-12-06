@@ -7,7 +7,8 @@ This folder holds the analyses added after v1.0.0 of the repository. It does not
 
 | Folder | Content |
 |---|---|
-| `scripts/` | Steps 19–58 and `ext_common.py` (loaders and the single implementation of the meta-analysis used by steps 21b, 31–35, 37 and 38) |
+| `scripts/` | Steps 19 to 67; `ext_common.py` (loaders), `ext_stats.py` (the single implementation of the meta-analysis, FDR, per-gene OLS and scores, used by steps 21b, 31 to 35, 37 and 38 and tested in `tests/`), `ext_fig.py` (figure style), `ext_meth.py` (methylome helpers), `ext_opentargets.py` (Open Targets client of steps 64a and 64b) |
+| `supplementary_tables/` | Copies of the tables cited in the manuscript, named by their number there (step 67) |
 | `asrun/` | Exact code of the blocks that are not scripts yet, cut from the recorded session, and the full record (`session_record.ipynb`, 144 cells with outputs) |
 | `metadata/` | Public sample annotation that the scripts need and that GEO does not ship as a table (series records, pairing of GSE175448 and GSE83452, probe map of GPL16686) |
 | `intermediate/` | Per-cohort coefficients of step 21 (`two_axes_per_cohort.pkl`) and the gene sets and modules derived from them |
@@ -56,6 +57,11 @@ Steps 19–30 take their arguments from the command line; each script states its
 | 28 | H3K27ac, reversibility, pathways, regulons and networks, integrated targets | **51, 52, 53, 54** | scripted, run |
 | 29 | DNA methylation with advanced fibrosis; specificity of the composition scores | **55, 55b, 55c, 56** | scripted, run |
 | 30 | Stage-resolved trajectories of composition, inflammation and activity | **57** | scripted, run |
+| 31 | Main figures; robustness of the change of slope, NAS by component, covariates; curated drugs; quality figure | **58, 59, 59b, 60, 61** | scripted, run |
+| 32 | Biology of the two phases and where the drugs act | **62, 62b** | scripted, run |
+| 33 | Independent measurement of composition with single-nucleus data (reference tables by 63a, figure by 63b) | **63, 63a, 63b** | scripted, run |
+| 34 | Repositioning candidates from the robust genes (Open Targets queries by 64a and 64b) | **64, 64a, 64b** | scripted, run |
+| 35 | Cohort context and a signature selected out of sample; meta-analysis estimator; numbered supplementary tables | **65, 65b, 66, 67** | scripted, run |
 
 Re-run check: steps 31–35 reproduce the tables of the analysis (modules identical; `Table_Y1`, `Table_Y5` identical;
 measurement model 0.96 [0.51, 1.34] against 0.96 [0.51, 1.37], the difference is the bootstrap seed).
@@ -968,3 +974,20 @@ P and q are written with two significant digits (powers of ten below 1e-4). The 
 **Supplementary tables** (`scripts/67_supplementary_tables.sh`, folder `supplementary_tables/`). Copies of the tables cited in the
 manuscript, named by their number there (order of first citation in the main text); see the README of that folder.
 
+## v2.1.0: release (2026-12-05)
+
+Release of the repository at ext-v0.34.0. It carries the repairs of v2.0.0 (tag of 249c709), restored here after the
+commit of ext-v0.33.0 replaced this README with an earlier copy:
+
+- **Eleven tables of `results/primary` could not be read** by a CSV reader: the module labels `module M4, long genes (G)` and
+  `M1 (mostly down, smaller) (membership)` to `M4 (...)`, renamed in the tables in ext-v0.13.0, were written without quotes,
+  so their rows had one field too many (`b33/Table_Y5`, `Y6`, `Y7`, `Y7b`, `Y7c`; `b34/Table_W1` to `W4`; `b38/Table_SP3`,
+  `SP4`). The labels are quoted; no value changed. The scripts write these tables with pandas, which quotes them.
+- **Steps 64a and 64b** called a function `open_targets_graphql` that existed only in the session that wrote their tables.
+  `ext_opentargets.py` provides it, and both scripts run from the command line (a new query reads the current release of
+  the Open Targets Platform).
+- **`ext_stats.py`** holds the statistics of `ext_common.py` (bh, dl_meta, dl_scalar, ols_genes, zmat, zc, set_score), moved
+  unchanged except for `.sum(axis=1)` in place of `.sum(1)`, which pandas 4 will require. `ext_common` imports them.
+- `environment.yml` lists `h5py` (step 63a).
+- Test suite in `tests/` (see the main README). Step 66 and the tables of `supplementary_tables/` are checked as well: step 66
+  rerun from the shipped inputs reproduces `results/rerun/b66`, and each numbered table is an exact copy of its source.
